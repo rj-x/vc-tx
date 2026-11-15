@@ -1,7 +1,7 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 138 (freshness-checked by the weekly
+table.** Register-current-through: 139 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
@@ -16,7 +16,7 @@ authoritative.
 | H5, H6, H11, H12 | testable-now (ratified 2026-08-20, register 46; all twelve entries signal-live) |
 | H11 node-stall clause | awaiting-decision-grading-mode (register 46 sub-question) |
 | H13 value-area reclaim | testable-now (S0-H13 live 08-20; expected-rare, accruing) |
-| H14 counter-trend absorption, H15 sweep-reclaim (params flagged), H16 intraday momentum | testable-now (minted 08-22; rows open next run) |
+| H14 counter-trend absorption, H15 sweep-reclaim (params RATIFIED 2026-08-22, register 57 — the stale "flagged" parenthetical trued at register 139), H16 intraday momentum | testable-now (minted 08-22; rows open next run) |
 | H20 breakout companion (wide-bar close-through of a session extreme) | MINTED 2026-08-31 (register 117: H6's vocabulary verbatim, zero new constants; conditioned row on the wide-bar class; rows open next run; S1-H20 level-quality clause parked with the mint; recipe-geometry note — stop at the broken level — noted, not enacted) |
 | S1-H11 node-stall (SUPPRESSION grading) | testable-now (negative lift = the claim winning) |
 | R2 refinement experiment | VERDICT READ 2026-08-23 (register 70): refinement = PER-FAMILY design choice — worsens climax/trend, improves rejection/absorption; future recipes cite refined/unrefined |
