@@ -71,7 +71,7 @@ COLS = ["time", "open", "high", "low", "close", "volume"]
 TFS = ["minute", "quarter", "hour", "day"]
 SIDES = ["mid", "bid", "ask"]
 
-from paths import DATA_DIR
+from paths import ARCHIVED_CONTRACTS, DATA_DIR
 
 MANIFEST = os.path.join(DATA_DIR, "_manifest.json")
 
@@ -228,6 +228,30 @@ def cmd_sync(a):
     print("\nDone. `python3 collect.py status` for a summary.")
 
 
+def drop_recycled(slug, new, verbose=True):
+    """Register 144 tripwire (DATA.md scenario B): an EXPIRED dated
+    contract's id must stay quiet. Bars at/after its archive date mean
+    the provider recycled the id — they are dropped, loudly, never
+    merged. Returns the frame to merge, or None when nothing is left."""
+    cutoff = ARCHIVED_CONTRACTS.get(slug)
+    if cutoff is None or new is None:
+        return new
+    late = new["time"] >= pd.Timestamp(cutoff, tz="UTC")
+    if late.any():
+        if verbose:
+            print(f"      !!! RECYCLED-ID TRIPWIRE: {int(late.sum())} bar(s) "
+                  f"at/after {cutoff} on archived contract {slug} "
+                  f"(first {new.loc[late, 'time'].min()}) — DROPPED, not "
+                  "merged; the id now serves another contract (DATA.md "
+                  "scenario B): register it as a new slug")
+        new = new[~late]
+    if new.empty:
+        if verbose:
+            print("      archived contract: nothing new to merge\n")
+        return None
+    return new
+
+
 def _sync_one(slug, iid, a, man):
     for tf in a.tf:
         for side in a.sides:
@@ -239,6 +263,9 @@ def _sync_one(slug, iid, a, man):
                 continue
             if new is None:
                 print("      nothing returned\n")
+                continue
+            new = drop_recycled(slug, new)
+            if new is None:
                 continue
             merged, added = merge_store(tf, side, new, slug)
             bad = {k: v for k, v in check(merged, tf).items()

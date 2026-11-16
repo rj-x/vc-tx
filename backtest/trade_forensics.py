@@ -173,14 +173,16 @@ def outcome_of(points, spread):
 
 
 def enrich_rows(rows, A, spread, boundary, go_live, calendar=None,
-                pctl=None, pctl_tod=None):
+                pctl=None, pctl_tod=None, pctl_tod_legacy=None):
     """Mechanical enrichment of one instrument's journal rows against
     its per-bar context arrays. Pure given (rows, A, spread, zones,
     calendar, pctl); calendar = (rel, span) from
     event_clock.load_calendar for the register-124 spans_high_event
     flag; pctl = vol_regime.atr_pctl_fn(instr) for the register-130
     atr_pctl column (None -> column None)."""
-    from backtest.event_clock import spans_high
+    from backtest.event_clock import (AUCTION_NATIVE, AUCTION_TAGS,
+                                      auction_tag, legacy_auction_tag,
+                                      spans_high)
     ts = A["ts"]
     n = len(ts)
     out = []
@@ -197,6 +199,22 @@ def enrich_rows(rows, A, spread, boundary, go_live, calendar=None,
                          if pctl and _a is not None else None)
         e["atr_pctl_tod"] = (pctl_tod(open_ts.value, _a)
                              if pctl_tod and _a is not None else None)
+        # register 140 (Evidence Regression marker): which slot-derived
+        # readings of this row moved when slots went native — "tod" =
+        # atr_pctl_tod differs from the retired UTC-slot value;
+        # "auction" = an event-clock open/close tag differs from the
+        # retired UTC constants; "" = neither
+        moved = []
+        if pctl_tod_legacy and _a is not None and \
+                pctl_tod_legacy(open_ts.value, _a) != e["atr_pctl_tod"]:
+            moved.append("tod")
+        if r["instrument"] in AUCTION_NATIVE and any(
+                auction_tag(open_ts, r["instrument"], tg[:-2], int(tg[-2:]))
+                != legacy_auction_tag(open_ts, r["instrument"], tg[:-2],
+                                      int(tg[-2:]))
+                for tg in AUCTION_TAGS):
+            moved.append("auction")
+        e["slot_relabelled"] = "+".join(moved)
         d = int(r["direction"])
         pts = float(r["points"])
         entry = float(r["open_price"])
@@ -289,9 +307,14 @@ ENRICH_COLS = ("dow", "hour_utc", "quadrant", "mtf", "h11", "phase",
                                      # trailing-20-session distribution
                                      # (the vol_regime field, verbatim;
                                      # None = warmup)
-               "atr_pctl_tod")       # register 134: same, vs the SAME
+               "atr_pctl_tod",       # register 134: same, vs the SAME
                                      # 30-min time-of-day slot only
-                                     # (None = warmup or thin slot)
+                                     # (None = warmup or thin slot);
+                                     # NATIVE slots since register 140
+               "slot_relabelled")    # register 140: tod / auction /
+                                     # tod+auction when the row's
+                                     # slot-derived readings moved at
+                                     # the native-zone fix; "" = unmoved
 
 
 # ---------------------------------------------------------------- report
@@ -896,7 +919,8 @@ def main():
         enriched.extend(enrich_rows(rows, A, _spread_median(instr),
                                     boundary, gl, calendar,
                                     atr_pctl_fn(instr),
-                                    atr_pctl_tod_fn(instr)))
+                                    atr_pctl_tod_fn(instr),
+                                    atr_pctl_tod_fn(instr, tz="UTC")))
     cols = (list(journal[0].keys()) + list(ENRICH_COLS)
             if journal else [])
     with open(ENRICHED_CSV, "w", newline="") as f:

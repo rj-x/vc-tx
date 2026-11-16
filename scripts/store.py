@@ -44,7 +44,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-from paths import DATA_DIR as RAW, CLEAN_DIR as CLEAN
+from paths import ARCHIVED_CONTRACTS, DATA_DIR as RAW, CLEAN_DIR as CLEAN
 
 LONDON = "Europe/London"
 
@@ -199,7 +199,12 @@ def build_one(slug, verbose=True):
         if tf == "1min":
             age_days = (pd.Timestamp.now(tz="UTC") - df.index.max()) / pd.Timedelta(days=1)
             stats["stale_1min_days"] = round(float(age_days), 1)
-            if age_days > 5:
+            if slug in ARCHIVED_CONTRACTS:
+                # register 144: an expired contract's archive is
+                # complete, not stale
+                stats["stale_1min_days"] = 0.0
+                stats["archived_contract"] = True
+            elif age_days > 5:
                 print(f"  !! STALE: newest 1min bar is {age_days:.1f} days old — "
                       f"the ~30-day retention floor is eroding unsynced history. "
                       f"Run scripts/sync_daily.sh.")

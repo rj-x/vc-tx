@@ -1,32 +1,78 @@
-"""Register 104 part 3 pins: the calendar merge gate fails on a live
-max date not in the future and warns on newer staging rows."""
+"""Register 141 pins (register 104 part 3 amended): High USD/GBP staged
+rows merge into the live calendar automatically with a dated log entry;
+everything else stays staged; the gate fails only on unmerged High
+USD/GBP rows or a lapsed current-week fetch, and warns on week holes.
+THE INCIDENT IS THE PIN: the human gate lapsed 2026-08-28 -> 09-16 and
+again from 2026-09-18 through the 51-day freeze."""
 import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
-from macro_fetch import calendar_gate
+from macro_fetch import auto_merge, calendar_gate, week_holes
 
 
-def _w(tmp_path, name, rows):
+def _w(tmp_path, name, rows, extra=""):
     p = tmp_path / name
-    p.write_text("utc_time,currency,impact,name\n" + "\n".join(rows) + "\n")
+    p.write_text("utc_time,currency,impact,name" + extra + "\n"
+                 + "\n".join(rows) + "\n")
     return str(p)
 
 
-def test_gate_fails_when_live_max_in_past_and_warns_backlog(tmp_path):
+def _stg(tmp_path):
+    return _w(tmp_path, "stg.csv", [
+        "2026-08-28T14:00:00Z,USD,High,a,,",
+        "2026-09-02T12:30:00Z,USD,High,b,1,2",
+        "2026-09-02T13:00:00Z,EUR,High,ecb,,",
+        "2026-09-03T06:00:00Z,GBP,High,c,,",
+        "2026-09-03T12:30:00Z,USD,Medium,d,,"], ",forecast,previous")
+
+
+def test_auto_merge_moves_only_high_usd_gbp_and_logs(tmp_path):
     live = _w(tmp_path, "live.csv", ["2026-08-28T14:00:00Z,USD,High,a"])
-    stg = _w(tmp_path, "stg.csv", ["2026-08-28T14:00:00Z,USD,High,a",
-                                   "2026-09-02T12:30:00Z,USD,High,b",
-                                   "2026-09-03T12:30:00Z,USD,High,c"])
-    rc, msgs = calendar_gate(live, stg, now="2026-08-29T10:00:00Z")
-    assert rc == 1 and any("CALENDAR STALE" in m for m in msgs)
-    assert any("UNMERGED BACKLOG: 2" in m for m in msgs)
+    log = str(tmp_path / "log.md")
+    rows = auto_merge(live, _stg(tmp_path), log, now="2026-09-01T10:00Z")
+    assert [r["name"] for r in rows] == ["b", "c"]
+    got = open(live).read().splitlines()
+    assert got[0] == "utc_time,currency,impact,name"       # lean schema
+    assert [l.split(",")[3] for l in got[1:]] == ["a", "b", "c"]
+    text = open(log).read()
+    assert "2026-09-01 — AUTO-MERGE (register 141): 2 High" in text
+    assert "2026-09-03T06:00:00Z GBP c" in text
+    # idempotent: a second run merges nothing and logs nothing
+    assert auto_merge(live, _stg(tmp_path), log) == []
+    assert open(log).read() == text
 
 
-def test_gate_passes_with_future_entry(tmp_path):
-    live = _w(tmp_path, "live.csv", ["2026-09-02T12:30:00Z,USD,High,b"])
-    stg = _w(tmp_path, "stg.csv", ["2026-09-02T12:30:00Z,USD,High,b"])
-    rc, msgs = calendar_gate(live, stg, now="2026-08-29T10:00:00Z")
-    assert rc == 0 and not any("BACKLOG" in m for m in msgs)
+def test_gate_fails_on_unmerged_high_then_clears_after_merge(tmp_path):
+    live = _w(tmp_path, "live.csv", ["2026-08-28T14:00:00Z,USD,High,a"])
+    stg = _stg(tmp_path)
+    rc, msgs = calendar_gate(live, stg, now="2026-09-01T10:00:00Z")
+    assert rc == 1 and any("UNMERGED HIGH USD/GBP: 2" in m for m in msgs)
+    auto_merge(live, stg, None)
+    # a live max in the PAST no longer fails (the retired register-104
+    # rule): Saturday after the week's last High row
+    rc, msgs = calendar_gate(live, stg, now="2026-09-05T10:00:00Z")
+    assert rc == 0 and any("calendar ok" in m for m in msgs)
+    assert not any("STALE" in m or "UNMERGED" in m for m in msgs)
+
+
+def test_gate_fails_when_current_week_unfetched_and_warns_holes(tmp_path):
+    live = _w(tmp_path, "live.csv", ["2026-08-28T14:00:00Z,USD,High,a"])
+    stg = _stg(tmp_path)
+    auto_merge(live, stg, None)
+    rc, msgs = calendar_gate(live, stg, now="2026-09-16T10:00:00Z")
+    assert rc == 1 and any("CALENDAR FETCH LAPSED" in m for m in msgs)
+    assert any("WEEK HOLE: the week of 2026-09-06" in m for m in msgs)
+
+
+def test_week_holes_finds_the_2026_11_08_shape():
+    # the incident: fetched Fri Nov 6 and Sun Nov 15 — the feed week
+    # Sun Nov 8 -> Sat Nov 14 was never captured (weeks are Sunday-start)
+    import pandas as pd
+    st = pd.DataFrame({"utc_time": ["2026-11-06T21:45:00Z",
+                                    "2026-11-15T21:30:00Z",
+                                    "2026-11-16T00:01:00Z"]})
+    assert week_holes(st, pd.Timestamp("2026-11-17T10:00Z")) \
+        == ["2026-11-08"]

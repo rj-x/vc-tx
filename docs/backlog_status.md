@@ -1,12 +1,38 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 139 (freshness-checked by the weekly
+table.** Register-current-through: 145 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
 ratification). Hand-maintained; the register entries cited are
 authoritative.
+
+## Operator queue
+
+**The one home of "what is waiting on the operator" (register 139).**
+`reports/DASHBOARD.md` generates its "Awaiting operator decisions" block
+from this table — add a row when a decision is raised, delete it in the
+commit that records the decision. kind: RULING (a sitting verdict) ·
+DECISION (operator's call) · SENTENCE (operator's pen) · SIGN-OFF ·
+CHECK (an operator-side verification).
+
+| kind | item | what is owed | raised |
+|---|---|---|---|
+| RULING | Narrative doctrine, clause 3 | The falsification verdict on the September sealed read: H17–H19 composites deeply negative at scale on the named arbiter window (reports/sealed_read_2026_09.md, b1). Raised 2026-09-20, no sitting since. | register 138 follow-through |
+| SENTENCE | R-OP2 × vol ≥95 mechanism | The mechanism sentence for a candidate that has now cleared twice (3 of 4 legs, including sealed tape); nothing proposes without it. | register 130; register 138 (b5) |
+| SENTENCE | Per-market candidate pool (three slots) | Mechanism sentences for R-NEXIT-EARLY × open-window (ger40, nas100), us30fut × open-window, ger40fut S0-H19 reach; the us30 London scalp twins crossed the 45-row track floor with slots still empty. Note: the open-window cells were built on slots that moved at register 140 — read the re-emission first. | register 105 item 4; register 138 (b3) |
+| RULING | Q1-H11 grade | Clock long past its bar (≥30 forward Overlap fires). Row package prepared, not enacted: reports/sitting/. | register 58; register 143 |
+| RULING | Q2-H11 grade | Clock long past its bar (≥30 further forward London trades from 2026-08-28). Row package prepared, not enacted: reports/sitting/. | register 88; register 143 |
+| RULING | H8 expiry re-read | Negative verdict's expiry crossed 2026-08-31; the re-read is emitted (reports/sitting/h8_expiry_reread.md) and awaits a sitting. | register 126; register 143 |
+| SIGN-OFF | December sealed-window docket | docs/sealed_docket_2026_12.md is a DRAFT; the window (Dec 1–14) must have a signed docket before 2026-12-01 or it is spent on nothing. | register 145 |
+| DECISION | Retire the frozen_v1 paper loop? | Both live loops stopped 2026-08-27 and were not restarted. Is frozen_v1 paper retired (the journal has superseded its baseline function), or restarted under supervision? Item 22 (session-JSONL) rides the same restart. | register 142 |
+| DECISION | Calendar composition | The automatic gate merges High USD/GBP only; hand merges since 2026-09-16 also carried other currencies' High rows, which the held-through cut reads. Keep both tiers, or narrow the held-through cut to USD/GBP? Also: verify the unfetched feed week 2026-11-08 → 11-14 by hand. | register 141 |
+| RULING | s9 scenario | The one-line ruling owed since 2026-08-31. | register 27; register 127 |
+| DECISION | H11 node-stall grading mode | The register-46 sub-question, open since 2026-08-20. | register 46 |
+| CHECK | Thin-tape probe | One evening (~50 min); the post-close regime is unmeasured. Runbook ready. | register 40 amendments |
+| CHECK | Broker verifications | Leverage, maintenance, minis — the account lens runs on unverified defaults. | register 83 |
+| CHECK | Next UK outright contract id | uk100sep26 expired clean (scenario A). The December outright's id comes from the platform's chart URL; without it the next roll goes unmeasured too. | register 144 |
 
 ## Hypotheses
 
@@ -33,7 +59,7 @@ authoritative.
 | circuit-breaker counterfactual (scalp thread) | PRE-REGISTERED + BUILT 2026-08-28 (register 102: halt-after-k-stops / N-losers in strict fill order on the scalp arms' rows, member floors under identical rules; exposure control not harvest timing; survivors propose as v1 arm components) |
 | scalp risk-grid v1 (stop + cooldown ladders) | PRE-REGISTERED + BUILT 2026-08-29 (register 103: the arms' own fires re-simulated under tighter stops with the reacher-MAE curve; cooldown ladder with the mechanism cut; member floors under identical rules; survivors propose jointly with the register-101 derivation; weekly Part C) |
 | event-clock census (news + auction windows) | PRE-REGISTERED + BUILT 2026-08-29 (register 104: currency-tagged news windows with the coverage/verified-empty rule, auction-slot windows, mechanisms separated; ex-ante pause candidates via the front door; weekly Part C) |
-| macro-calendar merge gate | LOUD 2026-08-29 (register 104 part 3: sync verify fails on no future-dated entry, warns UNMERGED BACKLOG; human gate unchanged; fetcher thisweek-only — manual verification is the only backfill) |
+| macro-calendar merge gate | AUTOMATIC 2026-11-15 (register 141, amending register 104 part 3: High USD/GBP staged rows merge themselves with a dated log entry; the sync fetches, merges, then gates — failing only on unmerged High USD/GBP rows or an unfetched current week; past week holes warn and the event clock excludes them until verified by hand) |
 | per-market config WATCH page | PRE-REGISTERED + BUILT 2026-08-29 (register 105 item 5: per instrument × zone, best variant / session / slot by consistency statistics only, selection-null percentile + tail-carry check on every cell; a map, never a settings page; weekly Part C) |
 | per-market candidate pool (R-NEXIT-EARLY × open-window ger40+nas100; us30fut × open-window; ger40fut S0-H19 reach) | awaiting-decision-mechanism-sentence (register 105 item 4: each slot EMPTY until the operator's pen; then the track's selection-aware null + own forward clock at ≥45 rows, proposed) |
 | scalp TP ladder (target rungs) | PRE-REGISTERED + BUILT 2026-08-30 (register 106: the arms' own fires re-simulated at 0.75/1.0/1.5xATR targets, same haircut/stop/EOD; consistency-ranked per register 105; reach-decay curve; member bands; single-leg optima to the WATCH page per statistic with own nulls; survivors join the v1 geometry package; follow-through 2026-08-30: 0.25 rung added (spread-negative as expected), hand-off defects RULED (per-statistic optima, same-rung median nulls); no rung clears; 4 single-leg hand-offs listed) |
@@ -67,7 +93,10 @@ authoritative.
 | volatility-regime cut (atr_pctl buckets) | PRE-REGISTERED + BUILT 2026-08-31 (register 130: trailing-20-session ATR percentile, buckets <50/50-80/80-95/>=95; top-bucket degradation vs within-stratum nulls; first emission — R-OP2 CANDIDATE on 4/4 forward legs with an EMPTY mechanism slot (the ex-ante mechanism was scalp-bracket-specific), 5 glints, 10 WATCH rows; the scalp strata unmeasurable forward (n 1-2), accruing — the sealed window answers; nothing proposes; weekly Part C) |
 | volatility-pause counterfactual (vol_gate) | PRE-REGISTERED + BUILT + READ 2026-08-31 (register 132: strict fill-order skip at atr_pctl>{80,95}; FIRST READ — the pause does not pay: forward scalp cells all negative, no cell beats its random-book floor (members improve more), forensic coverage 3/27 at X=95 with 10/27 in lockbox; vol_gate stays architecture-only, gate-not-clones; weekly retest under Part C; enactment bar = register-130 forward evidence, accruing) |
 | conditional open-pause cut (open×vol gate) | PRE-REGISTERED + BUILT + READ 2026-09-01 (register 133: post-hoc fence stated — backtest motivating, not evidential; first read — the concentration question UNMEASURABLE (0/111 gaps, legs cluster by stratum: clock-as-proxy texture), one forward cell beats its floor (ger40 plain arm X=80, +233.9 vs 198.2) but the REF twin does not — glint-grade, nothing proposes; weekly retest; the sealed window's campaigns accrue the deciding cells) |
-| atr_pctl_tod companion column (time-of-day volatility percentile) | ORDERED + BUILT + EMITTED 2026-09-01 (register 134: register-73 time-matched-base method applied to volatility; slot floor MIN_TOD_N=20 pre-declared; time-of-day-bucket variants of the 130/132/133 machinery preregistered into the unbuilt-prereg alarm, due at next emission) |
+| atr_pctl_tod companion column (time-of-day volatility percentile) | ORDERED + BUILT + EMITTED 2026-09-01 (register 134); SLOTS MADE NATIVE 2026-11-15 (register 140 — the UTC-minute slots mixed native half-hours across clock changes; re-emitted, moved rows marked slot_relabelled) |
+| time-of-day-bucket variants of the 130/132/133 machinery | RE-PARKED 2026-11-15 (register 143): parked-until-the-first-native-slot-emission-is-read-at-a-sitting — four emissions overdue on its register-134 "next emission" tag; the field it buckets on was defective until register 140, and the re-entry order is repairs-only ("no new analysis") |
+| event-clock auction slots → native exchange zones | FIXED + PINNED + RE-EMITTED 2026-11-15 (register 140: LSE 08:00/16:35 London, Xetra 09:00/17:35 Berlin, NYSE 09:30/16:00 New York; Evidence Regression note lists the blast radius; cells not comparable with earlier emissions) |
+| December sealed-window docket | DRAFTED 2026-11-15 (register 145: docs/sealed_docket_2026_12.md — awaiting operator sign-off before 2026-12-01) |
 | timebase incident (microsecond axes; registers 111/119/122/130/132/133) | FOUND + FIXED + PINNED 2026-09-01 (register 135: six modules converted to explicit nanosecond axes; Evidence Regression open — re-emissions and re-reads land as follow-through notes under 135) |
 | repo-wide lookahead audit (truncation test + rotating behavioral pin) | PRE-REGISTERED 2026-09-01 (register 136: anchors and sample sizes fixed seed 136 before computing; standing pin tests/test_lookahead_truncation.py rotates weekly; findings land as the follow-through note) |
 | minimum-volatility gate counterfactual (pooled/tod/joint, inverted predicate) | PRE-REGISTERED + BUILT 2026-09-07 (register 137: operator pivot discovery 2026-09-05; motivating-not-evidential fence; B-RANDOM floors decisive; vol_gate(min=X) composes per the register-132 ruling; weekly under Part C) |
@@ -96,9 +125,11 @@ authoritative.
 
 | idea | status |
 |---|---|
+| live loops (narrate, paper) | STOPPED 2026-08-27 ~12:34Z, recorded 2026-11-15 (register 142); not restarted; the retire-or-restart decision is in the Operator queue |
+| uk100sep26 dated contract | ARCHIVED 2026-11-15 (register 144: scenario A — the id went quiet at expiry, last bar 2026-09-17 20:00Z; collector tripwire drops any later bar; no December outright registered — id needed from the platform) |
 | item 22 session-JSONL | parked-until-operator-restart-window (register 126/127: plain awaiting-build reworded — the behind-the-organ-start framing was stale; a live-loop restart is operator-supervised) |
 | scoreboard live attachment + calendar/suspension fixes | DEPLOYED 2026-08-19 12:38Z restart (attachment itself rides item 22's restart) |
-| thin-tape probe | awaiting-decision-evening (standalone ~50 min; runbook ready) |
+| thin-tape probe | awaiting-decision-evening (standalone ~50 min; runbook ready; in the Operator queue) |
 | validation evenings | ALL DONE (register 40 amendments: nas100 08-25, ger40 08-26, us30 08-26 — EXPANSION COMPLETE, every pair canonical; provisional set empty) |
 | Part C weekly forward studies | ADOPTED (register 55); runs in the weekly campaign |
 | stop-width ladder + SIGNAL_POINTS page | BUILT 2026-08-22 (register 59; instrumentation) |
@@ -141,7 +172,7 @@ authoritative.
 | verdict | registered | expiry condition |
 |---|---|---|
 | VWAP: nothing survives the re-cut (−0.9pp) | register 51 | re-read when forward fires double from the verdict date, or at the first monthly review |
-| H8: at/below base rate (collapse) | register 36; re-verified under initiation (register 74) | **EXPIRY CROSSED 2026-08-31** (register 126: forward n=339 vs the ≥30 condition — crossed long ago and silently; re-read queued at the next sitting; the INSIGHTS expiry sweep now prints this class weekly) |
+| H8: at/below base rate (collapse) | register 36; re-verified under initiation (register 74) | **EXPIRY CROSSED 2026-08-31** (register 126: forward n=339 vs the ≥30 condition — crossed long ago and silently; re-read queued at the next sitting; the INSIGHTS expiry sweep now prints this class weekly); RE-READ EMITTED 2026-11-16 (register 143: reports/sitting/h8_expiry_reread.md — prepared, not enacted) |
 | quadrant persistence: class doesn't predict next close | register 68; survives consistency lens (74-A4) | re-read when forward quadrant n doubles (~1400 bars/quadrant) |
 | quadrant base rates: "flat" — AMENDED (74-A3: sign-consistent structure found) | register 66/74 | watched weekly under the consistency lens; sitting item queued |
 | co-fire: starved/UNMEASURABLE — STALE (74-A5) | register 45/74 | RE-READ ORDERED: next weekly sitting |

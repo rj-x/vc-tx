@@ -30,6 +30,18 @@ register-132 gate-not-clones ruling verbatim; NOTHING changes in any
 live recipe here. Weekly under Part C; sealed untouched; twin-run
 pinned (tests/test_vol_floor.py). Statistic shapes per 74-B: net
 delta vs the member band (floor pattern); counts descriptive.
+
+THE Q-BEVOL JOINT RUNG (register 146; operator observation 2026-11-15;
+FLAGGED POST-HOC): one extra cell riding this grid — R-BE on the US
+legs, non-overlap sessions, BOTH percentiles ABOVE 95 (the top of the
+distribution; this module's other rungs gate the bottom). Origin: an
+operator pivot on 12 forward weeks — DISCOVERY TAPE, never evidence.
+The cell computes ONLY when its pre-registration (prereg_q_bevol) is in
+the counted trial log; the graded statistic reads forward rows from
+BEVOL_FROM on, at >= BEVOL_MIN_N qualifying trades per leg; everything
+earlier prints as discovery tape beside it. Floors: B-RANDOM members
+under the IDENTICAL filter and management. No recipe or gate changes;
+the cell never grades itself (rows-confirm).
 """
 
 import argparse
@@ -58,6 +70,154 @@ FLOOR_X = (30, 50)       # register 137: the minimum-gate grid (the
                          # order's own values)
 JOINT_X = 50             # register 137: the operator's joint form —
                          # both fields below this
+
+TRIAL_LOG = os.path.join(ROOT, "reports", "lab", "trial_log.jsonl")
+BEVOL_PREREG = "prereg_q_bevol"      # register 146: the cell's licence
+BEVOL_LEGS = ("nas100fut", "us30fut")
+BEVOL_VARIANT = "R-BE"
+BEVOL_X = 95             # register 146: both percentiles above this
+BEVOL_EXCLUDED_SESSION = "overlap"
+BEVOL_FROM = "2026-12-01"   # register 146: graded tape starts here
+BEVOL_MIN_N = 30         # register 146: qualifying trades per leg
+BEVOL_WEEK_MIN_ROWS = 3  # register 146: a measurable week
+BEVOL_POS_WEEKS = 0.70   # register 146: share of positive weeks
+
+
+def bevol_registered(path=None):
+    """True iff the Q-BEVOL pre-registration is in the counted trial
+    log — the cell is not computed before it is registered."""
+    path = path or TRIAL_LOG
+    if not os.path.exists(path):
+        return False
+    return any(json.loads(l).get("name") == BEVOL_PREREG
+               for l in open(path) if l.strip())
+
+
+def bevol_qualifies(session, pc, pt):
+    """Non-overlap, and BOTH percentiles strictly above BEVOL_X. A None
+    percentile never qualifies."""
+    return (session != BEVOL_EXCLUDED_SESSION
+            and pc is not None and pt is not None
+            and pc > BEVOL_X and pt > BEVOL_X)
+
+
+def bevol_split(open_ts):
+    return "graded" if str(open_ts)[:10] >= BEVOL_FROM else "discovery"
+
+
+def bevol_stats(trades):
+    """trades: [{"open_ts", "pts"}] already filtered and distinct.
+    Per-trade median, win rate, and the positive-week share over
+    measurable weeks (>= BEVOL_WEEK_MIN_ROWS rows; a week is positive
+    when its net is > 0)."""
+    if not trades:
+        return {"n": 0, "median": None, "win_rate": None,
+                "weeks_measurable": 0, "weeks_positive": 0,
+                "pos_week_share": None}
+    pts = np.array([t["pts"] for t in trades], float)
+    weeks = {}
+    for t in trades:
+        wk = pd.Timestamp(t["open_ts"]).strftime("%G-W%V")
+        weeks.setdefault(wk, []).append(t["pts"])
+    meas = {k: v for k, v in weeks.items()
+            if len(v) >= BEVOL_WEEK_MIN_ROWS}
+    pos = sum(1 for v in meas.values() if sum(v) > 0)
+    return {"n": len(trades),
+            "median": round(float(np.median(pts)), 2),
+            "win_rate": round(float((pts > 0).mean()), 3),
+            "net": round(float(pts.sum()), 1),
+            "weeks_measurable": len(meas), "weeks_positive": pos,
+            "pos_week_share": (round(pos / len(meas), 3)
+                               if meas else None)}
+
+
+def bevol_member_bands(instr):
+    """B-RANDOM members replayed under R-BE on this leg, the IDENTICAL
+    filter applied — per split, the member range of median and win
+    rate (members with zero qualifying trades are counted, not ranged)."""
+    from backtest.sessions import session_of
+    from backtest.underwater_census import build_instrument
+    A = build_instrument(instr)
+    env = A["env"]
+    p_fn, t_fn = atr_pctl_fn(instr), atr_pctl_tod_fn(instr)
+    members = baseline_fires(env, A["engine_events"])["B-RANDOM"]
+    gl = zones()["go_live"]
+    recipe = specialize(RECIPE_SETS[RECIPE_SET_VERSION][BEVOL_VARIANT],
+                        instr)
+    per = {"discovery": [], "graded": []}
+    for mf in members:
+        got = {"discovery": [], "graded": []}
+        for t in simulate(mf, env, recipe, A["spread"]):
+            if in_lockbox_span(t["entry_ts"]):
+                continue
+            ts = pd.Timestamp(t["entry_ts"])
+            if ts < gl:
+                continue                      # forward tape only
+            a = env.atr_at("15min", ts.value)
+            if a is None:
+                continue
+            if bevol_qualifies(session_of(ts), p_fn(ts.value, a),
+                               t_fn(ts.value, a)):
+                got[bevol_split(ts)].append(
+                    {"open_ts": str(ts), "pts": float(t["pts"])})
+        for k in per:
+            per[k].append(bevol_stats(got[k]))
+    out = {}
+    for k, sts in per.items():
+        live = [s for s in sts if s["n"]]
+        out[k] = {"members": len(sts), "members_with_rows": len(live),
+                  "n_median": (float(np.median([s["n"] for s in live]))
+                               if live else 0.0)}
+        for f in ("median", "win_rate"):
+            v = [s[f] for s in live]
+            out[k][f] = ({"min": min(v), "median": round(float(
+                np.median(v)), 3), "max": max(v)} if v else None)
+    return out
+
+
+def bevol_cell(rows, bands):
+    """The Q-BEVOL readout per leg x split, with the prediction's two
+    clauses evaluated ONLY on the graded split at >= BEVOL_MIN_N."""
+    out = {}
+    for instr in BEVOL_LEGS:
+        sel = [r for r in rows
+               if r["instrument"] == instr
+               and r["variant"] == BEVOL_VARIANT
+               and r["window"] == "forward"
+               and bevol_qualifies(r["session"], r["atr_pctl"],
+                                   r["atr_pctl_tod"])]
+        from backtest.per_market_watch import distinct_paths
+        ded = distinct_paths(sel)
+        leg = {}
+        for split in ("discovery", "graded"):
+            tr = [r for r in ded if bevol_split(r["open_ts"]) == split]
+            st = bevol_stats(tr)
+            st["n_rows"] = sum(1 for r in sel
+                               if bevol_split(r["open_ts"]) == split)
+            band = (bands.get(instr) or {}).get(split)
+            st["member_band"] = band
+            if split == "graded":
+                if st["n"] < BEVOL_MIN_N:
+                    st["status"] = (f"PENDING — {st['n']} of "
+                                    f"{BEVOL_MIN_N} qualifying trades")
+                else:
+                    wr_max = (band["win_rate"]["max"]
+                              if band and band.get("win_rate") else None)
+                    a_ok = bool(st["median"] > 0 and wr_max is not None
+                                and st["win_rate"] > wr_max)
+                    b_ok = bool(st["pos_week_share"] is not None
+                                and st["pos_week_share"]
+                                >= BEVOL_POS_WEEKS)
+                    st["clause_a"] = a_ok
+                    st["clause_b"] = b_ok
+                    st["status"] = ("CONDITIONS REACHED — rows to the "
+                                    "sitting (rows-confirm; nothing "
+                                    "grades here)")
+            else:
+                st["status"] = "DISCOVERY TAPE — never evidence"
+            leg[split] = st
+        out[instr] = leg
+    return out
 
 
 def gate_grid():
@@ -156,9 +316,17 @@ def run():
     for instr in ("uk100fut", "ger40fut", "nas100fut", "us30fut"):
         print(f"# vol_floor floors: {instr} ...", file=sys.stderr)
         floors[instr] = scalp_floor_bands(instr)
-    return {"floor_x": list(FLOOR_X), "joint_x": JOINT_X,
-            "rows_ex_lockbox": len(rows),
-            "cells": cells, "scalp_floors": floors}
+    art = {"floor_x": list(FLOOR_X), "joint_x": JOINT_X,
+           "rows_ex_lockbox": len(rows),
+           "cells": cells, "scalp_floors": floors}
+    if bevol_registered():
+        bands = {}
+        for instr in BEVOL_LEGS:
+            print(f"# vol_floor Q-BEVOL members: {instr} ...",
+                  file=sys.stderr)
+            bands[instr] = bevol_member_bands(instr)
+        art["q_bevol"] = bevol_cell(rows, bands)
+    return art
 
 
 def _emit(art, head):
@@ -223,6 +391,43 @@ def _emit(art, head):
                  f"| {c['skipped']} ({c['skip_share']}) "
                  f"| {c['net_delta']:+.1f} |")
     L += ["", f"Evidence cells beating their band max: {n_beats}.", ""]
+    if "q_bevol" in art:
+        L += ["## Q-BEVOL joint rung (register 146 — FLAGGED POST-HOC; "
+              "pre-registered as prereg_q_bevol)", "",
+              f"{BEVOL_VARIANT} on the US legs, non-overlap sessions, "
+              f"atr_pctl > {BEVOL_X} AND atr_pctl_tod > {BEVOL_X} "
+              "(native time-of-day slots, register 140). ORIGIN: an "
+              "operator pivot on 12 forward weeks — the discovery rows "
+              "below are the tape the idea was FOUND on and are never "
+              "evidence. PREDICTION, fixed at registration: (a) "
+              "per-trade median > 0 and win rate above its B-RANDOM "
+              "members under the identical filter and management; (b) "
+              f">= {int(100 * BEVOL_POS_WEEKS)}% positive weeks over "
+              f"measurable weeks (>= {BEVOL_WEEK_MIN_ROWS} rows). "
+              f"GRADED on forward tape from {BEVOL_FROM} at >= "
+              f"{BEVOL_MIN_N} qualifying trades per leg; sealed days "
+              "are absent until their window is spent; rows-confirm "
+              "— this page never grades. Distinct paths (register "
+              "113). No recipe or gate changes.", "",
+              "| leg | tape | n rows (distinct) | median | win rate | "
+              "member win-rate band [min..max] | member median band "
+              "[min..max] | positive weeks | status |",
+              "|---|---|---|---|---|---|---|---|---|"]
+        for instr, leg in art["q_bevol"].items():
+            for split in ("discovery", "graded"):
+                st = leg[split]
+                b = st.get("member_band") or {}
+                bw, bm = b.get("win_rate"), b.get("median")
+                _rng = lambda d: (f"{d['min']}..{d['max']}"
+                                  if d else "—")
+                L.append(
+                    f"| {instr} | {split} | {st['n_rows']} ({st['n']}) "
+                    f"| {st['median'] if st['n'] else '—'} "
+                    f"| {st['win_rate'] if st['n'] else '—'} "
+                    f"| {_rng(bw)} | {_rng(bm)} "
+                    f"| {st['weeks_positive']} of "
+                    f"{st['weeks_measurable']} | {st['status']} |")
+        L.append("")
     with open(os.path.join(OUT, "vol_floor.md"), "w") as f:
         f.write("\n".join(L))
     return n_beats

@@ -35,8 +35,11 @@ echo "and appending to $LOG"
   BUILD_RC=$?
   venv/bin/python scripts/store.py verify --instr all
   VERIFY_RC=$?
-  # register 104 part 3: the macro-calendar merge gate, loud — fails on
-  # no future-dated live entry; warns UNMERGED BACKLOG on newer staging
+  # register 141 (register 104 part 3 amended): fetch this week's
+  # calendar, AUTO-MERGE High USD/GBP rows into the live file (dated
+  # merge log), then gate — fails only on unmerged High USD/GBP rows or
+  # a current week the fetcher never captured; warns on past week holes
+  venv/bin/python scripts/macro_fetch.py || echo "!! macro fetch failed (see above) — the gate below decides"
   venv/bin/python scripts/macro_fetch.py --gate
   GATE_RC=$?
   if [ $GATE_RC -ne 0 ]; then VERIFY_RC=$GATE_RC; fi

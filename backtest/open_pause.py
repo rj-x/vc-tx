@@ -51,7 +51,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from engine.store_loader import in_lockbox_span, lockbox_boundary, zones
-from backtest.event_clock import AUCTION_UTC, auction_tag
+from backtest.event_clock import auction_slot, auction_tag
 from backtest.per_market_watch import NULL_SEEDS, distinct_paths
 from backtest.vol_pause import PAUSE_X, pause_cell
 from backtest.vol_regime import SCALP_ARMS
@@ -92,13 +92,14 @@ def day_open_pctl(instr, frame=None, days=None):
     close_ns = df["time"].dt.as_unit("ns").astype("int64").to_numpy() \
         + 15 * 60_000_000_000
     sess = session_ordinals(df["ldate"].astype(str).tolist())
-    hh, mm = map(int, AUCTION_UTC[instr][0].split(":"))
     out = {}
     if days is None:
         days = sorted(set(df["time"].dt.strftime("%Y-%m-%d")))
     for d in days:
-        t0 = (pd.Timestamp(d, tz="UTC")
-              + pd.Timedelta(hours=hh, minutes=mm)
+        # register 140: the day's NATIVE open (noon UTC sits on the
+        # same calendar day in every leg's exchange zone)
+        t0 = (auction_slot(pd.Timestamp(d, tz="UTC")
+                           + pd.Timedelta(hours=12), instr, "open")
               - pd.Timedelta(minutes=OPEN_W_MIN))
         j = int(np.searchsorted(close_ns, t0.value, side="right"))
         if j == 0 or np.isnan(atr[j - 1]):

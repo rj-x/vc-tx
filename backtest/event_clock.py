@@ -12,10 +12,16 @@ dimensions with their mechanisms SEPARATED:
     (counted), never treated as no-news; VERIFIED_EMPTY spans (dated,
     attributed in data/macro_releases_log.md) count as no-news days.
 (b) AUCTION SLOTS — native cash open and close +/-15/+/-30 per
-    instrument (UTC values valid for the August store; DST stated):
-    uk100fut 08:00Z / 16:30Z; ger40fut 07:00Z / 21:00Z (the register-40
-    amendment's main pause cited as the close); US legs 13:30Z /
-    20:00Z. Motivation: the week-32 re-identification — the killing
+    instrument, computed PER DAY IN THE LEG'S OWN EXCHANGE ZONE
+    (register 140, operator order 2026-11-10: LSE 08:00/16:35
+    Europe/London; Xetra 09:00/17:35 Europe/Berlin; NYSE 09:30/16:00
+    America/New_York). SUPERSEDES the register-104 UTC constants
+    (LEGACY_AUCTION_UTC, kept only for the relabel audit): those were
+    an hour late for uk100fut through every summer-time day, and an
+    hour early for ger40fut from 2026-10-25 and the US legs from
+    2026-11-01; the ger40fut close moves from the 21:00Z main pause to
+    the Xetra closing auction and the uk100fut close from 16:30 to
+    16:35 — definition changes by the same order, stated. Motivation: the week-32 re-identification — the killing
     zone was the US cash open (13:30-15:00Z), not the 12:30Z release
     slot (the reviewer's DST error recorded); Aug 3's ISM at 14:00Z the
     one confirmed news kill; Aug 4, the worst day, carried no release.
@@ -60,11 +66,28 @@ CALENDAR = os.path.join(ROOT, "data", "macro_releases.csv")
 WINDOWS_MIN = (15, 30)                 # order-stated
 NATIVE_CCY = {"uk100fut": "GBP", "nas100fut": "USD", "us30fut": "USD",
               "ger40fut": None}         # ger40fut: cross-tagged only
-AUCTION_UTC = {"uk100fut": ("08:00", "16:30"),
-               "ger40fut": ("07:00", "21:00"),     # register 40: main pause
-               "nas100fut": ("13:30", "20:00"),
-               "us30fut": ("13:30", "20:00")}
+# register 140: (exchange zone, native open, native close) — the slot is
+# rebuilt per day from the wall clock, so both clock changes are free
+AUCTION_NATIVE = {
+    "uk100fut": ("Europe/London", "08:00", "16:35"),       # LSE
+    "ger40fut": ("Europe/Berlin", "09:00", "17:35"),       # Xetra
+    "nas100fut": ("America/New_York", "09:30", "16:00"),   # NYSE
+    "us30fut": ("America/New_York", "09:30", "16:00")}
+# RETIRED (register 104; wrong across clock changes — register 140).
+# Read ONLY by the relabel audit below; nothing tags from it.
+LEGACY_AUCTION_UTC = {"uk100fut": ("08:00", "16:30"),
+                      "ger40fut": ("07:00", "21:00"),
+                      "nas100fut": ("13:30", "20:00"),
+                      "us30fut": ("13:30", "20:00")}
+AUCTION_TAGS = tuple(f"{w}{m}" for m in (15, 30)
+                     for w in ("open", "close"))
 VERIFIED_EMPTY = (("2026-08-20", "2026-08-22"),)   # calendar log, dated
+# register 141: days INSIDE the calendar span that the this-week-only
+# fetcher never captured and nobody has verified by hand — excluded
+# from news cells (the register-104 coverage rule: unverified gaps
+# exclude), until a dated entry in data/macro_releases_log.md moves the
+# span to VERIFIED_EMPTY or supplies its rows
+UNVERIFIED_GAPS = (("2026-11-08", "2026-11-14"),)  # feed week, unfetched
 SCALP_ARMS = ("R-SCALP-H" + str(6), "R-SCALP-H" + str(6) + "-REF")
 REACH_REASONS = ("target", "target_gap")
 STOP_REASONS = ("stop", "stop_gap")
@@ -90,6 +113,8 @@ def in_coverage(day, span):
     lo, hi = span
     if lo is None:
         return False
+    if any(a <= day <= b for a, b in UNVERIFIED_GAPS):
+        return False
     if lo <= day <= hi:
         return True
     return any(a <= day <= b for a, b in VERIFIED_EMPTY)
@@ -108,11 +133,59 @@ def news_tag(t_ns, ccy, rel, w_min):
     return False
 
 
+def auction_slot(t, instr, which):
+    """The UTC instant of the leg's native cash open/close on the
+    NATIVE calendar day containing t (register 140). Built from the
+    wall clock, never by adding hours to a UTC midnight."""
+    tz, o, c = AUCTION_NATIVE[instr]
+    hh, mm = map(int, (o if which == "open" else c).split(":"))
+    loc = pd.Timestamp(t).tz_convert(tz)
+    return pd.Timestamp(year=loc.year, month=loc.month, day=loc.day,
+                        hour=hh, minute=mm, tz=tz).tz_convert("UTC")
+
+
 def auction_tag(t, instr, which, w_min):
-    hh, mm = map(int, AUCTION_UTC[instr][0 if which == "open" else 1]
-                 .split(":"))
+    slot = auction_slot(t, instr, which)
+    return abs((pd.Timestamp(t) - slot).total_seconds()) <= w_min * 60
+
+
+def legacy_auction_tag(t, instr, which, w_min):
+    """The retired register-104 UTC tagging — relabel audit only."""
+    hh, mm = map(int, LEGACY_AUCTION_UTC[instr][0 if which == "open"
+                                                else 1].split(":"))
     slot = t.normalize() + pd.Timedelta(hours=hh, minutes=mm)
     return abs((t - slot).total_seconds()) <= w_min * 60
+
+
+def relabel_audit(rows):
+    """Evidence Regression instrument (register 140): every journal row
+    whose auction tag differs between the retired UTC constants and the
+    native slots. Returns (summary, relabelled rows)."""
+    out, summ = [], {}
+    for r in rows:
+        t = pd.Timestamp(r["open_ts"])
+        instr = r["instrument"]
+        era = ("from_2026-10-25" if r["open_ts"][:10] >= "2026-10-25"
+               else "before_2026-10-25")
+        for tag in AUCTION_TAGS:
+            which, w = ("open", int(tag[4:])) if tag.startswith("open") \
+                else ("close", int(tag[5:]))
+            old = legacy_auction_tag(t, instr, which, w)
+            new = auction_tag(t, instr, which, w)
+            k = f"{instr}|{tag}|{era}"
+            c = summ.setdefault(k, {"rows": 0, "relabelled": 0,
+                                    "legacy_in": 0, "native_in": 0})
+            c["rows"] += 1
+            c["legacy_in"] += old
+            c["native_in"] += new
+            if old != new:
+                c["relabelled"] += 1
+                out.append({"instrument": instr,
+                            "variant": r["variant"],
+                            "open_ts": r["open_ts"], "tag": tag,
+                            "legacy_utc": old, "native": new,
+                            "slot_relabelled": True})
+    return summ, out
 
 
 def tag_row(r, rel, span):
@@ -315,7 +388,9 @@ def run():
     res = cells(rows, tags)
     budget = luck(rows, tags, res)
     cand = candidates(res)
-    return {"calendar_rows": len(rel), "coverage_span": list(span),
+    relabel, relabelled = relabel_audit(rows)
+    return {"slot_relabel": relabel, "_relabelled_rows": relabelled,
+            "calendar_rows": len(rel), "coverage_span": list(span),
             "verified_empty": [list(x) for x in VERIFIED_EMPTY],
             "journal_rows_ex_lockbox": len(rows),
             "rows_outside_news_coverage": excluded_news,
@@ -333,7 +408,13 @@ def _emit(art, head):
          "mechanisms SEPARATED: scheduled news (+/-15/30 min around "
          "macro_releases.csv timestamps, currency-tagged; cross-tagging "
          "reported never assumed) and auction slots (native cash open/"
-         "close +/-15/30; UTC values valid for the August store). "
+         "close +/-15/30, computed per day in the leg's own exchange "
+         "zone — register 140: LSE 08:00/16:35 London, Xetra "
+         "09:00/17:35 Berlin, NYSE 09:30/16:00 New York; the retired "
+         "UTC constants mislabelled across clock changes and every row "
+         "whose tag moved is listed in event_clock_slot_relabelled.csv "
+         "— cells on this page are NOT comparable with emissions "
+         "before 2026-11-15). "
          f"CALENDAR COVERAGE: {art['coverage_span'][0]} → "
          f"{art['coverage_span'][1]} ({art['calendar_rows']} High "
          "USD/GBP rows); VERIFIED-EMPTY (dated, attributed in "
@@ -396,6 +477,16 @@ def _emit(art, head):
                  f"| {', '.join(d['clearing'])} |")
     if not any_:
         L.append("| (no cell clears its null on any forward leg) | | | | |")
+    L += ["", "## Slot relabel audit (register 140 — retired UTC "
+          "constants vs native slots; rows whose tag moved)", "",
+          "| instrument | slot | era | rows | in-window legacy | "
+          "in-window native | relabelled |",
+          "|---|---|---|---|---|---|---|"]
+    for k, c in sorted(art.get("slot_relabel", {}).items()):
+        instr, tag, era = k.split("|")
+        L.append(f"| {instr} | {tag} | {era.replace('_', ' ')} "
+                 f"| {c['rows']} | {c['legacy_in']} | {c['native_in']} "
+                 f"| {c['relabelled']} |")
     L.append("")
     with open(os.path.join(OUT, "event_clock.md"), "w") as f:
         f.write("\n".join(L))
@@ -411,6 +502,18 @@ def main():
                      "propose as ex-ante entry pauses via the front door; "
                      "never validation"),
            "engine_commit": head, **run()}
+    relabelled = art.pop("_relabelled_rows")
+    with open(os.path.join(OUT, "event_clock_slot_relabelled.csv"),
+              "w", newline="") as f:
+        f.write("# Register 140 Evidence Regression: journal rows "
+                "(ex-lockbox) whose auction-slot tag differs between "
+                "the retired UTC constants and the native-zone slots. "
+                f"Engine {head[:9]}. Readers: comment='#'.\n")
+        wr = csv.DictWriter(f, fieldnames=[
+            "instrument", "variant", "open_ts", "tag", "legacy_utc",
+            "native", "slot_relabelled"])
+        wr.writeheader()
+        wr.writerows(relabelled)
     with open(os.path.join(OUT, "event_clock.json"), "w") as f:
         json.dump(art, f, indent=2, default=str)
     _emit(art, head)

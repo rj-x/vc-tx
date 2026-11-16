@@ -110,6 +110,23 @@ contract's ID from the platform (the number in the chart data URL). Having old
 and new outrights live across the roll lets us measure exactly when and how the
 rolling series (70152) hops contracts.
 
+**RESULT, checked 2026-11-15 (register 144): SCENARIO A.** ID 72516 went
+quiet at expiry. Its last bar is 2026-09-17 20:00Z on every intraday
+feed (daily: 2026-09-16); the six syncs from 2026-09-21 to 2026-10-16
+returned nothing newer, and from 2026-10-24 the minute feed returns
+nothing at all (the whole contract is past the retention floor). The
+store is a clean archive of one contract: 64,239 1M bars, 2026-07-12 →
+2026-09-17. `uk100sep26` is listed in `scripts/paths.py:ARCHIVED_CONTRACTS`
+— the collector DROPS and shouts about any bar at/after 2026-09-19 on
+that id (the scenario-B tripwire stays armed forever) and the store no
+longer warns the archive is stale. **NOT DONE: no next outright is
+registered.** The December contract's id has to be read off the
+platform's chart URL by the owner; it was not collected across the
+September roll, so how the rolling series (70152) hopped contracts on
+that roll is UNRECOVERABLE at 1M (retention). The requirement it leaves:
+register the next outright at least a month before each third-Friday
+expiry.
+
 ## Operational rules
 
 1. **Sync at least every ~3 weeks** (ideally every trading day) or 1M history

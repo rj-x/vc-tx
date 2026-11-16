@@ -20,7 +20,7 @@ def test_registered_columns_are_emitted():
     # emitted until this pin existed; atr_pctl_tod (register 134) is
     # covered per that entry's follow-through rule
     assert {"spans_high_event", "atr_pctl",
-            "atr_pctl_tod"} <= set(ENRICH_COLS)
+            "atr_pctl_tod", "slot_relabelled"} <= set(ENRICH_COLS)
 
 
 def _rows():

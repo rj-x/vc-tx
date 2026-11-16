@@ -18,11 +18,15 @@ Operational contract:
   parse as JSON before staging is touched; HTML/non-JSON = failed fetch
   (log, exit nonzero, never write). Exactly one request per run, one retry
   via the mirror on failure — nothing more aggressive.
-- Writes data/macro_releases_staging.csv ONLY. The human merge gate into
-  the live file is deliberate and stays. Staged output must pass the same
-  validation as the live calendar (engine.macro, NFP anchor included).
+- Writes data/macro_releases_staging.csv, then AUTO-MERGES High-impact
+  USD/GBP rows into the live file with a dated merge-log entry
+  (register 141, amending register 104 part 3: the human gate lapsed
+  twice and was the wrong design). Every other currency and tier stays
+  staged; a hand merge of those remains the operator's call.
 
-Usage: venv/bin/python scripts/macro_fetch.py
+Usage: venv/bin/python scripts/macro_fetch.py           # fetch + merge
+       venv/bin/python scripts/macro_fetch.py --merge   # merge staged only
+       venv/bin/python scripts/macro_fetch.py --gate    # the sync's check
 """
 
 import json
@@ -58,13 +62,96 @@ LIVE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                     "data", "macro_releases.csv")
 
 
+MERGE_LOG = os.path.join(os.path.dirname(LIVE), "macro_releases_log.md")
+AUTO_MERGE_IMPACT = "High"              # register 141: what merges itself
+AUTO_MERGE_CCY = ("USD", "GBP")
+
+
+def _pending(live, st):
+    """Staged rows the automatic gate owns (High x USD/GBP) that the
+    live file does not hold, keyed on (utc_time, name)."""
+    have = set(zip(live["utc_time"], live["name"]))
+    m = ((st["impact"] == AUTO_MERGE_IMPACT)
+         & st["currency"].isin(AUTO_MERGE_CCY)
+         & ~pd.Series([(u, n) in have for u, n in
+                       zip(st["utc_time"], st["name"])], index=st.index))
+    return st[m]
+
+
+def auto_merge(live_path=LIVE, staging_path=None, log_path=MERGE_LOG,
+               now=None):
+    """Register 141 (operator order 2026-11-10; register 104 part 3
+    AMENDED): the merge gate is AUTOMATIC for High-impact USD/GBP rows —
+    they move from staging into the live file on every fetch, validated
+    on the live bar, written atomically, with a dated entry in the merge
+    log. Everything else (other currencies, Medium/Low/Holiday) stays
+    staged. The human gate lapsed twice (2026-08-28 -> 09-16, and
+    2026-09-18 onward through the 51-day freeze); a gate that needs a
+    person every week was the wrong design. Returns the merged rows."""
+    staging_path = staging_path or STAGING
+    now = pd.Timestamp(now) if now is not None else pd.Timestamp.now("UTC")
+    if not os.path.exists(staging_path):
+        return []
+    live = pd.read_csv(live_path)
+    add = _pending(live, pd.read_csv(staging_path))[list(live.columns)]
+    if add.empty:
+        return []
+    merged = (pd.concat([live, add], ignore_index=True)
+              .drop_duplicates(subset=["utc_time", "name"], keep="first")
+              .sort_values(["utc_time"], kind="stable")
+              .reset_index(drop=True))
+    tmp = live_path + ".tmp"
+    merged.to_csv(tmp, index=False)
+    try:
+        load_and_validate(tmp, warn_fn=lambda *_a: None)   # the live bar
+    except Exception:
+        os.remove(tmp)
+        raise
+    os.replace(tmp, live_path)
+    rows = add.to_dict("records")
+    if log_path:
+        with open(log_path, "a") as f:
+            f.write(f"\n## {now:%Y-%m-%d} — AUTO-MERGE (register 141): "
+                    f"{len(rows)} High USD/GBP row(s) staged -> live\n")
+            for r in rows:
+                f.write(f"- {r['utc_time']} {r['currency']} "
+                        f"{r['name']}\n")
+    return rows
+
+
+def _feed_week(t):
+    """The source's week: SUNDAY-start (the feed's this-week file runs
+    Sunday -> Saturday), as the Sunday's date."""
+    d = pd.Timestamp(t).normalize()
+    return d - pd.Timedelta(days=(d.dayofweek + 1) % 7)
+
+
+def week_holes(st, now):
+    """Feed weeks (Sunday-start) inside the staging span and before the
+    current one holding zero staged rows — the this-week-only fetcher
+    was not run that week; unrecoverable by fetcher. Returned as the
+    week's Sunday date strings."""
+    t = pd.to_datetime(st["utc_time"], utc=True)
+    if t.empty:
+        return []
+    have = {_feed_week(x) for x in t}
+    wk, this_week, out = _feed_week(t.min()), _feed_week(now), []
+    while wk < this_week:
+        if wk not in have:
+            out.append(wk.strftime("%Y-%m-%d"))
+        wk += pd.Timedelta(days=7)
+    return out
+
+
 def calendar_gate(live_path=LIVE, staging_path=None, now=None):
-    """Register 104 part 3 — merge-gate visibility. Two loud checks on
-    the daily sync: (i) the live calendar must hold >= 1 FUTURE-dated
-    entry (a max date in the past FAILS); (ii) staging rows newer than
-    the live max print an UNMERGED BACKLOG warning with the count. The
-    human merge gate stays as designed; its lapse cannot pass silently.
-    Returns (rc, messages)."""
+    """The calendar gate after register 141. The merge is automatic, so
+    the gate no longer asks whether a person merged; it FAILS only on
+    what a person must still act on: (i) High USD/GBP rows staged but
+    not live (the automatic merge did not run or refused); (ii) the
+    fetcher has lapsed for the CURRENT week (staging holds nothing from
+    this Sunday-start feed week on — the source is this-week-only, so an unfetched
+    week is a permanent hole). It WARNS on past week holes and on the
+    rows staged-only by design. Returns (rc, messages)."""
     staging_path = staging_path or STAGING
     now = pd.Timestamp(now) if now is not None else pd.Timestamp.now("UTC")
     if now.tzinfo is None:
@@ -72,22 +159,37 @@ def calendar_gate(live_path=LIVE, staging_path=None, now=None):
     msgs, rc = [], 0
     live = pd.read_csv(live_path)
     live_max = pd.to_datetime(live["utc_time"], utc=True).max()
-    if pd.isna(live_max) or live_max <= now:
+    if not os.path.exists(staging_path):
+        return 1, ["!!! CALENDAR: no staging file — run "
+                   "scripts/macro_fetch.py"]
+    st = pd.read_csv(staging_path)
+    pend = _pending(live, st)
+    if len(pend):
         rc = 1
-        msgs.append(f"!!! CALENDAR STALE: live max {live_max} is not in "
-                    f"the future (now {now:%Y-%m-%dT%H:%MZ}) — the human "
-                    "merge gate has lapsed; review staging and merge")
-    else:
-        msgs.append(f"calendar ok: live max {live_max:%Y-%m-%dT%H:%MZ} "
-                    "is future-dated")
-    if os.path.exists(staging_path):
-        st = pd.read_csv(staging_path)
-        newer = pd.to_datetime(st["utc_time"], utc=True) > live_max
-        n_new = int(newer.sum())
-        if n_new:
-            msgs.append(f"!! UNMERGED BACKLOG: {n_new} staging rows newer "
-                        f"than the live max ({live_max:%Y-%m-%d}) — "
-                        "review and merge by hand (live schema)")
+        msgs.append(f"!!! UNMERGED HIGH USD/GBP: {len(pend)} staged "
+                    "row(s) not in the live calendar — the automatic "
+                    "merge did not run; run scripts/macro_fetch.py "
+                    "--merge")
+    week_start = _feed_week(now)
+    st_max = pd.to_datetime(st["utc_time"], utc=True).max()
+    if pd.isna(st_max) or st_max < week_start:
+        rc = 1
+        msgs.append(f"!!! CALENDAR FETCH LAPSED: staging ends {st_max} — "
+                    f"nothing fetched for the week of {week_start:%Y-%m-%d}"
+                    " (this-week-only source: an unfetched week is "
+                    "unrecoverable by fetcher; run scripts/macro_fetch.py)")
+    for wk in week_holes(st, now):
+        msgs.append(f"!! CALENDAR WEEK HOLE: the week of {wk} "
+                    "(Sunday-start) was never fetched — "
+                    "verify by hand and record in "
+                    "data/macro_releases_log.md (the event clock excludes "
+                    "unverified days)")
+    if rc == 0:
+        n_staged = int((pd.to_datetime(st["utc_time"], utc=True)
+                        > live_max).sum())
+        msgs.append(f"calendar ok: live max {live_max:%Y-%m-%dT%H:%MZ}; "
+                    "High USD/GBP merged automatically; "
+                    f"{n_staged} later row(s) staged-only by design")
     return rc, msgs
 
 
@@ -97,6 +199,10 @@ def main():
         for m in msgs:
             print(m)
         sys.exit(rc)
+    if "--merge" in sys.argv:           # merge what is staged, no fetch
+        rows = auto_merge()
+        print(f"auto-merge: {len(rows)} High USD/GBP row(s) -> live")
+        sys.exit(0)
     data = None
     for url in (PRIMARY, MIRROR):           # one request + one mirror retry
         try:
@@ -142,10 +248,13 @@ def main():
         print(f"  {cur}/{imp}: {len(g)}")
         for _, r in g.iterrows():
             print(f"    {r['utc_time']} {r['name'][:60]}")
-    print("\nReview and merge into data/macro_releases.csv by hand "
-          "(live file schema: utc_time,currency,impact,name — drop "
-          "forecast/previous at merge) — this script never touches the "
-          "live file.")
+    rows = auto_merge()                     # register 141
+    print(f"\nAUTO-MERGE (register 141): {len(rows)} High USD/GBP row(s) "
+          "-> data/macro_releases.csv (logged in "
+          "data/macro_releases_log.md); other currencies and tiers stay "
+          "staged.")
+    for r in rows:
+        print(f"    + {r['utc_time']} {r['currency']} {r['name'][:60]}")
 
 
 if __name__ == "__main__":

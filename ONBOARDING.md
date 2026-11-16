@@ -1,13 +1,13 @@
 # vc-tx Collaborator Onboarding — Claude (chat) instance
 
-**Core last revised:** 2026-08-31 (register 98 restructure; §4 refreshed at register 137). Sections
+**Core last revised:** 2026-08-31 (register 98 restructure; §4 refreshed at register 145, 2026-11-16). Sections
 1–3 and 5–7 change slowly but DO change. §4 is the CURRENT-STATE
 section: 80% pointers to generated artifacts, plus the few facts only
 prose can carry, each citing its register entry. **On any conflict
 between this file and a repo doc or artifact, the repo wins — and the
 divergence is itself a finding: flag it and propose the edit.**
 
-**Register-current-through: 137** — the marker §7 maintains. The weekly
+**Register-current-through: 145** — the marker §7 maintains. The weekly
 campaign warns (`!! ONBOARDING STALENESS`) when this lags the register
 by more than 3 entries.
 
@@ -274,18 +274,44 @@ that moves):**
     137, pivot-cut origin, pooled/tod/joint forms) is pre-registered
     with B-RANDOM floors decisive; vol_gate composes — min or max —
     never clones (register 132).
-14. **Narrative-doctrine stress, recorded not ruled (register 110).**
-    The survey's consistency structure is not field-significant on any
-    leg (home trajectory 13/20 at percentile 100 on 2026-08-23 →
-    9/31 at 89 current, dated from artifact history) and the H17–H19
-    composites sit at-floor in the journal grades; register 69
-    clause 3 is under live stress; the September sealed window
-    (2026-09-01→14) is the named arbiter; H17–H19 accrue unchanged.
+14. **Narrative-doctrine stress — the arbiter has read, the ruling is
+    owed (registers 110, 138).** The September sealed window
+    (2026-09-01→14) was SPENT by operator ruling on 2026-09-19
+    (register 138 — a window is spent by one registered evaluation,
+    never by calendar passage; `SPENT_SEALED` in
+    `engine/store_loader.py`). Its one read
+    (`reports/sealed_read_2026_09.md`, 2026-09-20): R-OP2's candidate
+    confirmed 3 of 4 legs on sealed tape (mechanism slot still empty);
+    the scalp's out-of-sample confirmation did NOT arrive (7 of 8 cells
+    inside their random-book bands); the H17–H19 composites read deeply
+    negative at scale — the register-69 clause-3 falsification material,
+    laid before a sitting that has not yet been held. The next arbiter
+    is the December window (2026-12-01→14), whose docket is a DRAFT
+    awaiting sign-off (`docs/sealed_docket_2026_12.md`, register 145).
+15. **The 51-day freeze and the re-entry (registers 139–145,
+    2026-11-15/16).** No commit landed 2026-09-20 → 2026-11-15; syncs
+    and campaigns ran uncommitted. The re-entry order repaired and
+    recorded, enacted no ruling: event-clock auction slots and the
+    atr_pctl_tod slots are now computed in each leg's NATIVE exchange
+    zone (register 140 — the old UTC constants were an hour off across
+    clock changes, the UK one all summer; event-clock cells are not
+    comparable with emissions before 2026-11-15); the calendar merge is
+    AUTOMATIC for High USD/GBP rows (register 141); the expired
+    uk100sep26 contract is archived behind a recycled-id tripwire
+    (register 144); owed reads are prepared in `reports/sitting/`
+    (register 143). What waits on the operator is ONE table:
+    the Operator queue in `docs/backlog_status.md`, which the dashboard
+    prints.
 
-**Live processes:** two detached loops (narrate, paper) plus the
-operator's manual daily sync — the ~30-day 1M retention floor is the one
-hard deadline (`README_standing_operations.md`, `DATA.md`). Their state is
-in the ledger and logs, never here.
+**Live processes: NONE RUNNING (register 142).** The two detached loops
+(narrate, paper) stopped on 2026-08-27 at ~12:34Z and were not
+restarted; the paper ledger and the narration record are holes from
+that minute on, never backfilled. Whether frozen_v1 paper is retired
+is an open operator decision (the Operator queue). The operator's
+manual sync is the only live process — the ~30-day 1M retention floor
+is the one hard deadline (`README_standing_operations.md`, `DATA.md`);
+the sync now also fetches and auto-merges the macro calendar
+(register 141).
 
 ## 5. Transfer mechanics (stable — learned the hard way)
 

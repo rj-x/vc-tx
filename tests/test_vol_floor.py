@@ -54,3 +54,46 @@ def test_cell_accounting_twin_run_and_direction():
     # the joint form gates only the overlap (both < 50): pooled<50 is
     # i<20, tod<50 is i>20 — empty overlap here
     assert gate_cell(_rows(), "joint", 50)["skipped"] == 0
+
+
+def test_q_bevol_predicate_split_and_weeks(tmp_path):
+    """Register 146 pins: the joint TOP-of-distribution predicate
+    (both strictly above 95, non-overlap, None never qualifies), the
+    2026-12-01 graded boundary, the positive-week share over measurable
+    weeks, and the licence — no pre-registration, no cell."""
+    from backtest.vol_floor import (BEVOL_FROM, BEVOL_MIN_N, BEVOL_X,
+                                    bevol_cell, bevol_qualifies,
+                                    bevol_registered, bevol_split,
+                                    bevol_stats)
+    assert (BEVOL_X, BEVOL_FROM, BEVOL_MIN_N) == (95, "2026-12-01", 30)
+    assert bevol_qualifies("ny_only", 96.0, 99.0)
+    assert not bevol_qualifies("overlap", 96.0, 99.0)
+    assert not bevol_qualifies("london", 95.0, 99.0)      # strict
+    assert not bevol_qualifies("london", 99.0, 90.0)      # needs both
+    assert not bevol_qualifies("london", None, 99.0)
+    assert not bevol_qualifies("london", 99.0, None)
+    assert bevol_split("2026-11-30 23:59:00+00:00") == "discovery"
+    assert bevol_split("2026-12-01 00:00:00+00:00") == "graded"
+    tr = ([{"open_ts": "2026-12-15 15:00:00+00:00", "pts": 5.0}] * 3
+          + [{"open_ts": "2026-12-22 15:00:00+00:00", "pts": -1.0}] * 3
+          + [{"open_ts": "2026-12-29 15:00:00+00:00", "pts": 9.0}] * 2)
+    st = bevol_stats(tr)
+    assert (st["n"], st["weeks_measurable"], st["weeks_positive"]) \
+        == (8, 2, 1)                       # the 2-row week is unmeasured
+    assert st["pos_week_share"] == 0.5 and st["median"] == 5.0
+    log = tmp_path / "t.jsonl"
+    log.write_text(json.dumps({"name": "prereg_vol_floor"}) + "\n")
+    assert not bevol_registered(str(log))
+    log.write_text(json.dumps({"name": "prereg_q_bevol"}) + "\n")
+    assert bevol_registered(str(log))
+    # the graded split stays PENDING below the floor and never grades
+    rows = [{"instrument": "us30fut", "variant": "R-BE",
+             "window": "forward", "session": "ny_only",
+             "atr_pctl": 99.0, "atr_pctl_tod": 99.0,
+             "open_ts": f"2026-12-15 15:{i:02d}:00+00:00",
+             "pts": 4.0, "path": f"p{i}"} for i in range(5)]
+    cell = bevol_cell(rows, {})
+    assert cell["us30fut"]["graded"]["status"].startswith("PENDING")
+    assert "clause_a" not in cell["us30fut"]["graded"]
+    assert cell["nas100fut"]["graded"]["n"] == 0
+    assert cell["us30fut"]["discovery"]["n"] == 0

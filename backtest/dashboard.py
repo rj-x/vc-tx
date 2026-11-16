@@ -268,38 +268,24 @@ def generate():
         L.append(f"- **{q}** — {clock}")
     L.append("")
 
-    # (d) recommendations awaiting decisions
+    # (d) the operator queue — GENERATED from docs/backlog_status.md's
+    # "Operator queue" table (register 139: the hand-written block here
+    # stood unchanged from August through the 51-day freeze and omitted
+    # every ruling raised after it; the queue now has one home, the
+    # backlog, which the register-55 marker keeps honest)
     L += ["## Awaiting operator decisions", "",
-          "- The 2026-08-28 sitting (register 88) cleared the standing "
-          "batch: review labels resolved (H2 label withdrawn, H10 "
-          "deprioritize enacted, S0-H"
-          f"{9} keeps running), ratifications passed in one sweep "
-          "(promote/deprioritize numbers, ±2pp band, session scoping, "
-          "coil proxy, R-ARM15 N=1, 5-bar dedup; v0 recipes stand as "
-          "history).",
-          "- Scalp chain COMPLETE (register 94): R-SCALP-H"
-          f"{6} (v0) registered, two counted arms (plain + "
-          "refined-entry), all four gates ratified; runs in the "
-          "journal from the next Part C emission, forward-graded "
-          "under the row-level rule. Optimistic target fill "
-          "declared. The v1 tighter stop is deferred — "
-          "derivation-required from the forward non-reach EOD "
-          "distribution.",
-          f"- The H{6}-not-in-London composite: HOLD (register 93 — "
-          "at-chance weakens the rationale; re-proposes only if "
-          "below-chance suppression reappears on fresh accrual). "
-          "August-vs-July regime texture routed to the "
-          "sealed-window docket.",
-          "- Standing deferrals: never-again fiat (register 90, "
-          "option c; revisit when capture cells measure); "
-          "R-SCOPED-BE waits on its register-92 gate — now a printed "
-          "readout in capture_study.md (register 107): NOT PASSED on "
-          "any leg at the 2026-08-30 emission; re-reads weekly.",
-          "- Next-sitting reads: matrix survivors · the co-fire "
-          "consistency re-read (stands as emitted; accrual decides).",
-          "- Open operator items: thin-tape probe (optional calendar); "
-          "broker verifications (leverage/maintenance/minis).",
-          ""]
+          "GENERATED from the Operator queue table in "
+          "[docs/backlog_status.md](docs/backlog_status.md) — each line "
+          "cites the register entry that raised it; nothing here is "
+          "decided by appearing.", ""]
+    queue = operator_queue()
+    if not queue:
+        L.append("- (the backlog's Operator queue table is empty or "
+                 "missing — that is itself a defect; check "
+                 "docs/backlog_status.md)")
+    for kind, item, owed, src in queue:
+        L.append(f"- **[{kind}] {item}** — {owed} ({src})")
+    L.append("")
 
     # (e) the map
     L += ["## Map — what answers what (reports/scoreboard/ unless noted)",
@@ -433,6 +419,26 @@ def generate():
           "- `docs/backlog_status.md` — is everything moving. Glance "
           "weekly.", ""]
     return "\n".join(L)
+
+
+def operator_queue(path=None):
+    """Rows of the backlog's "## Operator queue" table as (kind, item,
+    what is owed, source register). The dashboard prints these and
+    nothing else under "Awaiting operator decisions"."""
+    path = path or os.path.join(ROOT, "docs", "backlog_status.md")
+    rows, inside = [], False
+    for line in open(path):
+        if line.startswith("## "):
+            inside = line.startswith("## Operator queue")
+            continue
+        if not inside or not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) != 4 or cells[0] in ("kind", "") \
+                or set(cells[0]) <= {"-"}:
+            continue
+        rows.append(tuple(cells))
+    return rows
 
 
 def main():

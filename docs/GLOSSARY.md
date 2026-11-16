@@ -88,6 +88,10 @@ first uses them, or the commit doesn't pass.
 
 - **pre-registration** — writing the prediction, grading conditions, and yardsticks into the counted trial log BEFORE looking at the answer.
 - **yardsticks** — the mandatory trial-log field naming the conventions a study will be graded by.
+- **native slot / slot_relabelled** — a native slot is a time window (auction open/close, or a time-of-day half-hour) computed on the exchange's own wall clock for that day, so clock changes cannot shift it; slot_relabelled marks a row whose slot-derived reading changed when the slots went native (register 140).
+- **auto-merge** — the calendar's automatic gate (register 141): High-impact USD/GBP rows move from staging to the live file on every fetch, logged; everything else stays staged.
+- **Q-BEVOL** — the operator's label for the pre-registered question of register 146: does R-BE pay on US legs outside the overlap session when volatility is extreme both overall and for the hour (BEVOL = breakeven × volatility). A label on a counted pre-registration, not a schema-v2 Q-number.
+- **operator queue** — the backlog table of decisions only the operator can make; the dashboard's "Awaiting operator decisions" block is generated from it (register 139).
 - **Evidence Regression** — the register-25 standing rule: when a defect is found, everything computed downstream of it is suspect until rerun and diffed.
 - **TAINTED-RERUNNABLE** — an artifact class: known to be contaminated by a fixed defect, and cheap to regenerate cleanly.
 - **blast radius** — the set of artifacts, tests, and beliefs a given defect could have contaminated.
@@ -150,6 +154,8 @@ first uses them, or the commit doesn't pass.
 - **D1** — the daily timeframe (one bar per day) — accepted by --exec-tf but refused until the ladder carries a daily rung.
 - **maxDD** — maximum drawdown: the deepest peak-to-trough fall of the balance curve.
 - **LSE** — London Stock Exchange.
+- **ADP / URL** — the ADP private-payrolls print (a US release whose name collides with the NFP time anchor) / a web address (the platform chart address that carries an instrument id).
+- **NYSE / Xetra** — the New York Stock Exchange / Deutsche Börse's electronic market; with the LSE, the three exchanges whose native open and close times define the event clock's auction slots (register 140).
 - **CFD** — contract for difference: the cash execution vehicle quoted with bid/ask.
 - **OTC** — over the counter (not exchange-traded).
 - **FOMC / MPC** — the US and UK rate-setting committees.

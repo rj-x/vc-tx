@@ -23,6 +23,34 @@ def test_tod_slot_arithmetic():
     assert _slot_of(0) == 0
 
 
+def test_tod_slots_are_native_across_both_2026_clock_changes():
+    """Register 140 pin: the same NATIVE half-hour keeps one slot index
+    on both sides of each clock change; the retired UTC slots do not."""
+    import pandas as pd
+    from backtest.vol_regime import _slots_of, native_tz
+    import numpy as np
+    ns = lambda s: pd.Timestamp(s + "+00:00").value
+    assert native_tz("uk100fut") == "Europe/London"
+    assert native_tz("ger40fut") == "Europe/Berlin"
+    assert native_tz("nas100fut") == native_tz("us30fut") \
+        == "America/New_York"
+    # 10:00 New York = 14:00Z before Nov 1, 15:00Z after
+    a, b = ns("2026-10-30 14:00"), ns("2026-11-02 15:00")
+    assert _slot_of(a, "America/New_York") \
+        == _slot_of(b, "America/New_York") == 20
+    assert _slot_of(a) != _slot_of(b)                  # the defect
+    # the divergence week: 14:00Z is 10:00 NY on Oct 27 AND Oct 23
+    assert _slot_of(ns("2026-10-23 14:00"), "America/New_York") \
+        == _slot_of(ns("2026-10-27 14:00"), "America/New_York")
+    # 08:30 London = 07:30Z before Oct 25, 08:30Z after; Berlin likewise
+    for tz, h in (("Europe/London", 8), ("Europe/Berlin", 9)):
+        a, b = ns("2026-10-23 07:30"), ns("2026-10-26 08:30")
+        assert _slot_of(a, tz) == _slot_of(b, tz) == (h * 60 + 30) // 30
+    arr = np.array([ns("2026-10-30 14:00"), ns("2026-11-02 15:00")])
+    assert list(_slots_of(arr, "America/New_York")) == [20, 20]
+    assert list(_slots_of(arr, "UTC")) == [28, 30]
+
+
 def _rows(spec, seed=0):
     rs = np.random.RandomState(seed)
     out, i = [], 0

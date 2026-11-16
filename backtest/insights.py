@@ -110,9 +110,10 @@ UNBUILT_PREREGS = (
              "the 132/133 counterfactuals (second field, same "
              "machinery, same fences)", "register": 134,
      "prereg_date": "2026-09-01",
-     "tag": "standard-path (due at those modules' next campaign "
-            "emission; the register-127 latency clock runs from the "
-            "prereg date)"},
+     "tag": "parked-until-the-first-native-slot-emission-is-read-at-"
+            "a-sitting (re-parked 2026-11-15, register 143: four "
+            "emissions overdue on its 'next emission' tag; the field "
+            "was defective across clock changes until register 140)"},
 )
 
 # register 126 (the expiry sweep): machine checks for the backlog's

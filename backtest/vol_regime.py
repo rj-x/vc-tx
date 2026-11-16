@@ -70,8 +70,28 @@ MIN_TOD_N = 20           # register 134: minimum same-slot prior values
                          # sessions of the slot)
 
 
-def _slot_of(ns):
-    return int((ns // 60_000_000_000) % 1440) // TOD_SLOT_MIN
+def native_tz(instr):
+    """The leg's exchange zone — the store's own session map (register
+    140: time-of-day slots are native, like the store's in_cash)."""
+    import store as store_mod
+    return store_mod.SESSION_TZ.get(instr, store_mod.LONDON)
+
+
+def _slot_of(ns, tz="UTC"):
+    """Time-of-day slot index of a nanosecond UTC stamp, read on the
+    wall clock of tz. tz="UTC" is the RETIRED register-134 behaviour,
+    kept for the relabel audit and its original pins."""
+    if tz == "UTC":
+        return int((ns // 60_000_000_000) % 1440) // TOD_SLOT_MIN
+    loc = pd.Timestamp(int(ns), tz="UTC").tz_convert(tz)
+    return (loc.hour * 60 + loc.minute) // TOD_SLOT_MIN
+
+
+def _slots_of(ns_array, tz):
+    if tz == "UTC":
+        return (ns_array // 60_000_000_000) % 1440 // TOD_SLOT_MIN
+    idx = pd.to_datetime(ns_array, utc=True).tz_convert(tz)
+    return np.asarray((idx.hour * 60 + idx.minute) // TOD_SLOT_MIN)
 
 
 def bucket_of(pct):
@@ -124,21 +144,27 @@ def atr_pctl_fn(instr, frame=None):
     return f
 
 
-def atr_pctl_tod_fn(instr, frame=None):
+def atr_pctl_tod_fn(instr, frame=None, tz=None):
     """entry_ts_ns, atr_entry -> percentile vs the SAME time-of-day
     slot's strictly-prior 15M ATR values within the trailing
     TRAIL_SESSIONS native sessions (register 134: the register-73
     time-matched-base method applied to volatility). Slot membership by
     close stamp on both sides — the atr_pctl anchor, verbatim. None =
     warmup or fewer than MIN_TOD_N prior same-slot values. frame: see
-    atr_pctl_fn."""
+    atr_pctl_fn. SLOTS ARE NATIVE (register 140): the slot is the
+    half-hour of the leg's own exchange wall clock, so "the same time
+    of day" survives both clock changes; the original UTC-minute slots
+    mixed two native half-hours inside every trailing window that
+    straddled a change. tz="UTC" reproduces the retired field for the
+    relabel audit."""
+    tz = tz or native_tz(instr)
     df = frame if frame is not None else frame15(instr)
     atr = atr_series(df["high"].to_numpy(), df["low"].to_numpy(),
                      df["close"].to_numpy(), 14)
     close_ns = df["time"].dt.as_unit("ns").astype("int64").to_numpy() \
         + 15 * 60_000_000_000
     sess = session_ordinals(df["ldate"].astype(str).tolist())
-    slot = (close_ns // 60_000_000_000) % 1440 // TOD_SLOT_MIN
+    slot = _slots_of(close_ns, tz)
 
     def f(entry_ns, atr_entry):
         j = int(np.searchsorted(close_ns, entry_ns, side="right"))
@@ -146,7 +172,7 @@ def atr_pctl_tod_fn(instr, frame=None):
             return None
         lo_ord = sess[j - 1] - TRAIL_SESSIONS + 1
         sel = ((np.arange(len(atr)) < j) & (sess >= lo_ord)
-               & (slot == _slot_of(entry_ns)))
+               & (slot == _slot_of(entry_ns, tz)))
         vals = atr[sel]
         vals = vals[~np.isnan(vals)]
         if len(vals) < MIN_TOD_N:
@@ -176,6 +202,7 @@ def journal_rows():
         pct_tod = f_t(t.value, float(r["atr_entry"]))
         out.append({"instrument": r["instrument"],
                     "variant": r["variant"], "window": w,
+                    "open_ts": r["open_ts"], "session": r["session"],
                     "pts": float(r["points"]),
                     "stopped": r["exit_reason"].startswith("stop"),
                     "atr_pctl": pct, "atr_pctl_tod": pct_tod,
