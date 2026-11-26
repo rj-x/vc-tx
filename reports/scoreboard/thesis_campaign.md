@@ -2,90 +2,90 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_underwater_census + prereg_thesis_campaign, register 87). MEASUREMENT BEFORE MACHINERY (flip-cut precedent, register 44): nothing here changes any live recipe, label, or signal; every candidate rule needs its own Q-number and forward grade. EX-LOCKBOX (register 85): 184776 of 199825 journal rows used, 15049 lockbox-span opens excluded; sealed rows 0. FILL MODEL: journal points PESSIMISTIC; counterfactuals on the census array-walk simulator (stop touch-fill, BE armed settled with entry-touch fill, EOD/flip close-fill; bar-count cuts close-fill; MAE cuts touch-fill — OPTIMISTIC, in-ladder comparisons only). ° = n<25. The operator's manual practice (fast BE, re-enter on the next setup) is the RECORDED MOTIVATING POLICY; R-BE's scratch-machine record and the register-42d literature caution stand as opposing evidence; this census arbitrates.
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_underwater_census + prereg_thesis_campaign, register 87). MEASUREMENT BEFORE MACHINERY (flip-cut precedent, register 44): nothing here changes any live recipe, label, or signal; every candidate rule needs its own Q-number and forward grade. EX-LOCKBOX (register 85): 193547 of 208596 journal rows used, 15049 lockbox-span opens excluded; sealed rows 0. FILL MODEL: journal points PESSIMISTIC; counterfactuals on the census array-walk simulator (stop touch-fill, BE armed settled with entry-touch fill, EOD/flip close-fill; bar-count cuts close-fill; MAE cuts touch-fill — OPTIMISTIC, in-ladder comparisons only). ° = n<25. The operator's manual practice (fast BE, re-enter on the next setup) is the RECORDED MOTIVATING POLICY; R-BE's scratch-machine record and the register-42d literature caution stand as opposing evidence; this census arbitrates.
 
 STATISTIC SHAPES (74-B): per-campaign accounting distributions vs the RANDOM-THESIS member band (20 pinned members on the SAME campaign windows — sticky random theses in a trending month are the stated confound); the attribution ladder one-shot -> +BE -> +re-entry is a POLICY LADDER, not a causal claim; backoff rows carry the abstained counterfactual (backoff's price) MANDATORY. PER-CAMPAIGN RISK ACCOUNTING IN EVERY TABLE — the per-trade view is the known flattery. Thesis v1 = the 15M phase-tracker trend state; v2 candidate states (sentence-family states) RECORDED, NOT BUILT. Campaigns intersecting the lockbox span are DROPPED and counted. Consecutive scratches are recorded as a candidate narrative event ('repeated refusal') — if resume-on-print dominates the timers, that routes to the front door as its own question.
 
-## ger40fut — 303 campaigns used (33 lockbox-intersecting dropped of 336)
+## ger40fut — 318 campaigns used (33 lockbox-intersecting dropped of 351)
 
-Random-thesis net band (20 members, loop BE@0.25): median -395.6 / min -2041.2 / max 447.4.
-
-| policy | probes | net | scratches | stops | caught (pts) | max campaign DD | suppressed | losses avoided | winners missed |
-|---|---|---|---|---|---|---|---|---|---|
-| oneshot_nobe | 164 | 328.0 | 0 | 29 | 62 (2291.5) | 0.0 | 0 | 0.0 | 0.0 |
-| oneshot_be | 164 | -544.4 | 103 | 11 | 20 (611.5) | 0.0 | 0 | 0.0 | 0.0 |
-| loop_be0.25 | 290 | -936.4 | 188 | 17 | 39 (1426.5) | 149.0 | 0 | 0.0 | 0.0 |
-| loop_be0.5 | 258 | -637.1 | 118 | 28 | 55 (2036.7) | 222.8 | 0 | 0.0 | 0.0 |
-| loop_be1 | 232 | 279.9 | 55 | 30 | 71 (2947.1) | 227.6 | 0 | 0.0 | 0.0 |
-| loop_be1.5 | 225 | 69.5 | 32 | 34 | 75 (3027.6) | 227.6 | 0 | 0.0 | 0.0 |
-| backoff_k2_print | 275 | -1045.6 | 180 | 17 | 36 (1083.8) | 149.0 | 27 | 259.6 | 462.1 |
-| backoff_k2_w15 | 282 | -1032.0 | 184 | 17 | 38 (1168.3) | 149.0 | 15 | 185.8 | 289.2 |
-| backoff_k2_w30 | 279 | -964.1 | 182 | 17 | 38 (1168.3) | 149.0 | 20 | 256.6 | 289.2 |
-| backoff_k2_w5 | 286 | -778.2 | 187 | 17 | 39 (1426.5) | 149.0 | 5 | 173.8 | 0.0 |
-| backoff_k3_print | 283 | -950.0 | 184 | 17 | 37 (1342.0) | 149.0 | 14 | 76.8 | 231.2 |
-| backoff_k3_w15 | 288 | -933.4 | 186 | 17 | 39 (1426.5) | 149.0 | 4 | 6.0 | 0.0 |
-| backoff_k3_w30 | 285 | -935.5 | 183 | 17 | 39 (1419.8) | 147.5 | 9 | 133.7 | 43.6 |
-| backoff_k3_w5 | 290 | -936.4 | 188 | 17 | 39 (1426.5) | 149.0 | 0 | 0.0 | 0.0 |
-
-## nas100fut — 298 campaigns used (36 lockbox-intersecting dropped of 334)
-
-Random-thesis net band (20 members, loop BE@0.25): median -627.3 / min -2871.6 / max 1329.6.
+Random-thesis net band (20 members, loop BE@0.25): median -391.9 / min -2147.8 / max 470.5.
 
 | policy | probes | net | scratches | stops | caught (pts) | max campaign DD | suppressed | losses avoided | winners missed |
 |---|---|---|---|---|---|---|---|---|---|
-| oneshot_nobe | 166 | 96.2 | 0 | 38 | 65 (4639.5) | 0.0 | 0 | 0.0 | 0.0 |
-| oneshot_be | 166 | 394.6 | 118 | 8 | 21 (1622.8) | 0.0 | 0 | 0.0 | 0.0 |
-| loop_be0.25 | 351 | -577.7 | 257 | 22 | 37 (2583.6) | 266.9 | 0 | 0.0 | 0.0 |
-| loop_be0.5 | 306 | -519.6 | 170 | 31 | 51 (3591.0) | 266.9 | 0 | 0.0 | 0.0 |
-| loop_be1 | 260 | -338.8 | 84 | 34 | 70 (5164.8) | 266.9 | 0 | 0.0 | 0.0 |
-| loop_be1.5 | 239 | 288.9 | 50 | 35 | 77 (5644.6) | 266.9 | 0 | 0.0 | 0.0 |
-| backoff_k2_print | 321 | -1193.0 | 237 | 19 | 31 (1936.7) | 266.9 | 50 | 563.5 | 1887.1 |
-| backoff_k2_w15 | 335 | -180.0 | 248 | 18 | 34 (2382.1) | 266.9 | 23 | 957.0 | 264.7 |
-| backoff_k2_w30 | 326 | -513.8 | 237 | 20 | 34 (2382.1) | 266.9 | 33 | 411.6 | 264.7 |
-| backoff_k2_w5 | 343 | -380.9 | 254 | 19 | 35 (2407.2) | 266.9 | 12 | 378.7 | 239.6 |
-| backoff_k3_print | 335 | -875.9 | 245 | 21 | 35 (2495.3) | 266.9 | 19 | 161.8 | 558.4 |
-| backoff_k3_w15 | 342 | -538.8 | 251 | 21 | 35 (2495.3) | 266.9 | 11 | 129.1 | 151.5 |
-| backoff_k3_w30 | 335 | -389.6 | 245 | 20 | 35 (2495.3) | 266.9 | 20 | 281.8 | 151.5 |
-| backoff_k3_w5 | 348 | -664.2 | 256 | 22 | 35 (2495.3) | 266.9 | 4 | 1.8 | 151.5 |
+| oneshot_nobe | 174 | 221.2 | 0 | 32 | 63 (2296.4) | 0.0 | 0 | 0.0 | 0.0 |
+| oneshot_be | 174 | -526.8 | 111 | 11 | 20 (611.5) | 0.0 | 0 | 0.0 | 0.0 |
+| loop_be0.25 | 312 | -769.8 | 205 | 17 | 40 (1598.0) | 149.0 | 0 | 0.0 | 0.0 |
+| loop_be0.5 | 275 | -436.4 | 127 | 29 | 57 (2229.3) | 222.8 | 0 | 0.0 | 0.0 |
+| loop_be1 | 248 | 397.8 | 62 | 31 | 74 (3232.9) | 227.6 | 0 | 0.0 | 0.0 |
+| loop_be1.5 | 239 | 314.1 | 35 | 36 | 78 (3313.4) | 227.6 | 0 | 0.0 | 0.0 |
+| backoff_k2_print | 297 | -879.1 | 197 | 17 | 37 (1255.3) | 149.0 | 28 | 261.1 | 462.1 |
+| backoff_k2_w15 | 304 | -865.4 | 201 | 17 | 39 (1339.8) | 149.0 | 16 | 187.3 | 289.2 |
+| backoff_k2_w30 | 301 | -797.6 | 199 | 17 | 39 (1339.8) | 149.0 | 21 | 258.1 | 289.2 |
+| backoff_k2_w5 | 308 | -611.7 | 204 | 17 | 40 (1598.0) | 149.0 | 6 | 175.3 | 0.0 |
+| backoff_k3_print | 305 | -783.5 | 201 | 17 | 38 (1513.5) | 149.0 | 14 | 76.8 | 231.2 |
+| backoff_k3_w15 | 310 | -766.8 | 203 | 17 | 40 (1598.0) | 149.0 | 4 | 6.0 | 0.0 |
+| backoff_k3_w30 | 306 | -768.1 | 200 | 17 | 40 (1591.3) | 147.5 | 10 | 134.6 | 43.6 |
+| backoff_k3_w5 | 312 | -769.8 | 205 | 17 | 40 (1598.0) | 149.0 | 0 | 0.0 | 0.0 |
 
-## uk100fut — 349 campaigns used (40 lockbox-intersecting dropped of 389)
+## nas100fut — 320 campaigns used (36 lockbox-intersecting dropped of 356)
 
-Random-thesis net band (20 members, loop BE@0.25): median -241.4 / min -731.9 / max 16.2.
-
-| policy | probes | net | scratches | stops | caught (pts) | max campaign DD | suppressed | losses avoided | winners missed |
-|---|---|---|---|---|---|---|---|---|---|
-| oneshot_nobe | 180 | -504.7 | 0 | 35 | 61 (879.4) | 0.0 | 0 | 0.0 | 0.0 |
-| oneshot_be | 180 | -341.2 | 114 | 9 | 20 (251.0) | 0.0 | 0 | 0.0 | 0.0 |
-| loop_be0.25 | 295 | -599.5 | 190 | 15 | 33 (470.5) | 53.6 | 0 | 0.0 | 0.0 |
-| loop_be0.5 | 266 | -532.4 | 125 | 22 | 50 (720.0) | 53.6 | 0 | 0.0 | 0.0 |
-| loop_be1 | 240 | -500.0 | 55 | 27 | 68 (938.2) | 42.0 | 0 | 0.0 | 0.0 |
-| loop_be1.5 | 235 | -598.9 | 30 | 33 | 75 (1012.8) | 59.8 | 0 | 0.0 | 0.0 |
-| backoff_k2_print | 281 | -570.5 | 180 | 15 | 32 (453.2) | 52.4 | 19 | 52.8 | 17.3 |
-| backoff_k2_w15 | 288 | -567.2 | 186 | 15 | 33 (464.3) | 53.6 | 12 | 43.7 | 36.7 |
-| backoff_k2_w30 | 282 | -592.3 | 183 | 15 | 31 (416.5) | 53.6 | 19 | 67.7 | 84.5 |
-| backoff_k2_w5 | 294 | -589.6 | 190 | 15 | 33 (470.5) | 53.6 | 3 | 12.5 | 0.0 |
-| backoff_k3_print | 287 | -540.5 | 185 | 14 | 32 (453.2) | 38.7 | 10 | 79.0 | 17.3 |
-| backoff_k3_w15 | 289 | -592.8 | 186 | 15 | 32 (453.2) | 53.6 | 8 | 26.6 | 17.3 |
-| backoff_k3_w30 | 287 | -540.5 | 185 | 14 | 32 (453.2) | 38.7 | 10 | 79.0 | 17.3 |
-| backoff_k3_w5 | 294 | -580.7 | 190 | 15 | 33 (470.5) | 53.6 | 3 | 21.4 | 0.0 |
-
-## us30fut — 293 campaigns used (35 lockbox-intersecting dropped of 328)
-
-Random-thesis net band (20 members, loop BE@0.25): median -580.6 / min -2402.7 / max 1750.9.
+Random-thesis net band (20 members, loop BE@0.25): median -380.9 / min -1846.0 / max 1625.8.
 
 | policy | probes | net | scratches | stops | caught (pts) | max campaign DD | suppressed | losses avoided | winners missed |
 |---|---|---|---|---|---|---|---|---|---|
-| oneshot_nobe | 166 | -1084.7 | 0 | 34 | 49 (4065.4) | 0.0 | 0 | 0.0 | 0.0 |
-| oneshot_be | 166 | -428.3 | 111 | 8 | 13 (700.6) | 0.0 | 0 | 0.0 | 0.0 |
-| loop_be0.25 | 331 | -1613.0 | 223 | 15 | 29 (2261.4) | 217.2 | 0 | 0.0 | 0.0 |
-| loop_be0.5 | 275 | -1302.2 | 129 | 22 | 45 (3511.3) | 218.2 | 0 | 0.0 | 0.0 |
-| loop_be1 | 242 | -1588.4 | 62 | 30 | 58 (4497.0) | 236.2 | 0 | 0.0 | 0.0 |
-| loop_be1.5 | 228 | -1713.1 | 37 | 32 | 63 (4615.3) | 236.2 | 0 | 0.0 | 0.0 |
-| backoff_k2_print | 323 | -1720.6 | 216 | 16 | 28 (2207.0) | 217.2 | 15 | 542.5 | 54.4 |
-| backoff_k2_w15 | 328 | -1715.1 | 220 | 16 | 28 (2207.0) | 216.1 | 8 | 61.2 | 54.4 |
-| backoff_k2_w30 | 320 | -1601.2 | 215 | 15 | 28 (2207.0) | 216.1 | 21 | 194.6 | 54.4 |
-| backoff_k2_w5 | 329 | -1664.8 | 222 | 15 | 28 (2207.0) | 217.2 | 4 | 7.8 | 54.4 |
-| backoff_k3_print | 323 | -1578.7 | 215 | 15 | 30 (2270.3) | 216.1 | 14 | 40.4 | 0.0 |
-| backoff_k3_w15 | 327 | -1590.1 | 221 | 15 | 29 (2261.4) | 217.2 | 5 | 27.5 | 0.0 |
-| backoff_k3_w30 | 321 | -1608.5 | 216 | 15 | 28 (2230.0) | 217.2 | 12 | 43.1 | 31.4 |
-| backoff_k3_w5 | 329 | -1607.8 | 221 | 15 | 29 (2261.4) | 217.2 | 2 | 5.2 | 0.0 |
+| oneshot_nobe | 180 | 615.7 | 0 | 40 | 72 (5763.9) | 0.0 | 0 | 0.0 | 0.0 |
+| oneshot_be | 180 | 659.0 | 125 | 8 | 25 (2122.7) | 0.0 | 0 | 0.0 | 0.0 |
+| loop_be0.25 | 370 | 8.3 | 266 | 23 | 43 (3586.6) | 266.9 | 0 | 0.0 | 0.0 |
+| loop_be0.5 | 324 | -16.5 | 175 | 33 | 58 (4695.7) | 266.9 | 0 | 0.0 | 0.0 |
+| loop_be1 | 278 | 150.6 | 86 | 37 | 79 (6393.8) | 266.9 | 0 | 0.0 | 0.0 |
+| loop_be1.5 | 257 | 832.8 | 51 | 38 | 87 (6926.2) | 266.9 | 0 | 0.0 | 0.0 |
+| backoff_k2_print | 339 | -605.2 | 245 | 20 | 37 (2939.7) | 266.9 | 52 | 567.1 | 1887.1 |
+| backoff_k2_w15 | 354 | 406.0 | 257 | 19 | 40 (3385.1) | 266.9 | 23 | 957.0 | 264.7 |
+| backoff_k2_w30 | 344 | 74.1 | 245 | 21 | 40 (3385.1) | 266.9 | 35 | 415.2 | 264.7 |
+| backoff_k2_w5 | 362 | 205.1 | 263 | 20 | 41 (3410.2) | 266.9 | 12 | 378.7 | 239.6 |
+| backoff_k3_print | 354 | -289.9 | 254 | 22 | 41 (3498.3) | 266.9 | 19 | 161.8 | 558.4 |
+| backoff_k3_w15 | 361 | 47.2 | 260 | 22 | 41 (3498.3) | 266.9 | 11 | 129.1 | 151.5 |
+| backoff_k3_w30 | 354 | 196.4 | 254 | 21 | 41 (3498.3) | 266.9 | 20 | 281.8 | 151.5 |
+| backoff_k3_w5 | 367 | -78.2 | 265 | 23 | 41 (3498.3) | 266.9 | 4 | 1.8 | 151.5 |
+
+## uk100fut — 373 campaigns used (40 lockbox-intersecting dropped of 413)
+
+Random-thesis net band (20 members, loop BE@0.25): median -291.4 / min -754.6 / max -18.4.
+
+| policy | probes | net | scratches | stops | caught (pts) | max campaign DD | suppressed | losses avoided | winners missed |
+|---|---|---|---|---|---|---|---|---|---|
+| oneshot_nobe | 191 | -483.8 | 0 | 37 | 66 (960.6) | 0.0 | 0 | 0.0 | 0.0 |
+| oneshot_be | 191 | -373.7 | 123 | 9 | 20 (251.0) | 0.0 | 0 | 0.0 | 0.0 |
+| loop_be0.25 | 314 | -698.8 | 204 | 16 | 33 (470.5) | 53.6 | 0 | 0.0 | 0.0 |
+| loop_be0.5 | 284 | -618.4 | 136 | 23 | 51 (722.2) | 53.6 | 0 | 0.0 | 0.0 |
+| loop_be1 | 258 | -607.4 | 62 | 29 | 71 (945.6) | 46.4 | 0 | 0.0 | 0.0 |
+| loop_be1.5 | 250 | -645.9 | 33 | 35 | 79 (1067.1) | 59.8 | 0 | 0.0 | 0.0 |
+| backoff_k2_print | 300 | -669.8 | 194 | 16 | 32 (453.2) | 52.4 | 19 | 52.8 | 17.3 |
+| backoff_k2_w15 | 307 | -666.5 | 200 | 16 | 33 (464.3) | 53.6 | 12 | 43.7 | 36.7 |
+| backoff_k2_w30 | 301 | -691.6 | 197 | 16 | 31 (416.5) | 53.6 | 19 | 67.7 | 84.5 |
+| backoff_k2_w5 | 313 | -688.9 | 204 | 16 | 33 (470.5) | 53.6 | 3 | 12.5 | 0.0 |
+| backoff_k3_print | 306 | -639.8 | 199 | 15 | 32 (453.2) | 47.7 | 10 | 79.0 | 17.3 |
+| backoff_k3_w15 | 308 | -692.1 | 200 | 16 | 32 (453.2) | 53.6 | 8 | 26.6 | 17.3 |
+| backoff_k3_w30 | 306 | -639.8 | 199 | 15 | 32 (453.2) | 47.7 | 10 | 79.0 | 17.3 |
+| backoff_k3_w5 | 313 | -680.0 | 204 | 16 | 33 (470.5) | 53.6 | 3 | 21.4 | 0.0 |
+
+## us30fut — 316 campaigns used (35 lockbox-intersecting dropped of 351)
+
+Random-thesis net band (20 members, loop BE@0.25): median -269.4 / min -2496.2 / max 2208.7.
+
+| policy | probes | net | scratches | stops | caught (pts) | max campaign DD | suppressed | losses avoided | winners missed |
+|---|---|---|---|---|---|---|---|---|---|
+| oneshot_nobe | 177 | -462.9 | 0 | 36 | 54 (4247.9) | 0.0 | 0 | 0.0 | 0.0 |
+| oneshot_be | 177 | 307.0 | 117 | 9 | 15 (827.4) | 0.0 | 0 | 0.0 | 0.0 |
+| loop_be0.25 | 352 | -913.6 | 238 | 16 | 31 (2388.2) | 217.2 | 0 | 0.0 | 0.0 |
+| loop_be0.5 | 293 | -699.4 | 139 | 24 | 48 (3652.5) | 218.2 | 0 | 0.0 | 0.0 |
+| loop_be1 | 260 | -1142.3 | 68 | 33 | 62 (4646.7) | 236.2 | 0 | 0.0 | 0.0 |
+| loop_be1.5 | 246 | -1349.2 | 39 | 36 | 69 (4841.3) | 236.2 | 0 | 0.0 | 0.0 |
+| backoff_k2_print | 342 | -1016.1 | 229 | 17 | 30 (2333.8) | 217.2 | 19 | 547.8 | 327.2 |
+| backoff_k2_w15 | 348 | -1013.2 | 234 | 17 | 30 (2333.8) | 216.1 | 11 | 63.8 | 327.2 |
+| backoff_k2_w30 | 340 | -899.3 | 229 | 16 | 30 (2333.8) | 216.1 | 24 | 197.2 | 327.2 |
+| backoff_k2_w5 | 350 | -965.4 | 237 | 16 | 30 (2333.8) | 217.2 | 4 | 7.8 | 54.4 |
+| backoff_k3_print | 342 | -874.1 | 228 | 16 | 32 (2397.1) | 216.1 | 18 | 45.6 | 272.8 |
+| backoff_k3_w15 | 346 | -885.5 | 234 | 16 | 31 (2388.2) | 217.2 | 9 | 32.7 | 272.8 |
+| backoff_k3_w30 | 340 | -903.9 | 229 | 16 | 30 (2356.8) | 217.2 | 16 | 48.3 | 304.2 |
+| backoff_k3_w5 | 349 | -905.8 | 235 | 16 | 31 (2388.2) | 217.2 | 3 | 7.8 | 0.0 |

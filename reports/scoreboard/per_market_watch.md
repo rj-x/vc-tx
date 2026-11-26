@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, register 105). A MAP of where per-market specialization would go — NEVER a settings page: cells graduate only by walking the per-market track (register 105 item 2): (a) a written mechanism sentence, operator's pen; (b) a selection-aware luck budget against the market's whole config field; (c) its own forward clock at >= 45 forward rows (1.5x the pooled minimum 30, proposed at mint). CONSISTENCY RULING: ranked and printed on consistency statistics only — median-per-trade, win rate, weekly-consistency count (positive ISO weeks / weeks with >= 3 rows); TAIL-CARRY CAP (amended, register 105 follow-through): one winning trade > 25% of gross winning points = tail-carried, non-candidate at any n (register 62 extended); net points context only. STATISTIC SHAPES (74-B): every cell wears its SELECTION-NULL percentile — the share of 100 label-permutation best-of-field values (pinned seeds) it beats, on the same statistic it is ranked by — and a YES only above the field's null p95 (the most consistent fake the field manufactures). FIELD: variant x session x slot (stop axis: the variant's registered stop; not re-simulated); measurable = n >= 10. Fill model: the journal's PESSIMISTIC rows (the scalp arms' optimistic target fill declared, register 94). Ex-lockbox. Nothing registers from this page.
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, register 105). A MAP of where per-market specialization would go — NEVER a settings page: cells graduate only by walking the per-market track (register 105 item 2): (a) a written mechanism sentence, operator's pen; (b) a selection-aware luck budget against the market's whole config field; (c) its own forward clock at >= 45 forward rows (1.5x the pooled minimum 30, proposed at mint). CONSISTENCY RULING: ranked and printed on consistency statistics only — median-per-trade, win rate, weekly-consistency count (positive ISO weeks / weeks with >= 3 rows); TAIL-CARRY CAP (amended, register 105 follow-through): one winning trade > 25% of gross winning points = tail-carried, non-candidate at any n (register 62 extended); net points context only. STATISTIC SHAPES (74-B): every cell wears its SELECTION-NULL percentile — the share of 100 label-permutation best-of-field values (pinned seeds) it beats, on the same statistic it is ranked by — and a YES only above the field's null p95 (the most consistent fake the field manufactures). FIELD: variant x session x slot (stop axis: the variant's registered stop; not re-simulated); measurable = n >= 10. Fill model: the journal's PESSIMISTIC rows (the scalp arms' optimistic target fill declared, register 94). Ex-lockbox. Nothing registers from this page.
 
 ## Candidate pool (register 105 item 4) — mechanism slots await the operator's pen; nothing advances without it
 
@@ -12,37 +12,37 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | us30fut x open-window strength | us30fut | the ISO-week-32 refutation cell (operator + reviewer sitting 2026-08-29, chat-side; NOT located in a repo artifact under that name — nearest artifact: event_clock.md us30fut open15/open30 cells) | (EMPTY — awaiting operator) |
 | ger40fut S0-H19 reach | ger40fut | register 99: forward net reach 21.4% vs floor max 18.7 (n=126), the standing WATCH cell | (EMPTY — awaiting operator) |
 
-## ger40fut — backtest (3907 rows; 105 field cells, 45 measurable, 16 tail-carried; field null p95 over 100 valid seeds: best win 65%, best median +3.89)
+## ger40fut — backtest (3907 rows; 107 field cells, 48 measurable, 20 tail-carried; field null p95 over 100 valid seeds: best win 65%, best median +6.06)
 
 ### Top by win rate
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | R-SCALP-H6-REF | london | none | 10 (10) | +18.21 | 90% | 1/1 | 100.0 / 100.0 | YES / YES | 0.13 | 78.0 |
-| R-NEXIT-FULL | overlap | none | 64 (54) | +0.80 | 54% | 1/2 | 68.0 / 56.0 | no / no | 0.17 | -29.7 |
-| R-ARM15 | london | none | 57 (51) | +2.63 | 53% | 1/2 | 66.0 / 85.0 | no / no | 0.12 | 454.7 |
-| R-NEXIT-SENT | london | none | 60 (53) | +1.80 | 53% | 1/2 | 66.0 / 72.0 | no / no | 0.12 | 846.7 |
-| R-NEXIT-SENT | ny_only | none | 89 (73) | -0.50 | 48% | 1/2 | 18.0 / 25.0 | no / no | 0.13 | 743.3 |
+| R-ARM15 | london | none | 57 (51) | +2.63 | 53% | 1/2 | 59.0 / 82.0 | no / no | 0.12 | 454.7 |
+| R-NEXIT-SENT | london | none | 60 (53) | +1.80 | 53% | 1/2 | 59.0 / 69.0 | no / no | 0.12 | 846.7 |
+| R-NEXIT-FULL | overlap | none | 62 (52) | +0.35 | 52% | 1/2 | 52.0 / 44.0 | no / no | 0.17 | -55.1 |
+| R-NEXIT-EARLY | overlap | none | 57 (48) | -2.20 | 48% | 1/2 | 12.0 / 0.0 | no / no | 0.19 | -8.8 |
 
 ### Top by median-per-trade
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | R-SCALP-H6-REF | london | none | 10 (10) | +18.21 | 90% | 1/1 | 100.0 / 100.0 | YES / YES | 0.13 | 78.0 |
-| R-ARM15 | london | none | 57 (51) | +2.63 | 53% | 1/2 | 66.0 / 85.0 | no / no | 0.12 | 454.7 |
-| R-NEXIT-SENT | london | none | 60 (53) | +1.80 | 53% | 1/2 | 66.0 / 72.0 | no / no | 0.12 | 846.7 |
-| R-NEXIT-FULL | overlap | none | 64 (54) | +0.80 | 54% | 1/2 | 68.0 / 56.0 | no / no | 0.17 | -29.7 |
-| R-NEXIT-SENT | dead | none | 106 (78) | -0.40 | 47% | 1/2 | 9.0 / 28.0 | no / no | 0.10 | -56.2 |
+| R-ARM15 | london | none | 57 (51) | +2.63 | 53% | 1/2 | 59.0 / 82.0 | no / no | 0.12 | 454.7 |
+| R-NEXIT-SENT | london | none | 60 (53) | +1.80 | 53% | 1/2 | 59.0 / 69.0 | no / no | 0.12 | 846.7 |
+| R-NEXIT-FULL | overlap | none | 62 (52) | +0.35 | 52% | 1/2 | 52.0 / 44.0 | no / no | 0.17 | -55.1 |
+| R-NEXIT-SENT | dead | none | 121 (89) | -0.70 | 47% | 1/2 | 9.0 / 9.0 | no / no | 0.10 | -93.9 |
 
 ### Top by weekly consistency
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-ARM15 | asia | none | 82 (76) | -2.33 | 47% | 2/2 | 9.0 / 0.0 | no / no | 0.09 | 749.1 |
-| R-OP2 | overlap | none | 71 (60) | -7.34 | 35% | 2/3 | 0.0 / 0.0 | no / no | 0.20 | -107.5 |
+| R-ARM15 | asia | none | 82 (76) | -2.33 | 47% | 2/2 | 10.0 / 0.0 | no / no | 0.09 | 749.1 |
+| R-OP2 | overlap | none | 69 (58) | -7.34 | 34% | 2/3 | 0.0 / 0.0 | no / no | 0.20 | -92.5 |
 | R-SCALP-H6-REF | london | none | 10 (10) | +18.21 | 90% | 1/1 | 100.0 / 100.0 | YES / YES | 0.13 | 78.0 |
-| R-NEXIT-FULL | overlap | none | 64 (54) | +0.80 | 54% | 1/2 | 68.0 / 56.0 | no / no | 0.17 | -29.7 |
-| R-ARM15 | london | none | 57 (51) | +2.63 | 53% | 1/2 | 66.0 / 85.0 | no / no | 0.12 | 454.7 |
+| R-ARM15 | london | none | 57 (51) | +2.63 | 53% | 1/2 | 59.0 / 82.0 | no / no | 0.12 | 454.7 |
+| R-NEXIT-SENT | london | none | 60 (53) | +1.80 | 53% | 1/2 | 59.0 / 69.0 | no / no | 0.12 | 846.7 |
 
 ### Best level per axis (by win rate, then median)
 
@@ -52,45 +52,45 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | session | london | london | none | 10 (10) | 90% | +18.21 | 100.0 | YES |
 | slot | none | london | none | 10 (10) | 90% | +18.21 | 100.0 | YES |
 
-## ger40fut — forward (38858 rows; 152 field cells, 106 measurable, 36 tail-carried; field null p95 over 100 valid seeds: best win 62%, best median +4.55)
+## ger40fut — forward (40921 rows; 160 field cells, 107 measurable, 24 tail-carried; field null p95 over 100 valid seeds: best win 65%, best median +6.30)
 
 ### Top by win rate
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | ny_only | none | 17 (17) | +18.42 | 94% | 3/3 | 100.0 / 100.0 | YES / YES | 0.14 | 233.6 |
-| R-SCALP-H6-REF | ny_only | none | 17 (17) | +18.53 | 88% | 3/3 | 100.0 / 100.0 | YES / YES | 0.14 | 195.1 |
-| R-SCALP-H6-REF | asia | none | 91 (91) | +6.93 | 85% | 7/12 | 100.0 / 100.0 | YES / YES | 0.04 | 95.0 |
-| R-SCALP-H6 | overlap | none | 25 (25) | +15.06 | 84% | 4/5 | 100.0 / 100.0 | YES / YES | 0.09 | 12.1 |
-| R-SCALP-H6 | london | none | 118 (118) | +15.32 | 83% | 5/12 | 100.0 / 100.0 | YES / YES | 0.02 | -261.8 |
+| R-SCALP-H6 | ny_only | none | 13 (13) | +18.42 | 100% | 2/2 | 100.0 / 100.0 | YES / YES | 0.18 | 271.6 |
+| R-SCALP-H6-REF | ny_only | none | 13 (13) | +18.49 | 85% | 2/2 | 99.0 / 100.0 | YES / YES | 0.19 | 106.6 |
+| R-SCALP-H6-REF | asia | none | 98 (98) | +7.06 | 84% | 7/13 | 99.0 / 95.0 | YES / YES | 0.04 | 18.5 |
+| R-SCALP-H6 | london | none | 118 (118) | +15.55 | 83% | 6/13 | 99.0 / 100.0 | YES / YES | 0.02 | -218.9 |
+| R-SCALP-H6 | overlap | none | 23 (23) | +14.95 | 83% | 3/4 | 99.0 / 100.0 | YES / YES | 0.10 | -21.7 |
 
 ### Top by median-per-trade
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6-REF | ny_only | none | 17 (17) | +18.53 | 88% | 3/3 | 100.0 / 100.0 | YES / YES | 0.14 | 195.1 |
-| R-SCALP-H6 | ny_only | none | 17 (17) | +18.42 | 94% | 3/3 | 100.0 / 100.0 | YES / YES | 0.14 | 233.6 |
-| R-H1-DELAY3 | overlap | none | 13 (13) | +15.70 | 54% | 1/1 | 67.0 / 100.0 | no / YES | 0.24 | -4.7 |
-| R-SCALP-H6 | london | none | 118 (118) | +15.32 | 83% | 5/12 | 100.0 / 100.0 | YES / YES | 0.02 | -261.8 |
-| R-SCALP-H6-REF | overlap | none | 26 (26) | +15.25 | 81% | 3/4 | 100.0 / 100.0 | YES / YES | 0.10 | 73.9 |
+| R-SCALP-H6-REF | ny_only | none | 13 (13) | +18.49 | 85% | 2/2 | 99.0 / 100.0 | YES / YES | 0.19 | 106.6 |
+| R-SCALP-H6 | ny_only | none | 13 (13) | +18.42 | 100% | 2/2 | 100.0 / 100.0 | YES / YES | 0.18 | 271.6 |
+| R-H1-DELAY3 | overlap | none | 13 (13) | +15.70 | 54% | 1/1 | 61.0 / 100.0 | no / YES | 0.24 | -4.7 |
+| R-SCALP-H6 | london | none | 118 (118) | +15.55 | 83% | 6/13 | 99.0 / 100.0 | YES / YES | 0.02 | -218.9 |
+| R-SCALP-H6-REF | overlap | none | 23 (23) | +15.44 | 78% | 2/3 | 98.0 / 100.0 | YES / YES | 0.11 | 48.6 |
 
 ### Top by weekly consistency
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6-REF | asia | none | 91 (91) | +6.93 | 85% | 7/12 | 100.0 / 100.0 | YES / YES | 0.04 | 95.0 |
-| R-NOTRAIL | overlap | none | 139 (132) | +4.85 | 55% | 7/12 | 72.0 / 96.0 | no / YES | 0.08 | 270.8 |
-| R-NEXIT-EARLY | overlap | none | 687 (590) | -0.80 | 48% | 7/12 | 10.0 / 9.0 | no / no | 0.04 | 138.9 |
-| R-NOTRAIL | ny_only | none | 506 (442) | -68.61 | 37% | 7/13 | 0.0 / 0.0 | no / no | 0.02 | 4980.7 |
-| R-NOTRAIL | dead | none | 119 (109) | -43.23 | 26% | 7/12 | 0.0 / 0.0 | no / no | 0.06 | 1265.5 |
+| R-NOTRAIL | ny_only | close15 | 120 (109) | -72.21 | 45% | 9/13 | 1.0 / 0.0 | no / no | 0.06 | 4483.2 |
+| R-BE | ny_only | close15 | 120 (109) | -1.50 | 30% | 9/13 | 0.0 / 0.0 | no / no | 0.07 | 3776.2 |
+| R-NOTRAIL | dead | none | 141 (130) | -43.23 | 28% | 9/12 | 0.0 / 0.0 | no / no | 0.07 | 2387.5 |
+| R-ARM15 | ny_only | close15 | 120 (109) | +9.24 | 53% | 8/13 | 60.0 / 99.0 | no / YES | 0.10 | 2525.8 |
+| R-NOTRAIL | ny_only | none | 422 (366) | -64.45 | 37% | 8/14 | 0.0 / 0.0 | no / no | 0.02 | 3982.5 |
 
 ### Best level per axis (by win rate, then median)
 
 | axis | level | session | slot | n | win | median | sel-pct win | beats field null |
 |---|---|---|---|---|---|---|---|---|
-| variant | R-SCALP-H6 | ny_only | none | 17 (17) | 94% | +18.42 | 100.0 | YES |
-| session | ny_only | ny_only | none | 17 (17) | 94% | +18.42 | 100.0 | YES |
-| slot | none | ny_only | none | 17 (17) | 94% | +18.42 | 100.0 | YES |
+| variant | R-SCALP-H6 | ny_only | none | 13 (13) | 100% | +18.42 | 100.0 | YES |
+| session | ny_only | ny_only | none | 13 (13) | 100% | +18.42 | 100.0 | YES |
+| slot | none | ny_only | none | 13 (13) | 100% | +18.42 | 100.0 | YES |
 
 ## nas100fut — backtest (4531 rows; 106 field cells, 52 measurable, 23 tail-carried; field null p95 over 100 valid seeds: best win 68%, best median +16.62)
 
@@ -132,37 +132,37 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | session | overlap | overlap | none | 12 (12) | 92% | +32.97 | 100.0 | YES |
 | slot | none | overlap | none | 12 (12) | 92% | +32.97 | 100.0 | YES |
 
-## nas100fut — forward (41693 rows; 158 field cells, 110 measurable, 30 tail-carried; field null p95 over 100 valid seeds: best win 63%, best median +9.12)
+## nas100fut — forward (43901 rows; 158 field cells, 109 measurable, 30 tail-carried; field null p95 over 100 valid seeds: best win 63%, best median +8.81)
 
 ### Top by win rate
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | dead | none | 11 (11) | +17.09 | 100% | 1/1 | 100.0 / 97.0 | YES / YES | 0.19 | 239.9 |
-| R-SCALP-H6-REF | dead | none | 12 (12) | +14.86 | 92% | 1/1 | 100.0 / 96.0 | YES / YES | 0.18 | 105.6 |
-| R-SCALP-H6-REF | overlap | open15 | 23 (23) | +18.87 | 87% | 3/4 | 100.0 / 97.0 | YES / YES | 0.07 | 31.6 |
-| R-SCALP-H6-REF | london | none | 81 (81) | +15.84 | 82% | 5/10 | 99.0 / 97.0 | YES / YES | 0.03 | -188.1 |
-| R-SCALP-H6-REF | asia | none | 55 (55) | +13.12 | 80% | 4/12 | 99.0 / 96.0 | YES / YES | 0.08 | -380.9 |
+| R-SCALP-H6 | dead | none | 11 (11) | +17.09 | 100% | 1/1 | 100.0 / 99.0 | YES / YES | 0.19 | 239.9 |
+| R-SCALP-H6-REF | dead | none | 12 (12) | +14.86 | 92% | 1/1 | 100.0 / 99.0 | YES / YES | 0.18 | 105.6 |
+| R-SCALP-H6-REF | overlap | open15 | 28 (28) | +17.91 | 82% | 3/5 | 100.0 / 99.0 | YES / YES | 0.09 | -268.2 |
+| R-SCALP-H6-REF | london | none | 83 (83) | +15.84 | 81% | 5/10 | 100.0 / 99.0 | YES / YES | 0.03 | -273.9 |
+| R-SCALP-H6 | london | none | 87 (87) | +15.76 | 80% | 7/10 | 100.0 / 99.0 | YES / YES | 0.02 | -246.2 |
 
 ### Top by median-per-trade
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6-REF | ny_only | none | 14 (14) | +28.32 | 71% | 0/2 | 99.0 / 98.0 | YES / YES | 0.14 | -744.0 |
-| R-SCALP-H6 | ny_only | none | 12 (12) | +28.32 | 58% | 0/2 | 75.0 / 98.0 | no / YES | 0.19 | -347.6 |
-| R-SCALP-H6-REF | overlap | none | 72 (72) | +24.02 | 79% | 4/12 | 99.0 / 97.0 | YES / YES | 0.04 | -839.0 |
-| R-SCALP-H6 | overlap | none | 68 (68) | +23.54 | 76% | 6/11 | 99.0 / 97.0 | YES / YES | 0.05 | -1624.1 |
-| R-SCALP-H6-REF | overlap | open15 | 23 (23) | +18.87 | 87% | 3/4 | 100.0 / 97.0 | YES / YES | 0.07 | 31.6 |
+| R-SCALP-H6-REF | ny_only | none | 14 (14) | +28.32 | 71% | 0/2 | 99.0 / 100.0 | YES / YES | 0.14 | -744.0 |
+| R-SCALP-H6 | ny_only | none | 12 (12) | +28.32 | 58% | 0/2 | 78.0 / 100.0 | no / YES | 0.19 | -347.6 |
+| R-SCALP-H6-REF | overlap | none | 78 (78) | +24.02 | 78% | 4/13 | 100.0 / 100.0 | YES / YES | 0.04 | -1072.0 |
+| R-SCALP-H6 | overlap | none | 72 (72) | +23.54 | 76% | 6/12 | 100.0 / 100.0 | YES / YES | 0.04 | -1559.0 |
+| R-SCALP-H6-REF | overlap | open15 | 28 (28) | +17.91 | 82% | 3/5 | 100.0 / 99.0 | YES / YES | 0.09 | -268.2 |
 
 ### Top by weekly consistency
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-ARM15 | dead | close15 | 82 (66) | +5.76 | 59% | 8/12 | 79.0 / 84.0 | no / no | 0.09 | 711.2 |
-| R-ARM15 | dead | none | 408 (352) | +2.42 | 51% | 8/12 | 17.0 / 55.0 | no / no | 0.03 | 7843.0 |
-| R-NOTRAIL | ny_only | none | 217 (206) | -2.75 | 48% | 8/13 | 4.0 / 0.0 | no / no | 0.06 | 742.8 |
-| R-NOTRAIL | asia | none | 400 (352) | -74.54 | 25% | 8/12 | 0.0 / 0.0 | no / no | 0.06 | 1726.7 |
-| R-SCALP-H6 | london | none | 84 (84) | +15.43 | 80% | 7/10 | 99.0 / 96.0 | YES / YES | 0.03 | -304.9 |
+| R-ARM15 | dead | none | 425 (368) | +2.90 | 51% | 9/13 | 31.0 / 64.0 | no / no | 0.03 | 8747.1 |
+| R-NOTRAIL | asia | none | 426 (376) | -74.72 | 26% | 9/13 | 0.0 / 0.0 | no / no | 0.05 | 5369.0 |
+| R-ARM15 | dead | close15 | 97 (78) | +4.25 | 56% | 8/13 | 70.0 / 82.0 | no / no | 0.08 | 176.9 |
+| R-NEXIT-SENT | dead | close15 | 112 (89) | +4.64 | 56% | 8/13 | 69.0 / 85.0 | no / no | 0.12 | 642.6 |
+| R-NOTRAIL | ny_only | none | 228 (217) | -3.40 | 47% | 8/14 | 2.0 / 0.0 | no / no | 0.06 | 281.5 |
 
 ### Best level per axis (by win rate, then median)
 
@@ -172,85 +172,85 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | session | dead | dead | none | 11 (11) | 100% | +17.09 | 100.0 | YES |
 | slot | none | dead | none | 11 (11) | 100% | +17.09 | 100.0 | YES |
 
-## uk100fut — backtest (6567 rows; 111 field cells, 63 measurable, 26 tail-carried; field null p95 over 100 valid seeds: best win 60%, best median +1.84)
+## uk100fut — backtest (6567 rows; 127 field cells, 66 measurable, 29 tail-carried; field null p95 over 100 valid seeds: best win 61%, best median +1.56)
 
 ### Top by win rate
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | london | none | 14 (14) | +6.58 | 100% | 2/2 | 100.0 / 100.0 | YES / YES | 0.15 | 95.2 |
-| R-SCALP-H6-REF | london | none | 17 (17) | +6.05 | 88% | 2/2 | 100.0 / 100.0 | YES / YES | 0.14 | 16.7 |
-| R-SCALP-H6 | asia | none | 13 (13) | +3.02 | 85% | 0/2 | 100.0 / 99.0 | YES / YES | 0.14 | -3.3 |
-| R-SCALP-H6-REF | asia | none | 11 (11) | +3.01 | 82% | 0/2 | 100.0 / 99.0 | YES / YES | 0.16 | -14.1 |
-| R-NEXIT-FULL | london | open15 | 30 (28) | +1.95 | 57% | 2/2 | 90.0 / 96.0 | no / YES | 0.18 | 130.8 |
+| R-SCALP-H6 | london | none | 14 (14) | +7.27 | 93% | 1/2 | 100.0 / 100.0 | YES / YES | 0.13 | 64.8 |
+| R-SCALP-H6-REF | london | none | 14 (14) | +6.97 | 93% | 1/2 | 100.0 / 100.0 | YES / YES | 0.14 | 43.6 |
+| R-SCALP-H6 | asia | none | 11 (11) | +3.01 | 82% | 0/2 | 100.0 / 97.0 | YES / YES | 0.18 | -12.4 |
+| R-NEXIT-SENT | ny_only | close15 | 18 (17) | +3.70 | 59% | 1/2 | 92.0 / 99.0 | no / YES | 0.23 | 56.4 |
+| R-ARM15 | ny_only | close15 | 18 (17) | +1.93 | 59% | 1/2 | 92.0 / 97.0 | no / YES | 0.24 | -38.9 |
 
 ### Top by median-per-trade
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | london | none | 14 (14) | +6.58 | 100% | 2/2 | 100.0 / 100.0 | YES / YES | 0.15 | 95.2 |
-| R-SCALP-H6-REF | london | none | 17 (17) | +6.05 | 88% | 2/2 | 100.0 / 100.0 | YES / YES | 0.14 | 16.7 |
-| R-SCALP-H6 | asia | none | 13 (13) | +3.02 | 85% | 0/2 | 100.0 / 99.0 | YES / YES | 0.14 | -3.3 |
-| R-SCALP-H6-REF | asia | none | 11 (11) | +3.01 | 82% | 0/2 | 100.0 / 99.0 | YES / YES | 0.16 | -14.1 |
-| R-NEXIT-FULL | london | open15 | 30 (28) | +1.95 | 57% | 2/2 | 90.0 / 96.0 | no / YES | 0.18 | 130.8 |
+| R-SCALP-H6 | london | none | 14 (14) | +7.27 | 93% | 1/2 | 100.0 / 100.0 | YES / YES | 0.13 | 64.8 |
+| R-SCALP-H6-REF | london | none | 14 (14) | +6.97 | 93% | 1/2 | 100.0 / 100.0 | YES / YES | 0.14 | 43.6 |
+| R-NEXIT-SENT | ny_only | close15 | 18 (17) | +3.70 | 59% | 1/2 | 92.0 / 99.0 | no / YES | 0.23 | 56.4 |
+| R-SCALP-H6 | asia | none | 11 (11) | +3.01 | 82% | 0/2 | 100.0 / 97.0 | YES / YES | 0.18 | -12.4 |
+| R-ARM15 | ny_only | close15 | 18 (17) | +1.93 | 59% | 1/2 | 92.0 / 97.0 | no / YES | 0.24 | -38.9 |
 
 ### Top by weekly consistency
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-BE | london | none | 126 (114) | -1.30 | 37% | 3/3 | 1.0 / 1.0 | no / no | 0.07 | 492.4 |
-| R-SCALP-H6 | london | none | 14 (14) | +6.58 | 100% | 2/2 | 100.0 / 100.0 | YES / YES | 0.15 | 95.2 |
-| R-SCALP-H6-REF | london | none | 17 (17) | +6.05 | 88% | 2/2 | 100.0 / 100.0 | YES / YES | 0.14 | 16.7 |
-| R-NEXIT-FULL | london | open15 | 30 (28) | +1.95 | 57% | 2/2 | 90.0 / 96.0 | no / YES | 0.18 | 130.8 |
-| R-NEXIT-EARLY | london | open15 | 26 (24) | +0.45 | 50% | 2/2 | 66.0 / 79.0 | no / no | 0.21 | 66.4 |
+| R-NEXIT-SENT | london | none | 231 (200) | -2.34 | 42% | 2/3 | 16.0 / 0.0 | no / no | 0.04 | -653.0 |
+| R-BE | london | none | 126 (114) | -1.30 | 38% | 2/3 | 1.0 / 2.0 | no / no | 0.06 | 439.3 |
+| R-ARM15 | asia | none | 119 (106) | -7.27 | 36% | 2/3 | 0.0 / 0.0 | no / no | 0.11 | 44.6 |
+| R-SCALP-H6 | london | none | 14 (14) | +7.27 | 93% | 1/2 | 100.0 / 100.0 | YES / YES | 0.13 | 64.8 |
+| R-SCALP-H6-REF | london | none | 14 (14) | +6.97 | 93% | 1/2 | 100.0 / 100.0 | YES / YES | 0.14 | 43.6 |
 
 ### Best level per axis (by win rate, then median)
 
 | axis | level | session | slot | n | win | median | sel-pct win | beats field null |
 |---|---|---|---|---|---|---|---|---|
-| variant | R-SCALP-H6 | london | none | 14 (14) | 100% | +6.58 | 100.0 | YES |
-| session | london | london | none | 14 (14) | 100% | +6.58 | 100.0 | YES |
-| slot | none | london | none | 14 (14) | 100% | +6.58 | 100.0 | YES |
+| variant | R-SCALP-H6 | london | none | 14 (14) | 93% | +7.27 | 100.0 | YES |
+| session | london | london | none | 14 (14) | 93% | +7.27 | 100.0 | YES |
+| slot | none | london | none | 14 (14) | 93% | +7.27 | 100.0 | YES |
 
-## uk100fut — forward (36746 rows; 160 field cells, 104 measurable, 34 tail-carried; field null p95 over 100 valid seeds: best win 55%, best median +1.21)
+## uk100fut — forward (38639 rows; 159 field cells, 112 measurable, 34 tail-carried; field null p95 over 100 valid seeds: best win 56%, best median +1.36)
 
 ### Top by win rate
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | london | none | 113 (113) | +4.14 | 89% | 7/12 | 100.0 / 99.0 | YES / YES | 0.02 | 105.5 |
-| R-SCALP-H6 | london | open15 | 27 (27) | +4.37 | 89% | 2/4 | 100.0 / 99.0 | YES / YES | 0.07 | 25.2 |
-| R-SCALP-H6-REF | london | none | 118 (118) | +4.18 | 88% | 6/12 | 100.0 / 99.0 | YES / YES | 0.02 | 77.1 |
-| R-SCALP-H6 | asia | none | 87 (87) | +1.79 | 82% | 5/12 | 100.0 / 96.0 | YES / YES | 0.06 | -181.3 |
-| R-SCALP-H6-REF | london | open15 | 29 (29) | +4.09 | 79% | 4/6 | 100.0 / 99.0 | YES / YES | 0.07 | -116.1 |
+| R-SCALP-H6 | asia | open15 | 12 (12) | +2.71 | 92% | 0/0 | 100.0 / 98.0 | YES / YES | 0.12 | 2.1 |
+| R-SCALP-H6 | london | none | 106 (106) | +5.00 | 90% | 7/13 | 100.0 / 100.0 | YES / YES | 0.02 | 106.3 |
+| R-SCALP-H6 | london | open15 | 45 (45) | +3.06 | 89% | 6/10 | 100.0 / 98.0 | YES / YES | 0.05 | 31.2 |
+| R-SCALP-H6-REF | london | none | 114 (114) | +4.96 | 89% | 7/13 | 100.0 / 100.0 | YES / YES | 0.02 | 45.4 |
+| R-SCALP-H6-REF | asia | open15 | 15 (15) | +2.61 | 87% | 0/0 | 100.0 / 98.0 | YES / YES | 0.14 | -7.9 |
 
 ### Top by median-per-trade
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6-REF | overlap | none | 39 (39) | +5.13 | 72% | 2/7 | 99.0 / 99.0 | YES / YES | 0.06 | -113.8 |
-| R-SCALP-H6 | overlap | none | 41 (41) | +4.89 | 78% | 3/7 | 100.0 / 99.0 | YES / YES | 0.05 | -75.5 |
-| R-SCALP-H6 | london | open15 | 27 (27) | +4.37 | 89% | 2/4 | 100.0 / 99.0 | YES / YES | 0.07 | 25.2 |
-| R-SCALP-H6-REF | london | none | 118 (118) | +4.18 | 88% | 6/12 | 100.0 / 99.0 | YES / YES | 0.02 | 77.1 |
-| R-SCALP-H6 | london | none | 113 (113) | +4.14 | 89% | 7/12 | 100.0 / 99.0 | YES / YES | 0.02 | 105.5 |
+| R-SCALP-H6-REF | overlap | none | 42 (42) | +5.13 | 74% | 3/8 | 100.0 / 100.0 | YES / YES | 0.06 | -97.7 |
+| R-SCALP-H6 | overlap | none | 44 (44) | +5.01 | 80% | 4/8 | 100.0 / 100.0 | YES / YES | 0.05 | -59.4 |
+| R-SCALP-H6 | london | none | 106 (106) | +5.00 | 90% | 7/13 | 100.0 / 100.0 | YES / YES | 0.02 | 106.3 |
+| R-SCALP-H6-REF | london | none | 114 (114) | +4.96 | 89% | 7/13 | 100.0 / 100.0 | YES / YES | 0.02 | 45.4 |
+| R-SCALP-H6 | london | open15 | 45 (45) | +3.06 | 89% | 6/10 | 100.0 / 98.0 | YES / YES | 0.05 | 31.2 |
 
 ### Top by weekly consistency
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | london | none | 113 (113) | +4.14 | 89% | 7/12 | 100.0 / 99.0 | YES / YES | 0.02 | 105.5 |
-| R-NEXIT-EARLY | london | open15 | 140 (114) | -1.90 | 40% | 7/12 | 23.0 / 0.0 | no / no | 0.23 | 212.1 |
-| R-SCALP-H6-REF | london | none | 118 (118) | +4.18 | 88% | 6/12 | 100.0 / 99.0 | YES / YES | 0.02 | 77.1 |
-| R-H1-DELAY3 | london | none | 51 (51) | -0.50 | 47% | 6/11 | 73.0 / 68.0 | no / no | 0.16 | 47.3 |
-| R-H1-KNIFE | london | none | 71 (71) | -2.80 | 39% | 6/11 | 12.0 / 0.0 | no / no | 0.20 | -31.8 |
+| R-NEXIT-FULL | london | open15 | 133 (124) | +1.70 | 55% | 11/13 | 93.0 / 96.0 | no / YES | 0.05 | 155.1 |
+| R-NEXIT-EARLY | london | open15 | 117 (109) | -2.78 | 41% | 8/13 | 16.0 / 0.0 | no / no | 0.20 | 152.7 |
+| R-SCALP-H6 | london | none | 106 (106) | +5.00 | 90% | 7/13 | 100.0 / 100.0 | YES / YES | 0.02 | 106.3 |
+| R-SCALP-H6-REF | london | none | 114 (114) | +4.96 | 89% | 7/13 | 100.0 / 100.0 | YES / YES | 0.02 | 45.4 |
+| R-H1-KNIFE | london | none | 77 (77) | -2.50 | 42% | 7/12 | 19.0 / 0.0 | no / no | 0.18 | -24.5 |
 
 ### Best level per axis (by win rate, then median)
 
 | axis | level | session | slot | n | win | median | sel-pct win | beats field null |
 |---|---|---|---|---|---|---|---|---|
-| variant | R-SCALP-H6 | london | none | 113 (113) | 89% | +4.14 | 100.0 | YES |
-| session | london | london | none | 113 (113) | 89% | +4.14 | 100.0 | YES |
-| slot | none | london | none | 113 (113) | 89% | +4.14 | 100.0 | YES |
+| variant | R-SCALP-H6 | asia | open15 | 12 (12) | 92% | +2.71 | 100.0 | YES |
+| session | asia | asia | open15 | 12 (12) | 92% | +2.71 | 100.0 | YES |
+| slot | open15 | asia | open15 | 12 (12) | 92% | +2.71 | 100.0 | YES |
 
 ## us30fut — backtest (4880 rows; 120 field cells, 52 measurable, 17 tail-carried; field null p95 over 100 valid seeds: best win 61%, best median +3.97)
 
@@ -292,235 +292,230 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | session | dead | dead | none | 41 (36) | 64% | +10.82 | 97.0 | YES |
 | slot | none | dead | none | 41 (36) | 64% | +10.82 | 97.0 | YES |
 
-## us30fut — forward (47594 rows; 165 field cells, 113 measurable, 25 tail-carried; field null p95 over 100 valid seeds: best win 60%, best median +7.04)
+## us30fut — forward (50201 rows; 168 field cells, 112 measurable, 27 tail-carried; field null p95 over 100 valid seeds: best win 65%, best median +8.95)
 
 ### Top by win rate
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6-REF | asia | none | 46 (46) | +11.31 | 91% | 5/7 | 100.0 / 97.0 | YES / YES | 0.07 | 284.9 |
-| R-SCALP-H6-REF | overlap | open15 | 34 (34) | +27.34 | 91% | 4/6 | 100.0 / 100.0 | YES / YES | 0.06 | 444.8 |
-| R-SCALP-H6-REF | london | none | 131 (131) | +17.85 | 83% | 5/12 | 100.0 / 100.0 | YES / YES | 0.02 | -92.8 |
-| R-SCALP-H6 | asia | none | 45 (45) | +11.26 | 82% | 4/7 | 100.0 / 97.0 | YES / YES | 0.08 | -17.0 |
-| R-SCALP-H6 | overlap | none | 67 (67) | +32.93 | 82% | 5/11 | 100.0 / 100.0 | YES / YES | 0.04 | -247.1 |
+| R-SCALP-H6-REF | asia | none | 48 (48) | +11.62 | 92% | 5/7 | 100.0 / 97.0 | YES / YES | 0.07 | 320.4 |
+| R-SCALP-H6-REF | overlap | open15 | 39 (39) | +27.41 | 87% | 4/7 | 100.0 / 100.0 | YES / YES | 0.06 | 141.4 |
+| R-SCALP-H6 | asia | none | 47 (47) | +11.28 | 83% | 4/7 | 99.0 / 97.0 | YES / YES | 0.07 | 18.5 |
+| R-SCALP-H6 | london | none | 145 (145) | +19.43 | 83% | 6/13 | 99.0 / 100.0 | YES / YES | 0.02 | -115.4 |
+| R-SCALP-H6-REF | london | none | 140 (140) | +18.02 | 82% | 5/13 | 99.0 / 100.0 | YES / YES | 0.02 | -452.2 |
 
 ### Top by median-per-trade
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | ny_only | none | 10 (10) | +37.82 | 80% | 1/1 | 100.0 / 100.0 | YES / YES | 0.17 | -106.0 |
-| R-SCALP-H6 | overlap | none | 67 (67) | +32.93 | 82% | 5/11 | 100.0 / 100.0 | YES / YES | 0.04 | -247.1 |
-| R-SCALP-H6-REF | overlap | none | 72 (72) | +31.52 | 79% | 2/12 | 100.0 / 100.0 | YES / YES | 0.04 | -776.9 |
-| R-SCALP-H6-REF | ny_only | none | 10 (10) | +29.49 | 60% | 1/1 | 93.0 / 100.0 | no / YES | 0.21 | -274.4 |
-| R-SCALP-H6-REF | overlap | open15 | 34 (34) | +27.34 | 91% | 4/6 | 100.0 / 100.0 | YES / YES | 0.06 | 444.8 |
+| R-SCALP-H6 | ny_only | none | 10 (10) | +37.82 | 80% | 1/1 | 98.0 / 100.0 | YES / YES | 0.17 | -106.0 |
+| R-SCALP-H6-REF | overlap | none | 73 (73) | +31.56 | 81% | 3/13 | 99.0 / 100.0 | YES / YES | 0.03 | -496.6 |
+| R-SCALP-H6 | overlap | none | 64 (64) | +31.52 | 81% | 5/12 | 99.0 / 100.0 | YES / YES | 0.04 | -441.5 |
+| R-SCALP-H6-REF | ny_only | none | 10 (10) | +29.49 | 60% | 1/1 | 83.0 / 100.0 | no / YES | 0.21 | -274.4 |
+| R-SCALP-H6 | overlap | open15 | 46 (46) | +28.09 | 80% | 3/8 | 99.0 / 100.0 | YES / YES | 0.04 | -62.0 |
 
 ### Top by weekly consistency
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-H1-KNIFE | ny_only | none | 70 (70) | +2.40 | 57% | 8/11 | 86.0 / 78.0 | no / no | 0.19 | 539.7 |
-| R-NEXIT-FULL | ny_only | none | 1904 (1584) | -1.60 | 47% | 7/13 | 6.0 / 7.0 | no / no | 0.01 | -732.8 |
-| R-H1-DELAY3 | london | none | 85 (85) | -32.61 | 39% | 7/12 | 0.0 / 0.0 | no / no | 0.10 | -6.3 |
-| R-OP2 | london | open15 | 115 (100) | -10.35 | 35% | 7/12 | 0.0 / 0.0 | no / no | 0.13 | 714.3 |
-| R-H1-DELAY10 | london | none | 86 (86) | -35.17 | 35% | 7/12 | 0.0 / 0.0 | no / no | 0.10 | -380.3 |
+| R-H1-KNIFE | ny_only | none | 71 (71) | +2.40 | 58% | 8/11 | 81.0 / 73.0 | no / no | 0.18 | 577.1 |
+| R-NEXIT-FULL | ny_only | none | 1968 (1651) | -1.60 | 47% | 8/14 | 13.0 / 8.0 | no / no | 0.01 | 418.3 |
+| R-NOTRAIL | ny_only | none | 278 (260) | +4.65 | 51% | 7/14 | 59.0 / 83.0 | no / no | 0.05 | 3571.7 |
+| R-NEXIT-FULL | london | open15 | 111 (95) | -0.10 | 48% | 7/12 | 33.0 / 46.0 | no / no | 0.16 | 580.8 |
+| R-ARM15 | london | none | 1021 (926) | -21.62 | 40% | 7/13 | 0.0 / 0.0 | no / no | 0.03 | 6214.1 |
 
 ### Best level per axis (by win rate, then median)
 
 | axis | level | session | slot | n | win | median | sel-pct win | beats field null |
 |---|---|---|---|---|---|---|---|---|
-| variant | R-SCALP-H6-REF | asia | none | 46 (46) | 91% | +11.31 | 100.0 | YES |
-| session | asia | asia | none | 46 (46) | 91% | +11.31 | 100.0 | YES |
-| slot | none | asia | none | 46 (46) | 91% | +11.31 | 100.0 | YES |
+| variant | R-SCALP-H6-REF | asia | none | 48 (48) | 92% | +11.62 | 100.0 | YES |
+| session | asia | asia | none | 48 (48) | 92% | +11.62 | 100.0 | YES |
+| slot | none | asia | none | 48 (48) | 92% | +11.62 | 100.0 | YES |
 
 ## Ladder hand-offs (register 106) — single-leg forward optima from scalp_tp_ladder.md PER STATISTIC (no composite); win rate / weekly count vs the members' best-over-rungs, median vs members at the same rung; listed, never rules
 
 | instrument | arm | statistic | best rung | n | value | win / median / +weeks | null (n) | sel-pct | beats null |
 |---|---|---|---|---|---|---|---|---|---|
-| uk100fut | R-SCALP-H6 | win_rate | 0.25x | 286 | 87% | 87% / +1.25 / 4/12 | members' best-over-rungs (20) | 100.0 | YES |
-| uk100fut | R-SCALP-H6 | median | 1.5x | 212 | +9.55 | 66% / +9.55 / 6/12 | members at the same rung (20) | 70.0 | no |
-| uk100fut | R-SCALP-H6 | weeks_pos | 1x | 247 | 7 | 75% / +7.35 / 7/12 | members' best-over-rungs (20) | 95.0 | YES |
-| uk100fut | R-SCALP-H6-REF | win_rate | 0.25x | 284 | 87% | 87% / +1.29 / 6/12 | members' best-over-rungs (20) | 100.0 | YES |
-| uk100fut | R-SCALP-H6-REF | median | 1.5x | 220 | +8.67 | 61% / +8.67 / 4/12 | members at the same rung (20) | 50.0 | no |
-| uk100fut | R-SCALP-H6-REF | weeks_pos | 1x | 248 | 7 | 72% / +7.33 / 7/12 | members' best-over-rungs (20) | 95.0 | YES |
-| ger40fut | R-SCALP-H6 | win_rate | 0.25x | 300 | 91% | 91% / +5.50 / 5/12 | members' best-over-rungs (20) | 100.0 | YES |
-| ger40fut | R-SCALP-H6 | median | 1.5x | 226 | +21.00 | 61% / +21.00 / 6/12 | members at the same rung (20) | 15.0 | no |
-| ger40fut | R-SCALP-H6 | weeks_pos | 0.75x | 273 | 8 | 76% / +16.18 / 8/12 | members' best-over-rungs (20) | 70.0 | no |
-| ger40fut | R-SCALP-H6-REF | win_rate | 0.25x | 294 | 89% | 89% / +5.13 / 4/12 | members' best-over-rungs (20) | 80.0 | no |
-| ger40fut | R-SCALP-H6-REF | median | 1.5x | 233 | +22.07 | 60% / +22.07 / 7/12 | members at the same rung (20) | 20.0 | no |
-| ger40fut | R-SCALP-H6-REF | weeks_pos | 1.5x | 233 | 7 | 60% / +22.07 / 7/12 | members' best-over-rungs (20) | 45.0 | no |
-| nas100fut | R-SCALP-H6 | win_rate | 0.25x | 275 | 90% | 90% / +8.29 / 4/12 | members' best-over-rungs (20) | 65.0 | no |
-| nas100fut | R-SCALP-H6 | median | 1.5x | 220 | +41.21 | 60% / +41.21 / 6/12 | members at the same rung (20) | 95.0 | YES |
-| nas100fut | R-SCALP-H6 | weeks_pos | 0.75x | 265 | 7 | 76% / +25.67 / 7/12 | members' best-over-rungs (20) | 40.0 | no |
-| nas100fut | R-SCALP-H6-REF | win_rate | 0.25x | 272 | 87% | 87% / +8.46 / 3/12 | members' best-over-rungs (20) | 0.0 | no |
-| nas100fut | R-SCALP-H6-REF | median | 1.5x | 215 | +39.83 | 59% / +39.83 / 4/12 | members at the same rung (20) | 70.0 | no |
-| nas100fut | R-SCALP-H6-REF | weeks_pos | 0.5x (incumbent) | 272 | 5 | 80% / +17.93 / 5/12 | members' best-over-rungs (20) | 15.0 | no |
-| us30fut | R-SCALP-H6 | win_rate | 0.25x | 317 | 89% | 89% / +9.90 / 5/12 | members' best-over-rungs (20) | 90.0 | no |
-| us30fut | R-SCALP-H6 | median | 1.5x | 227 | +47.91 | 60% / +47.91 / 5/12 | members at the same rung (20) | 100.0 | YES |
-| us30fut | R-SCALP-H6 | weeks_pos | 0.25x | 317 | 5 | 89% / +9.90 / 5/12 | members' best-over-rungs (20) | 20.0 | no |
-| us30fut | R-SCALP-H6-REF | win_rate | 0.25x | 319 | 86% | 86% / +9.44 / 3/12 | members' best-over-rungs (20) | 5.0 | no |
-| us30fut | R-SCALP-H6-REF | median | 1.5x | 231 | +46.79 | 61% / +46.79 / 5/12 | members at the same rung (20) | 100.0 | YES |
-| us30fut | R-SCALP-H6-REF | weeks_pos | 0.5x (incumbent) | 319 | 7 | 83% / +20.83 / 7/12 | members' best-over-rungs (20) | 65.0 | no |
+| uk100fut | R-SCALP-H6 | win_rate | 0.25x | 310 | 87% | 87% / +1.29 / 4/13 | members' best-over-rungs (20) | 100.0 | YES |
+| uk100fut | R-SCALP-H6 | median | 1.5x | 229 | +9.59 | 66% / +9.59 / 7/13 | members at the same rung (20) | 65.0 | no |
+| uk100fut | R-SCALP-H6 | weeks_pos | 1x | 268 | 7 | 75% / +7.40 / 7/13 | members' best-over-rungs (20) | 65.0 | no |
+| uk100fut | R-SCALP-H6-REF | win_rate | 0.25x | 308 | 87% | 87% / +1.38 / 6/13 | members' best-over-rungs (20) | 100.0 | YES |
+| uk100fut | R-SCALP-H6-REF | median | 1.5x | 237 | +8.70 | 61% / +8.70 / 4/13 | members at the same rung (20) | 35.0 | no |
+| uk100fut | R-SCALP-H6-REF | weeks_pos | 1x | 271 | 7 | 72% / +7.41 / 7/13 | members' best-over-rungs (20) | 65.0 | no |
+| ger40fut | R-SCALP-H6 | win_rate | 0.25x | 320 | 91% | 91% / +5.51 / 6/13 | members' best-over-rungs (20) | 100.0 | YES |
+| ger40fut | R-SCALP-H6 | median | 1.5x | 242 | +22.09 | 61% / +22.09 / 6/13 | members at the same rung (20) | 10.0 | no |
+| ger40fut | R-SCALP-H6 | weeks_pos | 0.75x | 292 | 9 | 76% / +16.36 / 9/13 | members' best-over-rungs (20) | 80.0 | no |
+| ger40fut | R-SCALP-H6-REF | win_rate | 0.25x | 313 | 90% | 90% / +5.30 / 5/13 | members' best-over-rungs (20) | 85.0 | no |
+| ger40fut | R-SCALP-H6-REF | median | 1.5x | 247 | +22.15 | 60% / +22.15 / 8/13 | members at the same rung (20) | 10.0 | no |
+| ger40fut | R-SCALP-H6-REF | weeks_pos | 1.5x | 247 | 8 | 60% / +22.15 / 8/13 | members' best-over-rungs (20) | 55.0 | no |
+| nas100fut | R-SCALP-H6 | win_rate | 0.25x | 290 | 89% | 89% / +8.45 / 4/13 | members' best-over-rungs (20) | 65.0 | no |
+| nas100fut | R-SCALP-H6 | median | 1.5x | 231 | +41.11 | 59% / +41.11 / 6/13 | members at the same rung (20) | 80.0 | no |
+| nas100fut | R-SCALP-H6 | weeks_pos | 0.75x | 278 | 7 | 74% / +25.67 / 7/13 | members' best-over-rungs (20) | 35.0 | no |
+| nas100fut | R-SCALP-H6-REF | win_rate | 0.25x | 286 | 86% | 86% / +8.46 / 3/13 | members' best-over-rungs (20) | 0.0 | no |
+| nas100fut | R-SCALP-H6-REF | median | 1.5x | 226 | +39.22 | 58% / +39.22 / 4/13 | members at the same rung (20) | 35.0 | no |
+| nas100fut | R-SCALP-H6-REF | weeks_pos | 0.5x (incumbent) | 286 | 5 | 80% / +17.93 / 5/13 | members' best-over-rungs (20) | 15.0 | no |
+| us30fut | R-SCALP-H6 | win_rate | 0.25x | 340 | 90% | 90% / +10.09 / 6/13 | members' best-over-rungs (20) | 100.0 | YES |
+| us30fut | R-SCALP-H6 | median | 1.5x | 242 | +49.50 | 61% / +49.50 / 6/13 | members at the same rung (20) | 100.0 | YES |
+| us30fut | R-SCALP-H6 | weeks_pos | 0.25x | 340 | 6 | 90% / +10.09 / 6/13 | members' best-over-rungs (20) | 35.0 | no |
+| us30fut | R-SCALP-H6-REF | win_rate | 0.25x | 337 | 87% | 87% / +9.82 / 3/13 | members' best-over-rungs (20) | 5.0 | no |
+| us30fut | R-SCALP-H6-REF | median | 1.5x | 245 | +48.40 | 61% / +48.40 / 6/13 | members at the same rung (20) | 100.0 | YES |
+| us30fut | R-SCALP-H6-REF | weeks_pos | 0.5x (incumbent) | 337 | 7 | 83% / +20.83 / 7/13 | members' best-over-rungs (20) | 50.0 | no |
 
 ## Census clears (register 108) — bar-persistence headline cells (net reach 0.5xATR@5) above their matched floor's FULL member range; measurable at n >= 25; selection-null = the best net reach among measurable signals under signal-label permutation across the leg's census fires (100 pinned seeds); listed, never rules — the mechanism sentence is the operator's pen
 
 | instrument | signal | window | n | net reach % | floor [range] (members) | Δ vs range max | sel-pct | field null p95 | beats field null | status |
 |---|---|---|---|---|---|---|---|---|---|---|
-| uk100fut | S0-H1 | backtest | 69 | 15.9 | B-RANDOM [6.9…14.2] (20) | +1.7pp | 14.0 | 24.7 | no | WATCH |
-| uk100fut | S0-H1 | forward | 531 | 18.8 | B-RANDOM [9.2…12.8] (20) | +6.0pp | 43.0 | 25.7 | no | WATCH |
-| uk100fut | S0-H11 | backtest | 316 | 15.5 | B-RANDOM [6.9…14.2] (20) | +1.3pp | 11.0 | 24.7 | no | WATCH |
-| uk100fut | S0-H11 | forward | 868 | 13.5 | B-RANDOM [9.2…12.8] (20) | +0.7pp | 0.0 | 25.7 | no | WATCH |
-| uk100fut | S0-H17 | backtest | 41 | 14.6 | B-RANDOM [6.9…14.2] (20) | +0.4pp | 2.0 | 24.7 | no | WATCH |
-| uk100fut | S0-H17 | forward | 281 | 13.9 | B-RANDOM [9.2…12.8] (20) | +1.1pp | 0.0 | 25.7 | no | WATCH |
-| uk100fut | S0-H18 | backtest | 61 | 16.4 | B-RANDOM [6.9…14.2] (20) | +2.2pp | 28.0 | 24.7 | no | WATCH |
-| uk100fut | S0-H18 | forward | 161 | 13.7 | B-RANDOM [9.2…12.8] (20) | +0.9pp | 0.0 | 25.7 | no | WATCH |
-| uk100fut | S0-H19 | backtest | 213 | 16.0 | B-RANDOM [6.9…14.2] (20) | +1.8pp | 18.0 | 24.7 | no | WATCH |
-| uk100fut | S0-H2 | forward | 2233 | 13.1 | B-RANDOM [9.2…12.8] (20) | +0.3pp | 0.0 | 25.7 | no | WATCH |
-| uk100fut | S0-H20 | backtest | 50 | 28.0 | B-RANDOM [6.9…14.2] (20) | +13.8pp | 100.0 | 24.7 | YES | WATCH |
-| uk100fut | S0-H20 | forward | 312 | 36.9 | B-RANDOM [9.2…12.8] (20) | +24.1pp | 100.0 | 25.7 | YES | WATCH |
-| uk100fut | S0-H4 | forward | 1 | 100.0 | B-RANDOM [9.2…12.8] (20) | +87.2pp | — | — | no | unmeasurable (n<25; 24 to go) |
-| uk100fut | S0-H6 | backtest | 59 | 33.9 | B-RANDOM [6.9…14.2] (20) | +19.7pp | 100.0 | 24.7 | YES | WATCH |
-| uk100fut | S0-H6 | forward | 401 | 36.2 | B-RANDOM [9.2…12.8] (20) | +23.4pp | 100.0 | 25.7 | YES | WATCH |
-| uk100fut | S0-H7 | backtest | 112 | 16.1 | B-RANDOM [6.9…14.2] (20) | +1.9pp | 21.0 | 24.7 | no | WATCH |
-| uk100fut | S0-H7 | forward | 435 | 13.3 | B-RANDOM [9.2…12.8] (20) | +0.5pp | 0.0 | 25.7 | no | WATCH |
-| uk100fut | S0-H9 | backtest | 55 | 16.4 | B-RANDOM [6.9…14.2] (20) | +2.2pp | 28.0 | 24.7 | no | WATCH |
-| uk100fut | S1-H1 | backtest | 5 | 40.0 | B-RANDOM [6.9…14.2] (20) | +25.8pp | — | — | no | unmeasurable (n<25; 20 to go) |
-| uk100fut | S1-H1 | forward | 39 | 17.9 | B-RANDOM [9.2…12.8] (20) | +5.1pp | 26.0 | 25.7 | no | WATCH |
-| uk100fut | S1-H11 | forward | 1515 | 14.3 | B-RANDOM [9.2…12.8] (20) | +1.5pp | 0.0 | 25.7 | no | WATCH |
-| uk100fut | S1-H2 | forward | 1638 | 13.2 | B-RANDOM [9.2…12.8] (20) | +0.4pp | 0.0 | 25.7 | no | WATCH |
-| uk100fut | S1-H9 | backtest | 19 | 21.1 | B-RANDOM [6.9…14.2] (20) | +6.9pp | — | — | no | unmeasurable (n<25; 6 to go) |
-| uk100fut | S1-H9 | forward | 131 | 16.8 | B-RANDOM [9.2…12.8] (20) | +4.0pp | 24.0 | 25.7 | no | WATCH |
-| ger40fut | S0-H1 | forward | 529 | 21.4 | B-RANDOM [10.9…15.9] (20) | +5.5pp | 29.0 | 31.0 | no | WATCH |
-| ger40fut | S0-H11 | backtest | 74 | 29.7 | B-RANDOM [9.0…19.4] (20) | +10.3pp | 99.0 | 25.7 | YES | WATCH |
-| ger40fut | S0-H11 | forward | 1905 | 17.3 | B-RANDOM [10.9…15.9] (20) | +1.4pp | 0.0 | 31.0 | no | WATCH |
-| ger40fut | S0-H13 | backtest | 6 | 50.0 | B-RANDOM [9.0…19.4] (20) | +30.6pp | — | — | no | unmeasurable (n<25; 19 to go) |
-| ger40fut | S0-H16 | forward | 60 | 18.3 | B-RANDOM [10.9…15.9] (20) | +2.4pp | 0.0 | 31.0 | no | WATCH |
-| ger40fut | S0-H17 | forward | 284 | 18.3 | B-RANDOM [10.9…15.9] (20) | +2.4pp | 0.0 | 31.0 | no | WATCH |
-| ger40fut | S0-H18 | forward | 361 | 19.7 | B-RANDOM [10.9…15.9] (20) | +3.8pp | 7.0 | 31.0 | no | WATCH |
-| ger40fut | S0-H20 | backtest | 35 | 28.6 | B-RANDOM [9.0…19.4] (20) | +9.2pp | 97.0 | 25.7 | YES | WATCH |
-| ger40fut | S0-H20 | forward | 378 | 33.3 | B-RANDOM [10.9…15.9] (20) | +17.4pp | 98.0 | 31.0 | YES | WATCH |
-| ger40fut | S0-H3 | forward | 87 | 16.1 | B-RANDOM [10.9…15.9] (20) | +0.2pp | 0.0 | 31.0 | no | WATCH |
-| ger40fut | S0-H6 | backtest | 36 | 27.8 | B-RANDOM [9.0…19.4] (20) | +8.4pp | 96.0 | 25.7 | YES | WATCH |
-| ger40fut | S0-H6 | forward | 459 | 38.1 | B-RANDOM [10.9…15.9] (20) | +22.2pp | 100.0 | 31.0 | YES | WATCH |
-| ger40fut | S0-H7 | forward | 396 | 19.9 | B-RANDOM [10.9…15.9] (20) | +4.0pp | 8.0 | 31.0 | no | WATCH |
-| ger40fut | S1-H1 | forward | 41 | 24.4 | B-RANDOM [10.9…15.9] (20) | +8.5pp | 73.0 | 31.0 | no | WATCH |
-| ger40fut | S1-H11 | forward | 1846 | 18.1 | B-RANDOM [10.9…15.9] (20) | +2.2pp | 0.0 | 31.0 | no | WATCH |
-| ger40fut | S1-H9 | backtest | 8 | 25.0 | B-RANDOM [9.0…19.4] (20) | +5.6pp | — | — | no | unmeasurable (n<25; 17 to go) |
-| ger40fut | S1-H9 | forward | 109 | 19.3 | B-RANDOM [10.9…15.9] (20) | +3.4pp | 4.0 | 31.0 | no | WATCH |
-| nas100fut | S0-H1 | backtest | 34 | 20.6 | B-RANDOM [10.0…18.7] (20) | +1.9pp | 13.0 | 34.6 | no | WATCH |
-| nas100fut | S0-H1 | forward | 490 | 26.1 | B-RANDOM [13.4…15.3] (20) | +10.8pp | 88.0 | 27.5 | no | WATCH |
-| nas100fut | S0-H11 | forward | 2558 | 15.6 | B-RANDOM [13.4…15.3] (20) | +0.3pp | 0.0 | 27.5 | no | WATCH |
-| nas100fut | S0-H13 | backtest | 1 | 100.0 | B-RANDOM [10.0…18.7] (20) | +81.3pp | — | — | no | unmeasurable (n<25; 24 to go) |
-| nas100fut | S0-H13 | forward | 15 | 20.0 | B-RANDOM [13.4…15.3] (20) | +4.7pp | — | — | no | unmeasurable (n<25; 10 to go) |
-| nas100fut | S0-H16 | backtest | 10 | 30.0 | B-RANDOM [10.0…18.7] (20) | +11.3pp | — | — | no | unmeasurable (n<25; 15 to go) |
-| nas100fut | S0-H16 | forward | 61 | 18.0 | B-RANDOM [13.4…15.3] (20) | +2.7pp | 1.0 | 27.5 | no | WATCH |
-| nas100fut | S0-H17 | backtest | 15 | 26.7 | B-RANDOM [10.0…18.7] (20) | +8.0pp | — | — | no | unmeasurable (n<25; 10 to go) |
-| nas100fut | S0-H17 | forward | 234 | 16.7 | B-RANDOM [13.4…15.3] (20) | +1.4pp | 0.0 | 27.5 | no | WATCH |
-| nas100fut | S0-H18 | forward | 380 | 15.8 | B-RANDOM [13.4…15.3] (20) | +0.5pp | 0.0 | 27.5 | no | WATCH |
-| nas100fut | S0-H19 | backtest | 204 | 20.1 | B-RANDOM [10.0…18.7] (20) | +1.4pp | 8.0 | 34.6 | no | WATCH |
-| nas100fut | S0-H19 | forward | 1683 | 20.2 | B-RANDOM [13.4…15.3] (20) | +4.9pp | 28.0 | 27.5 | no | WATCH |
-| nas100fut | S0-H2 | forward | 2438 | 19.1 | B-RANDOM [13.4…15.3] (20) | +3.8pp | 7.0 | 27.5 | no | WATCH |
-| nas100fut | S0-H20 | backtest | 46 | 52.2 | B-RANDOM [10.0…18.7] (20) | +33.5pp | 100.0 | 34.6 | YES | WATCH |
-| nas100fut | S0-H20 | forward | 410 | 32.0 | B-RANDOM [13.4…15.3] (20) | +16.7pp | 99.0 | 27.5 | YES | WATCH |
-| nas100fut | S0-H5 | forward | 2 | 50.0 | B-RANDOM [13.4…15.3] (20) | +34.7pp | — | — | no | unmeasurable (n<25; 23 to go) |
-| nas100fut | S0-H6 | backtest | 29 | 44.8 | B-RANDOM [10.0…18.7] (20) | +26.1pp | 100.0 | 34.6 | YES | WATCH |
-| nas100fut | S0-H6 | forward | 402 | 36.3 | B-RANDOM [13.4…15.3] (20) | +21.0pp | 100.0 | 27.5 | YES | WATCH |
-| nas100fut | S0-H7 | forward | 356 | 17.7 | B-RANDOM [13.4…15.3] (20) | +2.4pp | 0.0 | 27.5 | no | WATCH |
-| nas100fut | S0-H9 | forward | 662 | 16.2 | B-RANDOM [13.4…15.3] (20) | +0.9pp | 0.0 | 27.5 | no | WATCH |
-| nas100fut | S1-H1 | backtest | 3 | 33.3 | B-RANDOM [10.0…18.7] (20) | +14.6pp | — | — | no | unmeasurable (n<25; 22 to go) |
-| nas100fut | S1-H1 | forward | 24 | 20.8 | B-RANDOM [13.4…15.3] (20) | +5.5pp | — | — | no | unmeasurable (n<25; 1 to go) |
-| nas100fut | S1-H11 | forward | 2015 | 16.7 | B-RANDOM [13.4…15.3] (20) | +1.4pp | 0.0 | 27.5 | no | WATCH |
-| nas100fut | S1-H2 | forward | 1747 | 18.4 | B-RANDOM [13.4…15.3] (20) | +3.1pp | 2.0 | 27.5 | no | WATCH |
-| nas100fut | S1-H9 | forward | 131 | 26.7 | B-RANDOM [13.4…15.3] (20) | +11.4pp | 92.0 | 27.5 | no | WATCH |
-| us30fut | S0-H1 | backtest | 49 | 28.6 | B-RANDOM [10.9…20.5] (20) | +8.1pp | 96.0 | 27.0 | YES | WATCH |
-| us30fut | S0-H1 | forward | 758 | 23.2 | B-RANDOM [12.3…15.4] (20) | +7.8pp | 63.0 | 27.9 | no | WATCH |
-| us30fut | S0-H13 | forward | 21 | 28.6 | B-RANDOM [12.3…15.4] (20) | +13.2pp | — | — | no | unmeasurable (n<25; 4 to go) |
-| us30fut | S0-H16 | backtest | 10 | 40.0 | B-RANDOM [10.9…20.5] (20) | +19.5pp | — | — | no | unmeasurable (n<25; 15 to go) |
-| us30fut | S0-H16 | forward | 61 | 18.0 | B-RANDOM [12.3…15.4] (20) | +2.6pp | 1.0 | 27.9 | no | WATCH |
-| us30fut | S0-H17 | forward | 382 | 19.6 | B-RANDOM [12.3…15.4] (20) | +4.2pp | 21.0 | 27.9 | no | WATCH |
-| us30fut | S0-H19 | forward | 1786 | 15.8 | B-RANDOM [12.3…15.4] (20) | +0.4pp | 0.0 | 27.9 | no | WATCH |
-| us30fut | S0-H2 | forward | 2676 | 17.2 | B-RANDOM [12.3…15.4] (20) | +1.8pp | 0.0 | 27.9 | no | WATCH |
-| us30fut | S0-H20 | forward | 460 | 32.8 | B-RANDOM [12.3…15.4] (20) | +17.4pp | 100.0 | 27.9 | YES | WATCH |
-| us30fut | S0-H3 | forward | 47 | 19.1 | B-RANDOM [12.3…15.4] (20) | +3.7pp | 14.0 | 27.9 | no | WATCH |
+| uk100fut | S0-H1 | backtest | 69 | 15.9 | B-RANDOM [8.1…14.1] (20) | +1.8pp | 14.0 | 24.7 | no | WATCH |
+| uk100fut | S0-H1 | forward | 541 | 19.2 | B-RANDOM [9.7…12.5] (20) | +6.7pp | 71.0 | 23.1 | no | WATCH |
+| uk100fut | S0-H11 | backtest | 316 | 15.5 | B-RANDOM [8.1…14.1] (20) | +1.4pp | 11.0 | 24.7 | no | WATCH |
+| uk100fut | S0-H11 | forward | 910 | 13.1 | B-RANDOM [9.7…12.5] (20) | +0.6pp | 0.0 | 23.1 | no | WATCH |
+| uk100fut | S0-H17 | backtest | 41 | 14.6 | B-RANDOM [8.1…14.1] (20) | +0.5pp | 2.0 | 24.7 | no | WATCH |
+| uk100fut | S0-H17 | forward | 284 | 14.1 | B-RANDOM [9.7…12.5] (20) | +1.6pp | 0.0 | 23.1 | no | WATCH |
+| uk100fut | S0-H18 | backtest | 61 | 16.4 | B-RANDOM [8.1…14.1] (20) | +2.3pp | 28.0 | 24.7 | no | WATCH |
+| uk100fut | S0-H18 | forward | 166 | 13.3 | B-RANDOM [9.7…12.5] (20) | +0.8pp | 0.0 | 23.1 | no | WATCH |
+| uk100fut | S0-H19 | backtest | 213 | 16.0 | B-RANDOM [8.1…14.1] (20) | +1.9pp | 18.0 | 24.7 | no | WATCH |
+| uk100fut | S0-H2 | forward | 2277 | 13.4 | B-RANDOM [9.7…12.5] (20) | +0.9pp | 0.0 | 23.1 | no | WATCH |
+| uk100fut | S0-H20 | backtest | 50 | 28.0 | B-RANDOM [8.1…14.1] (20) | +13.9pp | 100.0 | 24.7 | YES | WATCH |
+| uk100fut | S0-H20 | forward | 328 | 36.0 | B-RANDOM [9.7…12.5] (20) | +23.5pp | 100.0 | 23.1 | YES | WATCH |
+| uk100fut | S0-H4 | forward | 1 | 100.0 | B-RANDOM [9.7…12.5] (20) | +87.5pp | — | — | no | unmeasurable (n<25; 24 to go) |
+| uk100fut | S0-H6 | backtest | 59 | 33.9 | B-RANDOM [8.1…14.1] (20) | +19.8pp | 100.0 | 24.7 | YES | WATCH |
+| uk100fut | S0-H6 | forward | 430 | 36.3 | B-RANDOM [9.7…12.5] (20) | +23.8pp | 100.0 | 23.1 | YES | WATCH |
+| uk100fut | S0-H7 | backtest | 112 | 16.1 | B-RANDOM [8.1…14.1] (20) | +2.0pp | 21.0 | 24.7 | no | WATCH |
+| uk100fut | S0-H7 | forward | 446 | 13.5 | B-RANDOM [9.7…12.5] (20) | +1.0pp | 0.0 | 23.1 | no | WATCH |
+| uk100fut | S0-H9 | backtest | 55 | 16.4 | B-RANDOM [8.1…14.1] (20) | +2.3pp | 28.0 | 24.7 | no | WATCH |
+| uk100fut | S1-H1 | backtest | 5 | 40.0 | B-RANDOM [8.1…14.1] (20) | +25.9pp | — | — | no | unmeasurable (n<25; 20 to go) |
+| uk100fut | S1-H1 | forward | 39 | 17.9 | B-RANDOM [9.7…12.5] (20) | +5.4pp | 45.0 | 23.1 | no | WATCH |
+| uk100fut | S1-H11 | forward | 1652 | 14.2 | B-RANDOM [9.7…12.5] (20) | +1.7pp | 0.0 | 23.1 | no | WATCH |
+| uk100fut | S1-H2 | forward | 1674 | 13.6 | B-RANDOM [9.7…12.5] (20) | +1.1pp | 0.0 | 23.1 | no | WATCH |
+| uk100fut | S1-H9 | backtest | 19 | 21.1 | B-RANDOM [8.1…14.1] (20) | +7.0pp | — | — | no | unmeasurable (n<25; 6 to go) |
+| uk100fut | S1-H9 | forward | 132 | 16.7 | B-RANDOM [9.7…12.5] (20) | +4.2pp | 28.0 | 23.1 | no | WATCH |
+| ger40fut | S0-H1 | forward | 543 | 22.1 | B-RANDOM [12.6…17.2] (20) | +4.9pp | 40.0 | 31.0 | no | WATCH |
+| ger40fut | S0-H11 | backtest | 74 | 29.7 | B-RANDOM [12.0…18.1] (20) | +11.6pp | 99.0 | 25.7 | YES | WATCH |
+| ger40fut | S0-H13 | backtest | 6 | 50.0 | B-RANDOM [12.0…18.1] (20) | +31.9pp | — | — | no | unmeasurable (n<25; 19 to go) |
+| ger40fut | S0-H16 | forward | 65 | 18.5 | B-RANDOM [12.6…17.2] (20) | +1.3pp | 1.0 | 31.0 | no | WATCH |
+| ger40fut | S0-H17 | forward | 285 | 18.6 | B-RANDOM [12.6…17.2] (20) | +1.4pp | 1.0 | 31.0 | no | WATCH |
+| ger40fut | S0-H18 | forward | 389 | 19.0 | B-RANDOM [12.6…17.2] (20) | +1.8pp | 2.0 | 31.0 | no | WATCH |
+| ger40fut | S0-H20 | backtest | 35 | 28.6 | B-RANDOM [12.0…18.1] (20) | +10.5pp | 97.0 | 25.7 | YES | WATCH |
+| ger40fut | S0-H20 | forward | 416 | 33.7 | B-RANDOM [12.6…17.2] (20) | +16.5pp | 99.0 | 31.0 | YES | WATCH |
+| ger40fut | S0-H6 | backtest | 36 | 27.8 | B-RANDOM [12.0…18.1] (20) | +9.7pp | 96.0 | 25.7 | YES | WATCH |
+| ger40fut | S0-H6 | forward | 490 | 38.6 | B-RANDOM [12.6…17.2] (20) | +21.4pp | 99.0 | 31.0 | YES | WATCH |
+| ger40fut | S0-H7 | forward | 419 | 19.8 | B-RANDOM [12.6…17.2] (20) | +2.6pp | 6.0 | 31.0 | no | WATCH |
+| ger40fut | S1-H1 | forward | 42 | 26.2 | B-RANDOM [12.6…17.2] (20) | +9.0pp | 80.0 | 31.0 | no | WATCH |
+| ger40fut | S1-H11 | forward | 2025 | 17.7 | B-RANDOM [12.6…17.2] (20) | +0.5pp | 0.0 | 31.0 | no | WATCH |
+| ger40fut | S1-H9 | backtest | 8 | 25.0 | B-RANDOM [12.0…18.1] (20) | +6.9pp | — | — | no | unmeasurable (n<25; 17 to go) |
+| ger40fut | S1-H9 | forward | 109 | 19.3 | B-RANDOM [12.6…17.2] (20) | +2.1pp | 4.0 | 31.0 | no | WATCH |
+| nas100fut | S0-H1 | backtest | 34 | 20.6 | B-RANDOM [10.3…16.5] (20) | +4.1pp | 13.0 | 34.6 | no | WATCH |
+| nas100fut | S0-H1 | forward | 505 | 26.9 | B-RANDOM [12.6…16.4] (20) | +10.5pp | 79.0 | 28.8 | no | WATCH |
+| nas100fut | S0-H13 | backtest | 1 | 100.0 | B-RANDOM [10.3…16.5] (20) | +83.5pp | — | — | no | unmeasurable (n<25; 24 to go) |
+| nas100fut | S0-H13 | forward | 15 | 20.0 | B-RANDOM [12.6…16.4] (20) | +3.6pp | — | — | no | unmeasurable (n<25; 10 to go) |
+| nas100fut | S0-H16 | backtest | 10 | 30.0 | B-RANDOM [10.3…16.5] (20) | +13.5pp | — | — | no | unmeasurable (n<25; 15 to go) |
+| nas100fut | S0-H16 | forward | 66 | 18.2 | B-RANDOM [12.6…16.4] (20) | +1.8pp | 0.0 | 28.8 | no | WATCH |
+| nas100fut | S0-H17 | backtest | 15 | 26.7 | B-RANDOM [10.3…16.5] (20) | +10.2pp | — | — | no | unmeasurable (n<25; 10 to go) |
+| nas100fut | S0-H17 | forward | 240 | 17.1 | B-RANDOM [12.6…16.4] (20) | +0.7pp | 0.0 | 28.8 | no | WATCH |
+| nas100fut | S0-H18 | backtest | 58 | 17.2 | B-RANDOM [10.3…16.5] (20) | +0.7pp | 0.0 | 34.6 | no | WATCH |
+| nas100fut | S0-H19 | backtest | 204 | 20.1 | B-RANDOM [10.3…16.5] (20) | +3.6pp | 8.0 | 34.6 | no | WATCH |
+| nas100fut | S0-H19 | forward | 1726 | 20.3 | B-RANDOM [12.6…16.4] (20) | +3.9pp | 17.0 | 28.8 | no | WATCH |
+| nas100fut | S0-H2 | forward | 2517 | 19.2 | B-RANDOM [12.6…16.4] (20) | +2.8pp | 1.0 | 28.8 | no | WATCH |
+| nas100fut | S0-H20 | backtest | 46 | 52.2 | B-RANDOM [10.3…16.5] (20) | +35.7pp | 100.0 | 34.6 | YES | WATCH |
+| nas100fut | S0-H20 | forward | 438 | 32.6 | B-RANDOM [12.6…16.4] (20) | +16.2pp | 99.0 | 28.8 | YES | WATCH |
+| nas100fut | S0-H5 | forward | 2 | 50.0 | B-RANDOM [12.6…16.4] (20) | +33.6pp | — | — | no | unmeasurable (n<25; 23 to go) |
+| nas100fut | S0-H6 | backtest | 29 | 44.8 | B-RANDOM [10.3…16.5] (20) | +28.3pp | 100.0 | 34.6 | YES | WATCH |
+| nas100fut | S0-H6 | forward | 422 | 36.0 | B-RANDOM [12.6…16.4] (20) | +19.6pp | 100.0 | 28.8 | YES | WATCH |
+| nas100fut | S0-H7 | forward | 377 | 18.3 | B-RANDOM [12.6…16.4] (20) | +1.9pp | 0.0 | 28.8 | no | WATCH |
+| nas100fut | S0-H9 | backtest | 88 | 18.2 | B-RANDOM [10.3…16.5] (20) | +1.7pp | 0.0 | 34.6 | no | WATCH |
+| nas100fut | S0-H9 | forward | 714 | 16.8 | B-RANDOM [12.6…16.4] (20) | +0.4pp | 0.0 | 28.8 | no | WATCH |
+| nas100fut | S1-H1 | backtest | 3 | 33.3 | B-RANDOM [10.3…16.5] (20) | +16.8pp | — | — | no | unmeasurable (n<25; 22 to go) |
+| nas100fut | S1-H1 | forward | 26 | 23.1 | B-RANDOM [12.6…16.4] (20) | +6.7pp | 60.0 | 28.8 | no | WATCH |
+| nas100fut | S1-H2 | forward | 1805 | 18.5 | B-RANDOM [12.6…16.4] (20) | +2.1pp | 0.0 | 28.8 | no | WATCH |
+| nas100fut | S1-H9 | forward | 134 | 26.1 | B-RANDOM [12.6…16.4] (20) | +9.7pp | 77.0 | 28.8 | no | WATCH |
+| us30fut | S0-H1 | backtest | 49 | 28.6 | B-RANDOM [9.5…22.6] (20) | +6.0pp | 96.0 | 27.0 | YES | WATCH |
+| us30fut | S0-H1 | forward | 779 | 23.7 | B-RANDOM [11.4…14.6] (20) | +9.1pp | 77.0 | 26.6 | no | WATCH |
+| us30fut | S0-H13 | forward | 22 | 27.3 | B-RANDOM [11.4…14.6] (20) | +12.7pp | — | — | no | unmeasurable (n<25; 3 to go) |
+| us30fut | S0-H16 | backtest | 10 | 40.0 | B-RANDOM [9.5…22.6] (20) | +17.4pp | — | — | no | unmeasurable (n<25; 15 to go) |
+| us30fut | S0-H16 | forward | 66 | 16.7 | B-RANDOM [11.4…14.6] (20) | +2.1pp | 0.0 | 26.6 | no | WATCH |
+| us30fut | S0-H17 | forward | 396 | 19.4 | B-RANDOM [11.4…14.6] (20) | +4.8pp | 14.0 | 26.6 | no | WATCH |
+| us30fut | S0-H18 | forward | 403 | 15.4 | B-RANDOM [11.4…14.6] (20) | +0.8pp | 0.0 | 26.6 | no | WATCH |
+| us30fut | S0-H19 | forward | 1821 | 15.9 | B-RANDOM [11.4…14.6] (20) | +1.3pp | 0.0 | 26.6 | no | WATCH |
+| us30fut | S0-H2 | forward | 2737 | 17.4 | B-RANDOM [11.4…14.6] (20) | +2.8pp | 0.0 | 26.6 | no | WATCH |
+| us30fut | S0-H20 | forward | 482 | 32.8 | B-RANDOM [11.4…14.6] (20) | +18.2pp | 100.0 | 26.6 | YES | WATCH |
+| us30fut | S0-H3 | forward | 49 | 20.4 | B-RANDOM [11.4…14.6] (20) | +5.8pp | 28.0 | 26.6 | no | WATCH |
 | us30fut | S0-H4 | backtest | 13 | 23.1 | B-ALWAYS-LONG [15.6…15.6] (1) | +7.5pp | — | — | no | unmeasurable (n<25; 12 to go) |
-| us30fut | S0-H5 | backtest | 1 | 100.0 | B-RANDOM [10.9…20.5] (20) | +79.5pp | — | — | no | unmeasurable (n<25; 24 to go) |
-| us30fut | S0-H5 | forward | 4 | 75.0 | B-RANDOM [12.3…15.4] (20) | +59.6pp | — | — | no | unmeasurable (n<25; 21 to go) |
-| us30fut | S0-H6 | forward | 492 | 33.5 | B-RANDOM [12.3…15.4] (20) | +18.1pp | 100.0 | 27.9 | YES | WATCH |
-| us30fut | S0-H7 | forward | 372 | 17.5 | B-RANDOM [12.3…15.4] (20) | +2.1pp | 1.0 | 27.9 | no | WATCH |
-| us30fut | S1-H1 | backtest | 2 | 100.0 | B-RANDOM [10.9…20.5] (20) | +79.5pp | — | — | no | unmeasurable (n<25; 23 to go) |
-| us30fut | S1-H1 | forward | 67 | 23.9 | B-RANDOM [12.3…15.4] (20) | +8.5pp | 75.0 | 27.9 | no | WATCH |
-| us30fut | S1-H11 | forward | 2786 | 18.3 | B-RANDOM [12.3…15.4] (20) | +2.9pp | 4.0 | 27.9 | no | WATCH |
-| us30fut | S1-H2 | forward | 1950 | 16.2 | B-RANDOM [12.3…15.4] (20) | +0.8pp | 0.0 | 27.9 | no | WATCH |
-| us30fut | S1-H9 | forward | 109 | 22.0 | B-RANDOM [12.3…15.4] (20) | +6.6pp | 54.0 | 27.9 | no | WATCH |
+| us30fut | S0-H5 | backtest | 1 | 100.0 | B-RANDOM [9.5…22.6] (20) | +77.4pp | — | — | no | unmeasurable (n<25; 24 to go) |
+| us30fut | S0-H5 | forward | 4 | 75.0 | B-RANDOM [11.4…14.6] (20) | +60.4pp | — | — | no | unmeasurable (n<25; 21 to go) |
+| us30fut | S0-H6 | forward | 525 | 33.3 | B-RANDOM [11.4…14.6] (20) | +18.7pp | 100.0 | 26.6 | YES | WATCH |
+| us30fut | S0-H7 | forward | 386 | 17.6 | B-RANDOM [11.4…14.6] (20) | +3.0pp | 0.0 | 26.6 | no | WATCH |
+| us30fut | S1-H1 | backtest | 2 | 100.0 | B-RANDOM [9.5…22.6] (20) | +77.4pp | — | — | no | unmeasurable (n<25; 23 to go) |
+| us30fut | S1-H1 | forward | 67 | 23.9 | B-RANDOM [11.4…14.6] (20) | +9.3pp | 80.0 | 26.6 | no | WATCH |
+| us30fut | S1-H11 | forward | 3118 | 18.4 | B-RANDOM [11.4…14.6] (20) | +3.8pp | 7.0 | 26.6 | no | WATCH |
+| us30fut | S1-H2 | forward | 1997 | 16.3 | B-RANDOM [11.4…14.6] (20) | +1.7pp | 0.0 | 26.6 | no | WATCH |
+| us30fut | S1-H9 | forward | 112 | 21.4 | B-RANDOM [11.4…14.6] (20) | +6.8pp | 47.0 | 26.6 | no | WATCH |
 
 ## Arrival-anatomy findings (register 114) — single-leg significant anatomy shifts from zone_anatomy.md, wearing the leg's whole-field selection-null (best fake |shift|/p95 per seed); listed, never rules
 
 | instrument | tf | side | window | metric | in n (zones/days) | in | base | shift | pct vs null | sel-pct | beats selection |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | uk100fut | 4h | D | backtest | rel_volume_median | 778 (1z/2d) | 1.135 | 0.907 | +0.228 | 100.0 | 100.0 | YES |
-| uk100fut | 4h | D | backtest | loud_rate | 778 (1z/2d) | 22.365 | 18.625 | +3.74 | 100.0 | 91.0 | no |
-| uk100fut | 4h | D | backtest | narrow_loud_share | 778 (1z/2d) | 10.54 | 6.04 | +4.5 | 100.0 | 100.0 | YES |
+| uk100fut | 4h | D | backtest | loud_rate | 778 (1z/2d) | 22.365 | 18.625 | +3.74 | 100.0 | 88.0 | no |
+| uk100fut | 4h | D | backtest | narrow_loud_share | 778 (1z/2d) | 10.54 | 6.04 | +4.5 | 100.0 | 98.0 | YES |
 | uk100fut | 4h | D | backtest | nd_rate | 778 (1z/2d) | 1.799 | 9.151 | -7.351 | 100.0 | 100.0 | YES |
 | uk100fut | 4h | D | backtest | ns_rate | 778 (1z/2d) | 2.314 | 8.748 | -6.435 | 100.0 | 100.0 | YES |
-| uk100fut | 4h | D | backtest | svol15_median | 778 (1z/2d) | -12.0 | 3.869 | -15.869 | 98.0 | 72.0 | no |
-| uk100fut | 4h | D | backtest | svol_sess_median | 778 (1z/2d) | 111.5 | 396.24 | -284.74 | 100.0 | 100.0 | YES |
-| uk100fut | 4h | D | forward | spread_pctile_median | 1074 (2z/6d) | 75.0 | 59.864 | +15.136 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | rel_volume_median | 4411 (3z/13d) | 0.917 | 1.025 | -0.108 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | loud_rate | 4411 (3z/13d) | 16.255 | 21.494 | -5.239 | 100.0 | 100.0 | YES |
+| uk100fut | 4h | D | backtest | svol15_median | 778 (1z/2d) | -12.0 | 3.869 | -15.869 | 98.0 | 66.0 | no |
+| uk100fut | 4h | D | backtest | svol_sess_median | 778 (1z/2d) | 111.5 | 396.24 | -284.74 | 100.0 | 98.0 | YES |
+| uk100fut | 4h | D | forward | spread_pctile_median | 1074 (2z/6d) | 75.0 | 57.175 | +17.825 | 100.0 | 100.0 | YES |
+| uk100fut | 4h | D | forward | test_rate | 1106 (2z/6d) | 1.085 | 0.717 | +0.368 | 97.0 | 37.0 | no |
+| ger40fut | 4h | S | forward | rel_volume_median | 4411 (3z/13d) | 0.917 | 0.986 | -0.069 | 100.0 | 100.0 | YES |
 | ger40fut | 4h | S | forward | spread_pctile_median | 3911 (3z/13d) | 50.0 | 62.5 | -12.5 | 100.0 | None | no |
-| ger40fut | 4h | S | forward | narrow_loud_share | 4411 (3z/13d) | 6.144 | 8.732 | -2.588 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | test_rate | 4411 (3z/13d) | 0.748 | 0.524 | +0.224 | 96.0 | 51.0 | no |
-| ger40fut | 4h | S | forward | nd_rate | 4411 (3z/13d) | 8.751 | 6.143 | +2.607 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | ns_rate | 4411 (3z/13d) | 7.481 | 6.007 | +1.474 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | climax_rate | 4411 (3z/13d) | 0.952 | 0.673 | +0.279 | 98.0 | 73.0 | no |
-| ger40fut | 4h | S | forward | svol15_median | 4486 (3z/13d) | 25.5 | -17.242 | +42.742 | 100.0 | 84.0 | no |
+| ger40fut | 4h | S | forward | test_rate | 4411 (3z/13d) | 0.748 | 0.502 | +0.246 | 96.0 | 54.0 | no |
+| ger40fut | 4h | S | forward | nd_rate | 4411 (3z/13d) | 8.751 | 6.961 | +1.79 | 100.0 | 96.0 | YES |
+| ger40fut | 4h | S | forward | climax_rate | 4411 (3z/13d) | 0.952 | 0.632 | +0.32 | 99.0 | 79.0 | no |
 | nas100fut | 4h | S | backtest | rel_volume_median | 1199 (1z/3d) | 0.793 | 1.218 | -0.425 | 100.0 | 100.0 | YES |
 | nas100fut | 4h | S | backtest | loud_rate | 1199 (1z/3d) | 5.922 | 27.688 | -21.766 | 100.0 | 100.0 | YES |
 | nas100fut | 4h | S | backtest | spread_pctile_median | 1003 (1z/3d) | 50.0 | 68.654 | -18.654 | 100.0 | 100.0 | YES |
-| nas100fut | 4h | S | backtest | narrow_loud_share | 1199 (1z/3d) | 2.419 | 9.998 | -7.579 | 100.0 | 99.0 | YES |
-| nas100fut | 4h | S | backtest | test_rate | 1199 (1z/3d) | 0.5 | 0.109 | +0.391 | 100.0 | 97.0 | YES |
+| nas100fut | 4h | S | backtest | narrow_loud_share | 1199 (1z/3d) | 2.419 | 9.998 | -7.579 | 100.0 | 100.0 | YES |
+| nas100fut | 4h | S | backtest | test_rate | 1199 (1z/3d) | 0.5 | 0.109 | +0.391 | 100.0 | 93.0 | no |
 | nas100fut | 4h | S | backtest | nd_rate | 1199 (1z/3d) | 13.094 | 3.317 | +9.777 | 100.0 | 100.0 | YES |
 | nas100fut | 4h | S | backtest | ns_rate | 1199 (1z/3d) | 13.928 | 3.075 | +10.853 | 100.0 | 100.0 | YES |
-| nas100fut | 4h | S | backtest | climax_rate | 1199 (1z/3d) | 0.0 | 0.428 | -0.428 | 96.0 | 32.0 | no |
+| nas100fut | 4h | S | backtest | climax_rate | 1199 (1z/3d) | 0.0 | 0.428 | -0.428 | 96.0 | 33.0 | no |
 | nas100fut | 4h | S | backtest | svol_sess_median | 1199 (1z/3d) | 8457.0 | -2822.756 | +11279.8 | 100.0 | 100.0 | YES |
-| nas100fut | 4h | S | forward | rel_volume_median | 1275 (4z/9d) | 1.019 | 0.966 | +0.052 | 100.0 | 93.0 | no |
-| nas100fut | 4h | S | forward | nd_rate | 1275 (4z/9d) | 5.333 | 8.358 | -3.025 | 100.0 | 97.0 | YES |
-| nas100fut | 4h | S | forward | ns_rate | 1275 (4z/9d) | 5.804 | 8.127 | -2.323 | 100.0 | 91.0 | no |
-| us30fut | 4h | D | forward | spread_pctile_median | 1818 (2z/6d) | 68.75 | 62.5 | +6.25 | 97.0 | 97.0 | YES |
-| us30fut | 4h | D | forward | test_rate | 1891 (2z/6d) | 1.322 | 0.627 | +0.695 | 100.0 | 95.0 | no |
-| us30fut | 4h | D | forward | climax_rate | 1891 (2z/6d) | 1.957 | 0.921 | +1.036 | 100.0 | 95.0 | no |
-| us30fut | 4h | S | backtest | rel_volume_median | 613 (1z/2d) | 0.413 | 1.127 | -0.715 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | loud_rate | 613 (1z/2d) | 2.121 | 31.226 | -29.106 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | spread_pctile_median | 465 (1z/2d) | 37.5 | 63.09 | -25.59 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | narrow_loud_share | 613 (1z/2d) | 0.653 | 13.072 | -12.419 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | test_rate | 613 (1z/2d) | 0.163 | 0.754 | -0.591 | 95.0 | 20.0 | no |
-| us30fut | 4h | S | backtest | nd_rate | 613 (1z/2d) | 25.285 | 5.346 | +19.939 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | ns_rate | 613 (1z/2d) | 21.697 | 5.617 | +16.079 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | climax_rate | 613 (1z/2d) | 0.0 | 0.62 | -0.62 | 95.0 | 56.0 | no |
-| us30fut | 4h | S | backtest | svol15_median | 613 (1z/2d) | 49.0 | 4.127 | +44.873 | 100.0 | 90.0 | no |
-| us30fut | 4h | S | backtest | svol_sess_median | 613 (1z/2d) | 2024.0 | -78.033 | +2102.03 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | forward | loud_rate | 1772 (5z/12d) | 16.704 | 24.85 | -8.146 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | forward | narrow_loud_share | 1772 (5z/12d) | 6.151 | 9.327 | -3.176 | 100.0 | 95.0 | no |
-| us30fut | 4h | S | forward | svol15_median | 1772 (5z/12d) | 62.5 | -2.713 | +65.213 | 100.0 | 95.0 | YES |
+| nas100fut | 4h | S | forward | rel_volume_median | 1922 (5z/10d) | 0.86 | 0.964 | -0.104 | 100.0 | 100.0 | YES |
+| nas100fut | 4h | S | forward | spread_pctile_median | 1675 (5z/10d) | 50.0 | 62.5 | -12.5 | 100.0 | None | no |
+| nas100fut | 4h | S | forward | nd_rate | 1922 (5z/10d) | 11.863 | 8.248 | +3.614 | 100.0 | 99.0 | YES |
+| nas100fut | 4h | S | forward | ns_rate | 1922 (5z/10d) | 10.614 | 8.032 | +2.582 | 100.0 | 94.0 | no |
+| us30fut | 4h | D | forward | test_rate | 1891 (2z/6d) | 1.322 | 0.595 | +0.728 | 100.0 | 100.0 | YES |
+| us30fut | 4h | D | forward | climax_rate | 1891 (2z/6d) | 1.957 | 0.872 | +1.085 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | rel_volume_median | 613 (1z/2d) | 0.413 | 1.127 | -0.715 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | loud_rate | 613 (1z/2d) | 2.121 | 31.226 | -29.106 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | spread_pctile_median | 465 (1z/2d) | 37.5 | 63.09 | -25.59 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | narrow_loud_share | 613 (1z/2d) | 0.653 | 13.072 | -12.419 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | test_rate | 613 (1z/2d) | 0.163 | 0.754 | -0.591 | 95.0 | 33.0 | no |
+| us30fut | 4h | S | backtest | nd_rate | 613 (1z/2d) | 25.285 | 5.346 | +19.939 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | ns_rate | 613 (1z/2d) | 21.697 | 5.617 | +16.079 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | climax_rate | 613 (1z/2d) | 0.0 | 0.62 | -0.62 | 95.0 | 62.0 | no |
+| us30fut | 4h | S | backtest | svol15_median | 613 (1z/2d) | 49.0 | 4.127 | +44.873 | 100.0 | 99.0 | YES |
+| us30fut | 4h | S | backtest | svol_sess_median | 613 (1z/2d) | 2024.0 | -78.033 | +2102.03 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | forward | nd_rate | 1772 (5z/12d) | 6.885 | 8.54 | -1.655 | 99.0 | 73.0 | no |
+| us30fut | 4h | S | forward | ns_rate | 1772 (5z/12d) | 6.659 | 8.231 | -1.572 | 99.0 | 48.0 | no |
 
 ## Volatility-regime findings (register 130) — forward strata whose top-bucket (atr_pctl >= 95) degradation clears its within-stratum permutation null; listed, never rules — the entry-pause proposal needs >= 3 legs and the front door
 
 | instrument | variant | median gap (rest − top) | stop-rate gap | top n (distinct) | pct vs null |
 |---|---|---|---|---|---|
-| ger40fut | R-H1-DELAY10 | +29.20 | -0.146 | 28 | 97.0 |
-| ger40fut | R-OP2 | +1.79 | -0.021 | 597 | 100.0 |
-| nas100fut | R-OP2 | +5.24 | -0.010 | 422 | 100.0 |
-| uk100fut | R-OP2 | +1.14 | -0.033 | 433 | 100.0 |
-| us30fut | R-OP2 | +6.93 | +0.000 | 518 | 100.0 |
+| ger40fut | R-H1-DELAY10 | +28.40 | -0.226 | 35 | 98.0 |
+| ger40fut | R-H1-DELAY3 | +20.33 | -0.200 | 33 | 97.0 |
+| ger40fut | R-OP2 | +2.62 | -0.015 | 908 | 100.0 |
+| nas100fut | R-OP2 | +7.24 | -0.005 | 789 | 100.0 |
+| uk100fut | R-OP2 | +0.92 | -0.028 | 729 | 100.0 |
+| us30fut | R-OP2 | +7.28 | -0.001 | 767 | 100.0 |
 
 ## Standing per-instrument facts — spread burden at the scalp incumbent (register 106 follow-through (3); from scalp_tp_ladder.md)
 
 | instrument | arm | spread pts | n | spread / median winner's gross |
 |---|---|---|---|---|
-| ger40fut | R-SCALP-H6 | 1.5 | 300 | 10% |
-| ger40fut | R-SCALP-H6-REF | 1.5 | 294 | 10% |
-| nas100fut | R-SCALP-H6 | 1.8 | 275 | 9% |
-| nas100fut | R-SCALP-H6-REF | 1.8 | 272 | 8% |
-| uk100fut | R-SCALP-H6 | 1.3 | 286 | 24% |
-| uk100fut | R-SCALP-H6-REF | 1.3 | 284 | 24% |
-| us30fut | R-SCALP-H6 | 2.6 | 317 | 10% |
-| us30fut | R-SCALP-H6-REF | 2.6 | 319 | 10% |
+| ger40fut | R-SCALP-H6 | 1.5 | 320 | 10% |
+| ger40fut | R-SCALP-H6-REF | 1.5 | 313 | 10% |
+| nas100fut | R-SCALP-H6 | 1.8 | 290 | 8% |
+| nas100fut | R-SCALP-H6-REF | 1.8 | 286 | 8% |
+| uk100fut | R-SCALP-H6 | 1.3 | 310 | 24% |
+| uk100fut | R-SCALP-H6-REF | 1.3 | 308 | 24% |
+| us30fut | R-SCALP-H6 | 2.6 | 340 | 10% |
+| us30fut | R-SCALP-H6-REF | 2.6 | 337 | 10% |

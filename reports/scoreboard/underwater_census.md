@@ -2,408 +2,408 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_underwater_census + prereg_thesis_campaign, register 87). MEASUREMENT BEFORE MACHINERY (flip-cut precedent, register 44): nothing here changes any live recipe, label, or signal; every candidate rule needs its own Q-number and forward grade. EX-LOCKBOX (register 85): 184776 of 199825 journal rows used, 15049 lockbox-span opens excluded; sealed rows 0. FILL MODEL: journal points PESSIMISTIC; counterfactuals on the census array-walk simulator (stop touch-fill, BE armed settled with entry-touch fill, EOD/flip close-fill; bar-count cuts close-fill; MAE cuts touch-fill — OPTIMISTIC, in-ladder comparisons only). ° = n<25. The operator's manual practice (fast BE, re-enter on the next setup) is the RECORDED MOTIVATING POLICY; R-BE's scratch-machine record and the register-42d literature caution stand as opposing evidence; this census arbitrates.
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_underwater_census + prereg_thesis_campaign, register 87). MEASUREMENT BEFORE MACHINERY (flip-cut precedent, register 44): nothing here changes any live recipe, label, or signal; every candidate rule needs its own Q-number and forward grade. EX-LOCKBOX (register 85): 193547 of 208596 journal rows used, 15049 lockbox-span opens excluded; sealed rows 0. FILL MODEL: journal points PESSIMISTIC; counterfactuals on the census array-walk simulator (stop touch-fill, BE armed settled with entry-touch fill, EOD/flip close-fill; bar-count cuts close-fill; MAE cuts touch-fill — OPTIMISTIC, in-ladder comparisons only). ° = n<25. The operator's manual practice (fast BE, re-enter on the next setup) is the RECORDED MOTIVATING POLICY; R-BE's scratch-machine record and the register-42d literature caution stand as opposing evidence; this census arbitrates.
 
 STATISTIC SHAPES (74-B): loss decomposition = per-cell class fractions (descriptive); survival = conditional P(win | underwater at k) with n at every k; frontier = conditional-minus-marginal loss rate beside residual avoidable points; volume split = conditional win rates quiet vs loud; ladders = mechanical re-pricing on identical paths (saved / amputated / net). The operator hypothesis ('winners become positive within 2 bars') is graded by the curve below, per family. Base variant for paths and ladders: R-NOTRAIL (unmanaged full hold, declared; per-variant grids in the JSON follow-up flag).
 
-## ger40fut (spread 1.5; 42765 rows used)
+## ger40fut (spread 1.5; 44828 rows used)
 
-**Luck budget (ger40fut, k=3, R-NOTRAIL slice, labels permuted within family x session strata, 100 pinned seeds):** separation cells >= 10pp: 2 vs null median 0 / p95 1.05 (pctl 95.0); volume-gap cells: 3 vs null median 2 / p95 4 (pctl 57.0).
+**Luck budget (ger40fut, k=3, R-NOTRAIL slice, labels permuted within family x session strata, 100 pinned seeds):** separation cells >= 10pp: 1 vs null median 0 / p95 1 (pctl 76.0); volume-gap cells: 4 vs null median 2 / p95 4 (pctl 89.0).
 
 ### Loss decomposition + the operator hypothesis (per family)
 
 | family | n | never-positive loss share | after-positive loss share | winners positive <=2 bars |
 |---|---|---|---|---|
-| composite | 314 | 0.073 (1154.2 pts) | 0.927 | 0.755 |
-| event | 408 | 0.084 (1671.7 pts) | 0.916 | 0.692 |
-| event-derived | 72 | 0.275 (276.2 pts) | 0.725 | 0.833 |
-| map | 214 | 0.077 (742.4 pts) | 0.923 | 0.593 |
-| retest | 210 | 0.096 (832.7 pts) | 0.904 | 0.73 |
-| structure | 180 | 0.061 (548.3 pts) | 0.939 | 0.678 |
-| texture | 127 | 0.037 (195.2 pts) | 0.963 | 0.723 |
-| trend | 213 | 0.091 (834.6 pts) | 0.909 | 0.573 |
+| composite | 325 | 0.077 (1259.4 pts) | 0.923 | 0.748 |
+| event | 424 | 0.088 (1813.5 pts) | 0.912 | 0.685 |
+| event-derived | 77 | 0.267 (280.3 pts) | 0.733 | 0.811 |
+| map | 229 | 0.084 (869.6 pts) | 0.916 | 0.614 |
+| retest | 222 | 0.102 (925.8 pts) | 0.898 | 0.713 |
+| structure | 187 | 0.06 (548.3 pts) | 0.94 | 0.656 |
+| texture | 135 | 0.044 (246.5 pts) | 0.956 | 0.686 |
+| trend | 229 | 0.086 (834.6 pts) | 0.914 | 0.571 |
 
 ### Survival, frontier, volume split at the reference bar k=3 (full curves in the JSON)
 
 | family | n@k | P(win given underwater) | separation | avoidable pts | P(win given quiet dip) | P(win given loud dip) |
 |---|---|---|---|---|---|---|
-| composite | 82 | 0.268 | 6.9pp | 3684.4 | 0.243 | 0.289 |
-| event | 111 | 0.342 | 4.0pp | 4865.4 | 0.522 | 0.215 |
-| event-derived | °16 | 0.25 | 25.0pp | 191.1 | 0.214 | 0.5 |
-| map | 67 | 0.388 | -1.0pp | 2378.9 | 0.5 | 0.105 |
-| retest | 60 | 0.233 | 11.9pp | 2524.2 | 0.143 | 0.36 |
-| structure | 50 | 0.22 | 10.8pp | 1942.5 | 0.233 | 0.2 |
-| texture | 39 | 0.333 | 3.7pp | 1422.1 | 0.333 | 0.333 |
-| trend | 81 | 0.346 | 3.9pp | 3494.8 | 0.36 | 0.167 |
+| composite | 85 | 0.282 | 5.9pp | 3758.6 | 0.256 | 0.304 |
+| event | 116 | 0.328 | 5.4pp | 5117.5 | 0.5 | 0.206 |
+| event-derived | °18 | 0.222 | 25.8pp | 178.5 | 0.188 | 0.5 |
+| map | 71 | 0.38 | 0.4pp | 2509.7 | 0.481 | 0.105 |
+| retest | 64 | 0.25 | 11.0pp | 2661.5 | 0.179 | 0.36 |
+| structure | 53 | 0.264 | 7.8pp | 1947.2 | 0.303 | 0.2 |
+| texture | 43 | 0.349 | 2.9pp | 1522.0 | 0.35 | 0.333 |
+| trend | 86 | 0.36 | 3.7pp | 3651.4 | 0.375 | 0.167 |
 
 ### Rule ladder (per family; saved on losers / amputated from winners / net, pts; floor = B-RANDOM member NET-DELTA band under R-NOTRAIL with the identical rule)
 
 | family | rule | n trig | saved | amputated | net | floor med (min..max) |
 |---|---|---|---|---|---|---|
-| composite | cut-loud | 101 | 5558.2 | -3134.4 | 2423.8 | 6.2 (-1089.2..1245.1) |
-| composite | cut-mae0.5 | 107 | 3863.6 | -4691.6 | -828.0 | 131.1 (-668.5..919.3) |
-| composite | cut-mae1 | 37 | 910.3 | -1465.1 | -554.8 | 43.6 (-836.5..545.3) |
-| composite | cut@2 | 106 | 5466.1 | -3900.4 | 1565.7 | -311.4 (-3001.8..1094.1) |
-| composite | cut@3 | 82 | 3684.4 | -3012.2 | 672.2 | -168.2 (-1872.2..1389.1) |
-| composite | cut@5 | 70 | 3130.1 | -2724.5 | 405.6 | -102.4 (-1764.2..886.1) |
-| event | cut-loud | 149 | 7100.4 | -7606.0 | -505.6 | 6.2 (-1089.2..1245.1) |
-| event | cut-mae0.5 | 117 | 4991.1 | -4248.2 | 743.0 | 131.1 (-668.5..919.3) |
-| event | cut-mae1 | 44 | 1760.5 | -181.7 | 1578.8 | 43.6 (-836.5..545.3) |
-| event | cut@2 | 136 | 5971.2 | -7767.2 | -1796.0 | -311.4 (-3001.8..1094.1) |
-| event | cut@3 | 111 | 4865.4 | -6309.7 | -1444.3 | -168.2 (-1872.2..1389.1) |
-| event | cut@5 | 85 | 3207.2 | -4431.4 | -1224.2 | -102.4 (-1764.2..886.1) |
-| event-derived | cut-loud | 9 | 153.1 | -133.6 | 19.5 | 6.2 (-1089.2..1245.1) |
-| event-derived | cut-mae0.5 | 20 | 198.2 | -196.3 | 1.9 | 131.1 (-668.5..919.3) |
-| event-derived | cut-mae1 | 2 | 35.4 | -98.6 | -63.2 | 43.6 (-836.5..545.3) |
-| event-derived | cut@2 | 19 | 214.7 | -384.0 | -169.3 | -311.4 (-3001.8..1094.1) |
-| event-derived | cut@3 | 16 | 191.1 | -133.6 | 57.5 | -168.2 (-1872.2..1389.1) |
-| event-derived | cut@5 | 14 | 175.1 | -188.8 | -13.7 | -102.4 (-1764.2..886.1) |
-| map | cut-loud | 46 | 2072.9 | -1284.9 | 788.0 | 6.2 (-1089.2..1245.1) |
-| map | cut-mae0.5 | 86 | 2896.2 | -4796.1 | -1899.9 | 131.1 (-668.5..919.3) |
-| map | cut-mae1 | 32 | 843.6 | -1086.7 | -243.1 | 43.6 (-836.5..545.3) |
-| map | cut@2 | 80 | 3078.2 | -4437.2 | -1359.0 | -311.4 (-3001.8..1094.1) |
-| map | cut@3 | 67 | 2378.9 | -3696.8 | -1317.9 | -168.2 (-1872.2..1389.1) |
-| map | cut@5 | 56 | 1906.0 | -3010.2 | -1104.2 | -102.4 (-1764.2..886.1) |
-| retest | cut-loud | 49 | 1966.0 | -2301.2 | -335.2 | 6.2 (-1089.2..1245.1) |
-| retest | cut-mae0.5 | 95 | 3692.0 | -2850.0 | 842.0 | 131.1 (-668.5..919.3) |
-| retest | cut-mae1 | 40 | 1385.5 | -599.7 | 785.8 | 43.6 (-836.5..545.3) |
-| retest | cut@2 | 75 | 3097.4 | -2743.4 | 354.0 | -311.4 (-3001.8..1094.1) |
-| retest | cut@3 | 60 | 2524.2 | -2105.5 | 418.7 | -168.2 (-1872.2..1389.1) |
-| retest | cut@5 | 50 | 2155.6 | -1446.5 | 709.1 | -102.4 (-1764.2..886.1) |
-| structure | cut-loud | 52 | 2354.2 | -2541.6 | -187.4 | 6.2 (-1089.2..1245.1) |
-| structure | cut-mae0.5 | 51 | 2162.6 | -3278.7 | -1116.1 | 131.1 (-668.5..919.3) |
-| structure | cut-mae1 | 16 | 582.8 | 0.0 | 582.8 | 43.6 (-836.5..545.3) |
-| structure | cut@2 | 64 | 2552.9 | -3157.2 | -604.3 | -311.4 (-3001.8..1094.1) |
-| structure | cut@3 | 50 | 1942.5 | -2104.6 | -162.1 | -168.2 (-1872.2..1389.1) |
-| structure | cut@5 | 38 | 1362.5 | -1797.7 | -435.2 | -102.4 (-1764.2..886.1) |
-| texture | cut-loud | 23 | 1021.3 | -975.9 | 45.4 | 6.2 (-1089.2..1245.1) |
-| texture | cut-mae0.5 | 46 | 1556.4 | -3225.9 | -1669.5 | 131.1 (-668.5..919.3) |
-| texture | cut-mae1 | 12 | 215.9 | -665.1 | -449.2 | 43.6 (-836.5..545.3) |
-| texture | cut@2 | 45 | 1758.1 | -2140.9 | -382.8 | -311.4 (-3001.8..1094.1) |
-| texture | cut@3 | 39 | 1422.1 | -2158.5 | -736.4 | -168.2 (-1872.2..1389.1) |
-| texture | cut@5 | 30 | 1005.0 | -1581.3 | -576.3 | -102.4 (-1764.2..886.1) |
-| trend | cut-loud | 43 | 1829.6 | -2268.1 | -438.5 | 6.2 (-1089.2..1245.1) |
-| trend | cut-mae0.5 | 41 | 1147.9 | -2689.9 | -1542.0 | 131.1 (-668.5..919.3) |
-| trend | cut-mae1 | 16 | 431.1 | -622.1 | -191.0 | 43.6 (-836.5..545.3) |
-| trend | cut@2 | 94 | 3949.1 | -5821.8 | -1872.7 | -311.4 (-3001.8..1094.1) |
-| trend | cut@3 | 81 | 3494.8 | -4600.1 | -1105.3 | -168.2 (-1872.2..1389.1) |
-| trend | cut@5 | 67 | 2820.8 | -3851.7 | -1030.9 | -102.4 (-1764.2..886.1) |
+| composite | cut-loud | 102 | 5558.2 | -3307.7 | 2250.5 | -372.3 (-1945.9..1185.4) |
+| composite | cut-mae0.5 | 115 | 4168.7 | -5110.5 | -941.7 | -185.7 (-1764.8..1012.7) |
+| composite | cut-mae1 | 42 | 1077.3 | -1596.4 | -519.2 | 47.7 (-975.5..310.5) |
+| composite | cut@2 | 110 | 5634.5 | -4277.2 | 1357.3 | -791.7 (-2588.8..1340.1) |
+| composite | cut@3 | 85 | 3758.6 | -3389.8 | 368.8 | -560.2 (-2781.5..954.4) |
+| composite | cut@5 | 73 | 3201.2 | -3125.2 | 76.0 | -602.6 (-1353.1..672.6) |
+| event | cut-loud | 155 | 7486.9 | -8178.0 | -691.1 | -372.3 (-1945.9..1185.4) |
+| event | cut-mae0.5 | 125 | 5480.1 | -4248.2 | 1232.0 | -185.7 (-1764.8..1012.7) |
+| event | cut-mae1 | 47 | 1912.6 | -181.7 | 1730.9 | 47.7 (-975.5..310.5) |
+| event | cut@2 | 143 | 6267.0 | -8526.1 | -2259.1 | -791.7 (-2588.8..1340.1) |
+| event | cut@3 | 116 | 5117.5 | -6309.7 | -1192.2 | -560.2 (-2781.5..954.4) |
+| event | cut@5 | 89 | 3451.8 | -4431.4 | -979.6 | -602.6 (-1353.1..672.6) |
+| event-derived | cut-loud | 9 | 153.1 | -133.6 | 19.5 | -372.3 (-1945.9..1185.4) |
+| event-derived | cut-mae0.5 | 20 | 198.2 | -196.3 | 1.9 | -185.7 (-1764.8..1012.7) |
+| event-derived | cut-mae1 | 2 | 35.4 | -98.6 | -63.2 | 47.7 (-975.5..310.5) |
+| event-derived | cut@2 | 22 | 205.3 | -424.7 | -219.4 | -791.7 (-2588.8..1340.1) |
+| event-derived | cut@3 | 18 | 178.5 | -133.6 | 44.9 | -560.2 (-2781.5..954.4) |
+| event-derived | cut@5 | 15 | 158.1 | -188.8 | -30.7 | -602.6 (-1353.1..672.6) |
+| map | cut-loud | 46 | 2072.9 | -1284.9 | 788.0 | -372.3 (-1945.9..1185.4) |
+| map | cut-mae0.5 | 90 | 3193.5 | -5358.7 | -2165.2 | -185.7 (-1764.8..1012.7) |
+| map | cut-mae1 | 32 | 843.6 | -1086.7 | -243.1 | 47.7 (-975.5..310.5) |
+| map | cut@2 | 84 | 3204.4 | -4466.5 | -1262.1 | -791.7 (-2588.8..1340.1) |
+| map | cut@3 | 71 | 2509.7 | -3724.8 | -1215.1 | -560.2 (-2781.5..954.4) |
+| map | cut@5 | 60 | 2040.3 | -3040.4 | -1000.1 | -602.6 (-1353.1..672.6) |
+| retest | cut-loud | 50 | 1966.0 | -2397.8 | -431.8 | -372.3 (-1945.9..1185.4) |
+| retest | cut-mae0.5 | 101 | 3933.0 | -3113.3 | 819.7 | -185.7 (-1764.8..1012.7) |
+| retest | cut-mae1 | 43 | 1429.2 | -891.7 | 537.5 | 47.7 (-975.5..310.5) |
+| retest | cut@2 | 80 | 3232.6 | -3082.1 | 150.5 | -791.7 (-2588.8..1340.1) |
+| retest | cut@3 | 64 | 2661.5 | -2349.4 | 312.1 | -560.2 (-2781.5..954.4) |
+| retest | cut@5 | 53 | 2272.1 | -1517.7 | 754.4 | -602.6 (-1353.1..672.6) |
+| structure | cut-loud | 53 | 2336.4 | -3647.8 | -1311.5 | -372.3 (-1945.9..1185.4) |
+| structure | cut-mae0.5 | 53 | 2194.5 | -4422.9 | -2228.4 | -185.7 (-1764.8..1012.7) |
+| structure | cut-mae1 | 16 | 582.8 | 0.0 | 582.8 | 47.7 (-975.5..310.5) |
+| structure | cut@2 | 67 | 2557.8 | -4414.4 | -1856.6 | -791.7 (-2588.8..1340.1) |
+| structure | cut@3 | 53 | 1947.2 | -3370.5 | -1423.3 | -560.2 (-2781.5..954.4) |
+| structure | cut@5 | 41 | 1383.1 | -3079.4 | -1696.3 | -602.6 (-1353.1..672.6) |
+| texture | cut-loud | 23 | 1021.3 | -975.9 | 45.4 | -372.3 (-1945.9..1185.4) |
+| texture | cut-mae0.5 | 50 | 1630.2 | -3385.2 | -1754.9 | -185.7 (-1764.8..1012.7) |
+| texture | cut-mae1 | 14 | 245.8 | -720.2 | -474.4 | 47.7 (-975.5..310.5) |
+| texture | cut@2 | 50 | 1869.8 | -2442.0 | -572.2 | -791.7 (-2588.8..1340.1) |
+| texture | cut@3 | 43 | 1522.0 | -2324.5 | -802.5 | -560.2 (-2781.5..954.4) |
+| texture | cut@5 | 33 | 989.9 | -1733.9 | -744.0 | -602.6 (-1353.1..672.6) |
+| trend | cut-loud | 43 | 1829.6 | -2268.1 | -438.5 | -372.3 (-1945.9..1185.4) |
+| trend | cut-mae0.5 | 45 | 1201.0 | -3543.7 | -2342.8 | -185.7 (-1764.8..1012.7) |
+| trend | cut-mae1 | 16 | 431.1 | -622.1 | -191.0 | 47.7 (-975.5..310.5) |
+| trend | cut@2 | 100 | 4106.4 | -6387.3 | -2280.9 | -791.7 (-2588.8..1340.1) |
+| trend | cut@3 | 86 | 3651.4 | -5059.6 | -1408.2 | -560.2 (-2781.5..954.4) |
+| trend | cut@5 | 70 | 2820.8 | -4303.4 | -1482.6 | -602.6 (-1353.1..672.6) |
 
 ### BE ladder + NEVER-AGAIN table (R-NOTRAIL base)
 
 | rung xATR | scratches | winners amputated (pts) | losses capped (pts saved) | net delta | floor med (min..max) | max MFE of eventual losers (xATR / pts) |
 |---|---|---|---|---|---|---|
-| 0.25 | 1470 | 526 (72384.1) | 944 (64998.3) | -7385.8 | -566.8 (-3449.7..2103.1) | 0.248 / 5.4 |
-| 0.5 | 1257 | 448 (60087.1) | 809 (54905.2) | -5181.9 | -876.5 (-2989.3..2100.3) | 0.497 / 6.3 |
-| 1 | 952 | 342 (44475.3) | 610 (39807.5) | -4667.8 | -522.8 (-1879.5..1234.5) | 0.996 / 51.0 |
-| 1.5 | 711 | 265 (34363.1) | 446 (28872.4) | -5490.7 | -968.1 (-2009.2..501.6) | 1.5 / 84.8 |
+| 0.25 | 1541 | 560 (79884.8) | 981 (67771.4) | -12113.4 | -1229.5 (-4854.4..1553.2) | 0.248 / 5.4 |
+| 0.5 | 1319 | 475 (66836.6) | 844 (57425.7) | -9410.9 | -1293.7 (-4690.6..3170.5) | 0.497 / 6.3 |
+| 1 | 1004 | 367 (49688.6) | 637 (41734.0) | -7954.6 | -959.8 (-4378.6..1512.7) | 0.996 / 51.0 |
+| 1.5 | 754 | 289 (39365.2) | 465 (30125.6) | -9239.6 | -1037.8 (-2744.5..1300.4) | 1.5 / 84.8 |
 
 ### Re-entry (BE@0.25 scratches, UNDEDUPED stream; the 5-bar dedup hides near re-fires — stated)
 
 | window min | scratched | re-fired | rate |
 |---|---|---|---|
-| 15 | 1470 | 218 | 0.148 |
-| 30 | 1470 | 312 | 0.212 |
-| 60 | 1470 | 455 | 0.31 |
+| 15 | 1541 | 228 | 0.148 |
+| 30 | 1541 | 327 | 0.212 |
+| 60 | 1541 | 475 | 0.308 |
 
-## nas100fut (spread 1.8; 46224 rows used)
+## nas100fut (spread 1.8; 48432 rows used)
 
-**Luck budget (nas100fut, k=3, R-NOTRAIL slice, labels permuted within family x session strata, 100 pinned seeds):** separation cells >= 10pp: 0 vs null median 0 / p95 1 (pctl 0.0); volume-gap cells: 1 vs null median 2 / p95 4 (pctl 3.0).
+**Luck budget (nas100fut, k=3, R-NOTRAIL slice, labels permuted within family x session strata, 100 pinned seeds):** separation cells >= 10pp: 0 vs null median 0 / p95 1 (pctl 0.0); volume-gap cells: 1 vs null median 2 / p95 4 (pctl 8.0).
 
 ### Loss decomposition + the operator hypothesis (per family)
 
 | family | n | never-positive loss share | after-positive loss share | winners positive <=2 bars |
 |---|---|---|---|---|
-| composite | 323 | 0.082 (1986.0 pts) | 0.918 | 0.559 |
-| event | 437 | 0.092 (2958.1 pts) | 0.908 | 0.624 |
-| event-derived | 73 | 0.149 (244.4 pts) | 0.851 | 0.759 |
-| map | 230 | 0.084 (1414.1 pts) | 0.916 | 0.757 |
-| retest | 221 | 0.132 (2430.5 pts) | 0.868 | 0.656 |
-| structure | 178 | 0.071 (854.8 pts) | 0.929 | 0.656 |
-| texture | 132 | 0.091 (805.8 pts) | 0.909 | 0.653 |
-| trend | 227 | 0.011 (167.9 pts) | 0.989 | 0.608 |
+| composite | 337 | 0.078 (1986.0 pts) | 0.922 | 0.576 |
+| event | 458 | 0.087 (2958.1 pts) | 0.913 | 0.625 |
+| event-derived | 78 | 0.178 (326.9 pts) | 0.822 | 0.733 |
+| map | 247 | 0.09 (1671.4 pts) | 0.91 | 0.753 |
+| retest | 230 | 0.138 (2608.4 pts) | 0.862 | 0.662 |
+| structure | 189 | 0.064 (854.8 pts) | 0.936 | 0.642 |
+| texture | 142 | 0.136 (1412.6 pts) | 0.864 | 0.66 |
+| trend | 241 | 0.021 (335.2 pts) | 0.979 | 0.628 |
 
 ### Survival, frontier, volume split at the reference bar k=3 (full curves in the JSON)
 
 | family | n@k | P(win given underwater) | separation | avoidable pts | P(win given quiet dip) | P(win given loud dip) |
 |---|---|---|---|---|---|---|
-| composite | 121 | 0.331 | 1.3pp | 7761.2 | 0.339 | 0.323 |
-| event | 141 | 0.319 | 0.4pp | 9195.2 | 0.303 | 0.333 |
-| event-derived | °17 | 0.294 | 10.3pp | 164.6 | 0.267 | 0.5 |
-| map | 67 | 0.254 | 6.8pp | 3877.4 | 0.25 | 0.263 |
-| retest | 78 | 0.231 | 4.5pp | 6240.4 | 0.2 | 0.273 |
-| structure | 50 | 0.34 | 2.0pp | 3085.4 | 0.519 | 0.13 |
-| texture | 51 | 0.294 | 7.7pp | 3312.1 | 0.308 | 0.25 |
-| trend | 64 | 0.344 | -1.8pp | 4019.5 | 0.355 | 0.0 |
+| composite | 123 | 0.333 | 1.7pp | 7904.1 | 0.339 | 0.328 |
+| event | 150 | 0.327 | 0.5pp | 10277.0 | 0.296 | 0.354 |
+| event-derived | °21 | 0.286 | 9.9pp | 286.5 | 0.263 | 0.5 |
+| map | 71 | 0.268 | 6.0pp | 4104.4 | 0.275 | 0.25 |
+| retest | 80 | 0.237 | 4.5pp | 6376.1 | 0.196 | 0.294 |
+| structure | 54 | 0.352 | 0.3pp | 3458.3 | 0.533 | 0.125 |
+| texture | 57 | 0.263 | 8.9pp | 4321.9 | 0.286 | 0.2 |
+| trend | 70 | 0.314 | 0.9pp | 4872.0 | 0.324 | 0.0 |
 
 ### Rule ladder (per family; saved on losers / amputated from winners / net, pts; floor = B-RANDOM member NET-DELTA band under R-NOTRAIL with the identical rule)
 
 | family | rule | n trig | saved | amputated | net | floor med (min..max) |
 |---|---|---|---|---|---|---|
-| composite | cut-loud | 130 | 9466.8 | -9559.0 | -92.2 | -55.4 (-2127.1..2561.9) |
-| composite | cut-mae0.5 | 125 | 7241.3 | -8275.4 | -1034.1 | 212.2 (-1525.1..2591.4) |
-| composite | cut-mae1 | 44 | 2236.6 | -3227.0 | -990.4 | 274.6 (-483.1..1268.4) |
-| composite | cut@2 | 143 | 9295.2 | -11859.3 | -2564.1 | -671.5 (-2578.7..2682.3) |
-| composite | cut@3 | 121 | 7761.2 | -10565.0 | -2803.8 | -785.0 (-2887.3..2515.5) |
-| composite | cut@5 | 89 | 5474.3 | -7175.4 | -1701.1 | -643.2 (-2890.8..1887.5) |
-| event | cut-loud | 176 | 12051.9 | -14942.4 | -2890.5 | -55.4 (-2127.1..2561.9) |
-| event | cut-mae0.5 | 171 | 9710.6 | -14704.9 | -4994.3 | 212.2 (-1525.1..2591.4) |
-| event | cut-mae1 | 58 | 2168.1 | -3905.8 | -1737.7 | 274.6 (-483.1..1268.4) |
-| event | cut@2 | 158 | 10406.8 | -12974.3 | -2567.5 | -671.5 (-2578.7..2682.3) |
-| event | cut@3 | 141 | 9195.2 | -11377.1 | -2181.9 | -785.0 (-2887.3..2515.5) |
-| event | cut@5 | 106 | 6475.8 | -9700.3 | -3224.5 | -643.2 (-2890.8..1887.5) |
-| event-derived | cut-loud | 8 | 204.1 | -558.5 | -354.5 | -55.4 (-2127.1..2561.9) |
-| event-derived | cut-mae0.5 | 20 | 267.4 | -129.5 | 137.9 | 212.2 (-1525.1..2591.4) |
-| event-derived | cut-mae1 | 2 | 40.8 | 0.0 | 40.8 | 274.6 (-483.1..1268.4) |
-| event-derived | cut@2 | 22 | 269.4 | -698.5 | -429.1 | -671.5 (-2578.7..2682.3) |
-| event-derived | cut@3 | 17 | 164.6 | -290.3 | -125.7 | -785.0 (-2887.3..2515.5) |
-| event-derived | cut@5 | 14 | 98.0 | -251.8 | -153.8 | -643.2 (-2890.8..1887.5) |
-| map | cut-loud | 47 | 3006.0 | -4185.7 | -1179.7 | -55.4 (-2127.1..2561.9) |
-| map | cut-mae0.5 | 72 | 4474.5 | -3797.5 | 677.0 | 212.2 (-1525.1..2591.4) |
-| map | cut-mae1 | 33 | 1546.2 | -1325.5 | 220.7 | 274.6 (-483.1..1268.4) |
-| map | cut@2 | 77 | 5090.5 | -5306.7 | -216.2 | -671.5 (-2578.7..2682.3) |
-| map | cut@3 | 67 | 3877.4 | -5128.9 | -1251.5 | -785.0 (-2887.3..2515.5) |
-| map | cut@5 | 49 | 2987.4 | -3083.9 | -96.5 | -643.2 (-2890.8..1887.5) |
-| retest | cut-loud | 58 | 5100.6 | -3292.3 | 1808.3 | -55.4 (-2127.1..2561.9) |
-| retest | cut-mae0.5 | 111 | 8085.1 | -4578.5 | 3506.6 | 212.2 (-1525.1..2591.4) |
-| retest | cut-mae1 | 54 | 3151.0 | -2177.6 | 973.4 | 274.6 (-483.1..1268.4) |
-| retest | cut@2 | 88 | 7026.3 | -4305.4 | 2720.9 | -671.5 (-2578.7..2682.3) |
-| retest | cut@3 | 78 | 6240.4 | -3255.2 | 2985.2 | -785.0 (-2887.3..2515.5) |
-| retest | cut@5 | 66 | 4844.7 | -2867.7 | 1977.0 | -643.2 (-2890.8..1887.5) |
-| structure | cut-loud | 39 | 3007.8 | -1201.7 | 1806.1 | -55.4 (-2127.1..2561.9) |
-| structure | cut-mae0.5 | 53 | 2808.4 | -4306.0 | -1497.6 | 212.2 (-1525.1..2591.4) |
-| structure | cut-mae1 | 14 | 448.7 | -932.2 | -483.5 | 274.6 (-483.1..1268.4) |
-| structure | cut@2 | 60 | 3441.3 | -3209.0 | 232.3 | -671.5 (-2578.7..2682.3) |
-| structure | cut@3 | 50 | 3085.4 | -2148.0 | 937.4 | -785.0 (-2887.3..2515.5) |
-| structure | cut@5 | 37 | 2205.7 | -1877.9 | 327.8 | -643.2 (-2890.8..1887.5) |
-| texture | cut-loud | 35 | 2327.1 | -3591.7 | -1264.6 | -55.4 (-2127.1..2561.9) |
-| texture | cut-mae0.5 | 41 | 2267.6 | -2792.4 | -524.9 | 212.2 (-1525.1..2591.4) |
-| texture | cut-mae1 | 13 | 565.1 | -612.1 | -47.0 | 274.6 (-483.1..1268.4) |
-| texture | cut@2 | 60 | 3851.3 | -5037.7 | -1186.4 | -671.5 (-2578.7..2682.3) |
-| texture | cut@3 | 51 | 3312.1 | -4422.5 | -1110.4 | -785.0 (-2887.3..2515.5) |
-| texture | cut@5 | 41 | 2363.9 | -3759.4 | -1395.5 | -643.2 (-2890.8..1887.5) |
-| trend | cut-loud | 21 | 1475.4 | -245.3 | 1230.1 | -55.4 (-2127.1..2561.9) |
-| trend | cut-mae0.5 | 54 | 3272.1 | -2539.0 | 733.1 | 212.2 (-1525.1..2591.4) |
-| trend | cut-mae1 | 9 | 403.5 | 0.0 | 403.5 | 274.6 (-483.1..1268.4) |
-| trend | cut@2 | 83 | 4974.7 | -6522.0 | -1547.3 | -671.5 (-2578.7..2682.3) |
-| trend | cut@3 | 64 | 4019.5 | -5294.4 | -1274.9 | -785.0 (-2887.3..2515.5) |
-| trend | cut@5 | 51 | 3093.1 | -4856.0 | -1762.9 | -643.2 (-2890.8..1887.5) |
+| composite | cut-loud | 132 | 9603.9 | -10762.7 | -1158.8 | -182.4 (-3651.1..2497.4) |
+| composite | cut-mae0.5 | 132 | 7985.7 | -9847.8 | -1862.1 | -307.8 (-4443.2..3025.5) |
+| composite | cut-mae1 | 45 | 2236.6 | -4472.2 | -2235.6 | 75.8 (-1976.0..973.2) |
+| composite | cut@2 | 145 | 9450.8 | -13074.6 | -3623.8 | -17.1 (-6010.7..3573.6) |
+| composite | cut@3 | 123 | 7904.1 | -11789.8 | -3885.7 | -175.5 (-4906.7..3612.8) |
+| composite | cut@5 | 90 | 5474.3 | -8403.9 | -2929.6 | 55.1 (-2909.8..2925.9) |
+| event | cut-loud | 182 | 12514.8 | -15875.3 | -3360.5 | -182.4 (-3651.1..2497.4) |
+| event | cut-mae0.5 | 179 | 10338.6 | -15676.9 | -5338.4 | -307.8 (-4443.2..3025.5) |
+| event | cut-mae1 | 61 | 2497.0 | -3905.8 | -1408.8 | 75.8 (-1976.0..973.2) |
+| event | cut@2 | 167 | 11508.1 | -14109.7 | -2601.6 | -17.1 (-6010.7..3573.6) |
+| event | cut@3 | 150 | 10277.0 | -12479.1 | -2202.1 | -175.5 (-4906.7..3612.8) |
+| event | cut@5 | 111 | 6949.1 | -10384.7 | -3435.7 | 55.1 (-2909.8..2925.9) |
+| event-derived | cut-loud | 8 | 204.1 | -558.5 | -354.5 | -182.4 (-3651.1..2497.4) |
+| event-derived | cut-mae0.5 | 21 | 317.8 | -129.5 | 188.3 | -307.8 (-4443.2..3025.5) |
+| event-derived | cut-mae1 | 2 | 40.8 | 0.0 | 40.8 | 75.8 (-1976.0..973.2) |
+| event-derived | cut@2 | 26 | 397.4 | -741.7 | -344.3 | -17.1 (-6010.7..3573.6) |
+| event-derived | cut@3 | 21 | 286.5 | -329.8 | -43.3 | -175.5 (-4906.7..3612.8) |
+| event-derived | cut@5 | 17 | 191.2 | -292.1 | -100.9 | 55.1 (-2909.8..2925.9) |
+| map | cut-loud | 49 | 3099.8 | -4871.5 | -1771.7 | -182.4 (-3651.1..2497.4) |
+| map | cut-mae0.5 | 79 | 4851.1 | -5666.6 | -815.6 | -307.8 (-4443.2..3025.5) |
+| map | cut-mae1 | 38 | 1670.2 | -2896.9 | -1226.8 | 75.8 (-1976.0..973.2) |
+| map | cut@2 | 81 | 5326.0 | -6338.9 | -1012.9 | -17.1 (-6010.7..3573.6) |
+| map | cut@3 | 71 | 4104.4 | -6165.0 | -2060.6 | -175.5 (-4906.7..3612.8) |
+| map | cut@5 | 52 | 3195.8 | -3784.2 | -588.4 | 55.1 (-2909.8..2925.9) |
+| retest | cut-loud | 59 | 5100.6 | -3554.2 | 1546.4 | -182.4 (-3651.1..2497.4) |
+| retest | cut-mae0.5 | 116 | 8382.9 | -4854.7 | 3528.2 | -307.8 (-4443.2..3025.5) |
+| retest | cut-mae1 | 56 | 3315.8 | -2177.6 | 1138.1 | 75.8 (-1976.0..973.2) |
+| retest | cut@2 | 90 | 7187.1 | -4577.8 | 2609.3 | -17.1 (-6010.7..3573.6) |
+| retest | cut@3 | 80 | 6376.1 | -3514.1 | 2862.0 | -175.5 (-4906.7..3612.8) |
+| retest | cut@5 | 67 | 4911.6 | -2867.7 | 2043.9 | 55.1 (-2909.8..2925.9) |
+| structure | cut-loud | 43 | 3555.2 | -2040.0 | 1515.2 | -182.4 (-3651.1..2497.4) |
+| structure | cut-mae0.5 | 57 | 3317.6 | -4704.0 | -1386.4 | -307.8 (-4443.2..3025.5) |
+| structure | cut-mae1 | 16 | 675.4 | -932.2 | -256.8 | 75.8 (-1976.0..973.2) |
+| structure | cut@2 | 66 | 4144.2 | -4441.0 | -296.8 | -17.1 (-6010.7..3573.6) |
+| structure | cut@3 | 54 | 3458.3 | -3379.6 | 78.7 | -175.5 (-4906.7..3612.8) |
+| structure | cut@5 | 41 | 2612.7 | -3119.4 | -506.7 | 55.1 (-2909.8..2925.9) |
+| texture | cut-loud | 38 | 2853.2 | -3591.7 | -738.5 | -182.4 (-3651.1..2497.4) |
+| texture | cut-mae0.5 | 45 | 2835.1 | -2792.4 | 42.7 | -307.8 (-4443.2..3025.5) |
+| texture | cut-mae1 | 16 | 884.6 | -612.1 | 272.6 | 75.8 (-1976.0..973.2) |
+| texture | cut@2 | 67 | 5035.6 | -5037.7 | -2.1 | -17.1 (-6010.7..3573.6) |
+| texture | cut@3 | 57 | 4321.9 | -4422.5 | -100.6 | -175.5 (-4906.7..3612.8) |
+| texture | cut@5 | 45 | 3061.9 | -3759.4 | -697.5 | 55.1 (-2909.8..2925.9) |
+| trend | cut-loud | 22 | 1481.2 | -245.3 | 1235.9 | -182.4 (-3651.1..2497.4) |
+| trend | cut-mae0.5 | 57 | 3486.5 | -3148.0 | 338.6 | -307.8 (-4443.2..3025.5) |
+| trend | cut-mae1 | 9 | 403.5 | 0.0 | 403.5 | 75.8 (-1976.0..973.2) |
+| trend | cut@2 | 89 | 5834.2 | -6931.9 | -1097.7 | -17.1 (-6010.7..3573.6) |
+| trend | cut@3 | 70 | 4872.0 | -5712.4 | -840.4 | -175.5 (-4906.7..3612.8) |
+| trend | cut@5 | 57 | 3930.4 | -5284.4 | -1354.0 | 55.1 (-2909.8..2925.9) |
 
 ### BE ladder + NEVER-AGAIN table (R-NOTRAIL base)
 
 | rung xATR | scratches | winners amputated (pts) | losses capped (pts saved) | net delta | floor med (min..max) | max MFE of eventual losers (xATR / pts) |
 |---|---|---|---|---|---|---|
-| 0.25 | 1553 | 496 (116521.4) | 1057 (108683.8) | -7837.6 | -263.8 (-4283.4..5139.9) | 0.249 / 14.8 |
-| 0.5 | 1339 | 436 (100176.3) | 903 (92528.5) | -7647.8 | 347.1 (-4009.5..5504.0) | 0.499 / 22.3 |
-| 1 | 1007 | 324 (70299.8) | 683 (68584.0) | -1715.8 | -891.7 (-4606.2..3962.1) | 0.997 / 62.2 |
-| 1.5 | 797 | 266 (54090.7) | 531 (53187.4) | -903.3 | -827.8 (-2818.2..2519.3) | 1.496 / 74.7 |
+| 0.25 | 1632 | 524 (129428.9) | 1108 (116942.3) | -12486.6 | -721.7 (-6255.2..4281.3) | 0.249 / 14.8 |
+| 0.5 | 1407 | 463 (112079.1) | 944 (99202.3) | -12876.8 | -1212.0 (-5570.7..4924.3) | 0.499 / 22.3 |
+| 1 | 1057 | 344 (79175.3) | 713 (73510.0) | -5665.3 | -1091.3 (-4626.7..4506.1) | 0.997 / 62.2 |
+| 1.5 | 835 | 280 (58799.8) | 555 (57044.2) | -1755.6 | -258.4 (-4032.0..3459.9) | 1.496 / 74.7 |
 
 ### Re-entry (BE@0.25 scratches, UNDEDUPED stream; the 5-bar dedup hides near re-fires — stated)
 
 | window min | scratched | re-fired | rate |
 |---|---|---|---|
-| 15 | 1553 | 290 | 0.187 |
-| 30 | 1553 | 389 | 0.25 |
-| 60 | 1553 | 511 | 0.329 |
+| 15 | 1632 | 297 | 0.182 |
+| 30 | 1632 | 409 | 0.251 |
+| 60 | 1632 | 541 | 0.331 |
 
-## uk100fut (spread 1.3; 43313 rows used)
+## uk100fut (spread 1.3; 45206 rows used)
 
-**Luck budget (uk100fut, k=3, R-NOTRAIL slice, labels permuted within family x session strata, 100 pinned seeds):** separation cells >= 10pp: 2 vs null median 0 / p95 1 (pctl 99.0); volume-gap cells: 2 vs null median 2 / p95 3.05 (pctl 43.0).
+**Luck budget (uk100fut, k=3, R-NOTRAIL slice, labels permuted within family x session strata, 100 pinned seeds):** separation cells >= 10pp: 2 vs null median 0 / p95 1 (pctl 99.0); volume-gap cells: 2 vs null median 2 / p95 3.05 (pctl 45.0).
 
 ### Loss decomposition + the operator hypothesis (per family)
 
 | family | n | never-positive loss share | after-positive loss share | winners positive <=2 bars |
 |---|---|---|---|---|
-| composite | 312 | 0.093 (608.6 pts) | 0.907 | 0.635 |
-| event | 435 | 0.091 (770.2 pts) | 0.909 | 0.658 |
-| event-derived | 75 | 0.429 (216.9 pts) | 0.571 | 0.676 |
-| map | 209 | 0.089 (350.7 pts) | 0.911 | 0.683 |
-| retest | 217 | 0.104 (410.4 pts) | 0.896 | 0.701 |
-| structure | 185 | 0.157 (529.4 pts) | 0.843 | 0.691 |
-| texture | 131 | 0.105 (245.1 pts) | 0.895 | 0.6 |
-| trend | 262 | 0.098 (533.5 pts) | 0.902 | 0.647 |
+| composite | 322 | 0.087 (573.1 pts) | 0.913 | 0.624 |
+| event | 449 | 0.089 (770.2 pts) | 0.911 | 0.665 |
+| event-derived | 80 | 0.428 (228.0 pts) | 0.572 | 0.692 |
+| map | 222 | 0.1 (416.0 pts) | 0.9 | 0.662 |
+| retest | 232 | 0.109 (459.4 pts) | 0.891 | 0.694 |
+| structure | 194 | 0.151 (529.4 pts) | 0.849 | 0.683 |
+| texture | 137 | 0.119 (290.1 pts) | 0.881 | 0.585 |
+| trend | 277 | 0.095 (533.5 pts) | 0.905 | 0.632 |
 
 ### Survival, frontier, volume split at the reference bar k=3 (full curves in the JSON)
 
 | family | n@k | P(win given underwater) | separation | avoidable pts | P(win given quiet dip) | P(win given loud dip) |
 |---|---|---|---|---|---|---|
-| composite | 112 | 0.286 | 2.2pp | 1890.3 | 0.2 | 0.368 |
-| event | 134 | 0.313 | 3.6pp | 2319.4 | 0.297 | 0.333 |
-| event-derived | 31 | 0.29 | 20.3pp | 208.2 | 0.296 | 0.25 |
-| map | 72 | 0.222 | 7.9pp | 1081.5 | 0.222 | 0.222 |
-| retest | 58 | 0.241 | 6.7pp | 805.3 | 0.19 | 0.375 |
-| structure | 68 | 0.176 | 12.1pp | 1284.1 | 0.216 | 0.129 |
-| texture | 44 | 0.364 | 1.8pp | 693.2 | 0.389 | 0.25 |
-| trend | 93 | 0.301 | 2.3pp | 1729.0 | 0.303 | 0.25 |
+| composite | 115 | 0.304 | 0.9pp | 1874.4 | 0.228 | 0.379 |
+| event | 141 | 0.298 | 4.7pp | 2436.4 | 0.272 | 0.333 |
+| event-derived | 32 | 0.281 | 20.6pp | 216.5 | 0.286 | 0.25 |
+| map | 78 | 0.244 | 6.3pp | 1180.1 | 0.237 | 0.263 |
+| retest | 65 | 0.246 | 6.4pp | 928.9 | 0.204 | 0.375 |
+| structure | 70 | 0.2 | 10.9pp | 1315.5 | 0.205 | 0.194 |
+| texture | 47 | 0.383 | 0.4pp | 732.1 | 0.41 | 0.25 |
+| trend | 101 | 0.327 | 1.6pp | 1827.5 | 0.33 | 0.25 |
 
 ### Rule ladder (per family; saved on losers / amputated from winners / net, pts; floor = B-RANDOM member NET-DELTA band under R-NOTRAIL with the identical rule)
 
 | family | rule | n trig | saved | amputated | net | floor med (min..max) |
 |---|---|---|---|---|---|---|
-| composite | cut-loud | 119 | 2014.1 | -2227.0 | -212.9 | 151.8 (-429.5..437.0) |
-| composite | cut-mae0.5 | 110 | 1732.1 | -1775.8 | -43.8 | 75.3 (-798.9..330.6) |
-| composite | cut-mae1 | 32 | 280.4 | -637.2 | -356.8 | 46.9 (-381.2..227.2) |
-| composite | cut@2 | 129 | 2362.4 | -2160.9 | 201.5 | 58.8 (-449.7..516.7) |
-| composite | cut@3 | 112 | 1890.3 | -1976.6 | -86.3 | 84.9 (-575.9..510.5) |
-| composite | cut@5 | 89 | 1389.4 | -1889.2 | -499.8 | 55.8 (-439.7..374.8) |
-| event | cut-loud | 165 | 3031.3 | -3015.1 | 16.2 | 151.8 (-429.5..437.0) |
-| event | cut-mae0.5 | 132 | 2011.5 | -2502.2 | -490.7 | 75.3 (-798.9..330.6) |
-| event | cut-mae1 | 50 | 523.3 | -919.9 | -396.6 | 46.9 (-381.2..227.2) |
-| event | cut@2 | 161 | 2815.2 | -2854.7 | -39.5 | 58.8 (-449.7..516.7) |
-| event | cut@3 | 134 | 2319.4 | -2335.5 | -16.1 | 84.9 (-575.9..510.5) |
-| event | cut@5 | 106 | 1979.2 | -1529.6 | 449.6 | 55.8 (-439.7..374.8) |
-| event-derived | cut-loud | 12 | 81.8 | -8.3 | 73.5 | 151.8 (-429.5..437.0) |
-| event-derived | cut-mae0.5 | 21 | 157.3 | -21.2 | 136.0 | 75.3 (-798.9..330.6) |
-| event-derived | cut-mae1 | 4 | 13.5 | 0.0 | 13.5 | 46.9 (-381.2..227.2) |
-| event-derived | cut@2 | 35 | 233.7 | -175.3 | 58.4 | 58.8 (-449.7..516.7) |
-| event-derived | cut@3 | 31 | 208.2 | -129.7 | 78.5 | 84.9 (-575.9..510.5) |
-| event-derived | cut@5 | 22 | 162.5 | -79.8 | 82.7 | 55.8 (-439.7..374.8) |
-| map | cut-loud | 51 | 862.8 | -494.4 | 368.4 | 151.8 (-429.5..437.0) |
-| map | cut-mae0.5 | 81 | 1120.7 | -1416.6 | -295.9 | 75.3 (-798.9..330.6) |
-| map | cut-mae1 | 35 | 371.3 | -552.7 | -181.4 | 46.9 (-381.2..227.2) |
-| map | cut@2 | 82 | 1244.2 | -1194.7 | 49.5 | 58.8 (-449.7..516.7) |
-| map | cut@3 | 72 | 1081.5 | -1039.6 | 41.9 | 84.9 (-575.9..510.5) |
-| map | cut@5 | 59 | 786.9 | -932.9 | -146.0 | 55.8 (-439.7..374.8) |
-| retest | cut-loud | 49 | 756.9 | -510.9 | 246.0 | 151.8 (-429.5..437.0) |
-| retest | cut-mae0.5 | 100 | 1428.8 | -1184.8 | 244.0 | 75.3 (-798.9..330.6) |
-| retest | cut-mae1 | 49 | 526.0 | -642.9 | -116.9 | 46.9 (-381.2..227.2) |
-| retest | cut@2 | 74 | 1076.7 | -744.9 | 331.8 | 58.8 (-449.7..516.7) |
-| retest | cut@3 | 58 | 805.3 | -541.0 | 264.3 | 84.9 (-575.9..510.5) |
-| retest | cut@5 | 47 | 612.5 | -392.8 | 219.7 | 55.8 (-439.7..374.8) |
-| structure | cut-loud | 67 | 1274.0 | -829.6 | 444.4 | 151.8 (-429.5..437.0) |
-| structure | cut-mae0.5 | 54 | 844.7 | -403.5 | 441.3 | 75.3 (-798.9..330.6) |
-| structure | cut-mae1 | 17 | 210.1 | -105.3 | 104.7 | 46.9 (-381.2..227.2) |
-| structure | cut@2 | 76 | 1319.4 | -1050.8 | 268.6 | 58.8 (-449.7..516.7) |
-| structure | cut@3 | 68 | 1284.1 | -896.3 | 387.8 | 84.9 (-575.9..510.5) |
-| structure | cut@5 | 59 | 1100.0 | -373.4 | 726.6 | 55.8 (-439.7..374.8) |
-| texture | cut-loud | 29 | 439.3 | -606.0 | -166.7 | 151.8 (-429.5..437.0) |
-| texture | cut-mae0.5 | 38 | 526.0 | -781.4 | -255.4 | 75.3 (-798.9..330.6) |
-| texture | cut-mae1 | 12 | 108.5 | -425.0 | -316.4 | 46.9 (-381.2..227.2) |
-| texture | cut@2 | 51 | 829.4 | -1176.4 | -347.0 | 58.8 (-449.7..516.7) |
-| texture | cut@3 | 44 | 693.2 | -854.8 | -161.6 | 84.9 (-575.9..510.5) |
-| texture | cut@5 | 30 | 468.3 | -532.7 | -64.4 | 55.8 (-439.7..374.8) |
-| trend | cut-loud | 46 | 828.6 | -493.6 | 335.0 | 151.8 (-429.5..437.0) |
-| trend | cut-mae0.5 | 64 | 1110.4 | -949.9 | 160.5 | 75.3 (-798.9..330.6) |
-| trend | cut-mae1 | 13 | 177.1 | 0.0 | 177.1 | 46.9 (-381.2..227.2) |
-| trend | cut@2 | 102 | 2020.0 | -1508.7 | 511.3 | 58.8 (-449.7..516.7) |
-| trend | cut@3 | 93 | 1729.0 | -1401.0 | 328.0 | 84.9 (-575.9..510.5) |
-| trend | cut@5 | 74 | 1413.2 | -1081.4 | 331.8 | 55.8 (-439.7..374.8) |
+| composite | cut-loud | 121 | 1976.1 | -2493.6 | -517.5 | 51.8 (-662.6..523.8) |
+| composite | cut-mae0.5 | 118 | 1781.9 | -2077.4 | -295.6 | 190.7 (-98.7..619.5) |
+| composite | cut-mae1 | 35 | 322.5 | -637.2 | -314.7 | 67.7 (-295.1..237.2) |
+| composite | cut@2 | 132 | 2351.5 | -2433.0 | -81.5 | 345.1 (-423.1..879.7) |
+| composite | cut@3 | 115 | 1874.4 | -2243.5 | -369.1 | 347.5 (-353.4..819.8) |
+| composite | cut@5 | 91 | 1382.5 | -2035.9 | -653.4 | 421.6 (-150.6..801.9) |
+| event | cut-loud | 173 | 3159.0 | -3015.1 | 143.9 | 51.8 (-662.6..523.8) |
+| event | cut-mae0.5 | 138 | 2119.0 | -2502.2 | -383.2 | 190.7 (-98.7..619.5) |
+| event | cut-mae1 | 52 | 548.2 | -919.9 | -371.8 | 67.7 (-295.1..237.2) |
+| event | cut@2 | 169 | 2956.5 | -2854.7 | 101.8 | 345.1 (-423.1..879.7) |
+| event | cut@3 | 141 | 2436.4 | -2335.5 | 100.9 | 347.5 (-353.4..819.8) |
+| event | cut@5 | 108 | 2024.5 | -1529.6 | 494.9 | 421.6 (-150.6..801.9) |
+| event-derived | cut-loud | 12 | 81.8 | -8.3 | 73.5 | 51.8 (-662.6..523.8) |
+| event-derived | cut-mae0.5 | 22 | 160.1 | -21.2 | 138.9 | 190.7 (-98.7..619.5) |
+| event-derived | cut-mae1 | 4 | 13.5 | 0.0 | 13.5 | 67.7 (-295.1..237.2) |
+| event-derived | cut@2 | 36 | 242.0 | -175.3 | 66.7 | 345.1 (-423.1..879.7) |
+| event-derived | cut@3 | 32 | 216.5 | -129.7 | 86.8 | 347.5 (-353.4..819.8) |
+| event-derived | cut@5 | 23 | 170.0 | -79.8 | 90.2 | 421.6 (-150.6..801.9) |
+| map | cut-loud | 53 | 897.6 | -622.8 | 274.8 | 51.8 (-662.6..523.8) |
+| map | cut-mae0.5 | 87 | 1200.9 | -1547.3 | -346.4 | 190.7 (-98.7..619.5) |
+| map | cut-mae1 | 37 | 391.9 | -552.7 | -160.8 | 67.7 (-295.1..237.2) |
+| map | cut@2 | 88 | 1340.0 | -1396.8 | -56.8 | 345.1 (-423.1..879.7) |
+| map | cut@3 | 78 | 1180.1 | -1239.1 | -59.0 | 347.5 (-353.4..819.8) |
+| map | cut@5 | 64 | 879.2 | -1138.1 | -258.9 | 421.6 (-150.6..801.9) |
+| retest | cut-loud | 51 | 785.4 | -582.2 | 203.2 | 51.8 (-662.6..523.8) |
+| retest | cut-mae0.5 | 108 | 1569.1 | -1280.6 | 288.5 | 190.7 (-98.7..619.5) |
+| retest | cut-mae1 | 51 | 538.3 | -717.8 | -179.5 | 67.7 (-295.1..237.2) |
+| retest | cut@2 | 81 | 1195.0 | -872.9 | 322.1 | 345.1 (-423.1..879.7) |
+| retest | cut@3 | 65 | 928.9 | -669.7 | 259.2 | 347.5 (-353.4..819.8) |
+| retest | cut@5 | 54 | 726.5 | -519.5 | 207.0 | 421.6 (-150.6..801.9) |
+| structure | cut-loud | 67 | 1256.0 | -1093.0 | 163.0 | 51.8 (-662.6..523.8) |
+| structure | cut-mae0.5 | 55 | 865.5 | -403.5 | 462.0 | 190.7 (-98.7..619.5) |
+| structure | cut-mae1 | 17 | 210.1 | -105.3 | 104.7 | 67.7 (-295.1..237.2) |
+| structure | cut@2 | 78 | 1352.3 | -1321.2 | 31.1 | 345.1 (-423.1..879.7) |
+| structure | cut@3 | 70 | 1315.5 | -1165.7 | 149.8 | 347.5 (-353.4..819.8) |
+| structure | cut@5 | 60 | 1115.4 | -647.8 | 467.6 | 421.6 (-150.6..801.9) |
+| texture | cut-loud | 30 | 449.7 | -606.0 | -156.3 | 51.8 (-662.6..523.8) |
+| texture | cut-mae0.5 | 39 | 526.0 | -808.4 | -282.4 | 190.7 (-98.7..619.5) |
+| texture | cut-mae1 | 12 | 108.5 | -425.0 | -316.4 | 67.7 (-295.1..237.2) |
+| texture | cut@2 | 54 | 870.9 | -1279.1 | -408.2 | 345.1 (-423.1..879.7) |
+| texture | cut@3 | 47 | 732.1 | -956.8 | -224.7 | 347.5 (-353.4..819.8) |
+| texture | cut@5 | 33 | 508.2 | -634.7 | -126.5 | 421.6 (-150.6..801.9) |
+| trend | cut-loud | 47 | 843.6 | -493.6 | 350.0 | 51.8 (-662.6..523.8) |
+| trend | cut-mae0.5 | 69 | 1150.1 | -1097.3 | 52.8 | 190.7 (-98.7..619.5) |
+| trend | cut-mae1 | 15 | 177.1 | -141.5 | 35.6 | 67.7 (-295.1..237.2) |
+| trend | cut@2 | 110 | 2118.5 | -1821.1 | 297.4 | 345.1 (-423.1..879.7) |
+| trend | cut@3 | 101 | 1827.5 | -1716.1 | 111.4 | 347.5 (-353.4..819.8) |
+| trend | cut@5 | 80 | 1473.3 | -1246.8 | 226.5 | 421.6 (-150.6..801.9) |
 
 ### BE ladder + NEVER-AGAIN table (R-NOTRAIL base)
 
 | rung xATR | scratches | winners amputated (pts) | losses capped (pts saved) | net delta | floor med (min..max) | max MFE of eventual losers (xATR / pts) |
 |---|---|---|---|---|---|---|
-| 0.25 | 1512 | 509 (25716.5) | 1003 (26588.6) | 872.2 | 385.1 (-837.6..1222.3) | 0.58 / 9.2 |
-| 0.5 | 1301 | 430 (21115.6) | 871 (22758.2) | 1642.6 | 162.4 (-537.3..1104.9) | 0.58 / 9.2 |
-| 1 | 971 | 336 (16321.0) | 635 (15955.9) | -365.1 | 80.5 (-676.4..582.8) | 0.998 / 12.3 |
-| 1.5 | 756 | 261 (12311.5) | 495 (12079.3) | -232.2 | 61.9 (-425.5..518.7) | 2.409 / 20.5 |
+| 0.25 | 1594 | 546 (27839.5) | 1048 (27629.0) | -210.5 | 492.4 (-265.2..1441.7) | 0.58 / 9.2 |
+| 0.5 | 1373 | 463 (23182.3) | 910 (23731.1) | 548.8 | 545.5 (-253.7..1564.0) | 0.58 / 9.2 |
+| 1 | 1025 | 360 (17995.3) | 665 (16659.0) | -1336.3 | 99.2 (-372.5..1427.0) | 0.998 / 12.3 |
+| 1.5 | 797 | 275 (13201.7) | 522 (12712.1) | -489.6 | 4.4 (-326.1..949.6) | 2.409 / 20.5 |
 
 ### Re-entry (BE@0.25 scratches, UNDEDUPED stream; the 5-bar dedup hides near re-fires — stated)
 
 | window min | scratched | re-fired | rate |
 |---|---|---|---|
-| 15 | 1512 | 212 | 0.14 |
-| 30 | 1512 | 316 | 0.209 |
-| 60 | 1512 | 483 | 0.319 |
+| 15 | 1594 | 223 | 0.14 |
+| 30 | 1594 | 335 | 0.21 |
+| 60 | 1594 | 508 | 0.319 |
 
-## us30fut (spread 2.6; 52474 rows used)
+## us30fut (spread 2.6; 55081 rows used)
 
-**Luck budget (us30fut, k=3, R-NOTRAIL slice, labels permuted within family x session strata, 100 pinned seeds):** separation cells >= 10pp: 1 vs null median 0 / p95 1 (pctl 92.0); volume-gap cells: 1 vs null median 1 / p95 3 (pctl 14.0).
+**Luck budget (us30fut, k=3, R-NOTRAIL slice, labels permuted within family x session strata, 100 pinned seeds):** separation cells >= 10pp: 3 vs null median 0 / p95 1 (pctl 100.0); volume-gap cells: 1 vs null median 1.5 / p95 3 (pctl 18.0).
 
 ### Loss decomposition + the operator hypothesis (per family)
 
 | family | n | never-positive loss share | after-positive loss share | winners positive <=2 bars |
 |---|---|---|---|---|
-| composite | 384 | 0.124 (4005.4 pts) | 0.876 | 0.594 |
-| event | 517 | 0.079 (3526.9 pts) | 0.921 | 0.682 |
-| event-derived | 76 | 0.308 (457.5 pts) | 0.692 | 0.775 |
-| map | 246 | 0.095 (1839.5 pts) | 0.905 | 0.56 |
+| composite | 401 | 0.123 (4265.5 pts) | 0.877 | 0.6 |
+| event | 537 | 0.088 (4062.4 pts) | 0.912 | 0.671 |
+| event-derived | 81 | 0.341 (556.6 pts) | 0.659 | 0.767 |
+| map | 263 | 0.096 (2000.7 pts) | 0.904 | 0.587 |
 | other | °1 | 0.0 (0 pts) | 1.0 | None |
-| retest | 238 | 0.131 (2713.0 pts) | 0.869 | 0.707 |
-| structure | 204 | 0.132 (1820.6 pts) | 0.868 | 0.69 |
-| texture | 148 | 0.056 (672.6 pts) | 0.944 | 0.707 |
-| trend | 266 | 0.053 (945.5 pts) | 0.947 | 0.636 |
+| retest | 254 | 0.138 (3084.4 pts) | 0.862 | 0.698 |
+| structure | 221 | 0.143 (2214.2 pts) | 0.857 | 0.677 |
+| texture | 152 | 0.055 (672.6 pts) | 0.945 | 0.733 |
+| trend | 288 | 0.045 (945.5 pts) | 0.955 | 0.645 |
 
 ### Survival, frontier, volume split at the reference bar k=3 (full curves in the JSON)
 
 | family | n@k | P(win given underwater) | separation | avoidable pts | P(win given quiet dip) | P(win given loud dip) |
 |---|---|---|---|---|---|---|
-| composite | 141 | 0.234 | 4.2pp | 10713.2 | 0.267 | 0.197 |
-| event | 162 | 0.265 | 3.8pp | 11888.4 | 0.25 | 0.276 |
-| event-derived | °24 | 0.375 | 15.1pp | 437.4 | 0.35 | 0.5 |
-| map | 93 | 0.301 | 4.0pp | 6910.5 | 0.323 | 0.258 |
+| composite | 149 | 0.228 | 4.6pp | 11711.7 | 0.266 | 0.186 |
+| event | 173 | 0.272 | 3.4pp | 12573.5 | 0.257 | 0.282 |
+| event-derived | 25 | 0.36 | 17.1pp | 502.4 | 0.333 | 0.5 |
+| map | 99 | 0.293 | 5.7pp | 7532.3 | 0.309 | 0.258 |
 | other | °0 | None | Nonepp | None | None | None |
-| retest | 84 | 0.143 | 10.1pp | 6224.3 | 0.127 | 0.172 |
-| structure | 68 | 0.221 | 6.4pp | 4080.1 | 0.105 | 0.367 |
-| texture | 42 | 0.19 | 8.7pp | 3639.5 | 0.176 | 0.25 |
-| trend | 79 | 0.278 | 5.2pp | 4929.7 | 0.284 | 0.2 |
+| retest | 89 | 0.146 | 10.2pp | 6695.8 | 0.121 | 0.194 |
+| structure | 75 | 0.2 | 8.1pp | 5067.7 | 0.091 | 0.355 |
+| texture | 42 | 0.19 | 10.6pp | 3639.5 | 0.176 | 0.25 |
+| trend | 82 | 0.28 | 4.2pp | 5267.9 | 0.286 | 0.2 |
 
 ### Rule ladder (per family; saved on losers / amputated from winners / net, pts; floor = B-RANDOM member NET-DELTA band under R-NOTRAIL with the identical rule)
 
 | family | rule | n trig | saved | amputated | net | floor med (min..max) |
 |---|---|---|---|---|---|---|
-| composite | cut-loud | 150 | 12419.8 | -12249.7 | 170.1 | 278.3 (-3893.4..3431.9) |
-| composite | cut-mae0.5 | 136 | 9902.8 | -8023.5 | 1879.3 | 260.4 (-3395.5..2599.3) |
-| composite | cut-mae1 | 48 | 2655.0 | -2058.2 | 596.8 | 198.7 (-1214.6..1132.8) |
-| composite | cut@2 | 168 | 12877.4 | -14468.4 | -1591.0 | 929.2 (-3603.9..4524.6) |
-| composite | cut@3 | 141 | 10713.2 | -9304.1 | 1409.1 | 762.6 (-3566.2..4538.6) |
-| composite | cut@5 | 106 | 7685.8 | -6750.6 | 935.2 | 507.4 (-2337.3..3215.9) |
-| event | cut-loud | 193 | 15426.5 | -19053.3 | -3626.8 | 278.3 (-3893.4..3431.9) |
-| event | cut-mae0.5 | 176 | 12726.0 | -11483.8 | 1242.2 | 260.4 (-3395.5..2599.3) |
-| event | cut-mae1 | 67 | 4081.6 | -6027.6 | -1945.9 | 198.7 (-1214.6..1132.8) |
-| event | cut@2 | 188 | 14194.2 | -15801.9 | -1607.7 | 929.2 (-3603.9..4524.6) |
-| event | cut@3 | 162 | 11888.4 | -13293.5 | -1405.1 | 762.6 (-3566.2..4538.6) |
-| event | cut@5 | 124 | 8043.2 | -11339.0 | -3295.8 | 507.4 (-2337.3..3215.9) |
-| event-derived | cut-loud | 10 | 264.0 | -235.5 | 28.5 | 278.3 (-3893.4..3431.9) |
-| event-derived | cut-mae0.5 | 15 | 381.8 | -386.3 | -4.4 | 260.4 (-3395.5..2599.3) |
-| event-derived | cut-mae1 | 3 | 92.7 | -338.8 | -246.1 | 198.7 (-1214.6..1132.8) |
-| event-derived | cut@2 | 25 | 465.4 | -362.5 | 102.9 | 929.2 (-3603.9..4524.6) |
-| event-derived | cut@3 | 24 | 437.4 | -363.5 | 73.9 | 762.6 (-3566.2..4538.6) |
-| event-derived | cut@5 | 19 | 322.4 | -271.5 | 50.9 | 507.4 (-2337.3..3215.9) |
-| map | cut-loud | 72 | 5338.1 | -8290.1 | -2952.0 | 278.3 (-3893.4..3431.9) |
-| map | cut-mae0.5 | 100 | 7274.7 | -7524.4 | -249.7 | 260.4 (-3395.5..2599.3) |
-| map | cut-mae1 | 32 | 2071.6 | -704.2 | 1367.4 | 198.7 (-1214.6..1132.8) |
-| map | cut@2 | 111 | 8202.5 | -11202.4 | -2999.9 | 929.2 (-3603.9..4524.6) |
-| map | cut@3 | 93 | 6910.5 | -8208.7 | -1298.2 | 762.6 (-3566.2..4538.6) |
-| map | cut@5 | 76 | 5621.8 | -6399.1 | -777.3 | 507.4 (-2337.3..3215.9) |
-| retest | cut-loud | 62 | 4947.5 | -4896.6 | 50.9 | 278.3 (-3893.4..3431.9) |
-| retest | cut-mae0.5 | 121 | 8905.4 | -5935.0 | 2970.4 | 260.4 (-3395.5..2599.3) |
-| retest | cut-mae1 | 53 | 2809.7 | -1272.5 | 1537.2 | 198.7 (-1214.6..1132.8) |
-| retest | cut@2 | 96 | 7330.9 | -6177.6 | 1153.3 | 929.2 (-3603.9..4524.6) |
-| retest | cut@3 | 84 | 6224.3 | -4849.1 | 1375.2 | 762.6 (-3566.2..4538.6) |
-| retest | cut@5 | 66 | 4800.9 | -4119.1 | 681.8 | 507.4 (-2337.3..3215.9) |
-| structure | cut-loud | 68 | 3845.6 | -5777.0 | -1931.4 | 278.3 (-3893.4..3431.9) |
-| structure | cut-mae0.5 | 74 | 3978.6 | -5236.0 | -1257.4 | 260.4 (-3395.5..2599.3) |
-| structure | cut-mae1 | 25 | 990.3 | -1776.0 | -785.7 | 198.7 (-1214.6..1132.8) |
-| structure | cut@2 | 80 | 5112.0 | -3854.9 | 1257.1 | 929.2 (-3603.9..4524.6) |
-| structure | cut@3 | 68 | 4080.1 | -3239.4 | 840.7 | 762.6 (-3566.2..4538.6) |
-| structure | cut@5 | 58 | 3138.9 | -2116.9 | 1022.0 | 507.4 (-2337.3..3215.9) |
-| texture | cut-loud | 30 | 2506.6 | -1789.0 | 717.6 | 278.3 (-3893.4..3431.9) |
-| texture | cut-mae0.5 | 45 | 3107.9 | -1913.5 | 1194.3 | 260.4 (-3395.5..2599.3) |
-| texture | cut-mae1 | 16 | 956.6 | 0.0 | 956.6 | 198.7 (-1214.6..1132.8) |
-| texture | cut@2 | 50 | 4097.3 | -2828.5 | 1268.8 | 929.2 (-3603.9..4524.6) |
-| texture | cut@3 | 42 | 3639.5 | -1942.5 | 1697.0 | 762.6 (-3566.2..4538.6) |
-| texture | cut@5 | 34 | 2670.4 | -1826.5 | 843.9 | 507.4 (-2337.3..3215.9) |
-| trend | cut-loud | 39 | 2231.8 | -4728.7 | -2496.9 | 278.3 (-3893.4..3431.9) |
-| trend | cut-mae0.5 | 66 | 3305.8 | -5514.2 | -2208.4 | 260.4 (-3395.5..2599.3) |
-| trend | cut-mae1 | 17 | 656.7 | -1798.0 | -1141.3 | 198.7 (-1214.6..1132.8) |
-| trend | cut@2 | 99 | 5999.3 | -11264.0 | -5264.7 | 929.2 (-3603.9..4524.6) |
-| trend | cut@3 | 79 | 4929.7 | -6348.0 | -1418.3 | 762.6 (-3566.2..4538.6) |
-| trend | cut@5 | 64 | 3778.3 | -5019.1 | -1240.8 | 507.4 (-2337.3..3215.9) |
+| composite | cut-loud | 157 | 13635.4 | -12249.7 | 1385.7 | -1120.7 (-3630.4..3195.9) |
+| composite | cut-mae0.5 | 145 | 10666.5 | -8168.9 | 2497.6 | 42.8 (-5047.5..2613.7) |
+| composite | cut-mae1 | 53 | 2986.7 | -2058.2 | 928.5 | 508.1 (-683.9..1226.0) |
+| composite | cut@2 | 176 | 13968.3 | -14560.4 | -592.1 | -1344.5 (-5457.6..3966.5) |
+| composite | cut@3 | 149 | 11711.7 | -9387.6 | 2324.1 | -1250.3 (-4893.2..3252.6) |
+| composite | cut@5 | 112 | 8315.8 | -6818.1 | 1497.7 | -77.7 (-4495.0..2996.5) |
+| event | cut-loud | 204 | 16104.4 | -21776.3 | -5671.9 | -1120.7 (-3630.4..3195.9) |
+| event | cut-mae0.5 | 187 | 13407.7 | -14236.3 | -828.6 | 42.8 (-5047.5..2613.7) |
+| event | cut-mae1 | 71 | 4456.4 | -6027.6 | -1571.2 | 508.1 (-683.9..1226.0) |
+| event | cut@2 | 199 | 14970.8 | -18516.9 | -3546.2 | -1344.5 (-5457.6..3966.5) |
+| event | cut@3 | 173 | 12573.5 | -16033.5 | -3460.0 | -1250.3 (-4893.2..3252.6) |
+| event | cut@5 | 135 | 8634.8 | -14037.0 | -5402.2 | -77.7 (-4495.0..2996.5) |
+| event-derived | cut-loud | 10 | 264.0 | -235.5 | 28.5 | -1120.7 (-3630.4..3195.9) |
+| event-derived | cut-mae0.5 | 16 | 444.2 | -386.3 | 57.9 | 42.8 (-5047.5..2613.7) |
+| event-derived | cut-mae1 | 3 | 92.7 | -338.8 | -246.1 | 508.1 (-683.9..1226.0) |
+| event-derived | cut@2 | 28 | 574.9 | -400.5 | 174.4 | -1344.5 (-5457.6..3966.5) |
+| event-derived | cut@3 | 25 | 502.4 | -363.5 | 138.9 | -1250.3 (-4893.2..3252.6) |
+| event-derived | cut@5 | 20 | 398.4 | -271.5 | 126.9 | -77.7 (-4495.0..2996.5) |
+| map | cut-loud | 74 | 5458.3 | -9305.7 | -3847.4 | -1120.7 (-3630.4..3195.9) |
+| map | cut-mae0.5 | 105 | 7566.5 | -7794.1 | -227.7 | 42.8 (-5047.5..2613.7) |
+| map | cut-mae1 | 35 | 2247.3 | -940.5 | 1306.8 | 508.1 (-683.9..1226.0) |
+| map | cut@2 | 117 | 8823.3 | -11294.4 | -2471.1 | -1344.5 (-5457.6..3966.5) |
+| map | cut@3 | 99 | 7532.3 | -8292.2 | -759.9 | -1250.3 (-4893.2..3252.6) |
+| map | cut@5 | 80 | 5936.6 | -6466.6 | -530.0 | -77.7 (-4495.0..2996.5) |
+| retest | cut-loud | 66 | 5166.4 | -5835.6 | -669.2 | -1120.7 (-3630.4..3195.9) |
+| retest | cut-mae0.5 | 127 | 9436.9 | -6386.2 | 3050.8 | 42.8 (-5047.5..2613.7) |
+| retest | cut-mae1 | 56 | 3007.0 | -1272.5 | 1734.5 | 508.1 (-683.9..1226.0) |
+| retest | cut@2 | 102 | 7832.3 | -7054.6 | 777.7 | -1344.5 (-5457.6..3966.5) |
+| retest | cut@3 | 89 | 6695.8 | -5499.1 | 1196.7 | -1250.3 (-4893.2..3252.6) |
+| retest | cut@5 | 69 | 5175.0 | -4119.1 | 1055.9 | -77.7 (-4495.0..2996.5) |
+| structure | cut-loud | 71 | 4043.0 | -5830.0 | -1787.0 | -1120.7 (-3630.4..3195.9) |
+| structure | cut-mae0.5 | 77 | 4381.4 | -5236.0 | -854.6 | 42.8 (-5047.5..2613.7) |
+| structure | cut-mae1 | 25 | 990.3 | -1776.0 | -785.7 | 508.1 (-683.9..1226.0) |
+| structure | cut@2 | 89 | 6132.9 | -3890.9 | 2242.0 | -1344.5 (-5457.6..3966.5) |
+| structure | cut@3 | 75 | 5067.7 | -3239.4 | 1828.3 | -1250.3 (-4893.2..3252.6) |
+| structure | cut@5 | 63 | 3830.2 | -2116.9 | 1713.3 | -77.7 (-4495.0..2996.5) |
+| texture | cut-loud | 30 | 2506.6 | -1789.0 | 717.6 | -1120.7 (-3630.4..3195.9) |
+| texture | cut-mae0.5 | 48 | 3107.9 | -3772.4 | -664.5 | 42.8 (-5047.5..2613.7) |
+| texture | cut-mae1 | 17 | 956.6 | -423.3 | 533.3 | 508.1 (-683.9..1226.0) |
+| texture | cut@2 | 50 | 4097.3 | -2828.5 | 1268.8 | -1344.5 (-5457.6..3966.5) |
+| texture | cut@3 | 42 | 3639.5 | -1942.5 | 1697.0 | -1250.3 (-4893.2..3252.6) |
+| texture | cut@5 | 34 | 2670.4 | -1826.5 | 843.9 | -77.7 (-4495.0..2996.5) |
+| trend | cut-loud | 39 | 2231.8 | -4728.7 | -2496.9 | -1120.7 (-3630.4..3195.9) |
+| trend | cut-mae0.5 | 68 | 3390.6 | -5631.5 | -2240.9 | 42.8 (-5047.5..2613.7) |
+| trend | cut-mae1 | 17 | 656.7 | -1798.0 | -1141.3 | 508.1 (-683.9..1226.0) |
+| trend | cut@2 | 102 | 6337.0 | -11987.0 | -5650.0 | -1344.5 (-5457.6..3966.5) |
+| trend | cut@3 | 82 | 5267.9 | -7078.5 | -1810.6 | -1250.3 (-4893.2..3252.6) |
+| trend | cut@5 | 67 | 4109.5 | -5741.6 | -1632.1 | -77.7 (-4495.0..2996.5) |
 
 ### BE ladder + NEVER-AGAIN table (R-NOTRAIL base)
 
 | rung xATR | scratches | winners amputated (pts) | losses capped (pts saved) | net delta | floor med (min..max) | max MFE of eventual losers (xATR / pts) |
 |---|---|---|---|---|---|---|
-| 0.25 | 1724 | 511 (133626.5) | 1213 (130939.0) | -2687.5 | 178.0 (-5505.3..4089.7) | 0.328 / 21.0 |
-| 0.5 | 1455 | 431 (113435.1) | 1024 (108923.6) | -4511.4 | -155.4 (-3548.6..3210.0) | 0.499 / 15.0 |
-| 1 | 1058 | 293 (73592.9) | 765 (79316.8) | 5723.9 | 651.9 (-1871.6..2454.6) | 0.999 / 91.6 |
-| 1.5 | 811 | 227 (54327.5) | 584 (59540.1) | 5212.6 | 915.4 (-2349.8..2625.4) | 2.533 / 123.6 |
+| 0.25 | 1811 | 536 (142709.7) | 1275 (139545.6) | -3164.1 | -1959.3 (-7152.6..5705.6) | 0.328 / 21.0 |
+| 0.5 | 1531 | 450 (121178.8) | 1081 (116638.6) | -4540.2 | -286.5 (-6385.3..4624.4) | 0.499 / 15.0 |
+| 1 | 1118 | 307 (78504.4) | 811 (85033.1) | 6528.7 | 624.1 (-3764.4..4382.1) | 1.222 / 64.9 |
+| 1.5 | 859 | 238 (58757.5) | 621 (64275.0) | 5517.5 | 90.0 (-2982.1..3271.4) | 2.533 / 123.6 |
 
 ### Re-entry (BE@0.25 scratches, UNDEDUPED stream; the 5-bar dedup hides near re-fires — stated)
 
 | window min | scratched | re-fired | rate |
 |---|---|---|---|
-| 15 | 1724 | 307 | 0.178 |
-| 30 | 1724 | 422 | 0.245 |
-| 60 | 1724 | 579 | 0.336 |
+| 15 | 1811 | 325 | 0.179 |
+| 30 | 1811 | 445 | 0.246 |
+| 60 | 1811 | 608 | 0.336 |

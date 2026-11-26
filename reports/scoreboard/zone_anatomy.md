@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, register 114; the zone-census-v3 addendum, same weekly slot). PURPOSE: tests the zones' mechanism independently of signal conditioning — if anatomy is flat in-zone, v3's conditioning nulls are pre-explained; if anatomy shifts, the shifts are hypothesis material through the front door. Zones = the v3 anchor rung (x1.5; a x3 departure is an anchor departure at the same base). D1 included with the register-111 starvation verdict standing (cells print unmeasurable). BASE (register-47 method): out-of-zone bars session-standardized to the in-zone session mix; rel_volume and spread percentile are tod-matched by the engine baseline already. STATISTIC SHAPES (74-B): per-cell shift vs a two-sided in/out permutation null (100 pinned seeds, within-session); claims need >= 3-of-4 legs same-signed significant; single-leg findings route to per_market_watch.md wearing a selection-null. Measurable at >= 100 in-zone bars / 25 legs (implementer-proposed, FLAGGED). **HONESTY — the 1M label-study autocorrelation caveat: n counts BARS, and bars cluster within zone visits (the distinct zone/day counts print beside n); the permutation null treats bars as exchangeable, so per-cell significance is OVERSTATED by construction — a cell fed by one or two zones describes those days, not zones in general. The 3-of-4-leg rule is the real guard.** Ex-lockbox; sealed bars excluded. MINT-ON-LIFT ONLY.
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, register 114; the zone-census-v3 addendum, same weekly slot). PURPOSE: tests the zones' mechanism independently of signal conditioning — if anatomy is flat in-zone, v3's conditioning nulls are pre-explained; if anatomy shifts, the shifts are hypothesis material through the front door. Zones = the v3 anchor rung (x1.5; a x3 departure is an anchor departure at the same base). D1 included with the register-111 starvation verdict standing (cells print unmeasurable). BASE (register-47 method): out-of-zone bars session-standardized to the in-zone session mix; rel_volume and spread percentile are tod-matched by the engine baseline already. STATISTIC SHAPES (74-B): per-cell shift vs a two-sided in/out permutation null (100 pinned seeds, within-session); claims need >= 3-of-4 legs same-signed significant; single-leg findings route to per_market_watch.md wearing a selection-null. Measurable at >= 100 in-zone bars / 25 legs (implementer-proposed, FLAGGED). **HONESTY — the 1M label-study autocorrelation caveat: n counts BARS, and bars cluster within zone visits (the distinct zone/day counts print beside n); the permutation null treats bars as exchangeable, so per-cell significance is OVERSTATED by construction — a cell fed by one or two zones describes those days, not zones in general. The 3-of-4-leg rule is the real guard.** Ex-lockbox; sealed bars excluded. MINT-ON-LIFT ONLY.
 
 ## uk100fut
 
@@ -19,17 +19,17 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, regis
 | 4h | D | backtest | phase_flip_rate (per 100 bars) | 778 (1z/2d) | 4.627 | 3.724 | +0.904 | 1.312 | 78.0 | no |
 | 4h | D | backtest | svol15_median (signed vol) | 778 (1z/2d) | -12.0 | 3.869 | -15.869 | 13.245 | 98.0 | YES |
 | 4h | D | backtest | svol_sess_median (signed vol) | 778 (1z/2d) | 111.5 | 396.24 | -284.74 | 108.781 | 100.0 | YES |
-| 4h | D | forward | rel_volume_median (x tod-normal) | 1106 (2z/6d) | 1.486 | 0.973 | +0.513 | 0.042 | 100.0 | YES |
-| 4h | D | forward | loud_rate (% bars) | 1106 (2z/6d) | 49.277 | 21.568 | +27.709 | 2.419 | 100.0 | YES |
-| 4h | D | forward | spread_pctile_median (pctile) | 1074 (2z/6d) | 75.0 | 59.864 | +15.136 | 5.168 | 100.0 | YES |
-| 4h | D | forward | narrow_loud_share (% classified) | 1106 (2z/6d) | 20.976 | 8.574 | +12.403 | 1.479 | 100.0 | YES |
-| 4h | D | forward | test_rate (per 100 bars) | 1106 (2z/6d) | 1.085 | 0.763 | +0.322 | 0.507 | 78.0 | no |
-| 4h | D | forward | nd_rate (per 100 bars) | 1106 (2z/6d) | 0.814 | 6.535 | -5.721 | 1.45 | 100.0 | YES |
-| 4h | D | forward | ns_rate (per 100 bars) | 1106 (2z/6d) | 0.633 | 6.239 | -5.606 | 1.565 | 100.0 | YES |
-| 4h | D | forward | climax_rate (per 100 bars) | 1106 (2z/6d) | 0.904 | 0.704 | +0.201 | 0.567 | 57.0 | no |
-| 4h | D | forward | phase_flip_rate (per 100 bars) | 1106 (2z/6d) | 3.436 | 3.805 | -0.369 | 1.192 | 46.0 | no |
-| 4h | D | forward | svol15_median (signed vol) | 1106 (2z/6d) | -35.0 | 6.512 | -41.512 | 8.208 | 100.0 | YES |
-| 4h | D | forward | svol_sess_median (signed vol) | 1106 (2z/6d) | -784.0 | 407.557 | -1191.56 | 183.467 | 100.0 | YES |
+| 4h | D | forward | rel_volume_median (x tod-normal) | 1106 (2z/6d) | 1.486 | 0.937 | +0.549 | 0.045 | 100.0 | YES |
+| 4h | D | forward | loud_rate (% bars) | 1106 (2z/6d) | 49.277 | 20.333 | +28.944 | 2.43 | 100.0 | YES |
+| 4h | D | forward | spread_pctile_median (pctile) | 1074 (2z/6d) | 75.0 | 57.175 | +17.825 | 3.16 | 100.0 | YES |
+| 4h | D | forward | narrow_loud_share (% classified) | 1106 (2z/6d) | 20.976 | 8.098 | +12.878 | 1.616 | 100.0 | YES |
+| 4h | D | forward | test_rate (per 100 bars) | 1106 (2z/6d) | 1.085 | 0.717 | +0.368 | 0.368 | 97.0 | YES |
+| 4h | D | forward | nd_rate (per 100 bars) | 1106 (2z/6d) | 0.814 | 7.345 | -6.531 | 1.488 | 100.0 | YES |
+| 4h | D | forward | ns_rate (per 100 bars) | 1106 (2z/6d) | 0.633 | 6.979 | -6.346 | 1.365 | 100.0 | YES |
+| 4h | D | forward | climax_rate (per 100 bars) | 1106 (2z/6d) | 0.904 | 0.66 | +0.244 | 0.491 | 77.0 | no |
+| 4h | D | forward | phase_flip_rate (per 100 bars) | 1106 (2z/6d) | 3.436 | 3.811 | -0.375 | 1.104 | 48.0 | no |
+| 4h | D | forward | svol15_median (signed vol) | 1106 (2z/6d) | -35.0 | 7.291 | -42.291 | 7.57 | 100.0 | YES |
+| 4h | D | forward | svol_sess_median (signed vol) | 1106 (2z/6d) | -784.0 | 376.521 | -1160.52 | 174.304 | 100.0 | YES |
 
 (unmeasurable cells this leg: 82 — thin in-zone populations print in the JSON with their counts)
 
@@ -37,30 +37,30 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, regis
 
 | tf | side | window | metric | in n (zones/days) | in | matched base | shift | null p95 (abs) | pct vs null | significant |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 4h | D | forward | rel_volume_median (x tod-normal) | 565 (2z/2d) | 1.122 | 0.999 | +0.123 | 0.052 | 100.0 | YES |
-| 4h | D | forward | loud_rate (% bars) | 565 (2z/2d) | 20.177 | 21.497 | -1.32 | 3.108 | 61.0 | no |
-| 4h | D | forward | spread_pctile_median (pctile) | 527 (2z/2d) | 56.25 | 62.5 | -6.25 | 6.25 | 91.0 | no |
-| 4h | D | forward | narrow_loud_share (% classified) | 565 (2z/2d) | 11.327 | 7.936 | +3.392 | 2.129 | 100.0 | YES |
-| 4h | D | forward | test_rate (per 100 bars) | 565 (2z/2d) | 0.354 | 0.589 | -0.235 | 0.595 | 60.0 | no |
-| 4h | D | forward | nd_rate (per 100 bars) | 565 (2z/2d) | 3.894 | 6.49 | -2.596 | 1.701 | 100.0 | YES |
-| 4h | D | forward | ns_rate (per 100 bars) | 565 (2z/2d) | 4.779 | 6.369 | -1.59 | 1.656 | 88.0 | no |
-| 4h | D | forward | climax_rate (per 100 bars) | 565 (2z/2d) | 0.531 | 0.735 | -0.204 | 0.694 | 54.0 | no |
-| 4h | D | forward | phase_flip_rate (per 100 bars) | 565 (2z/2d) | 3.363 | 4.233 | -0.87 | 1.595 | 70.0 | no |
-| 4h | D | forward | svol15_median (signed vol) | 565 (2z/2d) | -75.0 | -15.589 | -59.411 | 37.792 | 100.0 | YES |
-| 4h | D | forward | svol_sess_median (signed vol) | 565 (2z/2d) | -14840.0 | 88.127 | -14928.1 | 676.868 | 100.0 | YES |
-| 4h | S | forward | rel_volume_median (x tod-normal) | 4411 (3z/13d) | 0.917 | 1.025 | -0.108 | 0.024 | 100.0 | YES |
-| 4h | S | forward | loud_rate (% bars) | 4411 (3z/13d) | 16.255 | 21.494 | -5.239 | 1.259 | 100.0 | YES |
+| 4h | D | forward | rel_volume_median (x tod-normal) | 565 (2z/2d) | 1.122 | 0.963 | +0.159 | 0.052 | 100.0 | YES |
+| 4h | D | forward | loud_rate (% bars) | 565 (2z/2d) | 20.177 | 20.143 | +0.034 | 3.19 | 0.0 | no |
+| 4h | D | forward | spread_pctile_median (pctile) | 527 (2z/2d) | 56.25 | 62.5 | -6.25 | 6.25 | 90.0 | no |
+| 4h | D | forward | narrow_loud_share (% classified) | 565 (2z/2d) | 11.327 | 7.404 | +3.923 | 2.173 | 100.0 | YES |
+| 4h | D | forward | test_rate (per 100 bars) | 565 (2z/2d) | 0.354 | 0.561 | -0.207 | 0.688 | 60.0 | no |
+| 4h | D | forward | nd_rate (per 100 bars) | 565 (2z/2d) | 3.894 | 7.344 | -3.45 | 2.021 | 99.0 | YES |
+| 4h | D | forward | ns_rate (per 100 bars) | 565 (2z/2d) | 4.779 | 7.04 | -2.261 | 2.277 | 94.0 | no |
+| 4h | D | forward | climax_rate (per 100 bars) | 565 (2z/2d) | 0.531 | 0.689 | -0.158 | 0.696 | 31.0 | no |
+| 4h | D | forward | phase_flip_rate (per 100 bars) | 565 (2z/2d) | 3.363 | 4.259 | -0.896 | 1.629 | 65.0 | no |
+| 4h | D | forward | svol15_median (signed vol) | 565 (2z/2d) | -75.0 | -7.581 | -67.419 | 32.114 | 100.0 | YES |
+| 4h | D | forward | svol_sess_median (signed vol) | 565 (2z/2d) | -14840.0 | 319.342 | -15159.3 | 578.644 | 100.0 | YES |
+| 4h | S | forward | rel_volume_median (x tod-normal) | 4411 (3z/13d) | 0.917 | 0.986 | -0.069 | 0.023 | 100.0 | YES |
+| 4h | S | forward | loud_rate (% bars) | 4411 (3z/13d) | 16.255 | 19.981 | -3.726 | 1.257 | 100.0 | YES |
 | 4h | S | forward | spread_pctile_median (pctile) | 3911 (3z/13d) | 50.0 | 62.5 | -12.5 | 0.0 | 100.0 | YES |
-| 4h | S | forward | narrow_loud_share (% classified) | 4411 (3z/13d) | 6.144 | 8.732 | -2.588 | 0.807 | 100.0 | YES |
-| 4h | S | forward | test_rate (per 100 bars) | 4411 (3z/13d) | 0.748 | 0.524 | +0.224 | 0.211 | 96.0 | YES |
-| 4h | S | forward | nd_rate (per 100 bars) | 4411 (3z/13d) | 8.751 | 6.143 | +2.607 | 0.643 | 100.0 | YES |
-| 4h | S | forward | ns_rate (per 100 bars) | 4411 (3z/13d) | 7.481 | 6.007 | +1.474 | 0.607 | 100.0 | YES |
-| 4h | S | forward | climax_rate (per 100 bars) | 4411 (3z/13d) | 0.952 | 0.673 | +0.279 | 0.223 | 98.0 | YES |
-| 4h | S | forward | phase_flip_rate (per 100 bars) | 4486 (3z/13d) | 4.481 | 4.37 | +0.111 | 0.674 | 30.0 | no |
-| 4h | S | forward | svol15_median (signed vol) | 4486 (3z/13d) | 25.5 | -17.242 | +42.742 | 30.961 | 100.0 | YES |
-| 4h | S | forward | svol_sess_median (signed vol) | 4486 (3z/13d) | 5465.0 | 145.147 | +5319.85 | 314.058 | 100.0 | YES |
-| 4h | S | forward | velocity_arriving (pts/bar) | 44 | 4.016 | 4.516 | -0.501 | 1.225 | 60.0 | no |
-| 4h | S | forward | velocity_departing (pts/bar) | 44 | 4.724 | 4.035 | +0.689 | 0.869 | 87.0 | no |
+| 4h | S | forward | narrow_loud_share (% classified) | 4411 (3z/13d) | 6.144 | 8.106 | -1.962 | 0.775 | 100.0 | YES |
+| 4h | S | forward | test_rate (per 100 bars) | 4411 (3z/13d) | 0.748 | 0.502 | +0.246 | 0.226 | 96.0 | YES |
+| 4h | S | forward | nd_rate (per 100 bars) | 4411 (3z/13d) | 8.751 | 6.961 | +1.79 | 0.896 | 100.0 | YES |
+| 4h | S | forward | ns_rate (per 100 bars) | 4411 (3z/13d) | 7.481 | 6.741 | +0.74 | 0.766 | 94.0 | no |
+| 4h | S | forward | climax_rate (per 100 bars) | 4411 (3z/13d) | 0.952 | 0.632 | +0.32 | 0.25 | 99.0 | YES |
+| 4h | S | forward | phase_flip_rate (per 100 bars) | 4486 (3z/13d) | 4.481 | 4.39 | +0.091 | 0.63 | 22.0 | no |
+| 4h | S | forward | svol15_median (signed vol) | 4486 (3z/13d) | 25.5 | -10.714 | +36.214 | 27.495 | 100.0 | YES |
+| 4h | S | forward | svol_sess_median (signed vol) | 4486 (3z/13d) | 5465.0 | 332.331 | +5132.67 | 428.854 | 100.0 | YES |
+| 4h | S | forward | velocity_arriving (pts/bar) | 44 | 4.016 | 4.553 | -0.538 | 1.191 | 64.0 | no |
+| 4h | S | forward | velocity_departing (pts/bar) | 44 | 4.724 | 4.075 | +0.649 | 1.104 | 76.0 | no |
 
 (unmeasurable cells this leg: 80 — thin in-zone populations print in the JSON with their counts)
 
@@ -68,17 +68,17 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, regis
 
 | tf | side | window | metric | in n (zones/days) | in | matched base | shift | null p95 (abs) | pct vs null | significant |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 4h | D | forward | rel_volume_median (x tod-normal) | 146 (2z/2d) | 1.531 | 1.027 | +0.505 | 0.093 | 100.0 | YES |
-| 4h | D | forward | loud_rate (% bars) | 146 (2z/2d) | 54.11 | 22.191 | +31.918 | 5.954 | 100.0 | YES |
-| 4h | D | forward | spread_pctile_median (pctile) | 146 (2z/2d) | 75.0 | 62.5 | +12.5 | 12.5 | 84.0 | no |
-| 4h | D | forward | narrow_loud_share (% classified) | 146 (2z/2d) | 18.493 | 8.377 | +10.116 | 4.355 | 100.0 | YES |
-| 4h | D | forward | test_rate (per 100 bars) | 146 (2z/2d) | 0.0 | 0.229 | -0.229 | 0.459 | 0.0 | no |
-| 4h | D | forward | nd_rate (per 100 bars) | 146 (2z/2d) | 0.685 | 7.532 | -6.847 | 4.788 | 99.0 | YES |
-| 4h | D | forward | ns_rate (per 100 bars) | 146 (2z/2d) | 0.0 | 7.462 | -7.462 | 4.036 | 100.0 | YES |
-| 4h | D | forward | climax_rate (per 100 bars) | 146 (2z/2d) | 0.0 | 0.358 | -0.358 | 1.019 | 29.0 | no |
-| 4h | D | forward | phase_flip_rate (per 100 bars) | 146 (2z/2d) | 4.11 | 4.545 | -0.435 | 3.215 | 16.0 | no |
-| 4h | D | forward | svol15_median (signed vol) | 146 (2z/2d) | -551.0 | -13.688 | -537.312 | 319.408 | 100.0 | YES |
-| 4h | D | forward | svol_sess_median (signed vol) | 146 (2z/2d) | -9636.5 | 46.418 | -9682.92 | 1322.749 | 100.0 | YES |
+| 4h | D | forward | rel_volume_median (x tod-normal) | 146 (2z/2d) | 1.531 | 1.002 | +0.529 | 0.113 | 100.0 | YES |
+| 4h | D | forward | loud_rate (% bars) | 146 (2z/2d) | 54.11 | 21.102 | +33.008 | 6.926 | 100.0 | YES |
+| 4h | D | forward | spread_pctile_median (pctile) | 146 (2z/2d) | 75.0 | 62.5 | +12.5 | 12.5 | 86.0 | no |
+| 4h | D | forward | narrow_loud_share (% classified) | 146 (2z/2d) | 18.493 | 7.992 | +10.501 | 4.659 | 100.0 | YES |
+| 4h | D | forward | test_rate (per 100 bars) | 146 (2z/2d) | 0.0 | 0.226 | -0.226 | 0.497 | 0.0 | no |
+| 4h | D | forward | nd_rate (per 100 bars) | 146 (2z/2d) | 0.685 | 7.879 | -7.194 | 3.753 | 100.0 | YES |
+| 4h | D | forward | ns_rate (per 100 bars) | 146 (2z/2d) | 0.0 | 7.738 | -7.738 | 4.314 | 100.0 | YES |
+| 4h | D | forward | climax_rate (per 100 bars) | 146 (2z/2d) | 0.0 | 0.337 | -0.337 | 1.04 | 0.0 | no |
+| 4h | D | forward | phase_flip_rate (per 100 bars) | 146 (2z/2d) | 4.11 | 4.542 | -0.432 | 3.706 | 14.0 | no |
+| 4h | D | forward | svol15_median (signed vol) | 146 (2z/2d) | -551.0 | -28.945 | -522.055 | 233.641 | 100.0 | YES |
+| 4h | D | forward | svol_sess_median (signed vol) | 146 (2z/2d) | -9636.5 | 105.743 | -9742.24 | 1089.122 | 100.0 | YES |
 | 4h | S | backtest | rel_volume_median (x tod-normal) | 1199 (1z/3d) | 0.793 | 1.218 | -0.425 | 0.038 | 100.0 | YES |
 | 4h | S | backtest | loud_rate (% bars) | 1199 (1z/3d) | 5.922 | 27.688 | -21.766 | 2.561 | 100.0 | YES |
 | 4h | S | backtest | spread_pctile_median (pctile) | 1003 (1z/3d) | 50.0 | 68.654 | -18.654 | 4.086 | 100.0 | YES |
@@ -90,17 +90,17 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, regis
 | 4h | S | backtest | phase_flip_rate (per 100 bars) | 1199 (1z/3d) | 4.587 | 4.367 | +0.22 | 1.278 | 23.0 | no |
 | 4h | S | backtest | svol15_median (signed vol) | 1199 (1z/3d) | 56.0 | -88.335 | +144.335 | 183.429 | 93.0 | no |
 | 4h | S | backtest | svol_sess_median (signed vol) | 1199 (1z/3d) | 8457.0 | -2822.756 | +11279.8 | 1023.759 | 100.0 | YES |
-| 4h | S | forward | rel_volume_median (x tod-normal) | 1275 (4z/9d) | 1.019 | 0.966 | +0.052 | 0.032 | 100.0 | YES |
-| 4h | S | forward | loud_rate (% bars) | 1275 (4z/9d) | 20.941 | 20.198 | +0.744 | 2.423 | 45.0 | no |
-| 4h | S | forward | spread_pctile_median (pctile) | 1171 (4z/9d) | 62.5 | 62.5 | +0 | 0.0 | 0.0 | no |
-| 4h | S | forward | narrow_loud_share (% classified) | 1275 (4z/9d) | 5.961 | 6.302 | -0.341 | 1.442 | 33.0 | no |
-| 4h | S | forward | test_rate (per 100 bars) | 1275 (4z/9d) | 0.235 | 0.255 | -0.02 | 0.298 | 0.0 | no |
-| 4h | S | forward | nd_rate (per 100 bars) | 1275 (4z/9d) | 5.333 | 8.358 | -3.025 | 1.534 | 100.0 | YES |
-| 4h | S | forward | ns_rate (per 100 bars) | 1275 (4z/9d) | 5.804 | 8.127 | -2.323 | 1.539 | 100.0 | YES |
-| 4h | S | forward | climax_rate (per 100 bars) | 1275 (4z/9d) | 0.706 | 0.584 | +0.121 | 0.44 | 52.0 | no |
-| 4h | S | forward | phase_flip_rate (per 100 bars) | 1275 (4z/9d) | 4.314 | 4.631 | -0.318 | 1.213 | 44.0 | no |
-| 4h | S | forward | svol15_median (signed vol) | 1275 (4z/9d) | 46.0 | -72.101 | +118.101 | 151.005 | 86.0 | no |
-| 4h | S | forward | svol_sess_median (signed vol) | 1275 (4z/9d) | 4294.0 | -1300.024 | +5594.02 | 1088.115 | 100.0 | YES |
+| 4h | S | forward | rel_volume_median (x tod-normal) | 1922 (5z/10d) | 0.86 | 0.964 | -0.104 | 0.024 | 100.0 | YES |
+| 4h | S | forward | loud_rate (% bars) | 1922 (5z/10d) | 13.944 | 19.202 | -5.258 | 1.638 | 100.0 | YES |
+| 4h | S | forward | spread_pctile_median (pctile) | 1675 (5z/10d) | 50.0 | 62.5 | -12.5 | 0.0 | 100.0 | YES |
+| 4h | S | forward | narrow_loud_share (% classified) | 1922 (5z/10d) | 4.006 | 6.425 | -2.418 | 1.266 | 100.0 | YES |
+| 4h | S | forward | test_rate (per 100 bars) | 1922 (5z/10d) | 0.156 | 0.264 | -0.108 | 0.218 | 59.0 | no |
+| 4h | S | forward | nd_rate (per 100 bars) | 1922 (5z/10d) | 11.863 | 8.248 | +3.614 | 1.048 | 100.0 | YES |
+| 4h | S | forward | ns_rate (per 100 bars) | 1922 (5z/10d) | 10.614 | 8.032 | +2.582 | 1.146 | 100.0 | YES |
+| 4h | S | forward | climax_rate (per 100 bars) | 1922 (5z/10d) | 0.468 | 0.547 | -0.079 | 0.294 | 35.0 | no |
+| 4h | S | forward | phase_flip_rate (per 100 bars) | 1922 (5z/10d) | 4.318 | 4.634 | -0.315 | 0.961 | 44.0 | no |
+| 4h | S | forward | svol15_median (signed vol) | 1922 (5z/10d) | 248.5 | -55.22 | +303.72 | 121.519 | 100.0 | YES |
+| 4h | S | forward | svol_sess_median (signed vol) | 1922 (5z/10d) | 9389.0 | -1323.556 | +10712.6 | 967.152 | 100.0 | YES |
 
 (unmeasurable cells this leg: 71 — thin in-zone populations print in the JSON with their counts)
 
@@ -108,17 +108,17 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, regis
 
 | tf | side | window | metric | in n (zones/days) | in | matched base | shift | null p95 (abs) | pct vs null | significant |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 4h | D | forward | rel_volume_median (x tod-normal) | 1891 (2z/6d) | 1.299 | 0.98 | +0.32 | 0.03 | 100.0 | YES |
-| 4h | D | forward | loud_rate (% bars) | 1891 (2z/6d) | 40.666 | 23.554 | +17.112 | 1.916 | 100.0 | YES |
-| 4h | D | forward | spread_pctile_median (pctile) | 1818 (2z/6d) | 68.75 | 62.5 | +6.25 | 0.156 | 97.0 | YES |
-| 4h | D | forward | narrow_loud_share (% classified) | 1891 (2z/6d) | 16.446 | 8.816 | +7.631 | 1.298 | 100.0 | YES |
-| 4h | D | forward | test_rate (per 100 bars) | 1891 (2z/6d) | 1.322 | 0.627 | +0.695 | 0.339 | 100.0 | YES |
-| 4h | D | forward | nd_rate (per 100 bars) | 1891 (2z/6d) | 2.433 | 7.557 | -5.125 | 1.184 | 100.0 | YES |
-| 4h | D | forward | ns_rate (per 100 bars) | 1891 (2z/6d) | 2.115 | 7.234 | -5.119 | 0.909 | 100.0 | YES |
-| 4h | D | forward | climax_rate (per 100 bars) | 1891 (2z/6d) | 1.957 | 0.921 | +1.036 | 0.433 | 100.0 | YES |
-| 4h | D | forward | phase_flip_rate (per 100 bars) | 1891 (2z/6d) | 4.495 | 4.151 | +0.344 | 1.051 | 48.0 | no |
-| 4h | D | forward | svol15_median (signed vol) | 1891 (2z/6d) | -8.0 | 3.442 | -11.442 | 20.977 | 70.0 | no |
-| 4h | D | forward | svol_sess_median (signed vol) | 1891 (2z/6d) | -978.0 | 48.364 | -1026.36 | 227.673 | 100.0 | YES |
+| 4h | D | forward | rel_volume_median (x tod-normal) | 1891 (2z/6d) | 1.299 | 0.947 | +0.352 | 0.032 | 100.0 | YES |
+| 4h | D | forward | loud_rate (% bars) | 1891 (2z/6d) | 40.666 | 22.323 | +18.344 | 1.889 | 100.0 | YES |
+| 4h | D | forward | spread_pctile_median (pctile) | 1818 (2z/6d) | 68.75 | 62.5 | +6.25 | 6.25 | 87.0 | no |
+| 4h | D | forward | narrow_loud_share (% classified) | 1891 (2z/6d) | 16.446 | 8.398 | +8.049 | 1.197 | 100.0 | YES |
+| 4h | D | forward | test_rate (per 100 bars) | 1891 (2z/6d) | 1.322 | 0.595 | +0.728 | 0.357 | 100.0 | YES |
+| 4h | D | forward | nd_rate (per 100 bars) | 1891 (2z/6d) | 2.433 | 8.418 | -5.985 | 1.159 | 100.0 | YES |
+| 4h | D | forward | ns_rate (per 100 bars) | 1891 (2z/6d) | 2.115 | 7.979 | -5.864 | 1.099 | 100.0 | YES |
+| 4h | D | forward | climax_rate (per 100 bars) | 1891 (2z/6d) | 1.957 | 0.872 | +1.085 | 0.485 | 100.0 | YES |
+| 4h | D | forward | phase_flip_rate (per 100 bars) | 1891 (2z/6d) | 4.495 | 4.184 | +0.311 | 1.023 | 43.0 | no |
+| 4h | D | forward | svol15_median (signed vol) | 1891 (2z/6d) | -8.0 | 5.201 | -13.201 | 19.925 | 81.0 | no |
+| 4h | D | forward | svol_sess_median (signed vol) | 1891 (2z/6d) | -978.0 | 57.246 | -1035.25 | 185.612 | 100.0 | YES |
 | 4h | S | backtest | rel_volume_median (x tod-normal) | 613 (1z/2d) | 0.413 | 1.127 | -0.715 | 0.078 | 100.0 | YES |
 | 4h | S | backtest | loud_rate (% bars) | 613 (1z/2d) | 2.121 | 31.226 | -29.106 | 3.548 | 100.0 | YES |
 | 4h | S | backtest | spread_pctile_median (pctile) | 465 (1z/2d) | 37.5 | 63.09 | -25.59 | 4.841 | 100.0 | YES |
@@ -130,19 +130,19 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, regis
 | 4h | S | backtest | phase_flip_rate (per 100 bars) | 613 (1z/2d) | 5.22 | 3.995 | +1.226 | 1.6 | 85.0 | no |
 | 4h | S | backtest | svol15_median (signed vol) | 613 (1z/2d) | 49.0 | 4.127 | +44.873 | 27.176 | 100.0 | YES |
 | 4h | S | backtest | svol_sess_median (signed vol) | 613 (1z/2d) | 2024.0 | -78.033 | +2102.03 | 283.988 | 100.0 | YES |
-| 4h | S | forward | rel_volume_median (x tod-normal) | 1772 (5z/12d) | 0.942 | 0.979 | -0.037 | 0.044 | 93.0 | no |
-| 4h | S | forward | loud_rate (% bars) | 1772 (5z/12d) | 16.704 | 24.85 | -8.146 | 1.84 | 100.0 | YES |
-| 4h | S | forward | spread_pctile_median (pctile) | 1653 (5z/12d) | 62.5 | 62.5 | +0 | 0.0 | 0.0 | no |
-| 4h | S | forward | narrow_loud_share (% classified) | 1772 (5z/12d) | 6.151 | 9.327 | -3.176 | 1.365 | 100.0 | YES |
-| 4h | S | forward | test_rate (per 100 bars) | 1772 (5z/12d) | 0.677 | 0.734 | -0.056 | 0.409 | 23.0 | no |
-| 4h | S | forward | nd_rate (per 100 bars) | 1772 (5z/12d) | 6.885 | 7.72 | -0.835 | 1.31 | 78.0 | no |
-| 4h | S | forward | ns_rate (per 100 bars) | 1772 (5z/12d) | 6.659 | 7.503 | -0.844 | 1.215 | 81.0 | no |
-| 4h | S | forward | climax_rate (per 100 bars) | 1772 (5z/12d) | 0.621 | 0.86 | -0.239 | 0.36 | 70.0 | no |
-| 4h | S | forward | phase_flip_rate (per 100 bars) | 1772 (5z/12d) | 3.95 | 4.102 | -0.151 | 0.85 | 25.0 | no |
-| 4h | S | forward | svol15_median (signed vol) | 1772 (5z/12d) | 62.5 | -2.713 | +65.213 | 17.588 | 100.0 | YES |
-| 4h | S | forward | svol_sess_median (signed vol) | 1772 (5z/12d) | 2263.0 | -116.809 | +2379.81 | 153.096 | 100.0 | YES |
-| 4h | S | forward | velocity_arriving (pts/bar) | 40 | 7.197 | 7.151 | +0.046 | 2.8 | 3.0 | no |
-| 4h | S | forward | velocity_departing (pts/bar) | 40 | 6.017 | 7.324 | -1.307 | 2.542 | 57.0 | no |
+| 4h | S | forward | rel_volume_median (x tod-normal) | 1772 (5z/12d) | 0.942 | 0.947 | -0.005 | 0.035 | 15.0 | no |
+| 4h | S | forward | loud_rate (% bars) | 1772 (5z/12d) | 16.704 | 23.63 | -6.926 | 1.913 | 100.0 | YES |
+| 4h | S | forward | spread_pctile_median (pctile) | 1653 (5z/12d) | 62.5 | 62.5 | +0 | 6.25 | 0.0 | no |
+| 4h | S | forward | narrow_loud_share (% classified) | 1772 (5z/12d) | 6.151 | 8.929 | -2.778 | 1.522 | 100.0 | YES |
+| 4h | S | forward | test_rate (per 100 bars) | 1772 (5z/12d) | 0.677 | 0.697 | -0.02 | 0.45 | 12.0 | no |
+| 4h | S | forward | nd_rate (per 100 bars) | 1772 (5z/12d) | 6.885 | 8.54 | -1.655 | 1.259 | 99.0 | YES |
+| 4h | S | forward | ns_rate (per 100 bars) | 1772 (5z/12d) | 6.659 | 8.231 | -1.572 | 1.38 | 99.0 | YES |
+| 4h | S | forward | climax_rate (per 100 bars) | 1772 (5z/12d) | 0.621 | 0.818 | -0.197 | 0.385 | 65.0 | no |
+| 4h | S | forward | phase_flip_rate (per 100 bars) | 1772 (5z/12d) | 3.95 | 4.124 | -0.173 | 0.984 | 24.0 | no |
+| 4h | S | forward | svol15_median (signed vol) | 1772 (5z/12d) | 62.5 | -2.932 | +65.432 | 16.64 | 100.0 | YES |
+| 4h | S | forward | svol_sess_median (signed vol) | 1772 (5z/12d) | 2263.0 | -70.555 | +2333.55 | 166.279 | 100.0 | YES |
+| 4h | S | forward | velocity_arriving (pts/bar) | 40 | 7.197 | 7.288 | -0.091 | 2.421 | 4.0 | no |
+| 4h | S | forward | velocity_departing (pts/bar) | 40 | 6.017 | 7.465 | -1.448 | 2.603 | 62.0 | no |
 
 (unmeasurable cells this leg: 69 — thin in-zone populations print in the JSON with their counts)
 
@@ -150,61 +150,60 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_zone_anatomy, regis
 
 | tf | side | window | metric | legs | shifts |
 |---|---|---|---|---|---|
-| 4h | D | forward | loud_rate | uk100fut, nas100fut, us30fut | +27.709, +31.918, +17.112 |
-| 4h | D | forward | narrow_loud_share | uk100fut, ger40fut, nas100fut, us30fut | +12.403, +3.392, +10.116, +7.631 |
-| 4h | D | forward | nd_rate | uk100fut, ger40fut, nas100fut, us30fut | -5.721, -2.596, -6.847, -5.125 |
-| 4h | D | forward | ns_rate | uk100fut, nas100fut, us30fut | -5.606, -7.462, -5.119 |
-| 4h | D | forward | rel_volume_median | uk100fut, ger40fut, nas100fut, us30fut | +0.513, +0.123, +0.505, +0.32 |
-| 4h | D | forward | svol15_median | uk100fut, ger40fut, nas100fut | -41.512, -59.411, -537.312 |
-| 4h | D | forward | svol_sess_median | uk100fut, ger40fut, nas100fut, us30fut | -1191.56, -14928.1, -9682.92, -1026.36 |
-| 4h | S | forward | svol_sess_median | ger40fut, nas100fut, us30fut | +5319.85, +5594.02, +2379.81 |
+| 4h | D | forward | loud_rate | uk100fut, nas100fut, us30fut | +28.944, +33.008, +18.344 |
+| 4h | D | forward | narrow_loud_share | uk100fut, ger40fut, nas100fut, us30fut | +12.878, +3.923, +10.501, +8.049 |
+| 4h | D | forward | nd_rate | uk100fut, ger40fut, nas100fut, us30fut | -6.531, -3.45, -7.194, -5.985 |
+| 4h | D | forward | ns_rate | uk100fut, nas100fut, us30fut | -6.346, -7.738, -5.864 |
+| 4h | D | forward | rel_volume_median | uk100fut, ger40fut, nas100fut, us30fut | +0.549, +0.159, +0.529, +0.352 |
+| 4h | D | forward | svol15_median | uk100fut, ger40fut, nas100fut | -42.291, -67.419, -522.055 |
+| 4h | D | forward | svol_sess_median | uk100fut, ger40fut, nas100fut, us30fut | -1160.52, -15159.3, -9742.24, -1035.25 |
+| 4h | S | forward | loud_rate | ger40fut, nas100fut, us30fut | -3.726, -5.258, -6.926 |
+| 4h | S | forward | narrow_loud_share | ger40fut, nas100fut, us30fut | -1.962, -2.418, -2.778 |
+| 4h | S | forward | svol15_median | ger40fut, nas100fut, us30fut | +36.214, +303.72, +65.432 |
+| 4h | S | forward | svol_sess_median | ger40fut, nas100fut, us30fut | +5132.67, +10712.6, +2333.55 |
 
 ## Single-leg findings (routed to per_market_watch.md with selection-nulls; listed, never rules)
 
 | instrument | tf | side | window | metric | shift | pct vs null | sel-pct | beats selection |
 |---|---|---|---|---|---|---|---|---|
 | uk100fut | 4h | D | backtest | rel_volume_median | +0.228 | 100.0 | 100.0 | YES |
-| uk100fut | 4h | D | backtest | loud_rate | +3.74 | 100.0 | 91.0 | no |
-| uk100fut | 4h | D | backtest | narrow_loud_share | +4.5 | 100.0 | 100.0 | YES |
+| uk100fut | 4h | D | backtest | loud_rate | +3.74 | 100.0 | 88.0 | no |
+| uk100fut | 4h | D | backtest | narrow_loud_share | +4.5 | 100.0 | 98.0 | YES |
 | uk100fut | 4h | D | backtest | nd_rate | -7.351 | 100.0 | 100.0 | YES |
 | uk100fut | 4h | D | backtest | ns_rate | -6.435 | 100.0 | 100.0 | YES |
-| uk100fut | 4h | D | backtest | svol15_median | -15.869 | 98.0 | 72.0 | no |
-| uk100fut | 4h | D | backtest | svol_sess_median | -284.74 | 100.0 | 100.0 | YES |
-| uk100fut | 4h | D | forward | spread_pctile_median | +15.136 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | rel_volume_median | -0.108 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | loud_rate | -5.239 | 100.0 | 100.0 | YES |
+| uk100fut | 4h | D | backtest | svol15_median | -15.869 | 98.0 | 66.0 | no |
+| uk100fut | 4h | D | backtest | svol_sess_median | -284.74 | 100.0 | 98.0 | YES |
+| uk100fut | 4h | D | forward | spread_pctile_median | +17.825 | 100.0 | 100.0 | YES |
+| uk100fut | 4h | D | forward | test_rate | +0.368 | 97.0 | 37.0 | no |
+| ger40fut | 4h | S | forward | rel_volume_median | -0.069 | 100.0 | 100.0 | YES |
 | ger40fut | 4h | S | forward | spread_pctile_median | -12.5 | 100.0 | None | no |
-| ger40fut | 4h | S | forward | narrow_loud_share | -2.588 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | test_rate | +0.224 | 96.0 | 51.0 | no |
-| ger40fut | 4h | S | forward | nd_rate | +2.607 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | ns_rate | +1.474 | 100.0 | 100.0 | YES |
-| ger40fut | 4h | S | forward | climax_rate | +0.279 | 98.0 | 73.0 | no |
-| ger40fut | 4h | S | forward | svol15_median | +42.742 | 100.0 | 84.0 | no |
+| ger40fut | 4h | S | forward | test_rate | +0.246 | 96.0 | 54.0 | no |
+| ger40fut | 4h | S | forward | nd_rate | +1.79 | 100.0 | 96.0 | YES |
+| ger40fut | 4h | S | forward | climax_rate | +0.32 | 99.0 | 79.0 | no |
 | nas100fut | 4h | S | backtest | rel_volume_median | -0.425 | 100.0 | 100.0 | YES |
 | nas100fut | 4h | S | backtest | loud_rate | -21.766 | 100.0 | 100.0 | YES |
 | nas100fut | 4h | S | backtest | spread_pctile_median | -18.654 | 100.0 | 100.0 | YES |
-| nas100fut | 4h | S | backtest | narrow_loud_share | -7.579 | 100.0 | 99.0 | YES |
-| nas100fut | 4h | S | backtest | test_rate | +0.391 | 100.0 | 97.0 | YES |
+| nas100fut | 4h | S | backtest | narrow_loud_share | -7.579 | 100.0 | 100.0 | YES |
+| nas100fut | 4h | S | backtest | test_rate | +0.391 | 100.0 | 93.0 | no |
 | nas100fut | 4h | S | backtest | nd_rate | +9.777 | 100.0 | 100.0 | YES |
 | nas100fut | 4h | S | backtest | ns_rate | +10.853 | 100.0 | 100.0 | YES |
-| nas100fut | 4h | S | backtest | climax_rate | -0.428 | 96.0 | 32.0 | no |
+| nas100fut | 4h | S | backtest | climax_rate | -0.428 | 96.0 | 33.0 | no |
 | nas100fut | 4h | S | backtest | svol_sess_median | +11279.8 | 100.0 | 100.0 | YES |
-| nas100fut | 4h | S | forward | rel_volume_median | +0.052 | 100.0 | 93.0 | no |
-| nas100fut | 4h | S | forward | nd_rate | -3.025 | 100.0 | 97.0 | YES |
-| nas100fut | 4h | S | forward | ns_rate | -2.323 | 100.0 | 91.0 | no |
-| us30fut | 4h | D | forward | spread_pctile_median | +6.25 | 97.0 | 97.0 | YES |
-| us30fut | 4h | D | forward | test_rate | +0.695 | 100.0 | 95.0 | no |
-| us30fut | 4h | D | forward | climax_rate | +1.036 | 100.0 | 95.0 | no |
-| us30fut | 4h | S | backtest | rel_volume_median | -0.715 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | loud_rate | -29.106 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | spread_pctile_median | -25.59 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | narrow_loud_share | -12.419 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | test_rate | -0.591 | 95.0 | 20.0 | no |
-| us30fut | 4h | S | backtest | nd_rate | +19.939 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | ns_rate | +16.079 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | backtest | climax_rate | -0.62 | 95.0 | 56.0 | no |
-| us30fut | 4h | S | backtest | svol15_median | +44.873 | 100.0 | 90.0 | no |
-| us30fut | 4h | S | backtest | svol_sess_median | +2102.03 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | forward | loud_rate | -8.146 | 100.0 | 95.0 | YES |
-| us30fut | 4h | S | forward | narrow_loud_share | -3.176 | 100.0 | 95.0 | no |
-| us30fut | 4h | S | forward | svol15_median | +65.213 | 100.0 | 95.0 | YES |
+| nas100fut | 4h | S | forward | rel_volume_median | -0.104 | 100.0 | 100.0 | YES |
+| nas100fut | 4h | S | forward | spread_pctile_median | -12.5 | 100.0 | None | no |
+| nas100fut | 4h | S | forward | nd_rate | +3.614 | 100.0 | 99.0 | YES |
+| nas100fut | 4h | S | forward | ns_rate | +2.582 | 100.0 | 94.0 | no |
+| us30fut | 4h | D | forward | test_rate | +0.728 | 100.0 | 100.0 | YES |
+| us30fut | 4h | D | forward | climax_rate | +1.085 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | rel_volume_median | -0.715 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | loud_rate | -29.106 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | spread_pctile_median | -25.59 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | narrow_loud_share | -12.419 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | test_rate | -0.591 | 95.0 | 33.0 | no |
+| us30fut | 4h | S | backtest | nd_rate | +19.939 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | ns_rate | +16.079 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | backtest | climax_rate | -0.62 | 95.0 | 62.0 | no |
+| us30fut | 4h | S | backtest | svol15_median | +44.873 | 100.0 | 99.0 | YES |
+| us30fut | 4h | S | backtest | svol_sess_median | +2102.03 | 100.0 | 100.0 | YES |
+| us30fut | 4h | S | forward | nd_rate | -1.655 | 99.0 | 73.0 | no |
+| us30fut | 4h | S | forward | ns_rate | -1.572 | 99.0 | 48.0 | no |

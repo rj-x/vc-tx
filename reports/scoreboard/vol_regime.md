@@ -2,28 +2,28 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vol_regime, register 130). atr_pctl = ATR(15M)-at-entry vs the instrument's OWN trailing-20-session 15M ATR distribution (strictly prior, no lookahead); buckets <50 / 50-80 / 80-95 / >=95 (the order's edges). MOTIVATION CITED: the worst-27 scalp-REF forensic — every disaster at elevated ATR-at-entry; the event-clock inversion EXPLAINED as a volatility proxy (register 130). MECHANISM EX-ANTE: the asymmetric bracket x violence = outsized stops at elevated stop-rates. STATISTIC SHAPES (74-B): per-stratum TOP-BUCKET DEGRADATION (rest-median minus top-median, one-sided) vs bucket labels permuted within the stratum (100 pinned seeds); distinct paths throughout (register 113); top bucket measurable at n_distinct >= 10; CANDIDATE = >= 3 of 4 forward legs clearing; single-leg clears -> the WATCH page. A surviving candidate proposes an ENTRY-PAUSE rule through the front door — distinguished from the failed clock rule (register 104) and the failed reactive cooldowns (register 103). Ex-lockbox; nothing registers here. (0 rows carry no percentile — warmup; counted.)
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_vol_regime, register 130). atr_pctl = ATR(15M)-at-entry vs the instrument's OWN trailing-20-session 15M ATR distribution (strictly prior, no lookahead); buckets <50 / 50-80 / 80-95 / >=95 (the order's edges). MOTIVATION CITED: the worst-27 scalp-REF forensic — every disaster at elevated ATR-at-entry; the event-clock inversion EXPLAINED as a volatility proxy (register 130). MECHANISM EX-ANTE: the asymmetric bracket x violence = outsized stops at elevated stop-rates. STATISTIC SHAPES (74-B): per-stratum TOP-BUCKET DEGRADATION (rest-median minus top-median, one-sided) vs bucket labels permuted within the stratum (100 pinned seeds); distinct paths throughout (register 113); top bucket measurable at n_distinct >= 10; CANDIDATE = >= 3 of 4 forward legs clearing; single-leg clears -> the WATCH page. A surviving candidate proposes an ENTRY-PAUSE rule through the front door — distinguished from the failed clock rule (register 104) and the failed reactive cooldowns (register 103). Ex-lockbox; nothing registers here. (0 rows carry no percentile — warmup; counted.)
 
 ## Scalp arms — top-bucket degradation (headline)
 
 | arm | leg | window | rest med (n) | >=95 med (n) | median gap | stop-rate gap | null p95 | pct | clears |
 |---|---|---|---|---|---|---|---|---|---|
 | R-SCALP-H6 | ger40fut | backtest | — (25) | — (0) | — | — | — | — | no |
-| R-SCALP-H6 | ger40fut | forward | 10.07 (233) | 22.33 (20) | -12.26 | -0.059 | 3.72 | 0.0 | no |
+| R-SCALP-H6 | ger40fut | forward | 10.66 (274) | 23.01 (26) | -12.35 | -0.007 | 3.84 | 0.0 | no |
 | R-SCALP-H6 | nas100fut | backtest | — (20) | 81.23 (1) | — | — | — | — | no |
-| R-SCALP-H6 | nas100fut | forward | — (224) | 40.22 (6) | — | — | — | — | no |
+| R-SCALP-H6 | nas100fut | forward | 16.91 (259) | 40.22 (16) | -23.31 | 0.123 | 4.45 | 0.0 | no |
 | R-SCALP-H6 | uk100fut | backtest | — (43) | 12.46 (2) | — | — | — | — | no |
-| R-SCALP-H6 | uk100fut | forward | — (227) | 6.41 (9) | — | — | — | — | no |
+| R-SCALP-H6 | uk100fut | forward | 3.45 (270) | 8.02 (16) | -4.57 | -0.001 | 1.45 | 0.0 | no |
 | R-SCALP-H6 | us30fut | backtest | — (28) | 52.65 (3) | — | — | — | — | no |
-| R-SCALP-H6 | us30fut | forward | 17.39 (240) | 48.47 (14) | -31.08 | -0.133 | 7.39 | 0.0 | no |
+| R-SCALP-H6 | us30fut | forward | 19.54 (296) | 53.63 (21) | -34.09 | -0.145 | 7.29 | 0.0 | no |
 | R-SCALP-H6-REF | ger40fut | backtest | — (24) | — (0) | — | — | — | — | no |
-| R-SCALP-H6-REF | ger40fut | forward | 9.95 (228) | 22.19 (21) | -12.24 | -0.11 | 3.66 | 0.0 | no |
+| R-SCALP-H6-REF | ger40fut | forward | 10.37 (265) | 23.55 (29) | -13.18 | -0.059 | 3.59 | 0.0 | no |
 | R-SCALP-H6-REF | nas100fut | backtest | — (17) | 81.23 (1) | — | — | — | — | no |
-| R-SCALP-H6-REF | nas100fut | forward | — (221) | 40.75 (8) | — | — | — | — | no |
+| R-SCALP-H6-REF | nas100fut | forward | 17.36 (253) | 44.51 (19) | -27.15 | 0.073 | 4.47 | 0.0 | no |
 | R-SCALP-H6-REF | uk100fut | backtest | — (41) | 12.46 (2) | — | — | — | — | no |
-| R-SCALP-H6-REF | uk100fut | forward | 3.23 (224) | 7.25 (11) | -4.02 | 0.126 | 1.48 | 0.0 | no |
+| R-SCALP-H6-REF | uk100fut | forward | 3.44 (265) | 7.98 (19) | -4.54 | 0.06 | 1.56 | 0.0 | no |
 | R-SCALP-H6-REF | us30fut | backtest | — (30) | 52.34 (4) | — | — | — | — | no |
-| R-SCALP-H6-REF | us30fut | forward | 18.69 (245) | 43.15 (15) | -24.46 | 0.045 | 5.58 | 0.0 | no |
+| R-SCALP-H6-REF | us30fut | forward | 20.2 (298) | 53.11 (21) | -32.91 | -0.015 | 5.71 | 0.0 | no |
 
 ## Candidates and glints (forward legs clearing; candidate = >= 3 of 4, one mechanism)
 
@@ -31,6 +31,7 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vol_regime, registe
 |---|---|---|---|---|
 | R-OP2 | vol>=95 | volatility pause (ex-ante state — not clock, not reaction) | candidate | ger40fut, nas100fut, uk100fut, us30fut |
 | R-H1-DELAY10 | vol>=95 | volatility pause (ex-ante state — not clock, not reaction) | glint | ger40fut |
+| R-H1-DELAY3 | vol>=95 | volatility pause (ex-ante state — not clock, not reaction) | glint | ger40fut |
 
 ## All buckets (every variant; full grid in the JSON; n as rows (distinct))
 
@@ -38,42 +39,45 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vol_regime, registe
 |---|---|---|---|---|---|---|---|---|
 | ger40fut | R-SCALP-H6 | backtest | <50 | 13 (13) | 15 | +10.25 | 85% | 5.1 |
 | ger40fut | R-SCALP-H6 | backtest | 50-80 | 11 (11) | 18 | +17.17 | 82% | -47.4 |
-| ger40fut | R-SCALP-H6 | forward | <50 | 120 (120) | 21 | +6.98 | 79% | -410.5 |
-| ger40fut | R-SCALP-H6 | forward | 50-80 | 82 (82) | 11 | +14.71 | 88% | 269.6 |
-| ger40fut | R-SCALP-H6 | forward | 80-95 | 31 (31) | 10 | +19.70 | 81% | 11.6 |
-| ger40fut | R-SCALP-H6 | forward | >=95 | 20 (20) | 10 | +22.33 | 90% | 216.1 |
+| ger40fut | R-SCALP-H6 | forward | <50 | 133 (133) | 20 | +7.22 | 80% | -402.8 |
+| ger40fut | R-SCALP-H6 | forward | 50-80 | 96 (96) | 12 | +14.71 | 86% | 164.9 |
+| ger40fut | R-SCALP-H6 | forward | 80-95 | 45 (45) | 11 | +21.47 | 80% | -15.6 |
+| ger40fut | R-SCALP-H6 | forward | >=95 | 26 (26) | 15 | +23.01 | 85% | 5.1 |
 | nas100fut | R-SCALP-H6 | backtest | 50-80 | 11 (11) | 18 | +32.70 | 82% | -17.3 |
-| nas100fut | R-SCALP-H6 | forward | <50 | 94 (94) | 21 | +11.50 | 78% | -718.1 |
-| nas100fut | R-SCALP-H6 | forward | 50-80 | 90 (90) | 20 | +19.01 | 80% | -448.2 |
-| nas100fut | R-SCALP-H6 | forward | 80-95 | 40 (40) | 18 | +26.18 | 82% | -185.3 |
+| nas100fut | R-SCALP-H6 | forward | <50 | 105 (105) | 20 | +12.07 | 79% | -660.7 |
+| nas100fut | R-SCALP-H6 | forward | 50-80 | 104 (104) | 17 | +19.56 | 83% | -86.0 |
+| nas100fut | R-SCALP-H6 | forward | 80-95 | 50 (50) | 20 | +27.43 | 80% | -567.5 |
+| nas100fut | R-SCALP-H6 | forward | >=95 | 16 (16) | 31 | +40.22 | 62% | -1182.5 |
 | uk100fut | R-SCALP-H6 | backtest | <50 | 19 (19) | 10 | +3.09 | 90% | 16.7 |
 | uk100fut | R-SCALP-H6 | backtest | 50-80 | 16 (16) | 19 | +6.17 | 69% | -69.5 |
-| uk100fut | R-SCALP-H6 | forward | <50 | 115 (115) | 15 | +2.12 | 85% | -95.7 |
-| uk100fut | R-SCALP-H6 | forward | 50-80 | 87 (87) | 9 | +4.84 | 88% | 90.5 |
-| uk100fut | R-SCALP-H6 | forward | 80-95 | 25 (25) | 12 | +6.85 | 84% | -7.6 |
+| uk100fut | R-SCALP-H6 | forward | <50 | 132 (132) | 16 | +2.13 | 84% | -152.0 |
+| uk100fut | R-SCALP-H6 | forward | 50-80 | 104 (104) | 10 | +4.82 | 88% | 92.5 |
+| uk100fut | R-SCALP-H6 | forward | 80-95 | 34 (34) | 9 | +6.90 | 88% | 56.4 |
+| uk100fut | R-SCALP-H6 | forward | >=95 | 16 (16) | 12 | +8.02 | 75% | -59.8 |
 | us30fut | R-SCALP-H6 | backtest | 50-80 | 14 (14) | 29 | +28.41 | 64% | -445.9 |
-| us30fut | R-SCALP-H6 | forward | <50 | 83 (83) | 20 | +10.98 | 80% | -457.5 |
-| us30fut | R-SCALP-H6 | forward | 50-80 | 105 (105) | 20 | +21.49 | 80% | -704.9 |
-| us30fut | R-SCALP-H6 | forward | 80-95 | 52 (52) | 21 | +29.98 | 77% | -750.1 |
-| us30fut | R-SCALP-H6 | forward | >=95 | 14 (14) | 7 | +48.47 | 86% | 191.9 |
+| us30fut | R-SCALP-H6 | forward | <50 | 93 (93) | 22 | +11.03 | 78% | -663.4 |
+| us30fut | R-SCALP-H6 | forward | 50-80 | 135 (135) | 18 | +22.86 | 82% | -637.4 |
+| us30fut | R-SCALP-H6 | forward | 80-95 | 68 (68) | 18 | +32.94 | 81% | -323.5 |
+| us30fut | R-SCALP-H6 | forward | >=95 | 21 (21) | 5 | +53.63 | 90% | 662.9 |
 | ger40fut | R-SCALP-H6-REF | backtest | <50 | 12 (12) | 8 | +9.66 | 92% | 35.8 |
 | ger40fut | R-SCALP-H6-REF | backtest | 50-80 | 11 (11) | 9 | +18.15 | 91% | 84.0 |
-| ger40fut | R-SCALP-H6-REF | forward | <50 | 123 (123) | 19 | +7.06 | 81% | -325.5 |
-| ger40fut | R-SCALP-H6-REF | forward | 50-80 | 76 (76) | 10 | +15.27 | 87% | 357.1 |
-| ger40fut | R-SCALP-H6-REF | forward | 80-95 | 29 (29) | 17 | +17.49 | 72% | -322.8 |
-| ger40fut | R-SCALP-H6-REF | forward | >=95 | 21 (21) | 5 | +22.19 | 95% | 344.6 |
-| nas100fut | R-SCALP-H6-REF | forward | <50 | 91 (91) | 20 | +11.67 | 80% | -425.4 |
-| nas100fut | R-SCALP-H6-REF | forward | 50-80 | 89 (89) | 22 | +19.08 | 78% | -768.6 |
-| nas100fut | R-SCALP-H6-REF | forward | 80-95 | 41 (41) | 15 | +27.41 | 85% | 45.4 |
+| ger40fut | R-SCALP-H6-REF | forward | <50 | 136 (136) | 18 | +7.58 | 82% | -345.9 |
+| ger40fut | R-SCALP-H6-REF | forward | 50-80 | 87 (87) | 13 | +15.06 | 85% | 208.5 |
+| ger40fut | R-SCALP-H6-REF | forward | 80-95 | 42 (42) | 17 | +18.38 | 74% | -369.4 |
+| ger40fut | R-SCALP-H6-REF | forward | >=95 | 29 (29) | 10 | +23.55 | 90% | 178.6 |
+| nas100fut | R-SCALP-H6-REF | forward | <50 | 102 (102) | 19 | +12.56 | 81% | -362.6 |
+| nas100fut | R-SCALP-H6-REF | forward | 50-80 | 101 (101) | 21 | +19.69 | 79% | -625.1 |
+| nas100fut | R-SCALP-H6-REF | forward | 80-95 | 50 (50) | 16 | +28.39 | 84% | -123.1 |
+| nas100fut | R-SCALP-H6-REF | forward | >=95 | 19 (19) | 26 | +44.51 | 74% | -1041.4 |
 | uk100fut | R-SCALP-H6-REF | backtest | <50 | 19 (19) | 16 | +3.09 | 84% | -15.6 |
 | uk100fut | R-SCALP-H6-REF | backtest | 50-80 | 14 (14) | 0 | +6.47 | 86% | 47.7 |
-| uk100fut | R-SCALP-H6-REF | forward | <50 | 115 (115) | 16 | +2.15 | 84% | -99.6 |
-| uk100fut | R-SCALP-H6-REF | forward | 50-80 | 85 (85) | 14 | +4.76 | 84% | -85.8 |
-| uk100fut | R-SCALP-H6-REF | forward | 80-95 | 24 (24) | 8 | +6.81 | 83% | 3.2 |
-| uk100fut | R-SCALP-H6-REF | forward | >=95 | 11 (11) | 27 | +7.25 | 55% | -154.4 |
+| uk100fut | R-SCALP-H6-REF | forward | <50 | 129 (129) | 19 | +2.14 | 81% | -191.3 |
+| uk100fut | R-SCALP-H6-REF | forward | 50-80 | 103 (103) | 14 | +4.76 | 84% | -69.9 |
+| uk100fut | R-SCALP-H6-REF | forward | 80-95 | 33 (33) | 6 | +6.92 | 88% | 68.2 |
+| uk100fut | R-SCALP-H6-REF | forward | >=95 | 19 (19) | 21 | +7.98 | 63% | -183.7 |
 | us30fut | R-SCALP-H6-REF | backtest | <50 | 10 (10) | 30 | +14.79 | 70% | -189.0 |
 | us30fut | R-SCALP-H6-REF | backtest | 50-80 | 14 (14) | 36 | +24.77 | 57% | -651.5 |
-| us30fut | R-SCALP-H6-REF | forward | <50 | 85 (85) | 16 | +11.26 | 84% | -212.7 |
-| us30fut | R-SCALP-H6-REF | forward | 50-80 | 105 (105) | 17 | +21.49 | 83% | -409.0 |
-| us30fut | R-SCALP-H6-REF | forward | 80-95 | 55 (55) | 11 | +31.20 | 87% | 486.2 |
-| us30fut | R-SCALP-H6-REF | forward | >=95 | 15 (15) | 20 | +43.15 | 60% | -637.3 |
+| us30fut | R-SCALP-H6-REF | forward | <50 | 94 (94) | 17 | +11.31 | 83% | -346.6 |
+| us30fut | R-SCALP-H6-REF | forward | 50-80 | 134 (134) | 17 | +22.59 | 82% | -651.6 |
+| us30fut | R-SCALP-H6-REF | forward | 80-95 | 70 (70) | 11 | +33.75 | 87% | 561.0 |
+| us30fut | R-SCALP-H6-REF | forward | >=95 | 21 (21) | 14 | +53.11 | 71% | -247.0 |

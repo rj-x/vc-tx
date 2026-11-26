@@ -2,101 +2,98 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_trade_forensics, register 84). FENCE: forensics is CANDIDATE-GENERATION ONLY — no pattern becomes a gate, filter, or recipe change without its own Q-number and forward grade; candidates are read at an operator+reviewer sitting on these files; questions minted through the front door only (closed namespace, register 54; counted trial log).
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_trade_forensics, register 84). FENCE: forensics is CANDIDATE-GENERATION ONLY — no pattern becomes a gate, filter, or recipe change without its own Q-number and forward grade; candidates are read at an operator+reviewer sitting on these files; questions minted through the front door only (closed namespace, register 54; counted trial log).
 
 STATISTIC SHAPES (74-B): grids = per-cell medians (descriptive); separators = field count vs permutation null (win/loss labels shuffled within sentence x variant strata, 100 pinned shuffles; cell set fixed at observed measurability) plus per-cell extremity vs that null's p95; exit-efficiency and winner-MAE = descriptive medians/quantiles, DESIGN INPUTS with no null. Measurable separator cell: wins+losses >= 25 and each side >= 10; scratch = |points| < instrument median spread, excluded from labels. Exit-efficiency pools variants — the same fire appears under each management, so rows are management-outcomes, not independent fires (stated). Prices are the FUTURES leg (the journal's basis). FILL MODEL: PESSIMISTIC (inherited). ° = dimmed (below measurability), excluded from the arithmetic. NET LEDGER = per-cell pooled net with MANDATORY zone decomposition (descriptive, no null; ranking is best-of-field by construction): pooled INCLUDES the lockbox span under the dated operator order of 2026-08-27 — the one sanctioned decomposition display; register 85 stands for every evidential aggregate, and the decomposition columns are why the pooled number is candidate-generation only. NO CELL IS QUOTABLE FROM THE LEDGER WITHOUT ITS FORWARD COLUMN. COMPARISON ONLY, NEVER POOLING (register 40e): each column is its own instrument's statistic. H11 carries the standing MIS-SCALE caveat off-home (4.0pt bucket is a uk100fut value).
 
-Survivor patterns: 2025 total — 83 repeated across markets, 1942 single-market glints (glints are counted, not listed; the per-market files carry them).
+Survivor patterns: 2160 total — 80 repeated across markets, 2080 single-market glints (glints are counted, not listed; the per-market files carry them).
 
 | class | sentence | variant | session | feature | value | sign | splits (pp) |
 |---|---|---|---|---|---|---|---|
-| family-repeat (EU) | S0-H1 | R-NEXIT-EARLY | london | mtf | with-15M-flat-1M | + | ger40fut:+15.8, uk100fut:+18.4 |
-| family-repeat (CME) | S0-H10 | R-ARM15 | asia | new_hl | False | - | nas100fut:-26.0, us30fut:-37.1 |
-| family-repeat (CME) | S0-H10 | R-ARM15 | asia | new_hl | True | + | nas100fut:+26.0, us30fut:+37.1 |
-| family-repeat (EU) | S0-H10 | R-NEXIT-FULL | dead | dow | Thu | - | ger40fut:-21.7, uk100fut:-26.3 |
-| family-repeat (EU) | S0-H10 | R-NEXIT-FULL | dead | dow | Tue | + | ger40fut:+25.0, uk100fut:+44.3 |
-| family-repeat (EU) | S0-H10 | R-OP2 | dead | dow | Thu | - | ger40fut:-26.6, uk100fut:-27.0 |
-| family-repeat (CME) | S0-H14 | R-NEXIT-EARLY | dead | dow | Mon | - | nas100fut:-26.5, us30fut:-25.5 |
-| family-repeat (EU) | S0-H14 | R-NEXIT-EARLY | dead | dow | Thu | - | ger40fut:-20.5, uk100fut:-28.9 |
-| family-repeat (CME) | S0-H14 | R-NEXIT-FULL | dead | dow | Mon | - | nas100fut:-28.0, us30fut:-21.0 |
-| family-repeat (EU) | S0-H16 | R-NEXIT-SENT | overlap | h11 | node | - | ger40fut:-12.5, uk100fut:-19.0 |
-| family-repeat (EU) | S0-H16 | R-NOTRAIL | overlap | h11 | node | - | ger40fut:-12.9, uk100fut:-17.6 |
-| family-repeat (EU) | S0-H17 | R-ARM15 | ny_only | dow | Wed | + | ger40fut:+38.9, uk100fut:+27.1 |
-| family-repeat (CME) | S0-H19 | R-OP2 | overlap | vwap_signed | away | + | nas100fut:+30.3, us30fut:+20.8 |
-| family-repeat (CME) | S0-H19 | R-OP2 | overlap | vwap_signed | toward | - | nas100fut:-30.3, us30fut:-20.8 |
-| family-repeat (EU) | S0-H2 | R-NEXIT-EARLY | dead | dow | Thu | - | ger40fut:-12.6, uk100fut:-19.0 |
-| family-repeat (EU) | S0-H2 | R-NEXIT-FULL | dead | dow | Thu | - | ger40fut:-13.8, uk100fut:-19.3 |
-| family-repeat (CME) | S0-H2 | R-NEXIT-SENT | london | dow | Tue | - | nas100fut:-11.4, us30fut:-15.7 |
-| family-repeat (CME) | S0-H20 | R-NEXIT-EARLY | london | dow | Thu | + | nas100fut:+41.7, uk100fut:+23.6, us30fut:+14.2 |
-| family-repeat (EU) | S0-H6 | R-OP2 | overlap | vwap_band | at | + | ger40fut:+43.3, uk100fut:+19.5 |
-| family-repeat (EU) | S0-H6 | R-OP2 | overlap | vwap_signed | away | + | ger40fut:+23.1, uk100fut:+23.6, us30fut:+19.3 |
-| family-repeat (EU) | S0-H6 | R-OP2 | overlap | vwap_signed | toward | - | ger40fut:-23.1, uk100fut:-23.6, us30fut:-20.7 |
-| family-repeat (CME) | S0-H7 | R-ARM15 | london | dow | Wed | - | nas100fut:-26.0, us30fut:-21.8 |
-| family-repeat (CME) | S0-H7 | R-ARM15 | overlap | dow | Wed | + | nas100fut:+26.7, us30fut:+39.2 |
-| family-repeat (EU) | S0-H7 | R-NOTRAIL | london | h11 | gap | - | ger40fut:-17.4, uk100fut:-17.6 |
-| family-repeat (EU) | S0-H7 | R-NOTRAIL | london | vwap_band | 1s | + | ger40fut:+29.5, uk100fut:+37.6 |
+| family-repeat (CME) | S0-H14 | R-NEXIT-EARLY | dead | dow | Mon | - | nas100fut:-27.3, us30fut:-25.8 |
+| family-repeat (EU) | S0-H14 | R-NEXIT-EARLY | dead | dow | Thu | - | ger40fut:-23.8, uk100fut:-28.9 |
+| family-repeat (CME) | S0-H14 | R-NEXIT-FULL | dead | dow | Mon | - | nas100fut:-28.7, us30fut:-21.7 |
+| family-repeat (EU) | S0-H16 | R-NEXIT-SENT | overlap | h11 | neither | + | ger40fut:+22.1, uk100fut:+18.4 |
+| family-repeat (EU) | S0-H17 | R-ARM15 | ny_only | dow | Wed | + | ger40fut:+34.6, uk100fut:+24.2 |
+| family-repeat (EU) | S0-H17 | R-NEXIT-SENT | ny_only | new_hh | False | - | ger40fut:-32.4, uk100fut:-22.3 |
+| family-repeat (EU) | S0-H17 | R-NEXIT-SENT | ny_only | new_hh | True | + | ger40fut:+32.4, uk100fut:+22.3 |
+| family-repeat (CME) | S0-H19 | R-NOTRAIL | dead | dow | Fri | + | nas100fut:+21.4, us30fut:+23.1 |
+| family-repeat (CME) | S0-H2 | R-NEXIT-EARLY | overlap | vwap_signed | toward | - | nas100fut:-15.4, us30fut:-15.7 |
+| family-repeat (CME) | S0-H2 | R-NEXIT-SENT | london | dow | Tue | - | nas100fut:-11.1, us30fut:-16.5 |
+| family-repeat (CME) | S0-H20 | R-NEXIT-EARLY | london | dow | Thu | + | nas100fut:+41.7, uk100fut:+22.2, us30fut:+15.6 |
+| family-repeat (CME) | S0-H20 | R-NEXIT-FULL | london | dow | Thu | + | nas100fut:+31.7, us30fut:+15.7 |
+| family-repeat (CME) | S0-H20 | R-OP2 | london | h11 | neither | - | nas100fut:-20.3, us30fut:-10.0 |
+| family-repeat (EU) | S0-H20 | R-OP2 | london | vwap_band | 2s | + | ger40fut:+22.4, uk100fut:+25.9 |
+| family-repeat (EU) | S0-H6 | R-NEXIT-SENT | asia | quadrant | narrow-quiet | - | ger40fut:-19.6, uk100fut:-20.5 |
+| family-repeat (EU) | S0-H6 | R-NEXIT-SENT | asia | quadrant | wide-loud | + | ger40fut:+22.1, uk100fut:+21.1 |
+| family-repeat (EU) | S0-H6 | R-NEXIT-SENT | london | new_hh | False | + | ger40fut:+16.4, uk100fut:+13.0 |
+| family-repeat (EU) | S0-H6 | R-NEXIT-SENT | london | new_hh | True | - | ger40fut:-16.4, uk100fut:-13.0 |
+| family-repeat (EU) | S0-H6 | R-NOTRAIL | asia | h11 | neither | + | ger40fut:+23.9, uk100fut:+16.7 |
+| family-repeat (EU) | S0-H6 | R-OP2 | overlap | vwap_band | at | + | ger40fut:+43.3, uk100fut:+23.2 |
+| family-repeat (EU) | S0-H6 | R-OP2 | overlap | vwap_signed | away | + | ger40fut:+23.1, uk100fut:+26.4, us30fut:+15.8 |
+| family-repeat (EU) | S0-H6 | R-OP2 | overlap | vwap_signed | toward | - | ger40fut:-23.1, uk100fut:-26.4, us30fut:-19.2 |
+| family-repeat (CME) | S0-H7 | R-NEXIT-EARLY | overlap | h11 | node | + | nas100fut:+20.0, us30fut:+13.3 |
+| family-repeat (CME) | S0-H7 | R-NEXIT-SENT | overlap | dow | Wed | + | nas100fut:+23.5, us30fut:+23.6 |
 | family-repeat (EU) | S1-H2 | R-BE | london | mtf | against-both | + | ger40fut:+11.1, uk100fut:+10.5 |
-| family-repeat (CME) | S1-H2 | R-OP2 | overlap | mtf | with-both | - | nas100fut:-11.7, us30fut:-10.7 |
-| multi-market | S0-H1 | R-H1-DELAY3 | london | retest_level | False | - | ger40fut:-23.6, us30fut:-22.2 |
-| multi-market | S0-H1 | R-H1-DELAY3 | london | retest_level | True | + | ger40fut:+23.6, us30fut:+22.2 |
-| multi-market | S0-H1 | R-NEXIT-SENT | london | dow | Wed | - | uk100fut:-17.5, us30fut:-11.8 |
-| multi-market | S0-H10 | R-ARM15 | london | dow | Fri | - | ger40fut:-41.0, us30fut:-19.8 |
-| multi-market | S0-H10 | R-NEXIT-SENT | london | dow | Wed | + | ger40fut:+25.7, nas100fut:+20.1 |
-| multi-market | S0-H10 | R-OP2 | dead | dow | Tue | + | ger40fut:+33.4, us30fut:+24.5 |
-| multi-market | S0-H11 | R-NEXIT-EARLY | london | retest_level | False | - | nas100fut:-11.8, uk100fut:-14.1 |
-| multi-market | S0-H11 | R-NEXIT-EARLY | london | retest_level | True | + | nas100fut:+11.8, uk100fut:+14.1 |
-| multi-market | S0-H11 | R-NEXIT-EARLY | ny_only | quadrant | narrow-quiet | + | uk100fut:+27.2, us30fut:+18.0 |
-| multi-market | S0-H11 | R-NEXIT-FULL | london | dow | Thu | + | nas100fut:+10.9, uk100fut:+14.0 |
-| multi-market | S0-H11 | R-NEXIT-FULL | ny_only | quadrant | narrow-quiet | + | uk100fut:+31.6, us30fut:+19.3 |
-| multi-market | S0-H14 | R-ARM15 | asia | h11 | gap | + | uk100fut:+23.6, us30fut:+10.5 |
-| multi-market | S0-H14 | R-ARM15 | london | dow | Fri | - | ger40fut:-30.2, us30fut:-23.8 |
-| multi-market | S0-H14 | R-ARM15 | london | dow | Wed | + | ger40fut:+41.1, nas100fut:+29.0 |
-| multi-market | S0-H17 | R-NEXIT-FULL | london | dow | Wed | - | uk100fut:-25.6, us30fut:-10.7 |
-| multi-market | S0-H18 | R-NEXIT-FULL | london | mtf | no-15M-trend | - | nas100fut:-26.8, uk100fut:-24.4 |
-| multi-market | S0-H19 | R-NEXIT-EARLY | dead | new_hh | False | - | uk100fut:-40.3, us30fut:-19.7 |
-| multi-market | S0-H19 | R-NEXIT-EARLY | dead | new_hh | True | + | uk100fut:+40.3, us30fut:+19.7 |
-| multi-market | S0-H19 | R-NEXIT-EARLY | dead | new_hl | False | + | uk100fut:+26.4, us30fut:+19.6 |
-| multi-market | S0-H19 | R-NEXIT-EARLY | dead | new_hl | True | - | uk100fut:-26.4, us30fut:-19.6 |
-| multi-market | S0-H19 | R-NEXIT-FULL | dead | new_hh | False | - | uk100fut:-36.3, us30fut:-19.7 |
-| multi-market | S0-H19 | R-NEXIT-FULL | dead | new_hh | True | + | uk100fut:+36.3, us30fut:+19.7 |
-| multi-market | S0-H19 | R-NEXIT-SENT | london | new_ll | False | + | nas100fut:+17.6, uk100fut:+17.7 |
-| multi-market | S0-H19 | R-NEXIT-SENT | london | new_ll | True | - | nas100fut:-17.6, uk100fut:-17.7 |
-| multi-market | S0-H19 | R-NEXIT-SENT | overlap | vwap_band | at | + | ger40fut:+35.0, us30fut:+15.3 |
-| multi-market | S0-H19 | R-OP2 | asia | new_hh | False | + | nas100fut:+16.6, uk100fut:+15.8 |
-| multi-market | S0-H19 | R-OP2 | asia | new_hh | True | - | nas100fut:-16.6, uk100fut:-15.8 |
-| multi-market | S0-H19 | R-OP2 | london | phase | ranging | - | nas100fut:-18.0, uk100fut:-21.2 |
-| multi-market | S0-H19 | R-OP2 | london | phase | trending | + | nas100fut:+18.0, uk100fut:+21.2 |
-| multi-market | S0-H2 | R-NEXIT-EARLY | dead | dow | Wed | + | nas100fut:+11.3, uk100fut:+17.0 |
-| multi-market | S0-H2 | R-NEXIT-FULL | dead | new_lh | False | - | nas100fut:-11.1, uk100fut:-14.0 |
-| multi-market | S0-H2 | R-NEXIT-FULL | dead | new_lh | True | + | nas100fut:+11.1, uk100fut:+14.0 |
-| multi-market | S0-H2 | R-NEXIT-FULL | london | dow | Tue | - | uk100fut:-10.1, us30fut:-14.7 |
-| multi-market | S0-H2 | R-OP2 | dead | mtf | no-15M-trend | - | ger40fut:-18.7, nas100fut:-25.2 |
-| multi-market | S0-H20 | R-NEXIT-SENT | london | dow | Tue | - | ger40fut:-25.0, us30fut:-19.8 |
-| multi-market | S0-H6 | R-NEXIT-EARLY | asia | quadrant | narrow-quiet | - | uk100fut:-24.6, us30fut:-30.0 |
-| multi-market | S0-H6 | R-NEXIT-EARLY | overlap | new_hl | False | + | ger40fut:+26.7, us30fut:+27.1 |
-| multi-market | S0-H6 | R-NEXIT-EARLY | overlap | new_hl | True | - | ger40fut:-26.7, us30fut:-27.1 |
-| multi-market | S0-H6 | R-NEXIT-FULL | overlap | new_hl | False | + | ger40fut:+27.8, us30fut:+24.7 |
-| multi-market | S0-H6 | R-NEXIT-FULL | overlap | new_hl | True | - | ger40fut:-27.8, us30fut:-24.7 |
-| multi-market | S0-H6 | R-OP2 | asia | quadrant | narrow-loud | + | ger40fut:+11.8, us30fut:+12.5 |
-| multi-market | S0-H7 | R-NEXIT-EARLY | london | new_hl | False | - | ger40fut:-16.5, nas100fut:-25.2 |
-| multi-market | S0-H7 | R-NEXIT-EARLY | london | new_hl | True | + | ger40fut:+16.5, nas100fut:+25.2 |
-| multi-market | S0-H9 | R-ARM15 | asia | with_trend | False | + | nas100fut:+32.9, uk100fut:+37.7 |
-| multi-market | S0-H9 | R-ARM15 | asia | with_trend | True | - | nas100fut:-32.9, uk100fut:-37.7 |
-| multi-market | S0-H9 | R-OP2 | ny_only | new_hl | False | - | nas100fut:-29.6, uk100fut:-31.7 |
-| multi-market | S0-H9 | R-OP2 | ny_only | new_hl | True | + | nas100fut:+29.6, uk100fut:+31.7 |
-| multi-market | S1-H11 | R-NEXIT-FULL | dead | quadrant | wide-loud | - | ger40fut:-30.9, us30fut:-19.2 |
-| multi-market | S1-H2 | R-ARM15 | asia | new_lh | False | + | ger40fut:+22.3, nas100fut:+34.6 |
-| multi-market | S1-H2 | R-ARM15 | asia | new_lh | True | - | ger40fut:-22.3, nas100fut:-34.6 |
-| multi-market | S1-H2 | R-NEXIT-EARLY | dead | dow | Wed | + | nas100fut:+20.9, uk100fut:+22.5 |
-| multi-market | S1-H2 | R-NEXIT-FULL | dead | dow | Wed | + | nas100fut:+19.9, uk100fut:+20.2 |
-| multi-market | S1-H2 | R-NEXIT-SENT | dead | new_hh | False | + | nas100fut:+13.3, uk100fut:+18.9 |
-| multi-market | S1-H2 | R-NEXIT-SENT | dead | new_hh | True | - | nas100fut:-13.3, uk100fut:-18.9 |
-| multi-market | S1-H2 | R-NEXIT-SENT | london | new_lh | False | - | ger40fut:-13.3, us30fut:-12.6 |
-| multi-market | S1-H2 | R-NEXIT-SENT | london | new_lh | True | + | ger40fut:+13.3, us30fut:+12.6 |
+| multi-market | S0-H1 | R-ARM15 | london | new_hh | False | - | ger40fut:-32.1, us30fut:-16.3 |
+| multi-market | S0-H1 | R-ARM15 | london | new_hh | True | + | ger40fut:+32.1, us30fut:+16.3 |
+| multi-market | S0-H1 | R-NEXIT-FULL | london | with_trend | False | + | ger40fut:+16.9, us30fut:+10.1 |
+| multi-market | S0-H1 | R-NEXIT-FULL | london | with_trend | True | - | ger40fut:-16.9, us30fut:-10.1 |
+| multi-market | S0-H1 | R-NEXIT-SENT | london | dow | Wed | - | uk100fut:-17.1, us30fut:-11.8 |
+| multi-market | S0-H10 | R-NEXIT-EARLY | london | dow | Wed | + | nas100fut:+12.6, uk100fut:+16.0 |
+| multi-market | S0-H10 | R-NEXIT-SENT | london | dow | Fri | - | ger40fut:-26.5, nas100fut:-15.8 |
+| multi-market | S0-H10 | R-NEXIT-SENT | london | dow | Wed | + | ger40fut:+24.6, nas100fut:+17.9 |
+| multi-market | S0-H10 | R-OP2 | dead | dow | Tue | + | ger40fut:+33.2, us30fut:+23.0 |
+| multi-market | S0-H11 | R-NEXIT-EARLY | ny_only | quadrant | narrow-quiet | + | uk100fut:+26.4, us30fut:+18.9 |
+| multi-market | S0-H11 | R-NEXIT-FULL | london | dow | Thu | + | nas100fut:+10.9, uk100fut:+14.8 |
+| multi-market | S0-H11 | R-NEXIT-FULL | ny_only | quadrant | narrow-quiet | + | uk100fut:+30.5, us30fut:+20.7 |
+| multi-market | S0-H11 | R-OP2 | ny_only | dow | Fri | - | nas100fut:-12.4, uk100fut:-24.7 |
+| multi-market | S0-H14 | R-ARM15 | london | dow | Fri | - | ger40fut:-26.1, us30fut:-22.9 |
+| multi-market | S0-H14 | R-ARM15 | london | dow | Tue | - | ger40fut:-27.1, nas100fut:-19.3 |
+| multi-market | S0-H14 | R-ARM15 | london | dow | Wed | + | ger40fut:+40.2, nas100fut:+26.5 |
+| multi-market | S0-H17 | R-NEXIT-SENT | asia | h11 | node | - | nas100fut:-22.7, uk100fut:-16.6 |
+| multi-market | S0-H18 | R-NEXIT-FULL | london | mtf | no-15M-trend | - | nas100fut:-26.6, uk100fut:-23.4 |
+| multi-market | S0-H19 | R-NEXIT-EARLY | dead | new_hh | False | - | uk100fut:-36.5, us30fut:-18.2 |
+| multi-market | S0-H19 | R-NEXIT-EARLY | dead | new_hh | True | + | uk100fut:+36.5, us30fut:+18.2 |
+| multi-market | S0-H19 | R-NEXIT-EARLY | dead | new_hl | False | + | uk100fut:+25.8, us30fut:+19.3 |
+| multi-market | S0-H19 | R-NEXIT-EARLY | dead | new_hl | True | - | uk100fut:-25.8, us30fut:-19.3 |
+| multi-market | S0-H19 | R-NEXIT-FULL | dead | new_hh | False | - | uk100fut:-33.1, us30fut:-18.2 |
+| multi-market | S0-H19 | R-NEXIT-FULL | dead | new_hh | True | + | uk100fut:+33.1, us30fut:+18.2 |
+| multi-market | S0-H19 | R-NEXIT-SENT | london | new_ll | False | + | nas100fut:+16.4, uk100fut:+18.5 |
+| multi-market | S0-H19 | R-NEXIT-SENT | london | new_ll | True | - | nas100fut:-16.4, uk100fut:-18.5 |
+| multi-market | S0-H19 | R-OP2 | london | phase | ranging | - | nas100fut:-18.4, uk100fut:-20.6 |
+| multi-market | S0-H19 | R-OP2 | london | phase | trending | + | nas100fut:+18.4, uk100fut:+20.6 |
+| multi-market | S0-H2 | R-NEXIT-FULL | dead | new_lh | False | - | nas100fut:-11.3, uk100fut:-13.9 |
+| multi-market | S0-H2 | R-NEXIT-FULL | dead | new_lh | True | + | nas100fut:+11.3, uk100fut:+13.9 |
+| multi-market | S0-H2 | R-OP2 | dead | mtf | no-15M-trend | - | ger40fut:-18.5, nas100fut:-27.7 |
+| multi-market | S0-H20 | R-NEXIT-SENT | london | dow | Tue | - | ger40fut:-22.8, us30fut:-17.9 |
+| multi-market | S0-H6 | R-NEXIT-EARLY | asia | quadrant | narrow-quiet | - | uk100fut:-24.4, us30fut:-23.1 |
+| multi-market | S0-H6 | R-NEXIT-EARLY | overlap | new_hl | False | + | ger40fut:+26.7, us30fut:+24.5 |
+| multi-market | S0-H6 | R-NEXIT-EARLY | overlap | new_hl | True | - | ger40fut:-26.7, us30fut:-24.5 |
+| multi-market | S0-H6 | R-NEXIT-FULL | overlap | new_hl | False | + | ger40fut:+27.8, us30fut:+21.8 |
+| multi-market | S0-H6 | R-NEXIT-FULL | overlap | new_hl | True | - | ger40fut:-27.8, us30fut:-21.8 |
+| multi-market | S0-H6 | R-OP2 | asia | quadrant | narrow-loud | + | ger40fut:+11.4, us30fut:+11.8 |
+| multi-market | S0-H7 | R-ARM15 | london | phase | ranging | - | ger40fut:-25.9, us30fut:-20.7 |
+| multi-market | S0-H7 | R-ARM15 | london | phase | trending | + | ger40fut:+25.9, us30fut:+20.7 |
+| multi-market | S0-H7 | R-NEXIT-EARLY | london | new_hl | False | - | ger40fut:-16.5, nas100fut:-23.2 |
+| multi-market | S0-H7 | R-NEXIT-EARLY | london | new_hl | True | + | ger40fut:+16.5, nas100fut:+23.2 |
+| multi-market | S0-H9 | R-ARM15 | asia | mtf | with-15M-flat-1M | + | uk100fut:+14.2, us30fut:+15.8 |
+| multi-market | S0-H9 | R-ARM15 | asia | with_trend | False | + | nas100fut:+34.8, uk100fut:+33.1 |
+| multi-market | S0-H9 | R-ARM15 | asia | with_trend | True | - | nas100fut:-34.8, uk100fut:-33.1 |
+| multi-market | S0-H9 | R-NEXIT-FULL | asia | mtf | against-15M | + | uk100fut:+19.0, us30fut:+12.5 |
+| multi-market | S0-H9 | R-NEXIT-FULL | london | mtf | counter-15M | + | uk100fut:+14.0, us30fut:+11.3 |
+| multi-market | S0-H9 | R-NEXIT-SENT | asia | mtf | with-15M-flat-1M | + | ger40fut:+24.6, us30fut:+10.7 |
+| multi-market | S0-H9 | R-NEXIT-SENT | asia | with_trend | False | + | ger40fut:+43.1, us30fut:+28.1 |
+| multi-market | S0-H9 | R-NEXIT-SENT | asia | with_trend | True | - | ger40fut:-43.1, us30fut:-28.1 |
+| multi-market | S0-H9 | R-OP2 | ny_only | new_hl | False | - | nas100fut:-27.7, uk100fut:-27.8 |
+| multi-market | S0-H9 | R-OP2 | ny_only | new_hl | True | + | nas100fut:+27.7, uk100fut:+27.8 |
+| multi-market | S1-H11 | R-NEXIT-FULL | dead | quadrant | wide-loud | - | ger40fut:-25.7, us30fut:-17.5 |
+| multi-market | S1-H2 | R-NEXIT-EARLY | dead | dow | Wed | + | nas100fut:+20.2, uk100fut:+22.2 |
+| multi-market | S1-H2 | R-NEXIT-FULL | dead | dow | Wed | + | nas100fut:+19.2, uk100fut:+19.9 |
 
 Per-market luck budgets:
 
-- ger40fut: 3032 of 12509 measurable qualify vs null median 3012.5 / p95 3116.35; percentile 63.0.
-- nas100fut: 3339 of 14051 measurable qualify vs null median 3288.5 / p95 3395.2; percentile 76.0.
-- uk100fut: 2934 of 11466 measurable qualify vs null median 2921 / p95 2996.3; percentile 62.0.
-- us30fut: 3439 of 14452 measurable qualify vs null median 3401.5 / p95 3492.15; percentile 71.0.
+- ger40fut: 2987 of 12666 measurable qualify vs null median 2943.5 / p95 3045.15; percentile 75.0.
+- nas100fut: 3301 of 14324 measurable qualify vs null median 3301 / p95 3361.55; percentile 48.0.
+- uk100fut: 3030 of 11783 measurable qualify vs null median 2941 / p95 3043.65; percentile 91.0.
+- us30fut: 3387 of 14753 measurable qualify vs null median 3384 / p95 3515.1; percentile 51.0.

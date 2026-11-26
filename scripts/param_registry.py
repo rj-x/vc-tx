@@ -187,6 +187,8 @@ AUTHORITY = {
     "vol_regime.py:TOD_SLOT_MIN": "register 134: the time-of-day slot width (30 min) — the order's own value",
     "vol_regime.py:MIN_TOD_N": "register 134: minimum same-slot prior values (20 = ten full sessions of a two-bar slot; the pooled 50-floor is unreachable in a 40-value-max slot) — pre-declared in the entry before computing",
     "store_loader.py:SPENT_SEALED": "register 138: the spent-window ledger (operator ruling 2026-09-19 spent the 2026-09 window; spending is always a registered ruling, never calendar passage)",
+    "sitting_package.py:Q_BAR": "registers 58 and 88: both H11 questions grade at >= 30 forward rows — the questions' own clock, restated for the row packages (register 143)",
+    "sitting_package.py:VALIDATED": "register 40 amendments: validation dates per leg (home 2026-08-17; nas100 2026-08-25; ger40, us30 2026-08-26) — Q1-H11 counts away fires post-validation",
     "vol_floor.py:BEVOL_LEGS": "register 146 (Q-BEVOL, operator observation 2026-11-15): the US legs — the order's own scope",
     "vol_floor.py:BEVOL_X": "register 146: both percentiles strictly above 95 — the order's own value (the register-130 top bucket edge)",
     "vol_floor.py:BEVOL_MIN_N": "register 146: graded at >= 30 qualifying trades per leg — the order's own value",

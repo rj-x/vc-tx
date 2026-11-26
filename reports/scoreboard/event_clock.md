@@ -2,71 +2,75 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_event_clock_census, register 104). Two dimensions, mechanisms SEPARATED: scheduled news (+/-15/30 min around macro_releases.csv timestamps, currency-tagged; cross-tagging reported never assumed) and auction slots (native cash open/close +/-15/30; UTC values valid for the August store). CALENDAR COVERAGE: 2026-07-14 → 2026-10-30 (134 High USD/GBP rows); VERIFIED-EMPTY (dated, attributed in data/macro_releases_log.md): [['2026-08-20', '2026-08-22']] counts as no-news; 20160 journal rows on uncovered days are EXCLUDED from news cells (never no-news); auction cells cover all days. STATISTIC SHAPES (74-B): in-window vs out-of-window hit-rate gap (reach for the scalp arms, win for the ladder variants) vs a label-permutation null (100 pinned seeds) — per-cell p95 and the field count vs null; stop-rate and net points descriptive; measurable = both sides >= 10; candidate = |gap| >= 10pp beyond its null on >= 3 of 4 forward legs, same sign. Fill models: the journal's PESSIMISTIC rows; the scalp arms' optimistic target fill declared (register 94). Ex-lockbox. Rule candidates on survival are mechanism-matched and separate (news-window pause / open-window pause), distinguished from register 103's failed reactive cooldowns by their EX-ANTE mechanism; front door, ratification required. HELD-THROUGH CUT (register 124): held:high = the HOLD WINDOW [open, close] contains a High release (a span flag, not an entry-window tag; impact filtered explicitly as the belt over the High-only merge convention; holds touching any uncovered day are EXCLUDED per the coverage rule) — outcomes for trades holding across releases vs not, per variant x leg, the same permutation luck budget.
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_event_clock_census, register 104). Two dimensions, mechanisms SEPARATED: scheduled news (+/-15/30 min around macro_releases.csv timestamps, currency-tagged; cross-tagging reported never assumed) and auction slots (native cash open/close +/-15/30, computed per day in the leg's own exchange zone — register 140: LSE 08:00/16:35 London, Xetra 09:00/17:35 Berlin, NYSE 09:30/16:00 New York; the retired UTC constants mislabelled across clock changes and every row whose tag moved is listed in event_clock_slot_relabelled.csv — cells on this page are NOT comparable with emissions before 2026-11-15). CALENDAR COVERAGE: 2026-07-14 → 2026-11-19 (166 High USD/GBP rows); VERIFIED-EMPTY (dated, attributed in data/macro_releases_log.md): [['2026-08-20', '2026-08-22']] counts as no-news; 8771 journal rows on uncovered days are EXCLUDED from news cells (never no-news); auction cells cover all days. STATISTIC SHAPES (74-B): in-window vs out-of-window hit-rate gap (reach for the scalp arms, win for the ladder variants) vs a label-permutation null (100 pinned seeds) — per-cell p95 and the field count vs null; stop-rate and net points descriptive; measurable = both sides >= 10; candidate = |gap| >= 10pp beyond its null on >= 3 of 4 forward legs, same sign. Fill models: the journal's PESSIMISTIC rows; the scalp arms' optimistic target fill declared (register 94). Ex-lockbox. Rule candidates on survival are mechanism-matched and separate (news-window pause / open-window pause), distinguished from register 103's failed reactive cooldowns by their EX-ANTE mechanism; front door, ratification required. HELD-THROUGH CUT (register 124): held:high = the HOLD WINDOW [open, close] contains a High release (a span flag, not an entry-window tag; impact filtered explicitly as the belt over the High-only merge convention; holds touching any uncovered day are EXCLUDED per the coverage rule) — outcomes for trades holding across releases vs not, per variant x leg, the same permutation luck budget.
 
-**Luck budget:** 156 of 465 measurable cells reach |gap| >= 10pp vs null median 90.0 / p95 102.0; percentile 100.0.
+**Luck budget:** 155 of 477 measurable cells reach |gap| >= 10pp vs null median 87.5 / p95 98.05; percentile 100.0.
 
 ## Scalp arms headline (in-window vs out; n in:out; forward and backtest)
 
 | arm | instrument | window | slot | n in:out | stop% in/out | hit% in/out | net in/out | hit gap | null p95 | clears |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | ger40fut | forward | held:high | 13:261 | 46/14 | 54/85 | -316.9/437.1 | -30.9pp | 17.6 | YES |
-| R-SCALP-H6 | ger40fut | forward | news15:cross | 13:261 | 8/16 | 85/83 | 72.0/48.2 | +1.5pp | 22.8 | no |
-| R-SCALP-H6 | ger40fut | forward | news30:cross | 16:258 | 6/16 | 88/83 | 112.6/7.5 | +4.6pp | 18.0 | no |
-| R-SCALP-H6 | ger40fut | forward | open15 | 33:267 | 21/15 | 79/83 | -129.1/-119.3 | -4.0pp | 13.1 | no |
-| R-SCALP-H6 | ger40fut | forward | open30 | 67:233 | 24/14 | 76/84 | -433.9/185.4 | -8.0pp | 9.3 | no |
-| R-SCALP-H6-REF | ger40fut | forward | held:high | 11:257 | 36/14 | 64/83 | -199.0/92.7 | -19.3pp | 19.7 | no |
-| R-SCALP-H6-REF | ger40fut | forward | news15:cross | 11:257 | 9/16 | 91/82 | 66.2/-172.6 | +9.2pp | 19.7 | no |
-| R-SCALP-H6-REF | ger40fut | forward | news30:cross | 15:253 | 7/16 | 93/81 | 115.0/-221.4 | +11.9pp | 19.0 | no |
-| R-SCALP-H6-REF | ger40fut | forward | open15 | 32:262 | 22/15 | 78/82 | -154.0/-174.1 | -4.0pp | 13.6 | no |
-| R-SCALP-H6-REF | ger40fut | forward | open30 | 61:233 | 21/14 | 79/82 | -248.2/-79.9 | -3.7pp | 8.8 | no |
-| R-SCALP-H6 | nas100fut | forward | news30:native | 15:244 | 7/19 | 93/80 | 210.0/-1247.8 | +13.4pp | 22.0 | no |
-| R-SCALP-H6 | nas100fut | forward | open15 | 31:244 | 19/20 | 81/80 | -148.7/-2348.0 | +1.1pp | 15.7 | no |
-| R-SCALP-H6 | nas100fut | forward | open30 | 57:218 | 18/20 | 82/79 | -79.5/-2417.2 | +3.6pp | 9.7 | no |
-| R-SCALP-H6-REF | nas100fut | forward | news30:native | 14:242 | 21/19 | 79/81 | -32.4/-920.9 | -2.8pp | 19.8 | no |
-| R-SCALP-H6-REF | nas100fut | forward | open15 | 26:246 | 12/20 | 88/80 | 90.5/-2242.8 | +8.8pp | 13.0 | no |
-| R-SCALP-H6-REF | nas100fut | forward | open30 | 56:216 | 18/20 | 82/80 | -192.3/-1960.0 | +2.0pp | 11.4 | no |
-| R-SCALP-H6 | uk100fut | forward | open15 | 28:258 | 11/13 | 89/85 | 28.3/-91.1 | +4.0pp | 12.1 | no |
-| R-SCALP-H6 | uk100fut | forward | open30 | 59:227 | 10/13 | 90/85 | 81.8/-144.7 | +5.2pp | 9.5 | no |
-| R-SCALP-H6-REF | uk100fut | forward | open15 | 30:254 | 20/15 | 80/82 | -110.8/-265.9 | -2.3pp | 13.5 | no |
-| R-SCALP-H6-REF | uk100fut | forward | open30 | 58:226 | 12/16 | 88/80 | -1.8/-374.9 | +7.4pp | 10.0 | no |
-| R-SCALP-H6 | us30fut | forward | news30:native | 15:262 | 27/19 | 73/80 | -133.0/-1533.9 | -7.2pp | 21.3 | no |
-| R-SCALP-H6 | us30fut | forward | open15 | 43:274 | 21/18 | 79/81 | -273.3/-688.2 | -2.3pp | 11.1 | no |
-| R-SCALP-H6 | us30fut | forward | open30 | 71:246 | 22/17 | 78/82 | -883.9/-77.5 | -4.6pp | 10.1 | no |
-| R-SCALP-H6-REF | us30fut | forward | news30:native | 15:270 | 13/16 | 87/83 | 117.5/-816.1 | +4.1pp | 18.1 | no |
-| R-SCALP-H6-REF | us30fut | forward | open15 | 40:279 | 15/16 | 85/82 | 66.6/-750.7 | +2.6pp | 11.7 | no |
-| R-SCALP-H6-REF | us30fut | forward | open30 | 67:252 | 19/15 | 81/83 | -445.8/-238.4 | -2.7pp | 8.6 | no |
+| R-SCALP-H6 | ger40fut | forward | held:high | 13:287 | 46/15 | 54/84 | -316.9/68.5 | -29.8pp | 18.6 | YES |
+| R-SCALP-H6 | ger40fut | forward | news15:cross | 13:287 | 8/16 | 85/82 | 72.0/-320.4 | +2.4pp | 21.7 | no |
+| R-SCALP-H6 | ger40fut | forward | news30:cross | 16:284 | 6/16 | 88/82 | 112.6/-361.0 | +5.5pp | 21.0 | no |
+| R-SCALP-H6 | ger40fut | forward | open15 | 44:276 | 18/16 | 82/83 | -104.8/-172.9 | -0.8pp | 11.4 | no |
+| R-SCALP-H6 | ger40fut | forward | open30 | 84:236 | 23/14 | 77/84 | -484.1/206.4 | -6.9pp | 9.2 | no |
+| R-SCALP-H6-REF | ger40fut | forward | close30 | 10:303 | 10/16 | 70/82 | 43.7/-483.9 | -11.8pp | 22.2 | no |
+| R-SCALP-H6-REF | ger40fut | forward | held:high | 11:283 | 36/15 | 64/82 | -199.0/-129.1 | -18.7pp | 19.1 | no |
+| R-SCALP-H6-REF | ger40fut | forward | news15:cross | 11:283 | 9/16 | 91/81 | 66.2/-394.3 | +9.6pp | 19.1 | no |
+| R-SCALP-H6-REF | ger40fut | forward | news30:cross | 15:279 | 7/16 | 93/81 | 115.0/-443.1 | +12.3pp | 22.8 | no |
+| R-SCALP-H6-REF | ger40fut | forward | open15 | 40:273 | 22/15 | 78/82 | -240.3/-199.9 | -4.6pp | 12.6 | no |
+| R-SCALP-H6-REF | ger40fut | forward | open30 | 75:238 | 24/13 | 76/83 | -512.6/72.4 | -7.2pp | 10.4 | no |
+| R-SCALP-H6 | nas100fut | forward | news30:native | 15:260 | 7/20 | 93/79 | 210.0/-2706.7 | +14.5pp | 20.8 | no |
+| R-SCALP-H6 | nas100fut | forward | open15 | 38:252 | 26/19 | 74/80 | -843.2/-2191.5 | -6.1pp | 12.1 | no |
+| R-SCALP-H6 | nas100fut | forward | open30 | 69:221 | 23/20 | 77/80 | -957.1/-2077.5 | -2.8pp | 10.5 | no |
+| R-SCALP-H6-REF | nas100fut | forward | news30:native | 14:258 | 21/19 | 79/81 | -32.4/-2119.9 | -2.0pp | 17.1 | no |
+| R-SCALP-H6-REF | nas100fut | forward | open15 | 31:255 | 16/21 | 84/79 | -209.3/-2528.8 | +4.7pp | 13.4 | no |
+| R-SCALP-H6-REF | nas100fut | forward | open30 | 64:222 | 19/21 | 81/79 | -387.1/-2351.1 | +1.9pp | 10.1 | no |
+| R-SCALP-H6 | uk100fut | backtest | open30 | 12:33 | 0/15 | 100/76 | 58.2/-26.4 | +24.2pp | 24.2 | no |
+| R-SCALP-H6 | uk100fut | forward | open15 | 57:253 | 10/13 | 90/85 | 33.3/-117.8 | +4.9pp | 9.2 | no |
+| R-SCALP-H6 | uk100fut | forward | open30 | 92:218 | 14/12 | 86/85 | -16.6/-67.9 | +0.6pp | 8.3 | no |
+| R-SCALP-H6-REF | uk100fut | backtest | open30 | 14:29 | 14/7 | 86/79 | -26.0/68.8 | +6.4pp | 27.6 | no |
+| R-SCALP-H6-REF | uk100fut | forward | open15 | 59:249 | 15/15 | 85/82 | -35.8/-315.0 | +2.8pp | 11.9 | no |
+| R-SCALP-H6-REF | uk100fut | forward | open30 | 86:222 | 20/14 | 80/83 | -153.9/-196.9 | -3.1pp | 9.6 | no |
+| R-SCALP-H6 | us30fut | forward | news30:native | 17:300 | 24/18 | 76/81 | -40.4/-921.0 | -4.8pp | 17.3 | no |
+| R-SCALP-H6 | us30fut | forward | open15 | 52:288 | 19/17 | 81/82 | -90.7/-423.2 | -1.5pp | 10.6 | no |
+| R-SCALP-H6 | us30fut | forward | open30 | 85:255 | 21/16 | 79/83 | -772.0/258.1 | -4.3pp | 9.1 | no |
+| R-SCALP-H6-REF | us30fut | forward | held:high | 10:309 | 20/16 | 80/83 | 62.4/-746.6 | -2.8pp | 23.5 | no |
+| R-SCALP-H6-REF | us30fut | forward | news15:native | 10:309 | 10/16 | 90/82 | 193.5/-877.6 | +7.5pp | 23.5 | no |
+| R-SCALP-H6-REF | us30fut | forward | news30:native | 17:302 | 12/16 | 88/82 | 220.1/-904.3 | +5.7pp | 18.2 | no |
+| R-SCALP-H6-REF | us30fut | forward | open15 | 45:292 | 16/16 | 84/82 | -10.7/-741.0 | +1.9pp | 13.5 | no |
+| R-SCALP-H6-REF | us30fut | forward | open30 | 78:259 | 19/15 | 81/83 | -544.4/-207.3 | -2.6pp | 9.4 | no |
 
 ## Candidates and glints (all variants; forward legs clearing their null, same sign)
 
 | variant | slot | mechanism | grade | clearing legs |
 |---|---|---|---|---|
+| R-BE | held:high | held-through exposure | candidate | ger40fut, nas100fut, uk100fut |
 | R-NEXIT-EARLY | held:high | held-through exposure | candidate | ger40fut, nas100fut, uk100fut, us30fut |
 | R-NOTRAIL | held:high | held-through exposure | candidate | ger40fut, nas100fut, uk100fut |
 | R-OP2 | held:high | held-through exposure | candidate | ger40fut, nas100fut, uk100fut, us30fut |
-| R-ARM15 | close15 | auction avoidance | glint | ger40fut, nas100fut |
+| R-ARM15 | close15 | auction avoidance | glint | ger40fut |
 | R-ARM15 | held:high | held-through exposure | glint | nas100fut, us30fut |
-| R-ARM15 | news15:native | scheduled avoidance | glint | uk100fut |
 | R-ARM15 | news30:native | scheduled avoidance | glint | uk100fut |
+| R-ARM15 | open30 | auction avoidance | glint | ger40fut |
+| R-BE | close15 | auction avoidance | glint | ger40fut |
 | R-BE | close30 | auction avoidance | glint | us30fut |
-| R-BE | held:high | held-through exposure | glint | ger40fut, nas100fut |
 | R-BE | news15:native | scheduled avoidance | glint | nas100fut |
-| R-BE | open15 | auction avoidance | glint | ger40fut |
 | R-BE | open30 | auction avoidance | glint | ger40fut |
 | R-H1-DELAY10 | held:high | held-through exposure | glint | us30fut |
 | R-H1-DELAY3 | held:high | held-through exposure | glint | nas100fut, us30fut |
 | R-H1-OWNCURVE | held:high | held-through exposure | glint | uk100fut |
-| R-NEXIT-EARLY | news15:cross | scheduled avoidance | glint | nas100fut, us30fut |
+| R-NEXIT-EARLY | close15 | auction avoidance | glint | uk100fut |
+| R-NEXIT-EARLY | news15:cross | scheduled avoidance | glint | us30fut |
 | R-NEXIT-EARLY | news15:native | scheduled avoidance | glint | uk100fut |
 | R-NEXIT-EARLY | news30:cross | scheduled avoidance | glint | us30fut |
-| R-NEXIT-EARLY | news30:native | scheduled avoidance | glint | uk100fut |
-| R-NEXIT-EARLY | open15 | auction avoidance | glint | uk100fut |
-| R-NEXIT-FULL | held:high | held-through exposure | glint | nas100fut |
-| R-NEXIT-FULL | news15:cross | scheduled avoidance | glint | us30fut |
+| R-NEXIT-FULL | news15:cross | scheduled avoidance | glint | nas100fut, us30fut |
 | R-NEXIT-FULL | news15:native | scheduled avoidance | glint | uk100fut |
 | R-NEXIT-FULL | news30:cross | scheduled avoidance | glint | us30fut |
 | R-NEXIT-FULL | news30:native | scheduled avoidance | glint | uk100fut |
 | R-NEXIT-FULL | open15 | auction avoidance | glint | uk100fut |
+| R-NEXIT-FULL | open30 | auction avoidance | glint | uk100fut |
 | R-NEXIT-SENT | news15:cross | scheduled avoidance | glint | nas100fut, uk100fut |
 | R-NEXIT-SENT | news15:native | scheduled avoidance | glint | uk100fut |
 | R-NEXIT-SENT | news30:native | scheduled avoidance | glint | uk100fut |
@@ -75,3 +79,40 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_event_clock_census,
 | R-NOTRAIL | open15 | auction avoidance | glint | nas100fut, us30fut |
 | R-NOTRAIL | open30 | auction avoidance | glint | nas100fut, us30fut |
 | R-SCALP-H6 | held:high | held-through exposure | glint | ger40fut |
+
+## Slot relabel audit (register 140 — retired UTC constants vs native slots; rows whose tag moved)
+
+| instrument | slot | era | rows | in-window legacy | in-window native | relabelled |
+|---|---|---|---|---|---|---|
+| ger40fut | close15 | before 2026-10-25 | 35066 | 406 | 928 | 1334 |
+| ger40fut | close15 | from 2026-10-25 | 9762 | 173 | 280 | 453 |
+| ger40fut | close30 | before 2026-10-25 | 35066 | 680 | 1906 | 2586 |
+| ger40fut | close30 | from 2026-10-25 | 9762 | 239 | 566 | 805 |
+| ger40fut | open15 | before 2026-10-25 | 35066 | 1191 | 1191 | 0 |
+| ger40fut | open15 | from 2026-10-25 | 9762 | 242 | 299 | 541 |
+| ger40fut | open30 | before 2026-10-25 | 35066 | 2136 | 2136 | 0 |
+| ger40fut | open30 | from 2026-10-25 | 9762 | 531 | 478 | 995 |
+| nas100fut | close15 | before 2026-10-25 | 37541 | 906 | 906 | 0 |
+| nas100fut | close15 | from 2026-10-25 | 10891 | 249 | 377 | 282 |
+| nas100fut | close30 | before 2026-10-25 | 37541 | 2007 | 2007 | 0 |
+| nas100fut | close30 | from 2026-10-25 | 10891 | 559 | 790 | 657 |
+| nas100fut | open15 | before 2026-10-25 | 37541 | 1014 | 1014 | 0 |
+| nas100fut | open15 | from 2026-10-25 | 10891 | 294 | 436 | 406 |
+| nas100fut | open30 | before 2026-10-25 | 37541 | 1964 | 1964 | 0 |
+| nas100fut | open30 | from 2026-10-25 | 10891 | 609 | 814 | 743 |
+| uk100fut | close15 | before 2026-10-25 | 35818 | 1002 | 1043 | 2045 |
+| uk100fut | close15 | from 2026-10-25 | 9388 | 279 | 318 | 87 |
+| uk100fut | close30 | before 2026-10-25 | 35818 | 1986 | 1840 | 3450 |
+| uk100fut | close30 | from 2026-10-25 | 9388 | 630 | 543 | 199 |
+| uk100fut | open15 | before 2026-10-25 | 35818 | 856 | 1151 | 2007 |
+| uk100fut | open15 | from 2026-10-25 | 9388 | 298 | 298 | 0 |
+| uk100fut | open30 | before 2026-10-25 | 35818 | 1738 | 2030 | 3698 |
+| uk100fut | open30 | from 2026-10-25 | 9388 | 524 | 524 | 0 |
+| us30fut | close15 | before 2026-10-25 | 43012 | 1057 | 1057 | 0 |
+| us30fut | close15 | from 2026-10-25 | 12069 | 222 | 362 | 372 |
+| us30fut | close30 | before 2026-10-25 | 43012 | 2156 | 2156 | 0 |
+| us30fut | close30 | from 2026-10-25 | 12069 | 453 | 646 | 681 |
+| us30fut | open15 | before 2026-10-25 | 43012 | 1110 | 1110 | 0 |
+| us30fut | open15 | from 2026-10-25 | 12069 | 482 | 529 | 477 |
+| us30fut | open30 | before 2026-10-25 | 43012 | 2041 | 2041 | 0 |
+| us30fut | open30 | from 2026-10-25 | 12069 | 853 | 890 | 875 |

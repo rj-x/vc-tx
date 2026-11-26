@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vwap_census); NO hypothesis minted. Session-anchored VWAP + sigma-bands from futures volume, native cash sessions. Mechanism note: institutional execution benchmarking — VWAP algorithms are the H12 order-slicing behavior industrialized; practitioner win-rate claims NOT carried. Cells: band x signed (away/toward VWAP vs fire direction); n<10 UNMEASURABLE.
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_vwap_census); NO hypothesis minted. Session-anchored VWAP + sigma-bands from futures volume, native cash sessions. Mechanism note: institutional execution benchmarking — VWAP algorithms are the H12 order-slicing behavior industrialized; practitioner win-rate claims NOT carried. Cells: band x signed (away/toward VWAP vs fire direction); n<10 UNMEASURABLE.
 
 **RE-CUT (register 51 amendment): the first cut's headline numbers used the forward-excursion hit convention and the UNCONDITIONED base — both retired for this census. The finding is the recut_episode_start_forward block ONLY: episode-must-begin-after-the-touch hits, range-decile-matched baseline for 2-sigma touches (register-47 method), phase-conditioned bases for the VWAP-touch cells. The 63.3% is not quoted.**
 
@@ -12,124 +12,126 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vwap_census); NO hy
 
 | window | event | n | qualifying% | either-dir base |
 |---|---|---|---|---|
-| backtest | touch_2s (RE-CUT) | 1050 | 40.1% | 40.9% cond → -0.8pp |
-| backtest | touch_vwap_ranging (RE-CUT) | 249 | 44.6% | 46.1% cond → -1.5pp |
-| backtest | touch_vwap_trending (RE-CUT) | 369 | 41.7% | 42.9% cond → -1.2pp |
-| forward | touch_2s (RE-CUT) | 5460 | 39.8% | 38.6% cond → +1.2pp |
-| forward | touch_vwap_ranging (RE-CUT) | 967 | 28.6% | 39.0% cond → -10.4pp |
-| forward | touch_vwap_trending (RE-CUT) | 1147 | 30.3% | 40.2% cond → -9.9pp |
+| backtest | touch_2s (RE-CUT) | 1050 | 40.1% | 40.5% cond → -0.4pp |
+| backtest | touch_vwap_ranging (RE-CUT) | 249 | 44.6% | 45.9% cond → -1.3pp |
+| backtest | touch_vwap_trending (RE-CUT) | 369 | 41.2% | 42.3% cond → -1.1pp |
+| forward | touch_2s (RE-CUT) | 5705 | 41.2% | 38.5% cond → +2.7pp |
+| forward | touch_vwap_ranging (RE-CUT) | 1036 | 27.5% | 39.2% cond → -11.7pp |
+| forward | touch_vwap_trending (RE-CUT) | 1221 | 30.2% | 40.7% cond → -10.5pp |
 
 ### conditioner cut (measurable cells only; full grid in the JSON)
 
 | signal | window | cell | n | precision | payoff net/med |
 |---|---|---|---|---|---|
-| S0-H1 | forward | 1s/away | 29 | 17.2% (5/29) | -104.3/-1.8 |
-| S0-H1 | forward | 1s/toward | 37 | 24.3% (9/37) | 137.7/6.8 |
-| S0-H1 | forward | 2s/toward | 28 | 28.6% (8/28) | 35.1/-0.85 |
+| S0-H1 | forward | 1s/away | 30 | 20.0% (6/30) | -91.3/-1.4 |
+| S0-H1 | forward | 1s/toward | 38 | 23.7% (9/38) | 128.7/6.3 |
+| S0-H1 | forward | 2s/away | 11 | 36.4% (4/11) | -36.0/-3.0 |
+| S0-H1 | forward | 2s/toward | 30 | 30.0% (9/30) | 60.1/0.0 |
 | S0-H1 | forward | at/away | 22 | 27.3% (6/22) | -18.3/1.5 |
 | S0-H1 | forward | at/toward | 17 | 5.9% (1/17) | -182.8/-10.7 |
 | S0-H1 | forward | beyond/toward | 11 | 18.2% (2/11) | -108.2/-20.2 |
 | S0-H10 | backtest | 1s/away | 22 | 18.2% (4/22) | -120.2/-1.65 |
 | S0-H10 | backtest | 1s/toward | 13 | 61.5% (8/13) | 157.9/19.0 |
 | S0-H10 | backtest | 2s/away | 17 | 23.5% (4/17) | 152.6/6.8 |
-| S0-H10 | forward | 1s/away | 89 | 15.7% (14/89) | -149.3/-1.8 |
-| S0-H10 | forward | 1s/toward | 80 | 25.0% (20/80) | -67.7/-1.75 |
-| S0-H10 | forward | 2s/away | 163 | 26.4% (43/163) | 117.8/4.7 |
-| S0-H10 | forward | 2s/toward | 16 | 37.5% (6/16) | -46.1/-7.5 |
-| S0-H10 | forward | at/away | 30 | 16.7% (5/30) | -58.1/-0.6 |
-| S0-H10 | forward | at/toward | 36 | 27.8% (10/36) | -94.5/0.75 |
+| S0-H10 | forward | 1s/away | 114 | 17.5% (20/114) | -161.9/-2.9 |
+| S0-H10 | forward | 1s/toward | 88 | 27.3% (24/88) | -87.4/-1.5 |
+| S0-H10 | forward | 2s/away | 170 | 24.7% (42/170) | 185.5/5.4 |
+| S0-H10 | forward | 2s/toward | 21 | 47.6% (10/21) | 97.0/4.5 |
+| S0-H10 | forward | at/away | 56 | 8.9% (5/56) | -344.2/-7.6 |
+| S0-H10 | forward | at/toward | 57 | 19.3% (11/57) | -243.4/-2.5 |
 | S0-H10 | forward | beyond/away | 28 | 14.3% (4/28) | -85.2/-2.05 |
 | S0-H11 | backtest | 1s/away | 44 | 22.7% (10/44) | 307.8/1.0 |
 | S0-H11 | backtest | 1s/toward | 61 | 13.1% (8/61) | -107.8/0.5 |
 | S0-H11 | backtest | 2s/away | 18 | 16.7% (3/18) | -134.2/-6.75 |
 | S0-H11 | backtest | 2s/toward | 14 | 35.7% (5/14) | -143.1/-9.35 |
 | S0-H11 | backtest | at/away | 33 | 6.1% (2/33) | -313.9/-10.3 |
-| S0-H11 | forward | 1s/away | 171 | 21.6% (37/171) | -145.7/-1.0 |
-| S0-H11 | forward | 1s/toward | 137 | 19.0% (26/137) | -185.5/-0.5 |
-| S0-H11 | forward | 2s/away | 114 | 21.9% (25/114) | -162.0/-1.15 |
-| S0-H11 | forward | 2s/toward | 68 | 14.7% (10/68) | -368.3/-8.2 |
+| S0-H11 | forward | 1s/away | 175 | 22.3% (39/175) | -213.3/-1.0 |
+| S0-H11 | forward | 1s/toward | 137 | 18.2% (25/137) | -185.5/-0.5 |
+| S0-H11 | forward | 2s/away | 120 | 20.8% (25/120) | -195.7/-1.5 |
+| S0-H11 | forward | 2s/toward | 69 | 14.5% (10/69) | -368.8/-8.2 |
 | S0-H11 | forward | at/away | 36 | 44.4% (16/36) | 567.1/12.6 |
-| S0-H11 | forward | at/toward | 36 | 19.4% (7/36) | -210.0/1.1 |
-| S0-H11 | forward | beyond/away | 20 | 50.0% (10/20) | 290.5/7.0 |
+| S0-H11 | forward | at/toward | 37 | 18.9% (7/37) | -241.0/0.5 |
+| S0-H11 | forward | beyond/away | 21 | 47.6% (10/21) | 236.0/6.5 |
 | S0-H14 | backtest | 1s/away | 23 | 13.0% (3/23) | -63.8/4.3 |
 | S0-H14 | backtest | 1s/toward | 12 | 33.3% (4/12) | 85.5/9.35 |
 | S0-H14 | backtest | 2s/away | 17 | 35.3% (6/17) | 133.1/4.7 |
-| S0-H14 | forward | 1s/away | 75 | 17.3% (13/75) | -320.7/-3.7 |
-| S0-H14 | forward | 1s/toward | 69 | 29.0% (20/69) | 47.3/1.0 |
-| S0-H14 | forward | 2s/away | 190 | 30.0% (57/190) | 258.7/3.55 |
-| S0-H14 | forward | 2s/toward | 13 | 38.5% (5/13) | 28.8/-4.5 |
-| S0-H14 | forward | at/away | 19 | 15.8% (3/19) | -67.0/1.2 |
-| S0-H14 | forward | at/toward | 33 | 15.2% (5/33) | -259.6/-2.8 |
+| S0-H14 | forward | 1s/away | 95 | 20.0% (19/95) | -414.9/-3.8 |
+| S0-H14 | forward | 1s/toward | 76 | 27.6% (21/76) | -35.9/0.35 |
+| S0-H14 | forward | 2s/away | 201 | 28.4% (57/201) | 300.4/4.0 |
+| S0-H14 | forward | 2s/toward | 15 | 46.7% (7/15) | 81.1/-3.0 |
+| S0-H14 | forward | at/away | 34 | 8.8% (3/34) | -189.4/1.2 |
+| S0-H14 | forward | at/toward | 44 | 11.4% (5/44) | -305.0/-3.35 |
 | S0-H14 | forward | beyond/away | 46 | 10.9% (5/46) | -455.4/-9.15 |
-| S0-H17 | forward | 1s/away | 20 | 20.0% (4/20) | -25.6/2.15 |
-| S0-H17 | forward | 1s/toward | 26 | 38.5% (10/26) | 178.6/6.55 |
+| S0-H17 | forward | 1s/away | 21 | 19.0% (4/21) | -44.8/-0.7 |
+| S0-H17 | forward | 1s/toward | 27 | 37.0% (10/27) | 174.8/5.8 |
 | S0-H17 | forward | 2s/toward | 14 | 14.3% (2/14) | -38.5/-5.5 |
 | S0-H18 | forward | 1s/away | 21 | 33.3% (7/21) | 127.0/6.3 |
 | S0-H18 | forward | 1s/toward | 34 | 17.6% (6/34) | -60.1/-0.25 |
-| S0-H18 | forward | 2s/away | 28 | 25.0% (7/28) | 51.2/6.85 |
+| S0-H18 | forward | 2s/away | 30 | 23.3% (7/30) | 25.0/3.85 |
 | S0-H18 | forward | 2s/toward | 12 | 25.0% (3/12) | -95.8/-15.1 |
+| S0-H18 | forward | beyond/away | 10 | 50.0% (5/10) | 163.8/12.5 |
 | S0-H19 | backtest | 1s/away | 19 | 0.0% (0/19) | -188.0/-10.5 |
 | S0-H19 | backtest | 1s/toward | 16 | 18.8% (3/16) | -35.8/-6.25 |
 | S0-H19 | forward | 1s/away | 72 | 11.1% (8/72) | -288.0/-4.35 |
 | S0-H19 | forward | 1s/toward | 69 | 21.7% (15/69) | -78.0/-1.2 |
-| S0-H19 | forward | 2s/away | 46 | 15.2% (7/46) | -128.6/-7.05 |
+| S0-H19 | forward | 2s/away | 48 | 16.7% (8/48) | -117.3/-7.05 |
 | S0-H19 | forward | 2s/toward | 59 | 25.4% (15/59) | -464.6/-1.5 |
 | S0-H19 | forward | at/away | 28 | 25.0% (7/28) | -11.2/-5.25 |
 | S0-H19 | forward | at/toward | 28 | 28.6% (8/28) | 115.9/12.75 |
-| S0-H19 | forward | beyond/toward | 11 | 18.2% (2/11) | -133.1/-20.2 |
+| S0-H19 | forward | beyond/toward | 12 | 25.0% (3/12) | -113.3/-19.75 |
 | S0-H2 | backtest | 1s/away | 29 | 20.7% (6/29) | 165.8/8.7 |
 | S0-H2 | backtest | 1s/toward | 28 | 35.7% (10/28) | 221.8/8.25 |
 | S0-H2 | backtest | 2s/away | 12 | 33.3% (4/12) | -91.0/-13.0 |
-| S0-H2 | forward | 1s/away | 130 | 26.2% (34/130) | 179.8/-0.5 |
-| S0-H2 | forward | 1s/toward | 128 | 24.2% (31/128) | 223.1/2.0 |
+| S0-H2 | forward | 1s/away | 131 | 26.7% (35/131) | 190.3/-0.5 |
+| S0-H2 | forward | 1s/toward | 129 | 22.5% (29/129) | 195.3/2.0 |
 | S0-H2 | forward | 2s/away | 98 | 26.5% (26/98) | 352.7/2.25 |
-| S0-H2 | forward | 2s/toward | 70 | 30.0% (21/70) | 177.7/4.85 |
+| S0-H2 | forward | 2s/toward | 72 | 29.2% (21/72) | 187.2/4.85 |
 | S0-H2 | forward | at/away | 55 | 16.4% (9/55) | -106.9/-5.8 |
-| S0-H2 | forward | at/toward | 54 | 33.3% (18/54) | 121.0/1.75 |
-| S0-H2 | forward | beyond/away | 20 | 20.0% (4/20) | 302.7/19.0 |
+| S0-H2 | forward | at/toward | 54 | 31.5% (17/54) | 121.0/1.75 |
+| S0-H2 | forward | beyond/away | 21 | 19.0% (4/21) | 280.0/18.5 |
 | S0-H2 | forward | beyond/toward | 17 | 35.3% (6/17) | 9.0/10.7 |
 | S0-H20 | backtest | 2s/away | 21 | 28.6% (6/21) | -122.5/-8.5 |
 | S0-H20 | backtest | beyond/away | 10 | 50.0% (5/10) | 330.4/38.6 |
-| S0-H20 | forward | 2s/away | 103 | 42.7% (44/103) | -353.8/-4.8 |
+| S0-H20 | forward | 2s/away | 107 | 38.3% (41/107) | -403.1/-6.0 |
 | S0-H20 | forward | beyond/away | 67 | 43.3% (29/67) | -168.4/-5.5 |
 | S0-H6 | backtest | 1s/toward | 16 | 25.0% (4/16) | -166.0/-12.45 |
-| S0-H6 | forward | 1s/away | 28 | 28.6% (8/28) | -55.2/2.35 |
-| S0-H6 | forward | 1s/toward | 87 | 48.3% (42/87) | 296.8/5.8 |
-| S0-H6 | forward | 2s/away | 16 | 31.2% (5/16) | 52.9/2.9 |
-| S0-H6 | forward | 2s/toward | 67 | 53.7% (36/67) | 471.7/5.2 |
-| S0-H6 | forward | at/away | 14 | 42.9% (6/14) | 104.1/7.85 |
-| S0-H6 | forward | at/toward | 27 | 51.9% (14/27) | 169.9/10.0 |
+| S0-H6 | forward | 1s/away | 31 | 35.5% (11/31) | 10.6/2.5 |
+| S0-H6 | forward | 1s/toward | 88 | 47.7% (42/88) | 308.8/5.9 |
+| S0-H6 | forward | 2s/away | 19 | 36.8% (7/19) | 68.5/1.3 |
+| S0-H6 | forward | 2s/toward | 72 | 50.0% (36/72) | 449.4/5.1 |
+| S0-H6 | forward | at/away | 16 | 43.8% (7/16) | 133.8/7.85 |
+| S0-H6 | forward | at/toward | 29 | 48.3% (14/29) | 144.9/9.0 |
 | S0-H7 | backtest | 1s/toward | 21 | 33.3% (7/21) | 180.3/8.2 |
 | S0-H7 | backtest | 2s/toward | 15 | 40.0% (6/15) | 10.1/4.0 |
-| S0-H7 | forward | 1s/away | 40 | 25.0% (10/40) | -40.6/-3.65 |
-| S0-H7 | forward | 1s/toward | 56 | 35.7% (20/56) | 338.4/7.3 |
+| S0-H7 | forward | 1s/away | 43 | 25.6% (11/43) | -16.6/-3.3 |
+| S0-H7 | forward | 1s/toward | 57 | 35.1% (20/57) | 322.4/6.8 |
 | S0-H7 | forward | 2s/toward | 52 | 25.0% (13/52) | -204.6/-1.65 |
 | S0-H7 | forward | at/away | 19 | 52.6% (10/19) | 147.0/14.5 |
-| S0-H7 | forward | at/toward | 21 | 28.6% (6/21) | -124.7/-12.0 |
-| S0-H7 | forward | beyond/toward | 14 | 28.6% (4/14) | -73.8/-1.25 |
-| S0-H9 | forward | 1s/away | 16 | 18.8% (3/16) | -151.1/-2.1 |
-| S0-H9 | forward | 1s/toward | 14 | 35.7% (5/14) | 95.0/1.5 |
+| S0-H7 | forward | at/toward | 22 | 27.3% (6/22) | -128.7/-10.6 |
+| S0-H7 | forward | beyond/toward | 15 | 26.7% (4/15) | -67.1/-1.0 |
+| S0-H9 | forward | 1s/away | 18 | 16.7% (3/18) | -159.4/-2.1 |
+| S0-H9 | forward | 1s/toward | 23 | 34.8% (8/23) | 156.0/1.5 |
 | S0-H9 | forward | 2s/away | 19 | 26.3% (5/19) | 6.5/0.7 |
-| S0-H9 | forward | 2s/toward | 19 | 36.8% (7/19) | 65.8/6.8 |
-| S0-H9 | forward | at/away | 13 | 23.1% (3/13) | 12.7/-1.0 |
+| S0-H9 | forward | 2s/toward | 27 | 40.7% (11/27) | 21.0/5.0 |
+| S0-H9 | forward | at/away | 19 | 21.1% (4/19) | 35.1/-1.0 |
 | S1-H11 | backtest | 1s/away | 23 | 30.4% (7/23) | 111.4/9.3 |
 | S1-H11 | backtest | 1s/toward | 10 | 0.0% (0/10) | -203.7/-12.25 |
 | S1-H11 | backtest | 2s/away | 24 | 20.8% (5/24) | -81.6/-3.55 |
-| S1-H11 | forward | 1s/away | 164 | 27.4% (45/164) | -454.3/-0.9 |
-| S1-H11 | forward | 1s/toward | 174 | 33.3% (58/174) | 1005.1/3.75 |
-| S1-H11 | forward | 2s/away | 95 | 35.8% (34/95) | 518.6/5.5 |
-| S1-H11 | forward | 2s/toward | 53 | 30.2% (16/53) | -52.2/-3.8 |
-| S1-H11 | forward | at/away | 113 | 24.8% (28/113) | -257.3/0.5 |
-| S1-H11 | forward | at/toward | 102 | 18.6% (19/102) | -415.2/-5.85 |
-| S1-H11 | forward | beyond/away | 29 | 27.6% (8/29) | -33.0/-2.5 |
+| S1-H11 | forward | 1s/away | 187 | 29.4% (55/187) | -354.7/0.0 |
+| S1-H11 | forward | 1s/toward | 193 | 31.6% (61/193) | 905.8/1.3 |
+| S1-H11 | forward | 2s/away | 106 | 34.0% (36/106) | 516.0/5.75 |
+| S1-H11 | forward | 2s/toward | 65 | 24.6% (16/65) | -58.0/-1.7 |
+| S1-H11 | forward | at/away | 119 | 26.9% (32/119) | -207.1/1.5 |
+| S1-H11 | forward | at/toward | 104 | 20.2% (21/104) | -386.5/-5.85 |
+| S1-H11 | forward | beyond/away | 32 | 28.1% (9/32) | -53.2/-2.5 |
 | S1-H2 | backtest | 1s/away | 25 | 20.0% (5/25) | 217.8/9.0 |
 | S1-H2 | backtest | 1s/toward | 23 | 34.8% (8/23) | 238.9/11.5 |
-| S1-H2 | forward | 1s/away | 90 | 21.1% (19/90) | -97.2/-2.35 |
-| S1-H2 | forward | 1s/toward | 100 | 26.0% (26/100) | 81.2/1.15 |
+| S1-H2 | forward | 1s/away | 91 | 22.0% (20/91) | -86.7/-2.2 |
+| S1-H2 | forward | 1s/toward | 101 | 23.8% (24/101) | 53.4/1.0 |
 | S1-H2 | forward | 2s/away | 42 | 31.0% (13/42) | -37.6/2.25 |
-| S1-H2 | forward | 2s/toward | 66 | 30.3% (20/66) | 197.5/5.65 |
+| S1-H2 | forward | 2s/toward | 68 | 29.4% (20/68) | 207.0/5.65 |
 | S1-H2 | forward | at/away | 49 | 16.3% (8/49) | -102.9/-5.8 |
-| S1-H2 | forward | at/toward | 40 | 35.0% (14/40) | 135.0/2.75 |
+| S1-H2 | forward | at/toward | 40 | 32.5% (13/40) | 135.0/2.75 |
 | S1-H2 | forward | beyond/toward | 17 | 35.3% (6/17) | 9.0/10.7 |
 | S1-H9 | forward | 2s/away | 13 | 30.8% (4/13) | -28.4/-1.0 |
 
@@ -141,107 +143,108 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vwap_census); NO hy
 |---|---|---|---|---|
 | backtest | touch_2s (RE-CUT) | 819 | 44.1% | 35.2% cond → +8.9pp |
 | backtest | touch_vwap_ranging (RE-CUT) | 185 | 29.7% | 35.2% cond → -5.5pp |
-| backtest | touch_vwap_trending (RE-CUT) | 268 | 28.0% | 37.7% cond → -9.7pp |
-| forward | touch_2s (RE-CUT) | 4197 | 31.7% | 38.0% cond → -6.3pp |
-| forward | touch_vwap_ranging (RE-CUT) | 817 | 29.6% | 39.9% cond → -10.3pp |
-| forward | touch_vwap_trending (RE-CUT) | 1213 | 32.3% | 40.3% cond → -8.0pp |
+| backtest | touch_vwap_trending (RE-CUT) | 268 | 28.0% | 37.8% cond → -9.8pp |
+| forward | touch_2s (RE-CUT) | 4552 | 31.8% | 37.1% cond → -5.3pp |
+| forward | touch_vwap_ranging (RE-CUT) | 894 | 29.6% | 39.2% cond → -9.6pp |
+| forward | touch_vwap_trending (RE-CUT) | 1324 | 31.5% | 39.5% cond → -8.0pp |
 
 ### conditioner cut (measurable cells only; full grid in the JSON)
 
 | signal | window | cell | n | precision | payoff net/med |
 |---|---|---|---|---|---|
 | S0-H1 | forward | 1s/away | 30 | 16.7% (5/30) | -433.3/-16.9 |
-| S0-H1 | forward | 1s/toward | 36 | 30.6% (11/36) | 279.6/12.3 |
-| S0-H1 | forward | 2s/away | 14 | 28.6% (4/14) | 122.8/-14.55 |
-| S0-H1 | forward | 2s/toward | 36 | 27.8% (10/36) | -418.7/-4.15 |
+| S0-H1 | forward | 1s/toward | 37 | 29.7% (11/37) | 215.2/12.0 |
+| S0-H1 | forward | 2s/away | 16 | 25.0% (4/16) | 105.4/-14.55 |
+| S0-H1 | forward | 2s/toward | 38 | 28.9% (11/38) | -296.5/-0.7 |
 | S0-H1 | forward | at/away | 15 | 40.0% (6/15) | -25.4/4.0 |
 | S0-H1 | forward | at/toward | 14 | 28.6% (4/14) | -301.3/-22.65 |
-| S0-H1 | forward | beyond/toward | 14 | 42.9% (6/14) | 406.9/29.65 |
+| S0-H1 | forward | beyond/toward | 15 | 40.0% (6/15) | 409.6/28.7 |
 | S0-H10 | backtest | 1s/away | 14 | 7.1% (1/14) | -312.8/-36.05 |
 | S0-H10 | backtest | 2s/away | 21 | 14.3% (3/21) | -5.6/7.0 |
-| S0-H10 | forward | 1s/away | 84 | 19.0% (16/84) | -8.0/6.05 |
-| S0-H10 | forward | 1s/toward | 41 | 26.8% (11/41) | -196.0/-22.5 |
-| S0-H10 | forward | 2s/away | 94 | 19.1% (18/94) | -1803.8/-17.95 |
-| S0-H10 | forward | 2s/toward | 10 | 60.0% (6/10) | 122.9/28.85 |
-| S0-H10 | forward | at/away | 28 | 21.4% (6/28) | 111.1/8.6 |
-| S0-H10 | forward | at/toward | 32 | 21.9% (7/32) | 185.9/-8.4 |
+| S0-H10 | forward | 1s/away | 106 | 17.0% (18/106) | -266.9/1.9 |
+| S0-H10 | forward | 1s/toward | 43 | 25.6% (11/43) | -146.2/-19.4 |
+| S0-H10 | forward | 2s/away | 119 | 16.8% (20/119) | -1515.1/-14.0 |
+| S0-H10 | forward | 2s/toward | 18 | 44.4% (8/18) | 93.2/-0.0 |
+| S0-H10 | forward | at/away | 38 | 15.8% (6/38) | -32.6/1.8 |
+| S0-H10 | forward | at/toward | 44 | 15.9% (7/44) | 266.9/-2.95 |
 | S0-H11 | backtest | 2s/away | 11 | 9.1% (1/11) | -413.2/-47.3 |
-| S0-H11 | forward | 1s/away | 264 | 22.7% (60/264) | -1901.4/-2.05 |
-| S0-H11 | forward | 1s/toward | 215 | 33.0% (71/215) | 2172.9/7.9 |
-| S0-H11 | forward | 2s/away | 158 | 33.5% (53/158) | 2097.7/19.25 |
-| S0-H11 | forward | 2s/toward | 92 | 20.7% (19/92) | -462.5/-13.15 |
+| S0-H11 | forward | 1s/away | 271 | 23.2% (63/271) | -1967.3/-1.7 |
+| S0-H11 | forward | 1s/toward | 242 | 31.4% (76/242) | 1986.6/6.6 |
+| S0-H11 | forward | 2s/away | 169 | 33.7% (57/169) | 2199.6/20.0 |
+| S0-H11 | forward | 2s/toward | 107 | 20.6% (22/107) | -660.7/-13.6 |
 | S0-H11 | forward | at/away | 141 | 24.1% (34/141) | -133.1/-5.8 |
 | S0-H11 | forward | at/toward | 105 | 19.0% (20/105) | -1514.1/-18.9 |
-| S0-H11 | forward | beyond/away | 18 | 50.0% (9/18) | 128.2/20.0 |
+| S0-H11 | forward | beyond/away | 20 | 50.0% (10/20) | 55.9/16.3 |
 | S0-H14 | backtest | 2s/away | 18 | 5.6% (1/18) | -44.2/-6.95 |
-| S0-H14 | forward | 1s/away | 98 | 17.3% (17/98) | -676.8/-0.4 |
-| S0-H14 | forward | 1s/toward | 41 | 14.6% (6/41) | -266.5/-18.7 |
-| S0-H14 | forward | 2s/away | 107 | 16.8% (18/107) | -2983.3/-27.0 |
-| S0-H14 | forward | at/away | 21 | 61.9% (13/21) | 672.4/33.7 |
-| S0-H14 | forward | at/toward | 28 | 35.7% (10/28) | 375.8/22.65 |
+| S0-H14 | forward | 1s/away | 113 | 20.4% (23/113) | -506.3/0.0 |
+| S0-H14 | forward | 1s/toward | 44 | 15.9% (7/44) | -164.0/-16.75 |
+| S0-H14 | forward | 2s/away | 140 | 13.6% (19/140) | -2394.6/-16.1 |
+| S0-H14 | forward | 2s/toward | 11 | 18.2% (2/11) | -177.6/-37.3 |
+| S0-H14 | forward | at/away | 31 | 41.9% (13/31) | 461.8/12.3 |
+| S0-H14 | forward | at/toward | 43 | 25.6% (11/43) | 335.0/4.8 |
 | S0-H17 | forward | 1s/away | 19 | 15.8% (3/19) | -193.7/-20.4 |
 | S0-H17 | forward | 1s/toward | 24 | 20.8% (5/24) | 25.8/0.75 |
 | S0-H17 | forward | 2s/toward | 22 | 27.3% (6/22) | -535.1/-9.75 |
 | S0-H17 | forward | at/toward | 10 | 30.0% (3/10) | -68.8/-0.45 |
-| S0-H18 | forward | 1s/away | 65 | 24.6% (16/65) | -555.1/-1.4 |
-| S0-H18 | forward | 1s/toward | 49 | 34.7% (17/49) | 347.0/-7.2 |
-| S0-H18 | forward | 2s/away | 43 | 25.6% (11/43) | -185.3/4.0 |
-| S0-H18 | forward | 2s/toward | 12 | 0.0% (0/12) | -229.4/-5.6 |
-| S0-H18 | forward | at/away | 28 | 25.0% (7/28) | 18.0/-8.05 |
-| S0-H18 | forward | at/toward | 30 | 33.3% (10/30) | 297.7/16.2 |
+| S0-H18 | forward | 1s/away | 66 | 24.2% (16/66) | -470.4/-1.2 |
+| S0-H18 | forward | 1s/toward | 54 | 31.5% (17/54) | 156.1/-9.55 |
+| S0-H18 | forward | 2s/away | 45 | 24.4% (11/45) | -238.1/4.0 |
+| S0-H18 | forward | 2s/toward | 16 | 6.2% (1/16) | -342.5/-12.65 |
+| S0-H18 | forward | at/away | 28 | 28.6% (8/28) | 18.0/-8.05 |
+| S0-H18 | forward | at/toward | 31 | 32.3% (10/31) | 285.5/14.7 |
 | S0-H19 | forward | 1s/away | 55 | 9.1% (5/55) | -818.6/-4.6 |
 | S0-H19 | forward | 1s/toward | 59 | 23.7% (14/59) | -288.4/-2.2 |
-| S0-H19 | forward | 2s/away | 47 | 31.9% (15/47) | 874.4/21.1 |
-| S0-H19 | forward | 2s/toward | 66 | 22.7% (15/66) | -578.7/-7.25 |
+| S0-H19 | forward | 2s/away | 49 | 30.6% (15/49) | 801.7/20.7 |
+| S0-H19 | forward | 2s/toward | 67 | 23.9% (16/67) | -509.0/-7.2 |
 | S0-H19 | forward | at/away | 19 | 26.3% (5/19) | 227.4/14.8 |
 | S0-H19 | forward | at/toward | 23 | 30.4% (7/23) | -132.5/-16.3 |
-| S0-H19 | forward | beyond/toward | 13 | 46.2% (6/13) | 453.4/45.7 |
+| S0-H19 | forward | beyond/toward | 15 | 53.3% (8/15) | 607.4/45.9 |
 | S0-H2 | backtest | 1s/toward | 10 | 20.0% (2/10) | -185.6/-39.4 |
 | S0-H2 | forward | 1s/away | 127 | 15.7% (20/127) | -249.7/-1.2 |
-| S0-H2 | forward | 1s/toward | 106 | 20.8% (22/106) | 387.3/-0.2 |
-| S0-H2 | forward | 2s/away | 99 | 23.2% (23/99) | 1188.1/8.4 |
-| S0-H2 | forward | 2s/toward | 77 | 22.1% (17/77) | -849.8/-11.3 |
+| S0-H2 | forward | 1s/toward | 107 | 20.6% (22/107) | 393.7/0.0 |
+| S0-H2 | forward | 2s/away | 101 | 24.8% (25/101) | 1202.7/8.4 |
+| S0-H2 | forward | 2s/toward | 82 | 23.2% (19/82) | -759.1/-10.5 |
 | S0-H2 | forward | at/away | 48 | 22.9% (11/48) | -564.0/-3.0 |
 | S0-H2 | forward | at/toward | 47 | 12.8% (6/47) | -111.9/-8.0 |
-| S0-H2 | forward | beyond/away | 21 | 9.5% (2/21) | -622.2/-35.9 |
+| S0-H2 | forward | beyond/away | 24 | 12.5% (3/24) | -788.1/-35.95 |
 | S0-H20 | backtest | 2s/away | 21 | 38.1% (8/21) | -141.6/0.6 |
 | S0-H20 | forward | 1s/away | 11 | 18.2% (2/11) | -402.7/-25.7 |
-| S0-H20 | forward | 2s/away | 163 | 37.4% (61/163) | 797.6/5.1 |
+| S0-H20 | forward | 2s/away | 167 | 36.5% (61/167) | 734.5/1.9 |
 | S0-H20 | forward | beyond/away | 67 | 32.8% (22/67) | -244.1/-6.7 |
-| S0-H6 | forward | 1s/away | 21 | 23.8% (5/21) | -780.2/-39.8 |
-| S0-H6 | forward | 1s/toward | 115 | 43.5% (50/115) | 200.7/0.8 |
-| S0-H6 | forward | 2s/away | 17 | 41.2% (7/17) | -720.9/-44.0 |
-| S0-H6 | forward | 2s/toward | 63 | 31.7% (20/63) | -37.6/2.6 |
-| S0-H6 | forward | at/away | 14 | 21.4% (3/14) | -223.6/-16.4 |
-| S0-H6 | forward | at/toward | 35 | 28.6% (10/35) | -0.5/-1.0 |
+| S0-H6 | forward | 1s/away | 24 | 25.0% (6/24) | -958.5/-54.1 |
+| S0-H6 | forward | 1s/toward | 119 | 45.4% (54/119) | 464.7/1.5 |
+| S0-H6 | forward | 2s/away | 20 | 40.0% (8/20) | -672.4/-14.35 |
+| S0-H6 | forward | 2s/toward | 67 | 32.8% (22/67) | 137.8/3.2 |
+| S0-H6 | forward | at/away | 16 | 31.2% (5/16) | -112.3/-7.1 |
+| S0-H6 | forward | at/toward | 38 | 31.6% (12/38) | 123.0/4.15 |
 | S0-H7 | backtest | 1s/toward | 10 | 40.0% (4/10) | 364.2/27.45 |
-| S0-H7 | forward | 1s/away | 46 | 26.1% (12/46) | 546.8/14.5 |
-| S0-H7 | forward | 1s/toward | 50 | 20.0% (10/50) | -195.0/-13.6 |
+| S0-H7 | forward | 1s/away | 48 | 25.0% (12/48) | 543.2/14.1 |
+| S0-H7 | forward | 1s/toward | 51 | 19.6% (10/51) | -185.9/-9.6 |
 | S0-H7 | forward | 2s/toward | 50 | 30.0% (15/50) | -227.5/-3.05 |
-| S0-H7 | forward | at/away | 31 | 29.0% (9/31) | -161.0/2.6 |
-| S0-H7 | forward | at/toward | 21 | 19.0% (4/21) | -254.1/-5.7 |
-| S0-H7 | forward | beyond/toward | 18 | 22.2% (4/18) | -604.0/-34.95 |
+| S0-H7 | forward | at/away | 32 | 28.1% (9/32) | -137.4/2.7 |
+| S0-H7 | forward | at/toward | 22 | 18.2% (4/22) | -277.1/-7.5 |
+| S0-H7 | forward | beyond/toward | 22 | 18.2% (4/22) | -784.4/-37.7 |
 | S0-H9 | forward | 1s/away | 13 | 15.4% (2/13) | 311.8/20.9 |
-| S0-H9 | forward | 1s/toward | 19 | 21.1% (4/19) | -46.7/-6.2 |
+| S0-H9 | forward | 1s/toward | 24 | 25.0% (6/24) | 29.3/-5.65 |
 | S0-H9 | forward | 2s/away | 10 | 20.0% (2/10) | 189.9/8.35 |
-| S0-H9 | forward | at/away | 10 | 20.0% (2/10) | 252.5/14.85 |
+| S0-H9 | forward | at/away | 12 | 25.0% (3/12) | 363.7/14.85 |
 | S1-H11 | backtest | 1s/away | 29 | 24.1% (7/29) | 762.0/19.1 |
 | S1-H11 | backtest | 1s/toward | 30 | 6.7% (2/30) | -733.6/-13.75 |
 | S1-H11 | backtest | 2s/away | 24 | 33.3% (8/24) | 98.9/5.75 |
 | S1-H11 | backtest | 2s/toward | 11 | 0.0% (0/11) | -143.9/-26.4 |
 | S1-H11 | backtest | at/away | 19 | 21.1% (4/19) | -172.5/3.4 |
 | S1-H11 | backtest | at/toward | 14 | 42.9% (6/14) | 310.8/20.85 |
-| S1-H11 | forward | 1s/away | 207 | 26.1% (54/207) | -1488.2/2.9 |
-| S1-H11 | forward | 1s/toward | 195 | 26.2% (51/195) | 4.4/-2.8 |
-| S1-H11 | forward | 2s/away | 145 | 36.6% (53/145) | 1786.3/12.7 |
-| S1-H11 | forward | 2s/toward | 106 | 17.9% (19/106) | -470.7/1.0 |
-| S1-H11 | forward | at/away | 86 | 26.7% (23/86) | -244.8/1.45 |
-| S1-H11 | forward | at/toward | 101 | 30.7% (31/101) | 541.0/1.3 |
-| S1-H11 | forward | beyond/away | 14 | 57.1% (8/14) | 604.0/56.55 |
+| S1-H11 | forward | 1s/away | 235 | 26.4% (62/235) | -1042.1/4.8 |
+| S1-H11 | forward | 1s/toward | 220 | 26.8% (59/220) | -149.8/-3.75 |
+| S1-H11 | forward | 2s/away | 166 | 34.9% (58/166) | 2307.1/13.5 |
+| S1-H11 | forward | 2s/toward | 115 | 16.5% (19/115) | -866.2/-6.3 |
+| S1-H11 | forward | at/away | 95 | 27.4% (26/95) | -209.6/1.9 |
+| S1-H11 | forward | at/toward | 107 | 33.6% (36/107) | 750.7/5.7 |
+| S1-H11 | forward | beyond/away | 18 | 55.6% (10/18) | 783.2/56.55 |
 | S1-H2 | forward | 1s/away | 92 | 18.5% (17/92) | 94.4/6.5 |
 | S1-H2 | forward | 1s/toward | 84 | 21.4% (18/84) | 348.1/-0.95 |
-| S1-H2 | forward | 2s/away | 51 | 13.7% (7/51) | -179.3/-10.0 |
-| S1-H2 | forward | 2s/toward | 67 | 23.9% (16/67) | -631.9/-8.1 |
+| S1-H2 | forward | 2s/away | 52 | 15.4% (8/52) | -210.5/-12.5 |
+| S1-H2 | forward | 2s/toward | 72 | 25.0% (18/72) | -541.2/-5.3 |
 | S1-H2 | forward | at/away | 34 | 26.5% (9/34) | -490.9/-18.85 |
 | S1-H2 | forward | at/toward | 37 | 10.8% (4/37) | -51.7/-8.0 |
 
@@ -252,11 +255,11 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vwap_census); NO hy
 | window | event | n | qualifying% | either-dir base |
 |---|---|---|---|---|
 | backtest | touch_2s (RE-CUT) | 596 | 18.5% | 29.3% cond → -10.8pp |
-| backtest | touch_vwap_ranging (RE-CUT) | 113 | 36.3% | 32.6% cond → +3.7pp |
+| backtest | touch_vwap_ranging (RE-CUT) | 113 | 36.3% | 32.7% cond → +3.6pp |
 | backtest | touch_vwap_trending (RE-CUT) | 181 | 31.5% | 30.2% cond → +1.3pp |
-| forward | touch_2s (RE-CUT) | 3743 | 26.0% | 27.4% cond → -1.4pp |
-| forward | touch_vwap_ranging (RE-CUT) | 881 | 24.2% | 29.9% cond → -5.7pp |
-| forward | touch_vwap_trending (RE-CUT) | 1152 | 27.0% | 31.5% cond → -4.5pp |
+| forward | touch_2s (RE-CUT) | 4032 | 26.2% | 27.4% cond → -1.2pp |
+| forward | touch_vwap_ranging (RE-CUT) | 945 | 22.8% | 29.7% cond → -6.9pp |
+| forward | touch_vwap_trending (RE-CUT) | 1221 | 25.3% | 31.0% cond → -5.7pp |
 
 ### conditioner cut (measurable cells only; full grid in the JSON)
 
@@ -265,111 +268,115 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vwap_census); NO hy
 | S0-H1 | forward | 1s/away | 34 | 20.6% (7/34) | 1741.3/8.7 |
 | S0-H1 | forward | 1s/toward | 36 | 22.2% (8/36) | 73.4/5.65 |
 | S0-H1 | forward | 2s/away | 19 | 36.8% (7/19) | -722.2/-46.6 |
-| S0-H1 | forward | 2s/toward | 21 | 42.9% (9/21) | 215.6/28.1 |
+| S0-H1 | forward | 2s/toward | 23 | 43.5% (10/23) | 158.9/12.9 |
 | S0-H1 | forward | at/away | 10 | 20.0% (2/10) | 49.1/2.2 |
 | S0-H1 | forward | at/toward | 15 | 46.7% (7/15) | 914.3/48.3 |
 | S0-H10 | backtest | 2s/away | 42 | 9.5% (4/42) | 1247.9/27.4 |
 | S0-H10 | backtest | 2s/toward | 14 | 0.0% (0/14) | -250.4/-13.4 |
-| S0-H10 | forward | 1s/away | 149 | 27.5% (41/149) | 1242.0/3.5 |
-| S0-H10 | forward | 1s/toward | 82 | 4.9% (4/82) | 184.7/1.7 |
-| S0-H10 | forward | 2s/away | 140 | 30.7% (43/140) | 842.0/-3.95 |
-| S0-H10 | forward | 2s/toward | 18 | 16.7% (3/18) | -270.8/-15.25 |
+| S0-H10 | forward | 1s/away | 157 | 29.3% (46/157) | 1225.7/4.3 |
+| S0-H10 | forward | 1s/toward | 108 | 6.5% (7/108) | -1268.1/-10.45 |
+| S0-H10 | forward | 2s/away | 155 | 30.3% (47/155) | 949.8/-3.5 |
+| S0-H10 | forward | 2s/toward | 27 | 11.1% (3/27) | 215.2/-6.0 |
 | S0-H10 | forward | at/away | 48 | 10.4% (5/48) | 82.9/1.65 |
-| S0-H10 | forward | at/toward | 46 | 8.7% (4/46) | 86.5/10.5 |
-| S0-H10 | forward | beyond/away | 17 | 0.0% (0/17) | -716.8/-55.3 |
+| S0-H10 | forward | at/toward | 51 | 9.8% (5/51) | -134.3/6.2 |
+| S0-H10 | forward | beyond/away | 21 | 0.0% (0/21) | -438.6/-23.9 |
 | S0-H11 | backtest | 1s/away | 16 | 62.5% (10/16) | 477.1/57.45 |
 | S0-H11 | backtest | 1s/toward | 12 | 25.0% (3/12) | -168.3/-72.85 |
 | S0-H11 | backtest | at/toward | 10 | 0.0% (0/10) | -302.7/-73.4 |
-| S0-H11 | forward | 1s/away | 178 | 25.8% (46/178) | -567.8/-3.55 |
-| S0-H11 | forward | 1s/toward | 169 | 14.8% (25/169) | -2552.7/-2.0 |
-| S0-H11 | forward | 2s/away | 102 | 32.4% (33/102) | -524.0/-8.0 |
-| S0-H11 | forward | 2s/toward | 69 | 21.7% (15/69) | 1233.9/26.4 |
-| S0-H11 | forward | at/away | 98 | 20.4% (20/98) | 829.8/7.8 |
-| S0-H11 | forward | at/toward | 87 | 21.8% (19/87) | -7.3/-11.9 |
-| S0-H11 | forward | beyond/away | 28 | 46.4% (13/28) | 202.7/9.05 |
-| S0-H11 | forward | beyond/toward | 10 | 20.0% (2/10) | -152.9/-6.05 |
+| S0-H11 | forward | 1s/away | 184 | 25.5% (47/184) | -440.9/-4.0 |
+| S0-H11 | forward | 1s/toward | 178 | 14.6% (26/178) | -2724.0/-2.45 |
+| S0-H11 | forward | 2s/away | 107 | 33.6% (36/107) | 317.0/1.3 |
+| S0-H11 | forward | 2s/toward | 72 | 20.8% (15/72) | 1093.0/23.55 |
+| S0-H11 | forward | at/away | 99 | 20.2% (20/99) | 784.5/6.9 |
+| S0-H11 | forward | at/toward | 89 | 21.3% (19/89) | 40.6/-8.5 |
+| S0-H11 | forward | beyond/away | 31 | 45.2% (14/31) | -77.1/6.6 |
+| S0-H11 | forward | beyond/toward | 11 | 27.3% (3/11) | -77.7/-3.8 |
 | S0-H14 | backtest | 2s/away | 50 | 0.0% (0/50) | 873.1/15.05 |
-| S0-H14 | forward | 1s/away | 140 | 24.3% (34/140) | 1095.5/6.85 |
-| S0-H14 | forward | 1s/toward | 82 | 7.3% (6/82) | 716.0/13.2 |
-| S0-H14 | forward | 2s/away | 140 | 31.4% (44/140) | 818.7/-1.6 |
+| S0-H14 | forward | 1s/away | 143 | 24.5% (35/143) | 1149.1/7.2 |
+| S0-H14 | forward | 1s/toward | 107 | 8.4% (9/107) | -883.6/4.3 |
+| S0-H14 | forward | 2s/away | 150 | 32.0% (48/150) | 1307.9/1.2 |
+| S0-H14 | forward | 2s/toward | 13 | 23.1% (3/13) | 74.2/-4.5 |
 | S0-H14 | forward | at/away | 51 | 9.8% (5/51) | -247.6/-1.3 |
-| S0-H14 | forward | at/toward | 47 | 2.1% (1/47) | 239.1/12.6 |
-| S0-H14 | forward | beyond/away | 18 | 5.6% (1/18) | -699.5/-40.2 |
+| S0-H14 | forward | at/toward | 50 | 6.0% (3/50) | 393.6/14.1 |
+| S0-H14 | forward | beyond/away | 24 | 16.7% (4/24) | -123.8/-27.7 |
 | S0-H17 | forward | 1s/toward | 15 | 33.3% (5/15) | -75.7/6.8 |
-| S0-H17 | forward | 2s/toward | 10 | 10.0% (1/10) | 219.3/-10.25 |
-| S0-H18 | forward | 1s/away | 30 | 30.0% (9/30) | 74.3/-8.8 |
-| S0-H18 | forward | 1s/toward | 19 | 10.5% (2/19) | 244.0/-0.5 |
-| S0-H18 | forward | 2s/away | 19 | 47.4% (9/19) | 993.5/46.5 |
+| S0-H17 | forward | 2s/toward | 11 | 18.2% (2/11) | 225.3/-7.7 |
+| S0-H18 | forward | 1s/away | 31 | 32.3% (10/31) | 265.4/-7.6 |
+| S0-H18 | forward | 1s/toward | 21 | 9.5% (2/21) | 168.0/-1.9 |
+| S0-H18 | forward | 2s/away | 21 | 47.6% (10/21) | 1410.5/46.5 |
 | S0-H18 | forward | at/away | 13 | 30.8% (4/13) | 107.7/12.0 |
 | S0-H18 | forward | at/toward | 15 | 0.0% (0/15) | -263.3/-3.4 |
 | S0-H19 | backtest | 1s/away | 21 | 38.1% (8/21) | -252.2/46.9 |
 | S0-H19 | backtest | 1s/toward | 17 | 52.9% (9/17) | 964.2/82.5 |
 | S0-H19 | backtest | at/toward | 12 | 8.3% (1/12) | -872.7/-62.4 |
-| S0-H19 | forward | 1s/away | 149 | 14.8% (22/149) | -2621.6/-5.5 |
-| S0-H19 | forward | 1s/toward | 142 | 21.1% (30/142) | -5138.6/-13.05 |
+| S0-H19 | forward | 1s/away | 152 | 14.5% (22/152) | -2700.1/-7.4 |
+| S0-H19 | forward | 1s/toward | 144 | 20.8% (30/144) | -5056.8/-11.8 |
 | S0-H19 | forward | 2s/away | 84 | 15.5% (13/84) | -2575.6/-18.8 |
-| S0-H19 | forward | 2s/toward | 107 | 28.0% (30/107) | 1278.4/8.0 |
+| S0-H19 | forward | 2s/toward | 108 | 28.7% (31/108) | 1294.4/8.95 |
 | S0-H19 | forward | at/away | 50 | 30.0% (15/50) | 2896.5/55.8 |
-| S0-H19 | forward | at/toward | 45 | 28.9% (13/45) | 352.2/27.5 |
+| S0-H19 | forward | at/toward | 46 | 30.4% (14/46) | 511.2/27.8 |
 | S0-H19 | forward | beyond/toward | 20 | 55.0% (11/20) | 493.3/11.9 |
 | S0-H2 | backtest | 1s/away | 28 | 21.4% (6/28) | -2175.4/-98.7 |
 | S0-H2 | backtest | 1s/toward | 30 | 23.3% (7/30) | -128.4/-20.85 |
 | S0-H2 | backtest | 2s/away | 11 | 27.3% (3/11) | -1756.6/22.8 |
 | S0-H2 | backtest | at/away | 16 | 6.2% (1/16) | 699.4/46.05 |
 | S0-H2 | backtest | at/toward | 14 | 0.0% (0/14) | -456.3/-4.7 |
-| S0-H2 | forward | 1s/away | 196 | 25.5% (50/196) | 4132.2/8.05 |
-| S0-H2 | forward | 1s/toward | 193 | 26.9% (52/193) | 1154.4/0.5 |
-| S0-H2 | forward | 2s/away | 120 | 17.5% (21/120) | -2018.7/-7.35 |
-| S0-H2 | forward | 2s/toward | 104 | 32.7% (34/104) | 2489.5/12.05 |
-| S0-H2 | forward | at/away | 71 | 32.4% (23/71) | 1236.7/18.5 |
-| S0-H2 | forward | at/toward | 64 | 23.4% (15/64) | -417.2/-4.4 |
+| S0-H2 | forward | 1s/away | 200 | 26.0% (52/200) | 4009.0/6.75 |
+| S0-H2 | forward | 1s/toward | 197 | 26.9% (53/197) | 1157.6/0.3 |
+| S0-H2 | forward | 2s/away | 122 | 18.0% (22/122) | -2035.5/-7.35 |
+| S0-H2 | forward | 2s/toward | 105 | 32.4% (34/105) | 2447.2/12.0 |
+| S0-H2 | forward | at/away | 71 | 31.0% (22/71) | 1236.7/18.5 |
+| S0-H2 | forward | at/toward | 64 | 25.0% (16/64) | -417.2/-4.4 |
 | S0-H2 | forward | beyond/away | 29 | 24.1% (7/29) | -1149.2/-52.0 |
 | S0-H2 | forward | beyond/toward | 13 | 30.8% (4/13) | -325.9/-14.5 |
 | S0-H20 | backtest | 2s/away | 33 | 60.6% (20/33) | 1425.6/59.8 |
-| S0-H20 | forward | 2s/away | 86 | 46.5% (40/86) | 479.3/-13.5 |
-| S0-H20 | forward | beyond/away | 62 | 29.0% (18/62) | -574.8/-22.3 |
+| S0-H20 | forward | 1s/away | 11 | 54.5% (6/11) | 1145.6/51.1 |
+| S0-H20 | forward | 2s/away | 105 | 51.4% (54/105) | 3405.3/10.0 |
+| S0-H20 | forward | beyond/away | 65 | 29.2% (19/65) | -320.0/-14.0 |
 | S0-H4 | forward | 1s/away | 10 | 100.0% (10/10) | 913.0/93.45 |
 | S0-H4 | forward | 2s/away | 14 | 42.9% (6/14) | 298.7/41.05 |
-| S0-H6 | forward | 1s/away | 23 | 26.1% (6/23) | -996.2/-59.4 |
-| S0-H6 | forward | 1s/toward | 54 | 50.0% (27/54) | 1244.0/12.3 |
-| S0-H6 | forward | 2s/away | 18 | 22.2% (4/18) | -1521.8/-28.15 |
-| S0-H6 | forward | 2s/toward | 36 | 55.6% (20/36) | 1264.8/45.1 |
-| S0-H6 | forward | at/away | 21 | 52.4% (11/21) | -134.2/26.2 |
+| S0-H6 | forward | 1s/away | 24 | 25.0% (6/24) | -1251.1/-60.0 |
+| S0-H6 | forward | 1s/toward | 62 | 43.5% (27/62) | -116.3/6.6 |
+| S0-H6 | forward | 2s/away | 20 | 20.0% (4/20) | -1832.1/-43.45 |
+| S0-H6 | forward | 2s/toward | 37 | 56.8% (21/37) | 976.3/44.2 |
+| S0-H6 | forward | at/away | 24 | 45.8% (11/24) | -819.0/-40.9 |
 | S0-H6 | forward | at/toward | 17 | 29.4% (5/17) | -472.7/-50.2 |
-| S0-H7 | forward | 1s/away | 12 | 25.0% (3/12) | -49.9/7.05 |
-| S0-H7 | forward | 1s/toward | 30 | 16.7% (5/30) | -28.8/2.4 |
+| S0-H7 | forward | 1s/away | 13 | 23.1% (3/13) | -170.4/5.5 |
+| S0-H7 | forward | 1s/toward | 31 | 16.1% (5/31) | 11.1/3.8 |
 | S0-H7 | forward | 2s/toward | 19 | 21.1% (4/19) | -19.9/26.2 |
-| S0-H7 | forward | at/away | 10 | 10.0% (1/10) | -108.8/-34.7 |
+| S0-H7 | forward | at/away | 12 | 8.3% (1/12) | -52.5/-12.2 |
 | S0-H7 | forward | at/toward | 15 | 53.3% (8/15) | 564.6/20.7 |
-| S0-H7 | forward | beyond/toward | 10 | 40.0% (4/10) | 383.5/44.9 |
+| S0-H7 | forward | beyond/toward | 11 | 36.4% (4/11) | 476.4/61.9 |
 | S0-H9 | backtest | 2s/away | 12 | 50.0% (6/12) | 271.8/51.3 |
 | S0-H9 | backtest | 2s/toward | 13 | 0.0% (0/13) | -395.5/-42.7 |
-| S0-H9 | forward | 1s/away | 53 | 15.1% (8/53) | -1140.1/-16.0 |
-| S0-H9 | forward | 1s/toward | 42 | 9.5% (4/42) | -853.2/-6.1 |
-| S0-H9 | forward | 2s/away | 28 | 17.9% (5/28) | -371.2/-20.7 |
-| S0-H9 | forward | 2s/toward | 55 | 9.1% (5/55) | -235.1/3.7 |
-| S0-H9 | forward | at/away | 24 | 12.5% (3/24) | -91.8/-1.05 |
+| S0-H9 | forward | 1s/away | 59 | 15.3% (9/59) | -1021.1/-15.6 |
+| S0-H9 | forward | 1s/toward | 45 | 11.1% (5/45) | -809.3/-7.6 |
+| S0-H9 | forward | 2s/away | 34 | 14.7% (5/34) | -675.5/-33.15 |
+| S0-H9 | forward | 2s/toward | 55 | 10.9% (6/55) | -235.1/3.7 |
+| S0-H9 | forward | at/away | 25 | 12.0% (3/25) | -86.4/1.7 |
 | S0-H9 | forward | at/toward | 31 | 22.6% (7/31) | 3.6/7.0 |
+| S0-H9 | forward | beyond/toward | 10 | 0.0% (0/10) | -1.8/26.6 |
 | S1-H11 | backtest | 2s/away | 14 | 7.1% (1/14) | -2149.6/-33.8 |
 | S1-H11 | backtest | 2s/toward | 12 | 41.7% (5/12) | 2796.4/81.3 |
-| S1-H11 | forward | 1s/away | 122 | 30.3% (37/122) | -596.0/-12.2 |
-| S1-H11 | forward | 1s/toward | 78 | 21.8% (17/78) | 1092.1/26.5 |
-| S1-H11 | forward | 2s/away | 79 | 35.4% (28/79) | -2323.4/-21.5 |
-| S1-H11 | forward | 2s/toward | 40 | 30.0% (12/40) | 1204.9/37.55 |
-| S1-H11 | forward | at/away | 90 | 16.7% (15/90) | 371.7/-0.55 |
-| S1-H11 | forward | at/toward | 100 | 17.0% (17/100) | -257.4/-3.35 |
-| S1-H11 | forward | beyond/away | 16 | 12.5% (2/16) | -127.6/1.55 |
+| S1-H11 | forward | 1s/away | 128 | 28.9% (37/128) | -1110.7/-14.25 |
+| S1-H11 | forward | 1s/toward | 86 | 22.1% (19/86) | 821.0/24.0 |
+| S1-H11 | forward | 2s/away | 82 | 34.1% (28/82) | -2078.1/-21.05 |
+| S1-H11 | forward | 2s/toward | 43 | 30.2% (13/43) | 901.7/28.9 |
+| S1-H11 | forward | at/away | 104 | 24.0% (25/104) | 2393.2/9.75 |
+| S1-H11 | forward | at/toward | 109 | 16.5% (18/109) | -711.4/-10.9 |
+| S1-H11 | forward | beyond/away | 17 | 17.6% (3/17) | 372.7/9.0 |
 | S1-H2 | backtest | 1s/away | 17 | 23.5% (4/17) | -1335.0/-32.0 |
 | S1-H2 | backtest | 1s/toward | 25 | 20.0% (5/25) | -485.0/-7.4 |
 | S1-H2 | backtest | at/away | 12 | 8.3% (1/12) | 646.2/49.05 |
-| S1-H2 | forward | 1s/away | 141 | 24.1% (34/141) | 1440.1/7.6 |
-| S1-H2 | forward | 1s/toward | 164 | 29.9% (49/164) | 1891.6/3.25 |
-| S1-H2 | forward | 2s/away | 62 | 11.3% (7/62) | -1404.1/-8.4 |
-| S1-H2 | forward | 2s/toward | 98 | 31.6% (31/98) | 2582.6/10.55 |
-| S1-H2 | forward | at/away | 52 | 32.7% (17/52) | 1030.8/22.15 |
-| S1-H2 | forward | at/toward | 44 | 34.1% (15/44) | 961.6/19.45 |
+| S1-H2 | forward | 1s/away | 144 | 25.0% (36/144) | 1414.9/3.3 |
+| S1-H2 | forward | 1s/toward | 168 | 29.8% (50/168) | 1894.8/2.7 |
+| S1-H2 | forward | 2s/away | 62 | 12.9% (8/62) | -1404.1/-8.4 |
+| S1-H2 | forward | 2s/toward | 99 | 31.3% (31/99) | 2540.3/9.0 |
+| S1-H2 | forward | at/away | 52 | 30.8% (16/52) | 1030.8/22.15 |
+| S1-H2 | forward | at/toward | 44 | 36.4% (16/44) | 961.6/19.45 |
 | S1-H2 | forward | beyond/toward | 13 | 30.8% (4/13) | -325.9/-14.5 |
 | S1-H9 | forward | 1s/toward | 10 | 0.0% (0/10) | -379.4/-46.9 |
+| S1-H9 | forward | 2s/away | 10 | 30.0% (3/10) | 145.3/30.95 |
 | S1-H9 | forward | at/toward | 10 | 20.0% (2/10) | -6.9/18.75 |
 
 ## us30fut (CANONICAL)
@@ -378,12 +385,12 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vwap_census); NO hy
 
 | window | event | n | qualifying% | either-dir base |
 |---|---|---|---|---|
-| backtest | touch_2s (RE-CUT) | 743 | 22.3% | 28.5% cond → -6.2pp |
-| backtest | touch_vwap_ranging (RE-CUT) | 136 | 17.6% | 32.5% cond → -14.9pp |
-| backtest | touch_vwap_trending (RE-CUT) | 159 | 13.2% | 29.3% cond → -16.1pp |
-| forward | touch_2s (RE-CUT) | 3755 | 32.4% | 27.5% cond → +4.9pp |
-| forward | touch_vwap_ranging (RE-CUT) | 768 | 23.8% | 29.0% cond → -5.2pp |
-| forward | touch_vwap_trending (RE-CUT) | 1336 | 24.9% | 30.5% cond → -5.6pp |
+| backtest | touch_2s (RE-CUT) | 743 | 22.3% | 28.4% cond → -6.1pp |
+| backtest | touch_vwap_ranging (RE-CUT) | 136 | 17.6% | 32.7% cond → -15.1pp |
+| backtest | touch_vwap_trending (RE-CUT) | 159 | 13.2% | 29.2% cond → -16.0pp |
+| forward | touch_2s (RE-CUT) | 4144 | 33.4% | 27.8% cond → +5.6pp |
+| forward | touch_vwap_ranging (RE-CUT) | 814 | 23.0% | 29.2% cond → -6.2pp |
+| forward | touch_vwap_trending (RE-CUT) | 1420 | 24.2% | 30.5% cond → -6.3pp |
 
 ### conditioner cut (measurable cells only; full grid in the JSON)
 
@@ -392,102 +399,105 @@ Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_vwap_census); NO hy
 | S0-H1 | forward | 1s/away | 39 | 25.6% (10/39) | 1774.8/27.0 |
 | S0-H1 | forward | 1s/toward | 29 | 17.2% (5/29) | -1515.6/-6.5 |
 | S0-H1 | forward | 2s/away | 14 | 0.0% (0/14) | -782.8/-20.25 |
-| S0-H1 | forward | 2s/toward | 31 | 25.8% (8/31) | 218.4/27.5 |
+| S0-H1 | forward | 2s/toward | 32 | 25.0% (8/32) | 244.4/26.75 |
 | S0-H1 | forward | at/away | 23 | 21.7% (5/23) | -1292.9/-34.0 |
 | S0-H1 | forward | at/toward | 22 | 18.2% (4/22) | -206.7/-0.25 |
 | S0-H10 | backtest | 2s/away | 17 | 11.8% (2/17) | -721.5/7.0 |
-| S0-H10 | forward | 1s/away | 122 | 16.4% (20/122) | -1775.5/-2.5 |
-| S0-H10 | forward | 1s/toward | 81 | 21.0% (17/81) | 2414.1/27.4 |
-| S0-H10 | forward | 2s/away | 106 | 15.1% (16/106) | 2394.5/26.25 |
-| S0-H10 | forward | 2s/toward | 30 | 16.7% (5/30) | -317.0/-18.25 |
+| S0-H10 | forward | 1s/away | 142 | 18.3% (26/142) | -1519.0/-1.5 |
+| S0-H10 | forward | 1s/toward | 82 | 20.7% (17/82) | 2330.6/26.65 |
+| S0-H10 | forward | 2s/away | 154 | 14.3% (22/154) | 4174.0/26.25 |
+| S0-H10 | forward | 2s/toward | 31 | 16.1% (5/31) | -387.0/-22.0 |
 | S0-H10 | forward | at/away | 62 | 6.5% (4/62) | -345.7/-5.75 |
-| S0-H10 | forward | at/toward | 79 | 12.7% (10/79) | -328.1/0.0 |
-| S0-H10 | forward | beyond/away | 18 | 0.0% (0/18) | 495.5/29.0 |
+| S0-H10 | forward | at/toward | 80 | 13.8% (11/80) | -196.6/0.45 |
+| S0-H10 | forward | beyond/away | 34 | 0.0% (0/34) | 238.0/19.0 |
 | S0-H11 | backtest | 2s/away | 22 | 13.6% (3/22) | 725.5/24.0 |
 | S0-H11 | backtest | 2s/toward | 13 | 0.0% (0/13) | -555.4/-42.0 |
 | S0-H11 | backtest | at/toward | 11 | 45.5% (5/11) | -667.1/-36.0 |
-| S0-H11 | forward | 1s/away | 191 | 18.3% (35/191) | 1147.5/-7.5 |
-| S0-H11 | forward | 1s/toward | 161 | 18.6% (30/161) | 2979.4/20.5 |
-| S0-H11 | forward | 2s/away | 100 | 26.0% (26/100) | 152.5/-3.75 |
-| S0-H11 | forward | 2s/toward | 81 | 22.2% (18/81) | 838.9/13.5 |
-| S0-H11 | forward | at/away | 104 | 18.3% (19/104) | 1574.9/6.25 |
-| S0-H11 | forward | at/toward | 122 | 8.2% (10/122) | -994.6/-6.0 |
-| S0-H11 | forward | beyond/away | 33 | 18.2% (6/33) | 161.4/-14.5 |
+| S0-H11 | forward | 1s/away | 200 | 18.0% (36/200) | 638.0/-10.5 |
+| S0-H11 | forward | 1s/toward | 170 | 19.4% (33/170) | 3435.9/21.25 |
+| S0-H11 | forward | 2s/away | 114 | 24.6% (28/114) | -111.0/-7.5 |
+| S0-H11 | forward | 2s/toward | 90 | 23.3% (21/90) | 1036.4/15.25 |
+| S0-H11 | forward | at/away | 105 | 18.1% (19/105) | 1689.9/7.0 |
+| S0-H11 | forward | at/toward | 124 | 8.9% (11/124) | -891.6/-3.75 |
+| S0-H11 | forward | beyond/away | 37 | 16.2% (6/37) | -15.1/-18.0 |
+| S0-H11 | forward | beyond/toward | 11 | 18.2% (2/11) | -117.5/-31.5 |
 | S0-H14 | backtest | 2s/away | 12 | 0.0% (0/12) | 131.9/45.0 |
-| S0-H14 | forward | 1s/away | 105 | 16.2% (17/105) | -308.5/-4.0 |
-| S0-H14 | forward | 1s/toward | 89 | 24.7% (22/89) | 1865.6/23.0 |
-| S0-H14 | forward | 2s/away | 125 | 16.0% (20/125) | 1235.0/14.0 |
+| S0-H14 | forward | 1s/away | 115 | 15.7% (18/115) | -589.0/-4.0 |
+| S0-H14 | forward | 1s/toward | 91 | 24.2% (22/91) | 1704.1/21.9 |
+| S0-H14 | forward | 2s/away | 170 | 17.1% (29/170) | 2967.5/16.5 |
 | S0-H14 | forward | 2s/toward | 19 | 36.8% (7/19) | 398.4/22.0 |
-| S0-H14 | forward | at/away | 47 | 8.5% (4/47) | -114.5/-13.0 |
-| S0-H14 | forward | at/toward | 58 | 12.1% (7/58) | -760.9/-13.75 |
-| S0-H14 | forward | beyond/away | 28 | 0.0% (0/28) | 750.5/30.0 |
+| S0-H14 | forward | at/away | 52 | 9.6% (5/52) | 191.0/-6.05 |
+| S0-H14 | forward | at/toward | 60 | 15.0% (9/60) | -562.9/-11.0 |
+| S0-H14 | forward | beyond/away | 44 | 0.0% (0/44) | 303.0/18.0 |
 | S0-H17 | forward | 1s/away | 21 | 19.0% (4/21) | 194.6/2.5 |
 | S0-H17 | forward | 1s/toward | 10 | 10.0% (1/10) | -182.5/8.75 |
-| S0-H17 | forward | 2s/toward | 14 | 28.6% (4/14) | 44.0/8.0 |
-| S0-H18 | forward | 1s/away | 38 | 15.8% (6/38) | -243.5/-9.25 |
-| S0-H18 | forward | 1s/toward | 31 | 22.6% (7/31) | 679.0/22.0 |
+| S0-H17 | forward | 2s/toward | 15 | 33.3% (5/15) | 115.0/15.5 |
+| S0-H18 | forward | 1s/away | 39 | 15.4% (6/39) | -346.0/-10.0 |
+| S0-H18 | forward | 1s/toward | 32 | 21.9% (7/32) | 815.0/22.5 |
 | S0-H18 | forward | 2s/away | 20 | 20.0% (4/20) | -290.5/-34.0 |
 | S0-H18 | forward | at/away | 21 | 19.0% (4/21) | -216.9/-12.0 |
-| S0-H18 | forward | at/toward | 19 | 5.3% (1/19) | 167.0/3.5 |
+| S0-H18 | forward | at/toward | 20 | 5.0% (1/20) | 43.0/3.25 |
+| S0-H18 | forward | beyond/away | 10 | 50.0% (5/10) | 164.5/17.75 |
 | S0-H19 | backtest | 1s/away | 13 | 46.2% (6/13) | 442.9/68.5 |
 | S0-H19 | backtest | 1s/toward | 14 | 50.0% (7/14) | 1860.6/9.5 |
-| S0-H19 | forward | 1s/away | 158 | 23.4% (37/158) | 6942.9/15.25 |
-| S0-H19 | forward | 1s/toward | 151 | 11.3% (17/151) | -7073.3/-12.5 |
+| S0-H19 | forward | 1s/away | 159 | 23.3% (37/159) | 6842.4/14.5 |
+| S0-H19 | forward | 1s/toward | 151 | 11.3% (17/151) | -7065.3/-12.5 |
 | S0-H19 | forward | 2s/away | 52 | 17.3% (9/52) | -110.9/-7.25 |
 | S0-H19 | forward | 2s/toward | 57 | 28.1% (16/57) | -2201.7/11.0 |
 | S0-H19 | forward | at/away | 49 | 24.5% (12/49) | -573.3/-9.0 |
 | S0-H19 | forward | at/toward | 37 | 24.3% (9/37) | -36.9/-29.0 |
 | S0-H19 | forward | beyond/toward | 26 | 26.9% (7/26) | -1776.2/28.0 |
 | S0-H2 | backtest | 1s/away | 15 | 26.7% (4/15) | -1613.0/-23.5 |
-| S0-H2 | backtest | 1s/toward | 19 | 42.1% (8/19) | -595.0/-72.0 |
-| S0-H2 | backtest | 2s/away | 13 | 7.7% (1/13) | -1310.0/4.0 |
+| S0-H2 | backtest | 1s/toward | 19 | 36.8% (7/19) | -595.0/-72.0 |
+| S0-H2 | backtest | 2s/away | 13 | 15.4% (2/13) | -1310.0/4.0 |
 | S0-H2 | backtest | 2s/toward | 12 | 41.7% (5/12) | 72.9/-22.75 |
 | S0-H2 | backtest | at/away | 12 | 66.7% (8/12) | 1678.0/130.5 |
-| S0-H2 | forward | 1s/away | 202 | 18.3% (37/202) | 4477.6/0.75 |
-| S0-H2 | forward | 1s/toward | 225 | 18.7% (42/225) | -3819.3/-1.0 |
+| S0-H2 | forward | 1s/away | 203 | 18.2% (37/203) | 4525.1/-0.5 |
+| S0-H2 | forward | 1s/toward | 227 | 18.9% (43/227) | -3896.3/-1.0 |
 | S0-H2 | forward | 2s/away | 82 | 19.5% (16/82) | 3944.2/-1.25 |
-| S0-H2 | forward | 2s/toward | 78 | 26.9% (21/78) | -467.7/17.0 |
-| S0-H2 | forward | at/away | 65 | 27.7% (18/65) | 1148.1/6.0 |
-| S0-H2 | forward | at/toward | 44 | 25.0% (11/44) | 478.8/21.25 |
+| S0-H2 | forward | 2s/toward | 79 | 26.6% (21/79) | -457.2/12.0 |
+| S0-H2 | forward | at/away | 66 | 27.3% (18/66) | 1148.1/5.0 |
+| S0-H2 | forward | at/toward | 44 | 25.0% (11/44) | 486.8/21.25 |
 | S0-H2 | forward | beyond/away | 31 | 38.7% (12/31) | 161.1/-24.0 |
 | S0-H2 | forward | beyond/toward | 12 | 16.7% (2/12) | 614.2/66.75 |
-| S0-H20 | forward | 2s/away | 59 | 28.8% (17/59) | -763.0/-10.5 |
-| S0-H20 | forward | beyond/away | 69 | 31.9% (22/69) | -1057.7/-39.0 |
+| S0-H20 | forward | 2s/away | 67 | 31.3% (21/67) | -673.0/-10.5 |
+| S0-H20 | forward | beyond/away | 72 | 31.9% (23/72) | -1291.7/-40.5 |
 | S0-H6 | backtest | 1s/toward | 13 | 30.8% (4/13) | -81.5/7.5 |
-| S0-H6 | forward | 1s/away | 34 | 32.4% (11/34) | -157.4/-31.5 |
-| S0-H6 | forward | 1s/toward | 65 | 40.0% (26/65) | -773.5/-10.5 |
+| S0-H6 | forward | 1s/away | 35 | 31.4% (11/35) | -417.4/-39.0 |
+| S0-H6 | forward | 1s/toward | 71 | 39.4% (28/71) | -929.5/-10.5 |
 | S0-H6 | forward | 2s/away | 10 | 60.0% (6/10) | 2435.0/70.0 |
-| S0-H6 | forward | 2s/toward | 35 | 37.1% (13/35) | 20.9/22.0 |
+| S0-H6 | forward | 2s/toward | 37 | 37.8% (14/37) | 145.9/22.0 |
 | S0-H6 | forward | at/away | 14 | 35.7% (5/14) | -3.4/-23.75 |
 | S0-H6 | forward | at/toward | 17 | 41.2% (7/17) | -118.0/23.5 |
-| S0-H7 | forward | 1s/away | 15 | 0.0% (0/15) | 192.0/33.5 |
-| S0-H7 | forward | 1s/toward | 22 | 22.7% (5/22) | 775.0/36.5 |
-| S0-H7 | forward | 2s/toward | 29 | 31.0% (9/29) | -682.5/-5.5 |
+| S0-H7 | forward | 1s/away | 16 | 0.0% (0/16) | 213.0/27.25 |
+| S0-H7 | forward | 1s/toward | 24 | 25.0% (6/24) | 875.0/36.5 |
+| S0-H7 | forward | 2s/toward | 30 | 30.0% (9/30) | -748.5/-9.5 |
 | S0-H7 | forward | at/away | 12 | 8.3% (1/12) | -50.0/6.5 |
-| S0-H7 | forward | at/toward | 19 | 21.1% (4/19) | 97.0/10.0 |
-| S0-H9 | forward | 1s/away | 38 | 5.3% (2/38) | -965.4/-18.4 |
-| S0-H9 | forward | 1s/toward | 32 | 6.2% (2/32) | -1087.6/-29.25 |
-| S0-H9 | forward | 2s/away | 18 | 16.7% (3/18) | 848.4/34.75 |
-| S0-H9 | forward | 2s/toward | 24 | 4.2% (1/24) | -279.0/-26.0 |
+| S0-H7 | forward | at/toward | 21 | 23.8% (5/21) | 153.5/10.0 |
+| S0-H7 | forward | beyond/toward | 10 | 30.0% (3/10) | 381.0/63.75 |
+| S0-H9 | forward | 1s/away | 39 | 7.7% (3/39) | -871.9/-18.4 |
+| S0-H9 | forward | 1s/toward | 36 | 8.3% (3/36) | -1176.1/-29.25 |
+| S0-H9 | forward | 2s/away | 23 | 26.1% (6/23) | 1200.4/51.5 |
+| S0-H9 | forward | 2s/toward | 34 | 2.9% (1/34) | -808.5/-26.0 |
 | S0-H9 | forward | at/away | 10 | 0.0% (0/10) | -35.5/8.5 |
-| S0-H9 | forward | at/toward | 11 | 27.3% (3/11) | 279.4/33.0 |
+| S0-H9 | forward | at/toward | 12 | 25.0% (3/12) | 167.9/17.95 |
 | S1-H11 | backtest | 1s/away | 15 | 13.3% (2/15) | -2646.5/-163.5 |
 | S1-H11 | backtest | 2s/away | 20 | 30.0% (6/20) | 1388.3/68.25 |
 | S1-H11 | backtest | 2s/toward | 18 | 27.8% (5/18) | 59.0/-70.25 |
-| S1-H11 | forward | 1s/away | 217 | 10.6% (23/217) | -1995.1/-11.0 |
-| S1-H11 | forward | 1s/toward | 163 | 21.5% (35/163) | 1094.1/4.5 |
-| S1-H11 | forward | 2s/away | 99 | 19.2% (19/99) | -2231.0/-28.5 |
-| S1-H11 | forward | 2s/toward | 66 | 24.2% (16/66) | 2097.5/21.0 |
-| S1-H11 | forward | at/away | 83 | 14.5% (12/83) | -1500.2/-30.0 |
-| S1-H11 | forward | at/toward | 95 | 16.8% (16/95) | -166.0/-8.0 |
-| S1-H11 | forward | beyond/away | 21 | 19.0% (4/21) | -1630.6/-73.5 |
+| S1-H11 | forward | 1s/away | 232 | 11.6% (27/232) | -1300.1/-7.75 |
+| S1-H11 | forward | 1s/toward | 179 | 21.2% (38/179) | 575.6/1.5 |
+| S1-H11 | forward | 2s/away | 116 | 22.4% (26/116) | -1835.0/-24.0 |
+| S1-H11 | forward | 2s/toward | 71 | 25.4% (18/71) | 2200.0/21.0 |
+| S1-H11 | forward | at/away | 102 | 13.7% (14/102) | -1975.7/-31.05 |
+| S1-H11 | forward | at/toward | 113 | 16.8% (19/113) | 253.0/-4.0 |
+| S1-H11 | forward | beyond/away | 24 | 16.7% (4/24) | -2346.1/-79.0 |
 | S1-H2 | backtest | 1s/toward | 16 | 37.5% (6/16) | -930.0/-82.5 |
 | S1-H2 | backtest | 2s/toward | 12 | 41.7% (5/12) | 72.9/-22.75 |
-| S1-H2 | forward | 1s/away | 145 | 15.9% (23/145) | -319.1/-7.0 |
-| S1-H2 | forward | 1s/toward | 180 | 19.4% (35/180) | -3494.2/0.75 |
+| S1-H2 | forward | 1s/away | 146 | 15.8% (23/146) | -255.6/-6.75 |
+| S1-H2 | forward | 1s/toward | 182 | 19.8% (36/182) | -3571.2/0.75 |
 | S1-H2 | forward | 2s/away | 40 | 10.0% (4/40) | -549.8/-39.25 |
-| S1-H2 | forward | 2s/toward | 72 | 29.2% (21/72) | -795.7/8.5 |
-| S1-H2 | forward | at/away | 52 | 23.1% (12/52) | 134.5/5.0 |
-| S1-H2 | forward | at/toward | 35 | 20.0% (7/35) | 91.7/21.0 |
+| S1-H2 | forward | 2s/toward | 73 | 28.8% (21/73) | -785.2/9.5 |
+| S1-H2 | forward | at/away | 53 | 22.6% (12/53) | 134.5/4.0 |
+| S1-H2 | forward | at/toward | 35 | 20.0% (7/35) | 99.7/21.0 |
 | S1-H2 | forward | beyond/toward | 12 | 16.7% (2/12) | 614.2/66.75 |
 | S1-H9 | forward | 2s/away | 12 | 16.7% (2/12) | 406.9/16.25 |

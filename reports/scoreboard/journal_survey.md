@@ -2,52 +2,54 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_journal_survey, register 80). Sentence × variant × session cells, n≥25, instruments pooled (per-instrument split in the JSON). STATISTIC SHAPES (74-B): concentration = field count vs permutation null (variant labels shuffled within sentence×session strata, 100 pinned shuffles); floors = single-cell median vs the session-scoped baseline ensemble range under IDENTICAL management. Survivors are QUESTION CANDIDATES through the front door — LISTED, NOT MINTED. EX-LOCKBOX (register 85): the lockbox span is its own zone — 184776 of 199825 journal rows used, 15049 lockbox-span opens excluded.
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_journal_survey, register 80). Sentence × variant × session cells, n≥25, instruments pooled (per-instrument split in the JSON). STATISTIC SHAPES (74-B): concentration = field count vs permutation null (variant labels shuffled within sentence×session strata, 100 pinned shuffles); floors = single-cell median vs the session-scoped baseline ensemble range under IDENTICAL management. Survivors are QUESTION CANDIDATES through the front door — LISTED, NOT MINTED. EX-LOCKBOX (register 85): the lockbox span is its own zone — 193547 of 208596 journal rows used, 15049 lockbox-span opens excluded.
 
-**Luck budget:** positive-median cells by variant: {'R-ARM15': 7, 'R-H1-CONFIRM': 1, 'R-H1-DELAY3': 1, 'R-NEXIT-EARLY': 3, 'R-NEXIT-FULL': 5, 'R-NEXIT-SENT': 13, 'R-NOTRAIL': 3, 'R-SCALP-H6': 5, 'R-SCALP-H6-REF': 5} of {'R-ARM15': 82, 'R-BE': 82, 'R-H1-CONFIRM': 4, 'R-H1-DELAY10': 5, 'R-H1-DELAY3': 5, 'R-H1-KNIFE': 5, 'R-H1-OWNCURVE': 5, 'R-NEXIT-EARLY': 84, 'R-NEXIT-FULL': 85, 'R-NEXIT-SENT': 83, 'R-NOTRAIL': 79, 'R-OP2': 84, 'R-SCALP-H6': 5, 'R-SCALP-H6-REF': 5} measurable; observed max-in-one-variant 13 vs null median 7 / p95 9; percentile 100.0.
+**Luck budget:** positive-median cells by variant: {'R-ARM15': 8, 'R-H1-CONFIRM': 1, 'R-H1-DELAY3': 1, 'R-NEXIT-EARLY': 4, 'R-NEXIT-FULL': 4, 'R-NEXIT-SENT': 13, 'R-NOTRAIL': 4, 'R-SCALP-H6': 5, 'R-SCALP-H6-REF': 5} of {'R-ARM15': 82, 'R-BE': 82, 'R-H1-CONFIRM': 4, 'R-H1-DELAY10': 5, 'R-H1-DELAY3': 5, 'R-H1-KNIFE': 5, 'R-H1-OWNCURVE': 5, 'R-NEXIT-EARLY': 85, 'R-NEXIT-FULL': 85, 'R-NEXIT-SENT': 84, 'R-NOTRAIL': 80, 'R-OP2': 84, 'R-SCALP-H6': 5, 'R-SCALP-H6-REF': 5} measurable; observed max-in-one-variant 13 vs null median 6 / p95 9; percentile 100.0.
 
 | sentence | variant | session | n | median pts | floor (med/max) | clears range | candidate |
 |---|---|---|---|---|---|---|---|
-| S0-H1 | R-H1-CONFIRM | dead | 40 | 3.25 | -9.33/12.26 | no | — |
-| S0-H1 | R-H1-DELAY3 | dead | 136 | 0.23 | -9.05/13.1 | no | — |
-| S0-H1 | R-NEXIT-SENT | ny_only | 390 | 1.65 | -1.45/11.15 | no | — |
-| S0-H1 | R-NEXIT-SENT | overlap | 87 | 2.02 | -2.7/21.7 | no | — |
-| S0-H11 | R-NOTRAIL | overlap | 56 | 6.2 | -9.05/65.3 | no | — |
-| S0-H13 | R-ARM15 | london | 36 | 9.19 | -14.31/5.11 | YES | **CANDIDATE** |
-| S0-H13 | R-NEXIT-SENT | london | 37 | 4.91 | -6.29/1.4 | YES | **CANDIDATE** |
-| S0-H14 | R-NEXIT-SENT | overlap | 81 | 1.09 | -1.9/31.96 | no | — |
-| S0-H16 | R-NEXIT-EARLY | overlap | 144 | 0.8 | -3.97/0.5 | YES | **CANDIDATE** |
-| S0-H16 | R-NEXIT-FULL | overlap | 144 | 0.8 | -2.33/2.7 | no | — |
-| S0-H16 | R-NEXIT-SENT | overlap | 144 | 0.85 | -2.7/21.7 | no | — |
-| S0-H17 | R-ARM15 | dead | 96 | 4.58 | -9.33/12.26 | no | — |
-| S0-H18 | R-ARM15 | dead | 53 | 12.71 | -9.33/12.26 | YES | **CANDIDATE** |
-| S0-H18 | R-ARM15 | ny_only | 71 | 2.0 | -4.19/22.79 | no | — |
-| S0-H18 | R-NOTRAIL | overlap | 39 | 6.9 | -9.05/65.3 | no | — |
-| S0-H2 | R-NEXIT-SENT | ny_only | 1136 | 0.15 | -1.45/11.15 | no | — |
-| S0-H2 | R-NEXIT-SENT | overlap | 433 | 0.5 | -2.7/21.7 | no | — |
-| S0-H20 | R-ARM15 | dead | 26 | 2.21 | -9.33/12.26 | no | — |
-| S0-H20 | R-NEXIT-SENT | ny_only | 65 | 1.5 | -1.45/11.15 | no | — |
-| S0-H6 | R-NEXIT-EARLY | dead | 43 | 0.2 | -2.1/-1.2 | YES | **CANDIDATE** |
-| S0-H6 | R-NEXIT-FULL | dead | 43 | 1.6 | -1.92/-0.85 | YES | **CANDIDATE** |
-| S0-H6 | R-NEXIT-SENT | dead | 41 | 1.8 | -3.63/3.54 | no | — |
-| S0-H6 | R-SCALP-H6 | asia | 318 | 5.89 | 8.36/15.23 | no | — |
-| S0-H6 | R-SCALP-H6 | dead | 42 | 17.73 | 12.61/22.14 | no | — |
-| S0-H6 | R-SCALP-H6 | london | 572 | 11.04 | 17.03/18.98 | no | — |
-| S0-H6 | R-SCALP-H6 | ny_only | 71 | 16.08 | 19.38/34.96 | no | — |
-| S0-H6 | R-SCALP-H6 | overlap | 297 | 21.94 | 20.77/34.69 | no | — |
-| S0-H6 | R-SCALP-H6-REF | asia | 308 | 6.65 | 8.36/15.23 | no | — |
-| S0-H6 | R-SCALP-H6-REF | dead | 41 | 17.15 | 12.61/22.14 | no | — |
-| S0-H6 | R-SCALP-H6-REF | london | 573 | 10.95 | 17.03/18.98 | no | — |
-| S0-H6 | R-SCALP-H6-REF | ny_only | 71 | 16.08 | 19.38/34.96 | no | — |
-| S0-H6 | R-SCALP-H6-REF | overlap | 295 | 22.23 | 20.77/34.69 | no | — |
-| S0-H7 | R-NEXIT-SENT | ny_only | 175 | 2.9 | -1.45/11.15 | no | — |
-| S0-H7 | R-NOTRAIL | overlap | 51 | 3.2 | -9.05/65.3 | no | — |
-| S0-H9 | R-NEXIT-SENT | overlap | 64 | 7.85 | -2.7/21.7 | no | — |
-| S1-H1 | R-ARM15 | dead | 27 | 7.54 | -9.33/12.26 | no | — |
-| S1-H1 | R-NEXIT-EARLY | london | 55 | 1.3 | -3.8/-0.8 | YES | **CANDIDATE** |
-| S1-H1 | R-NEXIT-FULL | london | 55 | 1.3 | -2.6/-0.5 | YES | **CANDIDATE** |
-| S1-H11 | R-NEXIT-FULL | overlap | 416 | 1.15 | -2.33/2.7 | no | — |
-| S1-H9 | R-ARM15 | dead | 40 | 5.45 | -9.33/12.26 | no | — |
-| S1-H9 | R-NEXIT-FULL | overlap | 25 | 10.7 | -2.33/2.7 | YES | **CANDIDATE** |
-| S1-H9 | R-NEXIT-SENT | ny_only | 106 | 0.15 | -1.45/11.15 | no | — |
-| S1-H9 | R-NEXIT-SENT | overlap | 25 | 18.4 | -2.7/21.7 | no | — |
+| S0-H1 | R-H1-CONFIRM | dead | 40 | 3.25 | -6.03/24.96 | no | — |
+| S0-H1 | R-H1-DELAY3 | dead | 141 | 0.31 | -5.72/20.0 | no | — |
+| S0-H1 | R-NEXIT-SENT | ny_only | 394 | 1.45 | -2.1/8.85 | no | — |
+| S0-H1 | R-NEXIT-SENT | overlap | 87 | 2.02 | -2.3/21.49 | no | — |
+| S0-H11 | R-NOTRAIL | overlap | 57 | 5.0 | -2.7/102.4 | no | — |
+| S0-H13 | R-ARM15 | london | 38 | 10.12 | -13.78/7.59 | YES | **CANDIDATE** |
+| S0-H13 | R-NEXIT-SENT | asia | 25 | 2.88 | -3.46/2.61 | YES | **CANDIDATE** |
+| S0-H13 | R-NEXIT-SENT | london | 39 | 7.45 | -5.5/1.58 | YES | **CANDIDATE** |
+| S0-H14 | R-NEXIT-EARLY | overlap | 149 | 0.6 | -2.2/13.4 | no | — |
+| S0-H14 | R-NEXIT-SENT | overlap | 88 | 4.2 | -1.65/45.9 | no | — |
+| S0-H16 | R-NEXIT-EARLY | overlap | 154 | 0.8 | -3.6/1.15 | no | — |
+| S0-H16 | R-NEXIT-FULL | overlap | 154 | 0.8 | -2.42/2.9 | no | — |
+| S0-H17 | R-ARM15 | dead | 99 | 3.69 | -6.03/24.96 | no | — |
+| S0-H18 | R-ARM15 | dead | 53 | 12.71 | -6.03/24.96 | no | — |
+| S0-H18 | R-ARM15 | ny_only | 76 | 1.73 | -4.13/22.1 | no | — |
+| S0-H2 | R-NEXIT-SENT | ny_only | 1143 | 0.2 | -2.1/8.85 | no | — |
+| S0-H2 | R-NOTRAIL | overlap | 55 | 7.4 | -2.7/102.4 | no | — |
+| S0-H20 | R-ARM15 | dead | 27 | 1.1 | -6.03/24.96 | no | — |
+| S0-H20 | R-NEXIT-SENT | ny_only | 69 | 2.6 | -2.1/8.85 | no | — |
+| S0-H6 | R-NEXIT-FULL | dead | 44 | 0.9 | -2.1/-0.7 | YES | **CANDIDATE** |
+| S0-H6 | R-NEXIT-SENT | dead | 42 | 0.95 | -2.67/4.63 | no | — |
+| S0-H6 | R-SCALP-H6 | asia | 336 | 5.89 | 8.73/15.57 | no | — |
+| S0-H6 | R-SCALP-H6 | dead | 43 | 17.36 | 13.12/22.72 | no | — |
+| S0-H6 | R-SCALP-H6 | london | 609 | 11.39 | 17.53/19.45 | no | — |
+| S0-H6 | R-SCALP-H6 | ny_only | 74 | 14.72 | 19.41/34.11 | no | — |
+| S0-H6 | R-SCALP-H6 | overlap | 320 | 21.94 | 20.18/36.76 | no | — |
+| S0-H6 | R-SCALP-H6-REF | asia | 326 | 6.53 | 8.73/15.57 | no | — |
+| S0-H6 | R-SCALP-H6-REF | dead | 42 | 17.12 | 13.12/22.72 | no | — |
+| S0-H6 | R-SCALP-H6-REF | london | 605 | 10.95 | 17.53/19.45 | no | — |
+| S0-H6 | R-SCALP-H6-REF | ny_only | 74 | 13.81 | 19.41/34.11 | no | — |
+| S0-H6 | R-SCALP-H6-REF | overlap | 316 | 22.27 | 20.18/36.76 | no | — |
+| S0-H7 | R-NEXIT-SENT | ny_only | 181 | 2.9 | -2.1/8.85 | no | — |
+| S0-H7 | R-NOTRAIL | overlap | 55 | 3.2 | -2.7/102.4 | no | — |
+| S0-H9 | R-NEXIT-SENT | overlap | 69 | 7.2 | -2.3/21.49 | no | — |
+| S1-H1 | R-ARM15 | dead | 27 | 7.54 | -6.03/24.96 | no | — |
+| S1-H1 | R-NEXIT-EARLY | london | 57 | 1.3 | -3.6/-0.8 | YES | **CANDIDATE** |
+| S1-H1 | R-NEXIT-FULL | london | 57 | 1.3 | -2.4/-0.8 | YES | **CANDIDATE** |
+| S1-H1 | R-NEXIT-SENT | london | 52 | 1.0 | -5.5/1.58 | no | — |
+| S1-H2 | R-ARM15 | ny_only | 216 | 0.45 | -4.13/22.1 | no | — |
+| S1-H2 | R-NOTRAIL | overlap | 57 | 2.9 | -2.7/102.4 | no | — |
+| S1-H9 | R-ARM15 | dead | 42 | 5.45 | -6.03/24.96 | no | — |
+| S1-H9 | R-NEXIT-EARLY | overlap | 26 | 9.05 | -3.6/1.15 | YES | **CANDIDATE** |
+| S1-H9 | R-NEXIT-FULL | overlap | 27 | 7.4 | -2.42/2.9 | YES | **CANDIDATE** |
+| S1-H9 | R-NEXIT-SENT | ny_only | 106 | 0.15 | -2.1/8.85 | no | — |
+| S1-H9 | R-NEXIT-SENT | overlap | 27 | 15.9 | -2.3/21.49 | no | — |

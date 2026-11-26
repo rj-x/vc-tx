@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL co-fire census \u2014 pre-registered; never validation",
-  "engine_commit": "66be269975005d686c8ea1a68296294fe26ec8ae",
+  "engine_commit": "ca9b6632a53513dfa9a5087d6269149afa8f0825",
   "results": [
     {
       "instrument": "uk100fut",
@@ -30,9 +30,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 531,
-                "hits": 132,
-                "pct": 24.9
+                "n": 541,
+                "hits": 136,
+                "pct": 25.1
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 8 fires total)"
             }
@@ -60,9 +60,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 531,
-                "hits": 132,
-                "pct": 24.9
+                "n": 541,
+                "hits": 136,
+                "pct": 25.1
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 8 fires total)"
             }
@@ -82,7 +82,7 @@
                 "hits": 16,
                 "pct": 23.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             },
             "forward": {
               "with": {
@@ -92,11 +92,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 529,
-                "hits": 132,
-                "pct": 25.0
+                "n": 539,
+                "hits": 136,
+                "pct": 25.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             }
           },
           "w15": {
@@ -112,7 +112,7 @@
                 "hits": 13,
                 "pct": 21.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             },
             "forward": {
               "with": {
@@ -122,11 +122,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 518,
-                "hits": 130,
-                "pct": 25.1
+                "n": 528,
+                "hits": 134,
+                "pct": 25.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             }
           }
         },
@@ -154,9 +154,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2233,
-                "hits": 535,
-                "pct": 24.0
+                "n": 2277,
+                "hits": 552,
+                "pct": 24.2
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 8 fires total)"
             }
@@ -184,9 +184,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2233,
-                "hits": 535,
-                "pct": 24.0
+                "n": 2277,
+                "hits": 552,
+                "pct": 24.2
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 8 fires total)"
             }
@@ -206,7 +206,7 @@
                 "hits": 87,
                 "pct": 25.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             },
             "forward": {
               "with": {
@@ -216,11 +216,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2217,
-                "hits": 531,
-                "pct": 24.0
+                "n": 2261,
+                "hits": 548,
+                "pct": 24.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             }
           },
           "w15": {
@@ -236,7 +236,7 @@
                 "hits": 83,
                 "pct": 25.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             },
             "forward": {
               "with": {
@@ -246,11 +246,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2174,
-                "hits": 516,
-                "pct": 23.7
+                "n": 2218,
+                "hits": 533,
+                "pct": 24.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             }
           }
         },
@@ -278,9 +278,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 531,
-                "hits": 132,
-                "pct": 24.9
+                "n": 541,
+                "hits": 136,
+                "pct": 25.1
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H3: 56 fires total)"
             }
@@ -308,9 +308,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 530,
-                "hits": 132,
-                "pct": 24.9
+                "n": 540,
+                "hits": 136,
+                "pct": 25.2
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H3: 56 fires total)"
             }
@@ -330,7 +330,7 @@
                 "hits": 13,
                 "pct": 19.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             },
             "forward": {
               "with": {
@@ -340,11 +340,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 526,
-                "hits": 130,
-                "pct": 24.7
+                "n": 536,
+                "hits": 134,
+                "pct": 25.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             }
           },
           "w15": {
@@ -360,7 +360,7 @@
                 "hits": 12,
                 "pct": 18.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             },
             "forward": {
               "with": {
@@ -370,11 +370,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 516,
-                "hits": 129,
-                "pct": 25.0
+                "n": 526,
+                "hits": 133,
+                "pct": 25.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             }
           }
         },
@@ -402,9 +402,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2226,
-                "hits": 533,
-                "pct": 23.9
+                "n": 2270,
+                "hits": 550,
+                "pct": 24.2
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H3: 56 fires total)"
             }
@@ -432,9 +432,9 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2218,
-                "hits": 531,
-                "pct": 23.9
+                "n": 2262,
+                "hits": 548,
+                "pct": 24.2
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H3: 56 fires total)"
             }
@@ -454,7 +454,7 @@
                 "hits": 84,
                 "pct": 24.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             },
             "forward": {
               "with": {
@@ -464,11 +464,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2199,
-                "hits": 531,
-                "pct": 24.1
+                "n": 2243,
+                "hits": 548,
+                "pct": 24.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             }
           },
           "w15": {
@@ -484,7 +484,7 @@
                 "hits": 83,
                 "pct": 24.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             },
             "forward": {
               "with": {
@@ -494,11 +494,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2129,
-                "hits": 515,
-                "pct": 24.2
+                "n": 2173,
+                "hits": 532,
+                "pct": 24.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             }
           }
         },
@@ -516,7 +516,7 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             },
             "forward": {
               "with": {
@@ -530,7 +530,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             }
           },
           "w15": {
@@ -546,7 +546,7 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             },
             "forward": {
               "with": {
@@ -560,7 +560,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             }
           }
         },
@@ -578,7 +578,7 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             },
             "forward": {
               "with": {
@@ -592,7 +592,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             }
           },
           "w15": {
@@ -608,7 +608,7 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             },
             "forward": {
               "with": {
@@ -622,7 +622,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             }
           }
         },
@@ -640,7 +640,7 @@
                 "hits": 35,
                 "pct": 31.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             },
             "forward": {
               "with": {
@@ -650,11 +650,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 431,
-                "hits": 123,
-                "pct": 28.5
+                "n": 442,
+                "hits": 125,
+                "pct": 28.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             }
           },
           "w15": {
@@ -670,7 +670,7 @@
                 "hits": 35,
                 "pct": 32.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             },
             "forward": {
               "with": {
@@ -680,11 +680,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 417,
-                "hits": 117,
-                "pct": 28.1
+                "n": 428,
+                "hits": 119,
+                "pct": 27.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             }
           }
         },
@@ -702,7 +702,7 @@
                 "hits": 36,
                 "pct": 32.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             },
             "forward": {
               "with": {
@@ -712,11 +712,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 411,
-                "hits": 117,
-                "pct": 28.5
+                "n": 422,
+                "hits": 119,
+                "pct": 28.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             }
           },
           "w15": {
@@ -732,7 +732,7 @@
                 "hits": 34,
                 "pct": 33.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             },
             "forward": {
               "with": {
@@ -742,11 +742,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 373,
-                "hits": 108,
-                "pct": 29.0
+                "n": 384,
+                "hits": 110,
+                "pct": 28.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             }
           }
         },
@@ -826,7 +826,7 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             },
             "forward": {
               "with": {
@@ -840,7 +840,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             }
           },
           "w15": {
@@ -856,7 +856,7 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             },
             "forward": {
               "with": {
@@ -870,7 +870,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             }
           }
         },
@@ -898,9 +898,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 435,
-                "hits": 123,
-                "pct": 28.3
+                "n": 446,
+                "hits": 125,
+                "pct": 28.0
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H3: 56 fires total)"
             }
@@ -928,9 +928,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 435,
-                "hits": 123,
-                "pct": 28.3
+                "n": 446,
+                "hits": 125,
+                "pct": 28.0
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H3: 56 fires total)"
             }
@@ -950,21 +950,21 @@
                 "hits": 35,
                 "pct": 31.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             },
             "forward": {
               "with": {
-                "n": 2,
+                "n": 4,
                 "hits": 0,
                 "pct": 0.0,
                 "unmeasurable": true
               },
               "without": {
-                "n": 433,
-                "hits": 123,
-                "pct": 28.4
+                "n": 442,
+                "hits": 125,
+                "pct": 28.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             }
           },
           "w15": {
@@ -980,21 +980,21 @@
                 "hits": 34,
                 "pct": 30.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             },
             "forward": {
               "with": {
-                "n": 6,
+                "n": 8,
                 "hits": 1,
-                "pct": 16.7,
+                "pct": 12.5,
                 "unmeasurable": true
               },
               "without": {
-                "n": 429,
-                "hits": 122,
-                "pct": 28.4
+                "n": 438,
+                "hits": 124,
+                "pct": 28.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 471 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 548 fires total)"
             }
           }
         },
@@ -1012,7 +1012,7 @@
                 "hits": 15,
                 "pct": 30.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             }
           },
           "w15": {
@@ -1028,7 +1028,7 @@
                 "hits": 15,
                 "pct": 31.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             }
           }
         },
@@ -1046,7 +1046,7 @@
                 "hits": 13,
                 "pct": 28.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             }
           },
           "w15": {
@@ -1062,7 +1062,7 @@
                 "hits": 10,
                 "pct": 27.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             }
           }
         },
@@ -1080,7 +1080,7 @@
                 "hits": 15,
                 "pct": 27.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             },
             "forward": {
               "with": {
@@ -1090,11 +1090,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 307,
-                "hits": 74,
-                "pct": 24.1
+                "n": 384,
+                "hits": 93,
+                "pct": 24.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             }
           },
           "w15": {
@@ -1110,7 +1110,7 @@
                 "hits": 15,
                 "pct": 28.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             },
             "forward": {
               "with": {
@@ -1120,11 +1120,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 288,
-                "hits": 72,
-                "pct": 25.0
+                "n": 365,
+                "hits": 91,
+                "pct": 24.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 617 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 627 fires total)"
             }
           }
         },
@@ -1142,7 +1142,7 @@
                 "hits": 10,
                 "pct": 21.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             },
             "forward": {
               "with": {
@@ -1152,11 +1152,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 241,
-                "hits": 61,
-                "pct": 25.3
+                "n": 318,
+                "hits": 80,
+                "pct": 25.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             }
           },
           "w15": {
@@ -1172,7 +1172,7 @@
                 "hits": 8,
                 "pct": 18.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             },
             "forward": {
               "with": {
@@ -1182,11 +1182,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 214,
-                "hits": 51,
-                "pct": 23.8
+                "n": 291,
+                "hits": 70,
+                "pct": 24.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2613 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2657 fires total)"
             }
           }
         },
@@ -1238,7 +1238,7 @@
                 "hits": 15,
                 "pct": 30.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             }
           },
           "w15": {
@@ -1254,7 +1254,7 @@
                 "hits": 15,
                 "pct": 30.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             }
           }
         },
@@ -1282,9 +1282,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 308,
-                "hits": 74,
-                "pct": 24.0
+                "n": 385,
+                "hits": 93,
+                "pct": 24.2
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 8 fires total)"
             }
@@ -1312,9 +1312,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 308,
-                "hits": 74,
-                "pct": 24.0
+                "n": 385,
+                "hits": 93,
+                "pct": 24.2
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 8 fires total)"
             }
@@ -1334,7 +1334,7 @@
                 "hits": 16,
                 "pct": 29.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             },
             "forward": {
               "with": {
@@ -1344,11 +1344,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 308,
-                "hits": 74,
-                "pct": 24.0
+                "n": 385,
+                "hits": 93,
+                "pct": 24.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             }
           },
           "w15": {
@@ -1364,7 +1364,7 @@
                 "hits": 16,
                 "pct": 29.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             },
             "forward": {
               "with": {
@@ -1374,11 +1374,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 304,
-                "hits": 72,
-                "pct": 23.7
+                "n": 381,
+                "hits": 91,
+                "pct": 23.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 565 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 576 fires total)"
             }
           }
         }
@@ -1402,7 +1402,7 @@
                 "hits": 17,
                 "pct": 34.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             },
             "forward": {
               "with": {
@@ -1412,11 +1412,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 529,
-                "hits": 137,
-                "pct": 25.9
+                "n": 543,
+                "hits": 142,
+                "pct": 26.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             }
           },
           "w15": {
@@ -1432,7 +1432,7 @@
                 "hits": 17,
                 "pct": 34.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             },
             "forward": {
               "with": {
@@ -1442,11 +1442,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 529,
-                "hits": 137,
-                "pct": 25.9
+                "n": 543,
+                "hits": 142,
+                "pct": 26.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             }
           }
         },
@@ -1464,7 +1464,7 @@
                 "hits": 17,
                 "pct": 35.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             },
             "forward": {
               "with": {
@@ -1474,11 +1474,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 524,
-                "hits": 135,
-                "pct": 25.8
+                "n": 538,
+                "hits": 140,
+                "pct": 26.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             }
           },
           "w15": {
@@ -1494,7 +1494,7 @@
                 "hits": 17,
                 "pct": 36.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             },
             "forward": {
               "with": {
@@ -1504,11 +1504,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 509,
-                "hits": 134,
-                "pct": 26.3
+                "n": 523,
+                "hits": 139,
+                "pct": 26.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             }
           }
         },
@@ -1526,7 +1526,7 @@
                 "hits": 61,
                 "pct": 26.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             },
             "forward": {
               "with": {
@@ -1536,11 +1536,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2188,
-                "hits": 514,
-                "pct": 23.5
+                "n": 2222,
+                "hits": 534,
+                "pct": 24.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             }
           },
           "w15": {
@@ -1556,7 +1556,7 @@
                 "hits": 61,
                 "pct": 26.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             },
             "forward": {
               "with": {
@@ -1566,11 +1566,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2188,
-                "hits": 514,
-                "pct": 23.5
+                "n": 2222,
+                "hits": 534,
+                "pct": 24.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             }
           }
         },
@@ -1588,7 +1588,7 @@
                 "hits": 61,
                 "pct": 26.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             },
             "forward": {
               "with": {
@@ -1598,11 +1598,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2166,
-                "hits": 508,
-                "pct": 23.5
+                "n": 2200,
+                "hits": 528,
+                "pct": 24.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             }
           },
           "w15": {
@@ -1618,7 +1618,7 @@
                 "hits": 61,
                 "pct": 26.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             },
             "forward": {
               "with": {
@@ -1628,11 +1628,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2127,
-                "hits": 499,
-                "pct": 23.5
+                "n": 2161,
+                "hits": 519,
+                "pct": 24.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             }
           }
         },
@@ -1650,7 +1650,7 @@
                 "hits": 17,
                 "pct": 34.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             },
             "forward": {
               "with": {
@@ -1660,11 +1660,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 528,
-                "hits": 137,
-                "pct": 25.9
+                "n": 542,
+                "hits": 142,
+                "pct": 26.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             }
           },
           "w15": {
@@ -1680,7 +1680,7 @@
                 "hits": 17,
                 "pct": 34.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             },
             "forward": {
               "with": {
@@ -1690,11 +1690,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 528,
-                "hits": 137,
-                "pct": 25.9
+                "n": 542,
+                "hits": 142,
+                "pct": 26.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             }
           }
         },
@@ -1712,7 +1712,7 @@
                 "hits": 17,
                 "pct": 34.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             },
             "forward": {
               "with": {
@@ -1722,11 +1722,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 520,
-                "hits": 135,
-                "pct": 26.0
+                "n": 534,
+                "hits": 140,
+                "pct": 26.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             }
           },
           "w15": {
@@ -1742,7 +1742,7 @@
                 "hits": 17,
                 "pct": 36.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             },
             "forward": {
               "with": {
@@ -1752,11 +1752,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 513,
-                "hits": 134,
-                "pct": 26.1
+                "n": 527,
+                "hits": 139,
+                "pct": 26.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             }
           }
         },
@@ -1774,7 +1774,7 @@
                 "hits": 61,
                 "pct": 26.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             },
             "forward": {
               "with": {
@@ -1784,11 +1784,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2183,
-                "hits": 513,
-                "pct": 23.5
+                "n": 2217,
+                "hits": 533,
+                "pct": 24.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             }
           },
           "w15": {
@@ -1804,7 +1804,7 @@
                 "hits": 61,
                 "pct": 26.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             },
             "forward": {
               "with": {
@@ -1814,11 +1814,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2172,
-                "hits": 508,
-                "pct": 23.4
+                "n": 2206,
+                "hits": 528,
+                "pct": 23.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             }
           }
         },
@@ -1836,7 +1836,7 @@
                 "hits": 60,
                 "pct": 25.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             },
             "forward": {
               "with": {
@@ -1846,11 +1846,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2160,
-                "hits": 503,
-                "pct": 23.3
+                "n": 2194,
+                "hits": 523,
+                "pct": 23.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             }
           },
           "w15": {
@@ -1866,21 +1866,21 @@
                 "hits": 55,
                 "pct": 24.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             },
             "forward": {
               "with": {
-                "n": 81,
+                "n": 82,
                 "hits": 29,
-                "pct": 35.8,
+                "pct": 35.4,
                 "unmeasurable": false
               },
               "without": {
-                "n": 2107,
-                "hits": 485,
-                "pct": 23.0
+                "n": 2140,
+                "hits": 505,
+                "pct": 23.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             }
           }
         },
@@ -1898,7 +1898,7 @@
                 "hits": 11,
                 "pct": 32.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             },
             "forward": {
               "with": {
@@ -1908,11 +1908,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 5,
-                "hits": 0,
-                "pct": 0.0
+                "n": 35,
+                "hits": 1,
+                "pct": 2.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             }
           },
           "w15": {
@@ -1928,7 +1928,7 @@
                 "hits": 11,
                 "pct": 32.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             },
             "forward": {
               "with": {
@@ -1938,11 +1938,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 5,
-                "hits": 0,
-                "pct": 0.0
+                "n": 35,
+                "hits": 1,
+                "pct": 2.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             }
           }
         },
@@ -1960,7 +1960,7 @@
                 "hits": 11,
                 "pct": 32.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             },
             "forward": {
               "with": {
@@ -1970,11 +1970,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 5,
-                "hits": 0,
-                "pct": 0.0
+                "n": 35,
+                "hits": 1,
+                "pct": 2.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             }
           },
           "w15": {
@@ -1990,7 +1990,7 @@
                 "hits": 11,
                 "pct": 32.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             },
             "forward": {
               "with": {
@@ -2000,11 +2000,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 5,
-                "hits": 0,
-                "pct": 0.0
+                "n": 35,
+                "hits": 1,
+                "pct": 2.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             }
           }
         },
@@ -2022,7 +2022,7 @@
                 "hits": 21,
                 "pct": 35.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             },
             "forward": {
               "with": {
@@ -2032,11 +2032,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 392,
-                "hits": 105,
-                "pct": 26.8
+                "n": 415,
+                "hits": 108,
+                "pct": 26.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             }
           },
           "w15": {
@@ -2052,21 +2052,21 @@
                 "hits": 21,
                 "pct": 37.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             },
             "forward": {
               "with": {
-                "n": 16,
-                "hits": 1,
-                "pct": 6.2,
+                "n": 17,
+                "hits": 2,
+                "pct": 11.8,
                 "unmeasurable": false
               },
               "without": {
-                "n": 380,
-                "hits": 104,
-                "pct": 27.4
+                "n": 402,
+                "hits": 106,
+                "pct": 26.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             }
           }
         },
@@ -2084,7 +2084,7 @@
                 "hits": 21,
                 "pct": 36.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             },
             "forward": {
               "with": {
@@ -2094,11 +2094,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 383,
-                "hits": 104,
-                "pct": 27.2
+                "n": 406,
+                "hits": 107,
+                "pct": 26.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             }
           },
           "w15": {
@@ -2114,21 +2114,21 @@
                 "hits": 21,
                 "pct": 38.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             },
             "forward": {
               "with": {
-                "n": 37,
+                "n": 38,
                 "hits": 7,
-                "pct": 18.9,
+                "pct": 18.4,
                 "unmeasurable": false
               },
               "without": {
-                "n": 359,
-                "hits": 98,
-                "pct": 27.3
+                "n": 381,
+                "hits": 101,
+                "pct": 26.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             }
           }
         },
@@ -2146,7 +2146,7 @@
                 "hits": 11,
                 "pct": 32.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             },
             "forward": {
               "with": {
@@ -2156,11 +2156,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 5,
-                "hits": 0,
-                "pct": 0.0
+                "n": 35,
+                "hits": 1,
+                "pct": 2.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             }
           },
           "w15": {
@@ -2176,7 +2176,7 @@
                 "hits": 11,
                 "pct": 32.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             },
             "forward": {
               "with": {
@@ -2186,11 +2186,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 5,
-                "hits": 0,
-                "pct": 0.0
+                "n": 35,
+                "hits": 1,
+                "pct": 2.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             }
           }
         },
@@ -2208,21 +2208,21 @@
                 "hits": 11,
                 "pct": 35.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             },
             "forward": {
               "with": {
-                "n": 0,
-                "hits": 0,
-                "pct": null,
+                "n": 1,
+                "hits": 1,
+                "pct": 100.0,
                 "unmeasurable": true
               },
               "without": {
-                "n": 5,
+                "n": 34,
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             }
           },
           "w15": {
@@ -2238,21 +2238,21 @@
                 "hits": 11,
                 "pct": 35.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             },
             "forward": {
               "with": {
-                "n": 0,
-                "hits": 0,
-                "pct": null,
+                "n": 3,
+                "hits": 1,
+                "pct": 33.3,
                 "unmeasurable": true
               },
               "without": {
-                "n": 5,
+                "n": 32,
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             }
           }
         },
@@ -2270,7 +2270,7 @@
                 "hits": 21,
                 "pct": 35.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             },
             "forward": {
               "with": {
@@ -2280,11 +2280,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 396,
-                "hits": 105,
-                "pct": 26.5
+                "n": 419,
+                "hits": 108,
+                "pct": 25.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             }
           },
           "w15": {
@@ -2300,7 +2300,7 @@
                 "hits": 21,
                 "pct": 35.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             },
             "forward": {
               "with": {
@@ -2310,11 +2310,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 396,
-                "hits": 105,
-                "pct": 26.5
+                "n": 419,
+                "hits": 108,
+                "pct": 25.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 95 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 96 fires total)"
             }
           }
         },
@@ -2332,7 +2332,7 @@
                 "hits": 21,
                 "pct": 35.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             },
             "forward": {
               "with": {
@@ -2342,11 +2342,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 394,
-                "hits": 105,
-                "pct": 26.6
+                "n": 417,
+                "hits": 108,
+                "pct": 25.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             }
           },
           "w15": {
@@ -2362,7 +2362,7 @@
                 "hits": 21,
                 "pct": 35.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             },
             "forward": {
               "with": {
@@ -2372,11 +2372,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 391,
-                "hits": 105,
-                "pct": 26.9
+                "n": 414,
+                "hits": 108,
+                "pct": 26.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 491 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 542 fires total)"
             }
           }
         },
@@ -2394,7 +2394,7 @@
                 "hits": 1,
                 "pct": 12.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             },
             "forward": {
               "with": {
@@ -2404,11 +2404,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 86,
-                "hits": 19,
-                "pct": 22.1
+                "n": 87,
+                "hits": 22,
+                "pct": 25.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             }
           },
           "w15": {
@@ -2424,7 +2424,7 @@
                 "hits": 1,
                 "pct": 12.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             },
             "forward": {
               "with": {
@@ -2434,11 +2434,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 83,
-                "hits": 16,
-                "pct": 19.3
+                "n": 84,
+                "hits": 19,
+                "pct": 22.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             }
           }
         },
@@ -2456,21 +2456,21 @@
                 "hits": 1,
                 "pct": 16.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             },
             "forward": {
               "with": {
-                "n": 8,
-                "hits": 2,
-                "pct": 25.0,
+                "n": 9,
+                "hits": 4,
+                "pct": 44.4,
                 "unmeasurable": true
               },
               "without": {
                 "n": 79,
-                "hits": 17,
-                "pct": 21.5
+                "hits": 18,
+                "pct": 22.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             }
           },
           "w15": {
@@ -2486,21 +2486,21 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             },
             "forward": {
               "with": {
-                "n": 28,
-                "hits": 8,
-                "pct": 28.6,
+                "n": 29,
+                "hits": 10,
+                "pct": 34.5,
                 "unmeasurable": false
               },
               "without": {
                 "n": 59,
-                "hits": 11,
-                "pct": 18.6
+                "hits": 12,
+                "pct": 20.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             }
           }
         },
@@ -2518,7 +2518,7 @@
                 "hits": 8,
                 "pct": 15.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             },
             "forward": {
               "with": {
@@ -2528,11 +2528,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 303,
-                "hits": 65,
-                "pct": 21.5
+                "n": 354,
+                "hits": 74,
+                "pct": 20.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             }
           },
           "w15": {
@@ -2548,7 +2548,7 @@
                 "hits": 8,
                 "pct": 16.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             },
             "forward": {
               "with": {
@@ -2558,11 +2558,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 291,
-                "hits": 63,
-                "pct": 21.6
+                "n": 342,
+                "hits": 72,
+                "pct": 21.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 599 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 613 fires total)"
             }
           }
         },
@@ -2580,7 +2580,7 @@
                 "hits": 8,
                 "pct": 16.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             },
             "forward": {
               "with": {
@@ -2590,11 +2590,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 262,
-                "hits": 62,
-                "pct": 23.7
+                "n": 313,
+                "hits": 71,
+                "pct": 22.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             }
           },
           "w15": {
@@ -2610,7 +2610,7 @@
                 "hits": 7,
                 "pct": 14.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             },
             "forward": {
               "with": {
@@ -2620,11 +2620,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 241,
-                "hits": 56,
-                "pct": 23.2
+                "n": 292,
+                "hits": 65,
+                "pct": 22.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2456 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2490 fires total)"
             }
           }
         },
@@ -2642,7 +2642,7 @@
                 "hits": 1,
                 "pct": 12.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             },
             "forward": {
               "with": {
@@ -2652,11 +2652,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 87,
-                "hits": 19,
-                "pct": 21.8
+                "n": 88,
+                "hits": 22,
+                "pct": 25.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             }
           },
           "w15": {
@@ -2672,7 +2672,7 @@
                 "hits": 1,
                 "pct": 12.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             },
             "forward": {
               "with": {
@@ -2682,11 +2682,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 87,
-                "hits": 19,
-                "pct": 21.8
+                "n": 88,
+                "hits": 22,
+                "pct": 25.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             }
           }
         },
@@ -2704,7 +2704,7 @@
                 "hits": 1,
                 "pct": 12.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             },
             "forward": {
               "with": {
@@ -2714,11 +2714,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 87,
-                "hits": 19,
-                "pct": 21.8
+                "n": 88,
+                "hits": 22,
+                "pct": 25.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             }
           },
           "w15": {
@@ -2734,7 +2734,7 @@
                 "hits": 1,
                 "pct": 12.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             },
             "forward": {
               "with": {
@@ -2744,11 +2744,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 86,
-                "hits": 19,
-                "pct": 22.1
+                "n": 87,
+                "hits": 22,
+                "pct": 25.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             }
           }
         },
@@ -2766,21 +2766,21 @@
                 "hits": 7,
                 "pct": 14.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             },
             "forward": {
               "with": {
-                "n": 0,
+                "n": 3,
                 "hits": 0,
-                "pct": null,
+                "pct": 0.0,
                 "unmeasurable": true
               },
               "without": {
-                "n": 305,
-                "hits": 65,
-                "pct": 21.3
+                "n": 353,
+                "hits": 74,
+                "pct": 21.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             }
           },
           "w15": {
@@ -2796,21 +2796,21 @@
                 "hits": 7,
                 "pct": 14.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             },
             "forward": {
               "with": {
-                "n": 0,
+                "n": 3,
                 "hits": 0,
-                "pct": null,
+                "pct": 0.0,
                 "unmeasurable": true
               },
               "without": {
-                "n": 305,
-                "hits": 65,
-                "pct": 21.3
+                "n": 353,
+                "hits": 74,
+                "pct": 21.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 87 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H4: 117 fires total)"
             }
           }
         },
@@ -2828,7 +2828,7 @@
                 "hits": 8,
                 "pct": 15.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             },
             "forward": {
               "with": {
@@ -2838,11 +2838,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 305,
-                "hits": 65,
-                "pct": 21.3
+                "n": 356,
+                "hits": 74,
+                "pct": 20.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             }
           },
           "w15": {
@@ -2858,7 +2858,7 @@
                 "hits": 8,
                 "pct": 15.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             },
             "forward": {
               "with": {
@@ -2868,11 +2868,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 304,
-                "hits": 65,
-                "pct": 21.4
+                "n": 355,
+                "hits": 74,
+                "pct": 20.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 474 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 497 fires total)"
             }
           }
         }
@@ -2906,9 +2906,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 490,
-                "hits": 157,
-                "pct": 32.0
+                "n": 505,
+                "hits": 165,
+                "pct": 32.7
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             }
@@ -2936,9 +2936,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 490,
-                "hits": 157,
-                "pct": 32.0
+                "n": 505,
+                "hits": 165,
+                "pct": 32.7
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             }
@@ -2958,21 +2958,21 @@
                 "hits": 13,
                 "pct": 38.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             },
             "forward": {
               "with": {
-                "n": 7,
-                "hits": 4,
-                "pct": 57.1,
+                "n": 8,
+                "hits": 5,
+                "pct": 62.5,
                 "unmeasurable": true
               },
               "without": {
-                "n": 483,
-                "hits": 153,
-                "pct": 31.7
+                "n": 497,
+                "hits": 160,
+                "pct": 32.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             }
           },
           "w15": {
@@ -2988,21 +2988,21 @@
                 "hits": 13,
                 "pct": 38.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             },
             "forward": {
               "with": {
-                "n": 13,
-                "hits": 6,
-                "pct": 46.2,
+                "n": 14,
+                "hits": 7,
+                "pct": 50.0,
                 "unmeasurable": false
               },
               "without": {
-                "n": 477,
-                "hits": 151,
-                "pct": 31.7
+                "n": 491,
+                "hits": 158,
+                "pct": 32.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             }
           }
         },
@@ -3017,8 +3017,8 @@
               },
               "without": {
                 "n": 320,
-                "hits": 64,
-                "pct": 20.0
+                "hits": 63,
+                "pct": 19.7
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             },
@@ -3030,9 +3030,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2438,
-                "hits": 677,
-                "pct": 27.8
+                "n": 2517,
+                "hits": 696,
+                "pct": 27.7
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             }
@@ -3047,8 +3047,8 @@
               },
               "without": {
                 "n": 320,
-                "hits": 64,
-                "pct": 20.0
+                "hits": 63,
+                "pct": 19.7
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             },
@@ -3060,9 +3060,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2438,
-                "hits": 677,
-                "pct": 27.8
+                "n": 2517,
+                "hits": 696,
+                "pct": 27.7
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             }
@@ -3079,24 +3079,24 @@
               },
               "without": {
                 "n": 318,
-                "hits": 62,
-                "pct": 19.5
+                "hits": 61,
+                "pct": 19.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             },
             "forward": {
               "with": {
-                "n": 20,
-                "hits": 9,
-                "pct": 45.0,
+                "n": 22,
+                "hits": 10,
+                "pct": 45.5,
                 "unmeasurable": false
               },
               "without": {
-                "n": 2418,
-                "hits": 668,
-                "pct": 27.6
+                "n": 2495,
+                "hits": 686,
+                "pct": 27.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             }
           },
           "w15": {
@@ -3109,24 +3109,24 @@
               },
               "without": {
                 "n": 309,
-                "hits": 60,
-                "pct": 19.4
+                "hits": 59,
+                "pct": 19.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             },
             "forward": {
               "with": {
-                "n": 57,
-                "hits": 18,
-                "pct": 31.6,
+                "n": 59,
+                "hits": 19,
+                "pct": 32.2,
                 "unmeasurable": false
               },
               "without": {
-                "n": 2381,
-                "hits": 659,
-                "pct": 27.7
+                "n": 2458,
+                "hits": 677,
+                "pct": 27.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             }
           }
         },
@@ -3144,7 +3144,7 @@
                 "hits": 13,
                 "pct": 38.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             },
             "forward": {
               "with": {
@@ -3154,11 +3154,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 490,
-                "hits": 157,
-                "pct": 32.0
+                "n": 505,
+                "hits": 165,
+                "pct": 32.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             }
           },
           "w15": {
@@ -3174,7 +3174,7 @@
                 "hits": 13,
                 "pct": 38.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             },
             "forward": {
               "with": {
@@ -3184,11 +3184,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 490,
-                "hits": 157,
-                "pct": 32.0
+                "n": 505,
+                "hits": 165,
+                "pct": 32.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             }
           }
         },
@@ -3206,7 +3206,7 @@
                 "hits": 13,
                 "pct": 39.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             },
             "forward": {
               "with": {
@@ -3216,11 +3216,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 485,
-                "hits": 155,
-                "pct": 32.0
+                "n": 500,
+                "hits": 163,
+                "pct": 32.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             }
           },
           "w15": {
@@ -3236,7 +3236,7 @@
                 "hits": 13,
                 "pct": 40.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             },
             "forward": {
               "with": {
@@ -3246,11 +3246,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 478,
-                "hits": 151,
-                "pct": 31.6
+                "n": 493,
+                "hits": 159,
+                "pct": 32.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             }
           }
         },
@@ -3265,10 +3265,10 @@
               },
               "without": {
                 "n": 320,
-                "hits": 64,
-                "pct": 20.0
+                "hits": 63,
+                "pct": 19.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             },
             "forward": {
               "with": {
@@ -3278,11 +3278,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2435,
-                "hits": 677,
-                "pct": 27.8
+                "n": 2514,
+                "hits": 696,
+                "pct": 27.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             }
           },
           "w15": {
@@ -3295,24 +3295,24 @@
               },
               "without": {
                 "n": 320,
-                "hits": 64,
-                "pct": 20.0
+                "hits": 63,
+                "pct": 19.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             },
             "forward": {
               "with": {
-                "n": 8,
+                "n": 9,
                 "hits": 1,
-                "pct": 12.5,
+                "pct": 11.1,
                 "unmeasurable": true
               },
               "without": {
-                "n": 2430,
-                "hits": 676,
-                "pct": 27.8
+                "n": 2508,
+                "hits": 695,
+                "pct": 27.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             }
           }
         },
@@ -3327,10 +3327,10 @@
               },
               "without": {
                 "n": 312,
-                "hits": 63,
-                "pct": 20.2
+                "hits": 62,
+                "pct": 19.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             },
             "forward": {
               "with": {
@@ -3340,11 +3340,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2380,
-                "hits": 660,
-                "pct": 27.7
+                "n": 2459,
+                "hits": 679,
+                "pct": 27.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             }
           },
           "w15": {
@@ -3357,24 +3357,24 @@
               },
               "without": {
                 "n": 297,
-                "hits": 59,
-                "pct": 19.9
+                "hits": 58,
+                "pct": 19.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             },
             "forward": {
               "with": {
-                "n": 119,
+                "n": 121,
                 "hits": 38,
-                "pct": 31.9,
+                "pct": 31.4,
                 "unmeasurable": false
               },
               "without": {
-                "n": 2319,
-                "hits": 639,
-                "pct": 27.6
+                "n": 2396,
+                "hits": 658,
+                "pct": 27.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             }
           }
         },
@@ -3389,10 +3389,10 @@
               },
               "without": {
                 "n": 60,
-                "hits": 32,
-                "pct": 53.3
+                "hits": 31,
+                "pct": 51.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             }
           },
           "w15": {
@@ -3405,10 +3405,10 @@
               },
               "without": {
                 "n": 60,
-                "hits": 32,
-                "pct": 53.3
+                "hits": 31,
+                "pct": 51.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             }
           }
         },
@@ -3423,10 +3423,10 @@
               },
               "without": {
                 "n": 60,
-                "hits": 32,
-                "pct": 53.3
+                "hits": 31,
+                "pct": 51.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             }
           },
           "w15": {
@@ -3439,10 +3439,10 @@
               },
               "without": {
                 "n": 60,
-                "hits": 32,
-                "pct": 53.3
+                "hits": 31,
+                "pct": 51.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             }
           }
         },
@@ -3460,7 +3460,7 @@
                 "hits": 11,
                 "pct": 22.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             },
             "forward": {
               "with": {
@@ -3470,11 +3470,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 355,
-                "hits": 93,
-                "pct": 26.2
+                "n": 376,
+                "hits": 98,
+                "pct": 26.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             }
           },
           "w15": {
@@ -3490,7 +3490,7 @@
                 "hits": 11,
                 "pct": 22.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             },
             "forward": {
               "with": {
@@ -3500,11 +3500,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 350,
-                "hits": 92,
-                "pct": 26.3
+                "n": 371,
+                "hits": 97,
+                "pct": 26.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             }
           }
         },
@@ -3522,7 +3522,7 @@
                 "hits": 10,
                 "pct": 22.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             },
             "forward": {
               "with": {
@@ -3532,11 +3532,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 348,
-                "hits": 90,
-                "pct": 25.9
+                "n": 369,
+                "hits": 95,
+                "pct": 25.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             }
           },
           "w15": {
@@ -3552,7 +3552,7 @@
                 "hits": 7,
                 "pct": 17.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             },
             "forward": {
               "with": {
@@ -3562,11 +3562,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 312,
-                "hits": 85,
-                "pct": 27.2
+                "n": 333,
+                "hits": 90,
+                "pct": 27.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             }
           }
         },
@@ -3581,10 +3581,10 @@
               },
               "without": {
                 "n": 60,
-                "hits": 32,
-                "pct": 53.3
+                "hits": 31,
+                "pct": 51.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             }
           },
           "w15": {
@@ -3597,10 +3597,10 @@
               },
               "without": {
                 "n": 60,
-                "hits": 32,
-                "pct": 53.3
+                "hits": 31,
+                "pct": 51.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             }
           }
         },
@@ -3615,10 +3615,10 @@
               },
               "without": {
                 "n": 55,
-                "hits": 27,
-                "pct": 49.1
+                "hits": 26,
+                "pct": 47.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             }
           },
           "w15": {
@@ -3631,10 +3631,10 @@
               },
               "without": {
                 "n": 51,
-                "hits": 23,
-                "pct": 45.1
+                "hits": 22,
+                "pct": 43.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             }
           }
         },
@@ -3652,7 +3652,7 @@
                 "hits": 11,
                 "pct": 22.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             },
             "forward": {
               "with": {
@@ -3662,11 +3662,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 356,
-                "hits": 93,
-                "pct": 26.1
+                "n": 377,
+                "hits": 98,
+                "pct": 26.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             }
           },
           "w15": {
@@ -3682,7 +3682,7 @@
                 "hits": 10,
                 "pct": 20.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             },
             "forward": {
               "with": {
@@ -3692,11 +3692,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 356,
-                "hits": 93,
-                "pct": 26.1
+                "n": 377,
+                "hits": 98,
+                "pct": 26.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 18 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 19 fires total)"
             }
           }
         },
@@ -3714,7 +3714,7 @@
                 "hits": 11,
                 "pct": 22.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             },
             "forward": {
               "with": {
@@ -3724,11 +3724,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 355,
-                "hits": 92,
-                "pct": 25.9
+                "n": 376,
+                "hits": 97,
+                "pct": 25.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             }
           },
           "w15": {
@@ -3744,7 +3744,7 @@
                 "hits": 10,
                 "pct": 20.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             },
             "forward": {
               "with": {
@@ -3754,11 +3754,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 346,
-                "hits": 89,
-                "pct": 25.7
+                "n": 367,
+                "hits": 94,
+                "pct": 25.6
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1007 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 1059 fires total)"
             }
           }
         },
@@ -3776,7 +3776,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             },
             "forward": {
               "with": {
@@ -3786,11 +3786,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 17,
+                "n": 18,
                 "hits": 6,
-                "pct": 35.3
+                "pct": 33.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             }
           },
           "w15": {
@@ -3806,7 +3806,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             },
             "forward": {
               "with": {
@@ -3816,11 +3816,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 17,
+                "n": 18,
                 "hits": 6,
-                "pct": 35.3
+                "pct": 33.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             }
           }
         },
@@ -3838,7 +3838,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             },
             "forward": {
               "with": {
@@ -3848,11 +3848,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 14,
+                "n": 15,
                 "hits": 6,
-                "pct": 42.9
+                "pct": 40.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             }
           },
           "w15": {
@@ -3868,7 +3868,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             },
             "forward": {
               "with": {
@@ -3878,11 +3878,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 9,
+                "n": 10,
                 "hits": 4,
-                "pct": 44.4
+                "pct": 40.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             }
           }
         },
@@ -3900,7 +3900,7 @@
                 "hits": 20,
                 "pct": 22.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             },
             "forward": {
               "with": {
@@ -3910,11 +3910,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 659,
-                "hits": 136,
-                "pct": 20.6
+                "n": 711,
+                "hits": 151,
+                "pct": 21.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             }
           },
           "w15": {
@@ -3930,7 +3930,7 @@
                 "hits": 19,
                 "pct": 22.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             },
             "forward": {
               "with": {
@@ -3940,11 +3940,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 643,
-                "hits": 134,
-                "pct": 20.8
+                "n": 695,
+                "hits": 149,
+                "pct": 21.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 536 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 551 fires total)"
             }
           }
         },
@@ -3962,7 +3962,7 @@
                 "hits": 18,
                 "pct": 22.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             },
             "forward": {
               "with": {
@@ -3972,11 +3972,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 591,
-                "hits": 129,
-                "pct": 21.8
+                "n": 643,
+                "hits": 144,
+                "pct": 22.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             }
           },
           "w15": {
@@ -3992,7 +3992,7 @@
                 "hits": 14,
                 "pct": 18.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             },
             "forward": {
               "with": {
@@ -4002,11 +4002,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 568,
-                "hits": 121,
-                "pct": 21.3
+                "n": 620,
+                "hits": 136,
+                "pct": 21.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2790 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2869 fires total)"
             }
           }
         },
@@ -4034,9 +4034,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 17,
+                "n": 18,
                 "hits": 6,
-                "pct": 35.3
+                "pct": 33.3
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             }
@@ -4064,9 +4064,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 17,
+                "n": 18,
                 "hits": 6,
-                "pct": 35.3
+                "pct": 33.3
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             }
@@ -4086,7 +4086,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             },
             "forward": {
               "with": {
@@ -4096,11 +4096,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 17,
+                "n": 18,
                 "hits": 6,
-                "pct": 35.3
+                "pct": 33.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             }
           },
           "w15": {
@@ -4116,7 +4116,7 @@
                 "hits": 1,
                 "pct": 100.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             },
             "forward": {
               "with": {
@@ -4126,11 +4126,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 17,
+                "n": 18,
                 "hits": 6,
-                "pct": 35.3
+                "pct": 33.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             }
           }
         },
@@ -4158,9 +4158,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 658,
-                "hits": 134,
-                "pct": 20.4
+                "n": 710,
+                "hits": 149,
+                "pct": 21.0
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             }
@@ -4188,9 +4188,9 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 652,
-                "hits": 132,
-                "pct": 20.2
+                "n": 704,
+                "hits": 147,
+                "pct": 20.9
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 105 fires total)"
             }
@@ -4210,21 +4210,21 @@
                 "hits": 20,
                 "pct": 22.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             },
             "forward": {
               "with": {
-                "n": 0,
-                "hits": 0,
-                "pct": null,
+                "n": 2,
+                "hits": 2,
+                "pct": 100.0,
                 "unmeasurable": true
               },
               "without": {
-                "n": 662,
-                "hits": 137,
-                "pct": 20.7
+                "n": 712,
+                "hits": 150,
+                "pct": 21.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             }
           },
           "w15": {
@@ -4240,21 +4240,21 @@
                 "hits": 19,
                 "pct": 21.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             },
             "forward": {
               "with": {
-                "n": 1,
-                "hits": 1,
+                "n": 3,
+                "hits": 3,
                 "pct": 100.0,
                 "unmeasurable": true
               },
               "without": {
-                "n": 661,
-                "hits": 136,
-                "pct": 20.6
+                "n": 711,
+                "hits": 149,
+                "pct": 21.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 424 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 445 fires total)"
             }
           }
         }
@@ -4288,9 +4288,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 758,
-                "hits": 218,
-                "pct": 28.8
+                "n": 779,
+                "hits": 227,
+                "pct": 29.1
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             }
@@ -4318,9 +4318,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 758,
-                "hits": 218,
-                "pct": 28.8
+                "n": 779,
+                "hits": 227,
+                "pct": 29.1
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             }
@@ -4340,7 +4340,7 @@
                 "hits": 17,
                 "pct": 36.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             },
             "forward": {
               "with": {
@@ -4350,11 +4350,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 749,
-                "hits": 214,
-                "pct": 28.6
+                "n": 770,
+                "hits": 223,
+                "pct": 29.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             }
           },
           "w15": {
@@ -4370,7 +4370,7 @@
                 "hits": 17,
                 "pct": 37.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             },
             "forward": {
               "with": {
@@ -4380,11 +4380,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 725,
-                "hits": 208,
-                "pct": 28.7
+                "n": 746,
+                "hits": 217,
+                "pct": 29.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             }
           }
         },
@@ -4399,8 +4399,8 @@
               },
               "without": {
                 "n": 281,
-                "hits": 75,
-                "pct": 26.7
+                "hits": 74,
+                "pct": 26.3
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             },
@@ -4412,9 +4412,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2676,
-                "hits": 733,
-                "pct": 27.4
+                "n": 2737,
+                "hits": 753,
+                "pct": 27.5
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             }
@@ -4429,8 +4429,8 @@
               },
               "without": {
                 "n": 281,
-                "hits": 75,
-                "pct": 26.7
+                "hits": 74,
+                "pct": 26.3
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             },
@@ -4442,9 +4442,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2676,
-                "hits": 733,
-                "pct": 27.4
+                "n": 2737,
+                "hits": 753,
+                "pct": 27.5
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             }
@@ -4461,24 +4461,24 @@
               },
               "without": {
                 "n": 277,
-                "hits": 75,
-                "pct": 27.1
+                "hits": 74,
+                "pct": 26.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             },
             "forward": {
               "with": {
-                "n": 21,
+                "n": 23,
                 "hits": 11,
-                "pct": 52.4,
+                "pct": 47.8,
                 "unmeasurable": false
               },
               "without": {
-                "n": 2655,
-                "hits": 722,
-                "pct": 27.2
+                "n": 2714,
+                "hits": 742,
+                "pct": 27.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             }
           },
           "w15": {
@@ -4491,24 +4491,24 @@
               },
               "without": {
                 "n": 272,
-                "hits": 75,
-                "pct": 27.6
+                "hits": 74,
+                "pct": 27.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             },
             "forward": {
               "with": {
-                "n": 65,
-                "hits": 23,
-                "pct": 35.4,
+                "n": 69,
+                "hits": 24,
+                "pct": 34.8,
                 "unmeasurable": false
               },
               "without": {
-                "n": 2611,
-                "hits": 710,
-                "pct": 27.2
+                "n": 2668,
+                "hits": 729,
+                "pct": 27.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             }
           }
         },
@@ -4526,7 +4526,7 @@
                 "hits": 17,
                 "pct": 34.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             },
             "forward": {
               "with": {
@@ -4536,11 +4536,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 757,
-                "hits": 217,
-                "pct": 28.7
+                "n": 778,
+                "hits": 226,
+                "pct": 29.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             }
           },
           "w15": {
@@ -4556,7 +4556,7 @@
                 "hits": 17,
                 "pct": 34.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             },
             "forward": {
               "with": {
@@ -4566,11 +4566,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 755,
-                "hits": 215,
-                "pct": 28.5
+                "n": 776,
+                "hits": 224,
+                "pct": 28.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             }
           }
         },
@@ -4588,7 +4588,7 @@
                 "hits": 16,
                 "pct": 33.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             },
             "forward": {
               "with": {
@@ -4598,11 +4598,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 750,
-                "hits": 216,
-                "pct": 28.8
+                "n": 771,
+                "hits": 225,
+                "pct": 29.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             }
           },
           "w15": {
@@ -4618,7 +4618,7 @@
                 "hits": 16,
                 "pct": 34.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             },
             "forward": {
               "with": {
@@ -4628,11 +4628,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 741,
-                "hits": 215,
-                "pct": 29.0
+                "n": 762,
+                "hits": 224,
+                "pct": 29.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             }
           }
         },
@@ -4647,10 +4647,10 @@
               },
               "without": {
                 "n": 281,
-                "hits": 75,
-                "pct": 26.7
+                "hits": 74,
+                "pct": 26.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             },
             "forward": {
               "with": {
@@ -4660,11 +4660,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 2670,
-                "hits": 728,
-                "pct": 27.3
+                "n": 2731,
+                "hits": 748,
+                "pct": 27.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             }
           },
           "w15": {
@@ -4677,10 +4677,10 @@
               },
               "without": {
                 "n": 279,
-                "hits": 74,
-                "pct": 26.5
+                "hits": 73,
+                "pct": 26.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             },
             "forward": {
               "with": {
@@ -4690,11 +4690,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2658,
-                "hits": 722,
-                "pct": 27.2
+                "n": 2719,
+                "hits": 742,
+                "pct": 27.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             }
           }
         },
@@ -4709,10 +4709,10 @@
               },
               "without": {
                 "n": 276,
-                "hits": 73,
-                "pct": 26.4
+                "hits": 72,
+                "pct": 26.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             },
             "forward": {
               "with": {
@@ -4722,11 +4722,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2621,
-                "hits": 716,
-                "pct": 27.3
+                "n": 2682,
+                "hits": 736,
+                "pct": 27.4
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             }
           },
           "w15": {
@@ -4739,10 +4739,10 @@
               },
               "without": {
                 "n": 270,
-                "hits": 72,
-                "pct": 26.7
+                "hits": 71,
+                "pct": 26.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             },
             "forward": {
               "with": {
@@ -4752,11 +4752,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 2572,
-                "hits": 705,
-                "pct": 27.4
+                "n": 2633,
+                "hits": 725,
+                "pct": 27.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             }
           }
         },
@@ -4774,7 +4774,7 @@
                 "hits": 5,
                 "pct": 38.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             }
           },
           "w15": {
@@ -4790,7 +4790,7 @@
                 "hits": 4,
                 "pct": 33.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             }
           }
         },
@@ -4808,7 +4808,7 @@
                 "hits": 5,
                 "pct": 38.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             }
           },
           "w15": {
@@ -4824,7 +4824,7 @@
                 "hits": 5,
                 "pct": 38.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             }
           }
         },
@@ -4842,7 +4842,7 @@
                 "hits": 9,
                 "pct": 22.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             },
             "forward": {
               "with": {
@@ -4852,11 +4852,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 371,
-                "hits": 99,
-                "pct": 26.7
+                "n": 385,
+                "hits": 104,
+                "pct": 27.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             }
           },
           "w15": {
@@ -4872,7 +4872,7 @@
                 "hits": 9,
                 "pct": 22.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             },
             "forward": {
               "with": {
@@ -4882,11 +4882,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 366,
-                "hits": 98,
-                "pct": 26.8
+                "n": 380,
+                "hits": 103,
+                "pct": 27.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             }
           }
         },
@@ -4904,7 +4904,7 @@
                 "hits": 9,
                 "pct": 22.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             },
             "forward": {
               "with": {
@@ -4914,11 +4914,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 361,
-                "hits": 98,
-                "pct": 27.1
+                "n": 375,
+                "hits": 103,
+                "pct": 27.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             }
           },
           "w15": {
@@ -4934,21 +4934,21 @@
                 "hits": 9,
                 "pct": 23.7
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             },
             "forward": {
               "with": {
-                "n": 43,
+                "n": 45,
                 "hits": 8,
-                "pct": 18.6,
+                "pct": 17.8,
                 "unmeasurable": false
               },
               "without": {
-                "n": 329,
-                "hits": 91,
-                "pct": 27.7
+                "n": 341,
+                "hits": 96,
+                "pct": 28.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             }
           }
         },
@@ -4966,7 +4966,7 @@
                 "hits": 5,
                 "pct": 38.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             }
           },
           "w15": {
@@ -4982,7 +4982,7 @@
                 "hits": 5,
                 "pct": 38.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             }
           }
         },
@@ -5000,7 +5000,7 @@
                 "hits": 5,
                 "pct": 38.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             }
           },
           "w15": {
@@ -5016,7 +5016,7 @@
                 "hits": 5,
                 "pct": 38.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             }
           }
         },
@@ -5034,7 +5034,7 @@
                 "hits": 9,
                 "pct": 22.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             },
             "forward": {
               "with": {
@@ -5044,11 +5044,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 372,
-                "hits": 99,
-                "pct": 26.6
+                "n": 386,
+                "hits": 104,
+                "pct": 26.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             }
           },
           "w15": {
@@ -5064,7 +5064,7 @@
                 "hits": 9,
                 "pct": 22.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             },
             "forward": {
               "with": {
@@ -5074,11 +5074,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 372,
-                "hits": 99,
-                "pct": 26.6
+                "n": 386,
+                "hits": 104,
+                "pct": 26.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 51 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H3: 53 fires total)"
             }
           }
         },
@@ -5096,7 +5096,7 @@
                 "hits": 9,
                 "pct": 22.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             },
             "forward": {
               "with": {
@@ -5106,11 +5106,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 370,
-                "hits": 99,
-                "pct": 26.8
+                "n": 384,
+                "hits": 104,
+                "pct": 27.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             }
           },
           "w15": {
@@ -5126,7 +5126,7 @@
                 "hits": 8,
                 "pct": 20.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             },
             "forward": {
               "with": {
@@ -5136,11 +5136,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 361,
-                "hits": 96,
-                "pct": 26.6
+                "n": 375,
+                "hits": 101,
+                "pct": 26.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 627 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H9: 705 fires total)"
             }
           }
         },
@@ -5158,7 +5158,7 @@
                 "hits": 1,
                 "pct": 25.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             },
             "forward": {
               "with": {
@@ -5168,11 +5168,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 47,
+                "n": 49,
                 "hits": 21,
-                "pct": 44.7
+                "pct": 42.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             }
           },
           "w15": {
@@ -5188,21 +5188,21 @@
                 "hits": 1,
                 "pct": 25.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             },
             "forward": {
               "with": {
-                "n": 2,
+                "n": 3,
                 "hits": 1,
-                "pct": 50.0,
+                "pct": 33.3,
                 "unmeasurable": true
               },
               "without": {
-                "n": 45,
+                "n": 46,
                 "hits": 20,
-                "pct": 44.4
+                "pct": 43.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             }
           }
         },
@@ -5220,21 +5220,21 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             },
             "forward": {
               "with": {
-                "n": 6,
+                "n": 7,
                 "hits": 4,
-                "pct": 66.7,
+                "pct": 57.1,
                 "unmeasurable": true
               },
               "without": {
-                "n": 41,
+                "n": 42,
                 "hits": 17,
-                "pct": 41.5
+                "pct": 40.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             }
           },
           "w15": {
@@ -5250,21 +5250,21 @@
                 "hits": 0,
                 "pct": 0.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             },
             "forward": {
               "with": {
-                "n": 12,
+                "n": 13,
                 "hits": 9,
-                "pct": 75.0,
+                "pct": 69.2,
                 "unmeasurable": false
               },
               "without": {
-                "n": 35,
+                "n": 36,
                 "hits": 12,
-                "pct": 34.3
+                "pct": 33.3
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             }
           }
         },
@@ -5282,7 +5282,7 @@
                 "hits": 9,
                 "pct": 22.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             },
             "forward": {
               "with": {
@@ -5292,11 +5292,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 406,
-                "hits": 93,
-                "pct": 22.9
+                "n": 484,
+                "hits": 112,
+                "pct": 23.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             }
           },
           "w15": {
@@ -5312,7 +5312,7 @@
                 "hits": 9,
                 "pct": 22.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             },
             "forward": {
               "with": {
@@ -5322,11 +5322,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 393,
-                "hits": 89,
-                "pct": 22.6
+                "n": 471,
+                "hits": 108,
+                "pct": 22.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 827 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H1: 848 fires total)"
             }
           }
         },
@@ -5344,7 +5344,7 @@
                 "hits": 8,
                 "pct": 21.1
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             },
             "forward": {
               "with": {
@@ -5354,11 +5354,11 @@
                 "unmeasurable": false
               },
               "without": {
-                "n": 354,
-                "hits": 80,
-                "pct": 22.6
+                "n": 432,
+                "hits": 99,
+                "pct": 22.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             }
           },
           "w15": {
@@ -5374,21 +5374,21 @@
                 "hits": 8,
                 "pct": 22.2
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             },
             "forward": {
               "with": {
-                "n": 86,
-                "hits": 20,
-                "pct": 23.3,
+                "n": 87,
+                "hits": 21,
+                "pct": 24.1,
                 "unmeasurable": false
               },
               "without": {
-                "n": 323,
-                "hits": 73,
-                "pct": 22.6
+                "n": 400,
+                "hits": 91,
+                "pct": 22.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 2993 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H2: 3054 fires total)"
             }
           }
         },
@@ -5416,9 +5416,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 47,
+                "n": 49,
                 "hits": 21,
-                "pct": 44.7
+                "pct": 42.9
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             }
@@ -5446,9 +5446,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 47,
+                "n": 49,
                 "hits": 21,
-                "pct": 44.7
+                "pct": 42.9
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             }
@@ -5468,7 +5468,7 @@
                 "hits": 1,
                 "pct": 25.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             },
             "forward": {
               "with": {
@@ -5478,11 +5478,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 47,
+                "n": 49,
                 "hits": 21,
-                "pct": 44.7
+                "pct": 42.9
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             }
           },
           "w15": {
@@ -5498,7 +5498,7 @@
                 "hits": 1,
                 "pct": 25.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             },
             "forward": {
               "with": {
@@ -5508,11 +5508,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 46,
+                "n": 48,
                 "hits": 21,
-                "pct": 45.7
+                "pct": 43.8
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             }
           }
         },
@@ -5540,9 +5540,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 409,
-                "hits": 93,
-                "pct": 22.7
+                "n": 487,
+                "hits": 112,
+                "pct": 23.0
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             }
@@ -5570,9 +5570,9 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 409,
-                "hits": 93,
-                "pct": 22.7
+                "n": 487,
+                "hits": 112,
+                "pct": 23.0
               },
               "coverage_note": "with-stack bounded by rarer leg (S0-H4: 40 fires total)"
             }
@@ -5592,7 +5592,7 @@
                 "hits": 9,
                 "pct": 22.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             },
             "forward": {
               "with": {
@@ -5602,11 +5602,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 409,
-                "hits": 93,
-                "pct": 22.7
+                "n": 487,
+                "hits": 112,
+                "pct": 23.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             }
           },
           "w15": {
@@ -5622,7 +5622,7 @@
                 "hits": 9,
                 "pct": 22.5
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             },
             "forward": {
               "with": {
@@ -5632,11 +5632,11 @@
                 "unmeasurable": true
               },
               "without": {
-                "n": 409,
-                "hits": 93,
-                "pct": 22.7
+                "n": 487,
+                "hits": 112,
+                "pct": 23.0
               },
-              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 438 fires total)"
+              "coverage_note": "with-stack bounded by rarer leg (S0-H7: 452 fires total)"
             }
           }
         }

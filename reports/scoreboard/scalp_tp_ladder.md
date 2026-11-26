@@ -2,36 +2,36 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL, pre-registered (prereg_scalp_tp_ladder, register 106). Refinement-program extension; v0 UNTOUCHED; measurement only. The arms' own fires re-simulated under target {0.5 (incumbent), 0.25, 0.75, 1, 1.5}xATR(15M); 0.25 = the lower bracket (register 106 follow-through: expected spread-negative, included so the curve answers 'why not tighter?' with a measured row) — same one-tick haircut (register 94), same disaster stop, same EOD-flat; the incumbent reconciles to the journal (printed per leg). FIELD HONESTY: 80 cells (rungs x legs x arms x windows). STATISTIC SHAPES (74-B): per cell the register-105 consistency statistics — median-per-trade, win rate, weekly consistency, the gross-profit tail-carry cap — against B-RANDOM member bands under the identical rungs; reach rate and net descriptive (net = context only); the reach-decay curve is descriptive. A leg clears a rung when win rate AND median exceed the member band's max, both >= the incumbent's, not tail-carried; a candidate needs >= 3 of 4 forward legs. Single-leg optima go to per_market_watch.md wearing a selection-aware null (members' best-over-rungs), never straight to rules. Survivors propose BESIDE the register-101 v1 stop derivation — one geometry package, one ratification. Fill model: OPTIMISTIC target fill with the declared haircut (register 94); spread charged = the instrument's median cash spread; spread-as-share-of-win = spread / the median winner's gross move (RATIFIED 2026-08-30). Ex-lockbox.
+Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_scalp_tp_ladder, register 106). Refinement-program extension; v0 UNTOUCHED; measurement only. The arms' own fires re-simulated under target {0.5 (incumbent), 0.25, 0.75, 1, 1.5}xATR(15M); 0.25 = the lower bracket (register 106 follow-through: expected spread-negative, included so the curve answers 'why not tighter?' with a measured row) — same one-tick haircut (register 94), same disaster stop, same EOD-flat; the incumbent reconciles to the journal (printed per leg). FIELD HONESTY: 80 cells (rungs x legs x arms x windows). STATISTIC SHAPES (74-B): per cell the register-105 consistency statistics — median-per-trade, win rate, weekly consistency, the gross-profit tail-carry cap — against B-RANDOM member bands under the identical rungs; reach rate and net descriptive (net = context only); the reach-decay curve is descriptive. A leg clears a rung when win rate AND median exceed the member band's max, both >= the incumbent's, not tail-carried; a candidate needs >= 3 of 4 forward legs. Single-leg optima go to per_market_watch.md wearing a selection-aware null (members' best-over-rungs), never straight to rules. Survivors propose BESIDE the register-101 v1 stop derivation — one geometry package, one ratification. Fill model: OPTIMISTIC target fill with the declared haircut (register 94); spread charged = the instrument's median cash spread; spread-as-share-of-win = spread / the median winner's gross move (RATIFIED 2026-08-30). Ex-lockbox.
 
 ## ger40fut (spread charged 1.5 pts/trade)
 
-Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 325/325 exact, max |Δ| 0.0; R-SCALP-H6-REF: 318/318 exact, max |Δ| 0.0
+Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 345/345 exact, max |Δ| 0.0; R-SCALP-H6-REF: 337/337 exact, max |Δ| 0.0
 
 ### Ladder (consistency statistics; floors = member band max at the same rung)
 
 | arm | window | target xATR | n | reach | win | median | +weeks/meas | spread/win | max-win share | net (context) | member max win / median |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | backtest | 0.25 | 25 | 88% | 88% | +6.88 | 0/2 | 0.175 | 0.081 | -72.5 | 0.923 / 8.68 |
-| R-SCALP-H6 | forward | 0.25 | 300 | 91% | 91% | +5.50 | 5/12 | 0.204 | 0.009 | -189.8 | 0.898 / 5.88 |
-| R-SCALP-H6 | backtest | 0.5 | 25 | 84% | 84% | +14.90 | 0/2 | 0.089 | 0.083 | -16.4 | 0.853 / 18.86 |
-| R-SCALP-H6 | forward | 0.5 | 300 | 82% | 82% | +11.18 | 7/12 | 0.101 | 0.014 | -248.4 | 0.833 / 13.19 |
-| R-SCALP-H6 | backtest | 0.75 | 22 | 77% | 77% | +22.20 | 1/2 | 0.057 | 0.098 | -7.3 | 0.792 / 28.81 |
-| R-SCALP-H6 | forward | 0.75 | 273 | 76% | 76% | +16.18 | 8/12 | 0.068 | 0.011 | 169.6 | 0.762 / 17.9 |
-| R-SCALP-H6 | backtest | 1 | 20 | 70% | 70% | +25.46 | 1/2 | 0.042 | 0.117 | -11.9 | 0.767 / 37.25 |
-| R-SCALP-H6 | forward | 1 | 253 | 69% | 71% | +19.45 | 8/12 | 0.052 | 0.012 | 281.1 | 0.719 / 22.8 |
-| R-SCALP-H6 | backtest | 1.5 | 20 | 70% | 70% | +38.94 | 1/2 | 0.028 | 0.116 | 227.8 | 0.686 / 50.6 |
-| R-SCALP-H6 | forward | 1.5 | 226 | 57% | 61% | +21.00 | 6/12 | 0.04 | 0.017 | -215.1 | 0.637 / 27.48 |
-| R-SCALP-H6-REF | backtest | 0.25 | 24 | 96% | 96% | +6.79 | 2/2 | 0.179 | 0.079 | 55.5 | 0.923 / 8.68 |
-| R-SCALP-H6-REF | forward | 0.25 | 294 | 89% | 89% | +5.13 | 4/12 | 0.208 | 0.015 | -778.2 | 0.898 / 5.88 |
-| R-SCALP-H6-REF | backtest | 0.5 | 24 | 92% | 92% | +14.62 | 1/2 | 0.087 | 0.083 | 147.0 | 0.853 / 18.86 |
-| R-SCALP-H6-REF | forward | 0.5 | 294 | 82% | 82% | +11.02 | 5/12 | 0.104 | 0.014 | -328.1 | 0.833 / 13.19 |
-| R-SCALP-H6-REF | backtest | 0.75 | 19 | 90% | 90% | +21.72 | 1/2 | 0.06 | 0.101 | 209.7 | 0.792 / 28.81 |
-| R-SCALP-H6-REF | forward | 0.75 | 273 | 72% | 74% | +14.59 | 6/12 | 0.07 | 0.013 | -574.1 | 0.762 / 17.9 |
-| R-SCALP-H6-REF | backtest | 1 | 19 | 84% | 84% | +28.91 | 1/2 | 0.044 | 0.107 | 240.5 | 0.767 / 37.25 |
-| R-SCALP-H6-REF | forward | 1 | 256 | 65% | 67% | +16.96 | 6/12 | 0.055 | 0.015 | -887.5 | 0.719 / 22.8 |
-| R-SCALP-H6-REF | backtest | 1.5 | 17 | 71% | 71% | +33.76 | 1/2 | 0.029 | 0.142 | 224.6 | 0.686 / 50.6 |
-| R-SCALP-H6-REF | forward | 1.5 | 233 | 56% | 60% | +22.07 | 7/12 | 0.037 | 0.016 | -294.8 | 0.637 / 27.48 |
+| R-SCALP-H6 | backtest | 0.25 | 25 | 88% | 88% | +6.88 | 0/2 | 0.175 | 0.081 | -72.5 | 0.935 / 8.57 |
+| R-SCALP-H6 | forward | 0.25 | 320 | 91% | 91% | +5.51 | 6/13 | 0.202 | 0.009 | -150.6 | 0.903 / 6.15 |
+| R-SCALP-H6 | backtest | 0.5 | 25 | 84% | 84% | +14.90 | 0/2 | 0.089 | 0.083 | -16.4 | 0.855 / 17.91 |
+| R-SCALP-H6 | forward | 0.5 | 320 | 82% | 82% | +11.28 | 7/13 | 0.1 | 0.013 | -277.8 | 0.826 / 12.72 |
+| R-SCALP-H6 | backtest | 0.75 | 22 | 77% | 77% | +22.20 | 1/2 | 0.057 | 0.098 | -7.3 | 0.83 / 27.12 |
+| R-SCALP-H6 | forward | 0.75 | 292 | 76% | 76% | +16.36 | 9/13 | 0.067 | 0.01 | 190.8 | 0.763 / 18.96 |
+| R-SCALP-H6 | backtest | 1 | 20 | 70% | 70% | +25.46 | 1/2 | 0.042 | 0.117 | -11.9 | 0.773 / 35.7 |
+| R-SCALP-H6 | forward | 1 | 271 | 69% | 71% | +19.93 | 8/13 | 0.052 | 0.011 | 250.9 | 0.732 / 23.43 |
+| R-SCALP-H6 | backtest | 1.5 | 20 | 70% | 70% | +38.94 | 1/2 | 0.028 | 0.116 | 227.8 | 0.744 / 52.22 |
+| R-SCALP-H6 | forward | 1.5 | 242 | 57% | 61% | +22.09 | 6/13 | 0.04 | 0.015 | -266.7 | 0.65 / 28.8 |
+| R-SCALP-H6-REF | backtest | 0.25 | 24 | 96% | 96% | +6.79 | 2/2 | 0.179 | 0.079 | 55.5 | 0.935 / 8.57 |
+| R-SCALP-H6-REF | forward | 0.25 | 313 | 89% | 90% | +5.30 | 5/13 | 0.206 | 0.014 | -722.3 | 0.903 / 6.15 |
+| R-SCALP-H6-REF | backtest | 0.5 | 24 | 92% | 92% | +14.62 | 1/2 | 0.087 | 0.083 | 147.0 | 0.855 / 17.91 |
+| R-SCALP-H6-REF | forward | 0.5 | 313 | 82% | 82% | +11.04 | 5/13 | 0.103 | 0.013 | -440.2 | 0.826 / 12.72 |
+| R-SCALP-H6-REF | backtest | 0.75 | 19 | 90% | 90% | +21.72 | 1/2 | 0.06 | 0.101 | 209.7 | 0.83 / 27.12 |
+| R-SCALP-H6-REF | forward | 0.75 | 290 | 72% | 73% | +15.29 | 6/13 | 0.069 | 0.012 | -696.7 | 0.763 / 18.96 |
+| R-SCALP-H6-REF | backtest | 1 | 19 | 84% | 84% | +28.91 | 1/2 | 0.044 | 0.107 | 240.5 | 0.773 / 35.7 |
+| R-SCALP-H6-REF | forward | 1 | 273 | 65% | 67% | +17.26 | 6/13 | 0.053 | 0.014 | -907.4 | 0.732 / 23.43 |
+| R-SCALP-H6-REF | backtest | 1.5 | 17 | 71% | 71% | +33.76 | 1/2 | 0.029 | 0.142 | 224.6 | 0.744 / 52.22 |
+| R-SCALP-H6-REF | forward | 1.5 | 247 | 57% | 60% | +22.15 | 8/13 | 0.036 | 0.015 | -242.4 | 0.65 / 28.8 |
 
 ### Reach-decay curve — P(touch) by rung
 
@@ -40,121 +40,121 @@ Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 325/325 exact, 
 | R-SCALP-H6 | backtest | 88% | 84% | 77% | 70% | 70% |
 | R-SCALP-H6 | forward | 91% | 82% | 76% | 69% | 57% |
 | R-SCALP-H6-REF | backtest | 96% | 92% | 90% | 84% | 71% |
-| R-SCALP-H6-REF | forward | 89% | 82% | 72% | 65% | 56% |
+| R-SCALP-H6-REF | forward | 89% | 82% | 72% | 65% | 57% |
 
 ## nas100fut (spread charged 1.8 pts/trade)
 
-Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 296/296 exact, max |Δ| 0.0; R-SCALP-H6-REF: 290/290 exact, max |Δ| 0.0
+Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 311/311 exact, max |Δ| 0.0; R-SCALP-H6-REF: 304/304 exact, max |Δ| 0.0
 
 ### Ladder (consistency statistics; floors = member band max at the same rung)
 
 | arm | window | target xATR | n | reach | win | median | +weeks/meas | spread/win | max-win share | net (context) | member max win / median |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | backtest | 0.25 | 21 | 86% | 86% | +15.45 | 1/1 | 0.104 | 0.128 | -124.6 | 0.911 / 13.04 |
-| R-SCALP-H6 | forward | 0.25 | 275 | 90% | 90% | +8.29 | 4/12 | 0.172 | 0.014 | -1443.8 | 0.91 / 8.12 |
-| R-SCALP-H6 | backtest | 0.5 | 21 | 86% | 86% | +32.70 | 1/1 | 0.052 | 0.124 | 219.1 | 0.863 / 26.07 |
-| R-SCALP-H6 | forward | 0.5 | 275 | 80% | 80% | +17.09 | 6/12 | 0.086 | 0.015 | -2496.7 | 0.836 / 16.82 |
-| R-SCALP-H6 | backtest | 0.75 | 19 | 74% | 74% | +49.96 | 1/1 | 0.034 | 0.151 | 102.7 | 0.807 / 37.24 |
-| R-SCALP-H6 | forward | 0.75 | 265 | 76% | 76% | +25.67 | 7/12 | 0.057 | 0.016 | -1616.6 | 0.768 / 24.87 |
-| R-SCALP-H6 | backtest | 1 | 17 | 65% | 65% | +52.86 | 1/1 | 0.026 | 0.186 | -3.5 | 0.793 / 49.84 |
-| R-SCALP-H6 | forward | 1 | 250 | 71% | 71% | +32.62 | 7/12 | 0.043 | 0.018 | -1296.7 | 0.707 / 30.88 |
-| R-SCALP-H6 | backtest | 1.5 | 17 | 59% | 59% | +73.40 | 1/1 | 0.015 | 0.199 | 180.0 | 0.783 / 72.7 |
-| R-SCALP-H6 | forward | 1.5 | 220 | 60% | 60% | +41.21 | 6/12 | 0.029 | 0.022 | -1454.8 | 0.635 / 41.31 |
-| R-SCALP-H6-REF | backtest | 0.25 | 18 | 89% | 89% | +14.34 | 1/1 | 0.104 | 0.145 | -34.1 | 0.911 / 13.04 |
-| R-SCALP-H6-REF | forward | 0.25 | 272 | 87% | 87% | +8.46 | 3/12 | 0.168 | 0.014 | -2600.1 | 0.91 / 8.12 |
-| R-SCALP-H6-REF | backtest | 0.5 | 18 | 67% | 67% | +24.08 | 0/1 | 0.048 | 0.179 | -484.2 | 0.863 / 26.07 |
-| R-SCALP-H6-REF | forward | 0.5 | 272 | 80% | 80% | +17.93 | 5/12 | 0.083 | 0.015 | -2152.3 | 0.836 / 16.82 |
-| R-SCALP-H6-REF | backtest | 0.75 | 18 | 67% | 67% | +37.02 | 0/1 | 0.032 | 0.178 | -247.0 | 0.807 / 37.24 |
-| R-SCALP-H6-REF | forward | 0.75 | 257 | 72% | 72% | +25.35 | 4/12 | 0.056 | 0.017 | -2991.5 | 0.768 / 24.87 |
-| R-SCALP-H6-REF | backtest | 1 | 18 | 61% | 61% | +49.95 | 0/1 | 0.023 | 0.187 | -183.9 | 0.793 / 49.84 |
-| R-SCALP-H6-REF | forward | 1 | 245 | 66% | 67% | +29.52 | 5/12 | 0.043 | 0.018 | -2961.3 | 0.707 / 30.88 |
-| R-SCALP-H6-REF | backtest | 1.5 | 18 | 56% | 56% | +73.40 | 1/1 | 0.015 | 0.202 | -13.2 | 0.783 / 72.7 |
-| R-SCALP-H6-REF | forward | 1.5 | 215 | 58% | 59% | +39.83 | 4/12 | 0.029 | 0.023 | -2179.7 | 0.635 / 41.31 |
+| R-SCALP-H6 | backtest | 0.25 | 21 | 86% | 86% | +15.45 | 1/1 | 0.104 | 0.128 | -124.6 | 0.942 / 12.98 |
+| R-SCALP-H6 | forward | 0.25 | 290 | 89% | 89% | +8.45 | 4/13 | 0.169 | 0.013 | -1835.7 | 0.9 / 8.5 |
+| R-SCALP-H6 | backtest | 0.5 | 21 | 86% | 86% | +32.70 | 1/1 | 0.052 | 0.124 | 219.1 | 0.855 / 27.41 |
+| R-SCALP-H6 | forward | 0.5 | 290 | 79% | 79% | +17.34 | 6/13 | 0.084 | 0.014 | -3034.6 | 0.824 / 17.26 |
+| R-SCALP-H6 | backtest | 0.75 | 19 | 74% | 74% | +49.96 | 1/1 | 0.034 | 0.151 | 102.7 | 0.817 / 39.95 |
+| R-SCALP-H6 | forward | 0.75 | 278 | 74% | 74% | +25.67 | 7/13 | 0.057 | 0.015 | -2222.3 | 0.759 / 25.83 |
+| R-SCALP-H6 | backtest | 1 | 17 | 65% | 65% | +52.86 | 1/1 | 0.026 | 0.186 | -3.5 | 0.775 / 53.11 |
+| R-SCALP-H6 | forward | 1 | 262 | 70% | 70% | +32.62 | 7/13 | 0.043 | 0.017 | -1903.8 | 0.708 / 32.45 |
+| R-SCALP-H6 | backtest | 1.5 | 17 | 59% | 59% | +73.40 | 1/1 | 0.015 | 0.199 | 180.0 | 0.718 / 74.59 |
+| R-SCALP-H6 | forward | 1.5 | 231 | 58% | 59% | +41.11 | 6/13 | 0.029 | 0.021 | -2175.8 | 0.649 / 44.36 |
+| R-SCALP-H6-REF | backtest | 0.25 | 18 | 89% | 89% | +14.34 | 1/1 | 0.104 | 0.145 | -34.1 | 0.942 / 12.98 |
+| R-SCALP-H6-REF | forward | 0.25 | 286 | 86% | 86% | +8.46 | 3/13 | 0.167 | 0.014 | -3328.9 | 0.9 / 8.5 |
+| R-SCALP-H6-REF | backtest | 0.5 | 18 | 67% | 67% | +24.08 | 0/1 | 0.048 | 0.179 | -484.2 | 0.855 / 27.41 |
+| R-SCALP-H6-REF | forward | 0.5 | 286 | 80% | 80% | +17.93 | 5/13 | 0.082 | 0.014 | -2738.2 | 0.824 / 17.26 |
+| R-SCALP-H6-REF | backtest | 0.75 | 18 | 67% | 67% | +37.02 | 0/1 | 0.032 | 0.178 | -247.0 | 0.817 / 39.95 |
+| R-SCALP-H6-REF | forward | 0.75 | 268 | 70% | 71% | +25.01 | 4/13 | 0.056 | 0.017 | -3776.8 | 0.759 / 25.83 |
+| R-SCALP-H6-REF | backtest | 1 | 18 | 61% | 61% | +49.95 | 0/1 | 0.023 | 0.187 | -183.9 | 0.775 / 53.11 |
+| R-SCALP-H6-REF | forward | 1 | 256 | 65% | 66% | +29.30 | 5/13 | 0.043 | 0.017 | -3668.9 | 0.708 / 32.45 |
+| R-SCALP-H6-REF | backtest | 1.5 | 18 | 56% | 56% | +73.40 | 1/1 | 0.015 | 0.202 | -13.2 | 0.718 / 74.59 |
+| R-SCALP-H6-REF | forward | 1.5 | 226 | 57% | 58% | +39.22 | 4/13 | 0.029 | 0.022 | -2731.7 | 0.649 / 44.36 |
 
 ### Reach-decay curve — P(touch) by rung
 
 | arm | window | 0.25x | 0.5x | 0.75x | 1x | 1.5x |
 |---|---|---|---|---|---|---|
 | R-SCALP-H6 | backtest | 86% | 86% | 74% | 65% | 59% |
-| R-SCALP-H6 | forward | 90% | 80% | 76% | 71% | 60% |
+| R-SCALP-H6 | forward | 89% | 79% | 74% | 70% | 58% |
 | R-SCALP-H6-REF | backtest | 89% | 67% | 67% | 61% | 56% |
-| R-SCALP-H6-REF | forward | 87% | 80% | 72% | 66% | 58% |
+| R-SCALP-H6-REF | forward | 86% | 80% | 70% | 65% | 57% |
 
 ## uk100fut (spread charged 1.3 pts/trade)
 
-Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 331/331 exact, max |Δ| 0.0; R-SCALP-H6-REF: 327/327 exact, max |Δ| 0.0
+Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 355/355 exact, max |Δ| 0.0; R-SCALP-H6-REF: 351/351 exact, max |Δ| 0.0
 
 ### Ladder (consistency statistics; floors = member band max at the same rung)
 
 | arm | window | target xATR | n | reach | win | median | +weeks/meas | spread/win | max-win share | net (context) | member max win / median |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | backtest | 0.25 | 45 | 91% | 91% | +2.22 | 1/2 | 0.343 | 0.064 | -1.5 | 0.914 / 2.65 |
-| R-SCALP-H6 | forward | 0.25 | 286 | 93% | 87% | +1.25 | 4/12 | 0.469 | 0.013 | -163.2 | 0.86 / 1.61 |
-| R-SCALP-H6 | backtest | 0.5 | 45 | 82% | 84% | +4.55 | 1/2 | 0.183 | 0.064 | 31.8 | 0.874 / 6.09 |
-| R-SCALP-H6 | forward | 0.5 | 286 | 86% | 86% | +3.60 | 6/12 | 0.241 | 0.011 | -62.8 | 0.821 / 4.12 |
-| R-SCALP-H6 | backtest | 0.75 | 42 | 76% | 81% | +6.62 | 1/2 | 0.142 | 0.073 | 54.2 | 0.821 / 9.32 |
-| R-SCALP-H6 | forward | 0.75 | 265 | 79% | 79% | +5.36 | 5/12 | 0.166 | 0.012 | -17.4 | 0.766 / 6.39 |
-| R-SCALP-H6 | backtest | 1 | 41 | 71% | 76% | +8.18 | 1/2 | 0.118 | 0.081 | 29.2 | 0.781 / 12.33 |
-| R-SCALP-H6 | forward | 1 | 247 | 75% | 75% | +7.35 | 7/12 | 0.126 | 0.013 | 152.5 | 0.714 / 8.17 |
-| R-SCALP-H6 | backtest | 1.5 | 38 | 58% | 63% | +11.48 | 1/2 | 0.081 | 0.109 | -38.2 | 0.659 / 16.32 |
-| R-SCALP-H6 | forward | 1.5 | 212 | 64% | 66% | +9.55 | 6/12 | 0.088 | 0.016 | 48.3 | 0.638 / 11.34 |
-| R-SCALP-H6-REF | backtest | 0.25 | 43 | 86% | 86% | +1.87 | 0/2 | 0.344 | 0.071 | -15.6 | 0.914 / 2.65 |
-| R-SCALP-H6-REF | forward | 0.25 | 284 | 92% | 87% | +1.29 | 6/12 | 0.46 | 0.012 | -181.7 | 0.86 / 1.61 |
-| R-SCALP-H6-REF | backtest | 0.5 | 43 | 81% | 84% | +4.48 | 2/2 | 0.198 | 0.069 | 42.7 | 0.874 / 6.09 |
-| R-SCALP-H6-REF | forward | 0.5 | 284 | 82% | 82% | +3.48 | 4/12 | 0.239 | 0.01 | -376.7 | 0.821 / 4.12 |
-| R-SCALP-H6-REF | backtest | 0.75 | 39 | 72% | 74% | +6.19 | 0/2 | 0.148 | 0.088 | -30.5 | 0.821 / 9.32 |
-| R-SCALP-H6-REF | forward | 0.75 | 264 | 76% | 76% | +5.56 | 5/12 | 0.158 | 0.012 | -147.0 | 0.766 / 6.39 |
-| R-SCALP-H6-REF | backtest | 1 | 39 | 69% | 72% | +8.18 | 1/2 | 0.108 | 0.088 | 30.9 | 0.781 / 12.33 |
-| R-SCALP-H6-REF | forward | 1 | 248 | 71% | 72% | +7.33 | 7/12 | 0.123 | 0.012 | -22.6 | 0.714 / 8.17 |
-| R-SCALP-H6-REF | backtest | 1.5 | 37 | 51% | 54% | +10.86 | 0/2 | 0.074 | 0.12 | -150.3 | 0.659 / 16.32 |
-| R-SCALP-H6-REF | forward | 1.5 | 220 | 60% | 61% | +8.67 | 4/12 | 0.085 | 0.016 | -191.4 | 0.638 / 11.34 |
+| R-SCALP-H6 | backtest | 0.25 | 45 | 91% | 91% | +2.22 | 1/2 | 0.343 | 0.064 | -1.5 | 0.932 / 2.48 |
+| R-SCALP-H6 | forward | 0.25 | 310 | 93% | 87% | +1.29 | 4/13 | 0.469 | 0.012 | -176.1 | 0.862 / 1.49 |
+| R-SCALP-H6 | backtest | 0.5 | 45 | 82% | 84% | +4.55 | 1/2 | 0.183 | 0.064 | 31.8 | 0.865 / 6.12 |
+| R-SCALP-H6 | forward | 0.5 | 310 | 86% | 86% | +3.65 | 6/13 | 0.239 | 0.01 | -84.5 | 0.841 / 4.12 |
+| R-SCALP-H6 | backtest | 0.75 | 42 | 76% | 81% | +6.62 | 1/2 | 0.142 | 0.073 | 54.2 | 0.816 / 8.96 |
+| R-SCALP-H6 | forward | 0.75 | 287 | 79% | 79% | +5.53 | 5/13 | 0.16 | 0.011 | -21.9 | 0.768 / 6.39 |
+| R-SCALP-H6 | backtest | 1 | 41 | 71% | 76% | +8.18 | 1/2 | 0.118 | 0.081 | 29.2 | 0.769 / 12.78 |
+| R-SCALP-H6 | forward | 1 | 268 | 74% | 75% | +7.40 | 7/13 | 0.121 | 0.012 | 123.3 | 0.723 / 8.17 |
+| R-SCALP-H6 | backtest | 1.5 | 38 | 58% | 63% | +11.48 | 1/2 | 0.081 | 0.109 | -38.2 | 0.683 / 18.38 |
+| R-SCALP-H6 | forward | 1.5 | 229 | 64% | 66% | +9.59 | 7/13 | 0.087 | 0.014 | 25.1 | 0.643 / 10.5 |
+| R-SCALP-H6-REF | backtest | 0.25 | 43 | 86% | 86% | +1.87 | 0/2 | 0.344 | 0.071 | -15.6 | 0.932 / 2.48 |
+| R-SCALP-H6-REF | forward | 0.25 | 308 | 91% | 87% | +1.38 | 6/13 | 0.458 | 0.011 | -219.0 | 0.862 / 1.49 |
+| R-SCALP-H6-REF | backtest | 0.5 | 43 | 81% | 84% | +4.48 | 2/2 | 0.198 | 0.069 | 42.7 | 0.865 / 6.12 |
+| R-SCALP-H6-REF | forward | 0.5 | 308 | 82% | 82% | +3.61 | 5/13 | 0.236 | 0.009 | -350.8 | 0.841 / 4.12 |
+| R-SCALP-H6-REF | backtest | 0.75 | 39 | 72% | 74% | +6.19 | 0/2 | 0.148 | 0.088 | -30.5 | 0.816 / 8.96 |
+| R-SCALP-H6-REF | forward | 0.75 | 287 | 76% | 76% | +5.72 | 5/13 | 0.158 | 0.011 | -183.9 | 0.768 / 6.39 |
+| R-SCALP-H6-REF | backtest | 1 | 39 | 69% | 72% | +8.18 | 1/2 | 0.108 | 0.088 | 30.9 | 0.769 / 12.78 |
+| R-SCALP-H6-REF | forward | 1 | 271 | 71% | 72% | +7.41 | 7/13 | 0.121 | 0.011 | -55.2 | 0.723 / 8.17 |
+| R-SCALP-H6-REF | backtest | 1.5 | 37 | 51% | 54% | +10.86 | 0/2 | 0.074 | 0.12 | -150.3 | 0.683 / 18.38 |
+| R-SCALP-H6-REF | forward | 1.5 | 237 | 60% | 61% | +8.70 | 4/13 | 0.082 | 0.015 | -219.0 | 0.643 / 10.5 |
 
 ### Reach-decay curve — P(touch) by rung
 
 | arm | window | 0.25x | 0.5x | 0.75x | 1x | 1.5x |
 |---|---|---|---|---|---|---|
 | R-SCALP-H6 | backtest | 91% | 82% | 76% | 71% | 58% |
-| R-SCALP-H6 | forward | 93% | 86% | 79% | 75% | 64% |
+| R-SCALP-H6 | forward | 93% | 86% | 79% | 74% | 64% |
 | R-SCALP-H6-REF | backtest | 86% | 81% | 72% | 69% | 51% |
-| R-SCALP-H6-REF | forward | 92% | 82% | 76% | 71% | 60% |
+| R-SCALP-H6-REF | forward | 91% | 82% | 76% | 71% | 60% |
 
 ## us30fut (spread charged 2.6 pts/trade)
 
-Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 348/348 exact, max |Δ| 0.0; R-SCALP-H6-REF: 353/353 exact, max |Δ| 0.0
+Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 371/371 exact, max |Δ| 0.0; R-SCALP-H6-REF: 371/371 exact, max |Δ| 0.0
 
 ### Ladder (consistency statistics; floors = member band max at the same rung)
 
 | arm | window | target xATR | n | reach | win | median | +weeks/meas | spread/win | max-win share | net (context) | member max win / median |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | backtest | 0.25 | 31 | 87% | 87% | +12.83 | 0/2 | 0.166 | 0.094 | -156.7 | 0.93 / 10.17 |
-| R-SCALP-H6 | forward | 0.25 | 317 | 89% | 89% | +9.90 | 5/12 | 0.192 | 0.012 | -886.6 | 0.9 / 7.99 |
-| R-SCALP-H6 | backtest | 0.5 | 31 | 68% | 68% | +28.25 | 0/2 | 0.076 | 0.105 | -541.6 | 0.836 / 21.92 |
-| R-SCALP-H6 | forward | 0.5 | 317 | 81% | 81% | +21.08 | 4/12 | 0.096 | 0.012 | -961.4 | 0.814 / 17.58 |
-| R-SCALP-H6 | backtest | 0.75 | 27 | 63% | 63% | +31.36 | 0/2 | 0.05 | 0.127 | -490.3 | 0.783 / 32.96 |
-| R-SCALP-H6 | forward | 0.75 | 284 | 72% | 72% | +28.45 | 5/12 | 0.065 | 0.015 | -1111.7 | 0.755 / 25.12 |
-| R-SCALP-H6 | backtest | 1 | 26 | 58% | 58% | +38.72 | 0/2 | 0.038 | 0.145 | -571.3 | 0.769 / 42.64 |
-| R-SCALP-H6 | forward | 1 | 260 | 66% | 67% | +34.95 | 5/12 | 0.049 | 0.018 | -1042.8 | 0.704 / 32.22 |
-| R-SCALP-H6 | backtest | 1.5 | 26 | 50% | 54% | +44.17 | 0/2 | 0.026 | 0.158 | -229.0 | 0.714 / 64.2 |
-| R-SCALP-H6 | forward | 1.5 | 227 | 59% | 60% | +47.91 | 5/12 | 0.033 | 0.021 | -636.0 | 0.642 / 46.7 |
-| R-SCALP-H6-REF | backtest | 0.25 | 34 | 76% | 79% | +10.93 | 0/2 | 0.167 | 0.102 | -659.7 | 0.93 / 10.17 |
-| R-SCALP-H6-REF | forward | 0.25 | 319 | 86% | 86% | +9.44 | 3/12 | 0.191 | 0.012 | -2623.7 | 0.9 / 7.99 |
-| R-SCALP-H6-REF | backtest | 0.5 | 34 | 65% | 68% | +17.82 | 0/2 | 0.083 | 0.114 | -712.0 | 0.836 / 21.92 |
-| R-SCALP-H6-REF | forward | 0.5 | 319 | 83% | 83% | +20.83 | 7/12 | 0.096 | 0.012 | -684.2 | 0.814 / 17.58 |
-| R-SCALP-H6-REF | backtest | 0.75 | 29 | 55% | 59% | +27.45 | 0/2 | 0.052 | 0.142 | -878.6 | 0.783 / 32.96 |
-| R-SCALP-H6-REF | forward | 0.75 | 280 | 75% | 75% | +28.61 | 5/12 | 0.066 | 0.015 | -1294.8 | 0.755 / 25.12 |
-| R-SCALP-H6-REF | backtest | 1 | 28 | 54% | 57% | +34.49 | 0/2 | 0.038 | 0.149 | -599.7 | 0.769 / 42.64 |
-| R-SCALP-H6-REF | forward | 1 | 264 | 67% | 68% | +34.23 | 6/12 | 0.052 | 0.018 | -1991.6 | 0.704 / 32.22 |
-| R-SCALP-H6-REF | backtest | 1.5 | 26 | 42% | 50% | -2.85 | 0/2 | 0.026 | 0.191 | -688.4 | 0.714 / 64.2 |
-| R-SCALP-H6-REF | forward | 1.5 | 231 | 60% | 61% | +46.79 | 5/12 | 0.033 | 0.022 | -78.5 | 0.642 / 46.7 |
+| R-SCALP-H6 | backtest | 0.25 | 31 | 87% | 87% | +12.83 | 0/2 | 0.166 | 0.094 | -156.7 | 0.915 / 10.14 |
+| R-SCALP-H6 | forward | 0.25 | 340 | 90% | 90% | +10.09 | 6/13 | 0.191 | 0.011 | -551.4 | 0.896 / 8.77 |
+| R-SCALP-H6 | backtest | 0.5 | 31 | 68% | 68% | +28.25 | 0/2 | 0.076 | 0.105 | -541.6 | 0.838 / 21.2 |
+| R-SCALP-H6 | forward | 0.5 | 340 | 82% | 82% | +21.16 | 5/13 | 0.096 | 0.011 | -513.9 | 0.822 / 18.26 |
+| R-SCALP-H6 | backtest | 0.75 | 27 | 63% | 63% | +31.36 | 0/2 | 0.05 | 0.127 | -490.3 | 0.775 / 33.14 |
+| R-SCALP-H6 | forward | 0.75 | 303 | 74% | 74% | +29.57 | 6/13 | 0.064 | 0.013 | -440.1 | 0.759 / 26.88 |
+| R-SCALP-H6 | backtest | 1 | 26 | 58% | 58% | +38.72 | 0/2 | 0.038 | 0.145 | -571.3 | 0.765 / 43.91 |
+| R-SCALP-H6 | forward | 1 | 276 | 68% | 68% | +36.20 | 6/13 | 0.049 | 0.016 | -554.6 | 0.703 / 34.3 |
+| R-SCALP-H6 | backtest | 1.5 | 26 | 50% | 54% | +44.17 | 0/2 | 0.026 | 0.158 | -229.0 | 0.675 / 56.59 |
+| R-SCALP-H6 | forward | 1.5 | 242 | 60% | 61% | +49.50 | 6/13 | 0.033 | 0.019 | 30.5 | 0.636 / 45.37 |
+| R-SCALP-H6-REF | backtest | 0.25 | 34 | 76% | 79% | +10.93 | 0/2 | 0.167 | 0.102 | -659.7 | 0.915 / 10.14 |
+| R-SCALP-H6-REF | forward | 0.25 | 337 | 87% | 87% | +9.82 | 3/13 | 0.19 | 0.011 | -2740.0 | 0.896 / 8.77 |
+| R-SCALP-H6-REF | backtest | 0.5 | 34 | 65% | 68% | +17.82 | 0/2 | 0.083 | 0.114 | -712.0 | 0.838 / 21.2 |
+| R-SCALP-H6-REF | forward | 0.5 | 337 | 83% | 83% | +20.83 | 7/13 | 0.096 | 0.011 | -751.7 | 0.822 / 18.26 |
+| R-SCALP-H6-REF | backtest | 0.75 | 29 | 55% | 59% | +27.45 | 0/2 | 0.052 | 0.142 | -878.6 | 0.775 / 33.14 |
+| R-SCALP-H6-REF | forward | 0.75 | 297 | 75% | 75% | +29.33 | 6/13 | 0.066 | 0.014 | -1134.8 | 0.759 / 26.88 |
+| R-SCALP-H6-REF | backtest | 1 | 28 | 54% | 57% | +34.49 | 0/2 | 0.038 | 0.149 | -599.7 | 0.765 / 43.91 |
+| R-SCALP-H6-REF | forward | 1 | 280 | 68% | 69% | +35.07 | 7/13 | 0.051 | 0.016 | -1659.7 | 0.703 / 34.3 |
+| R-SCALP-H6-REF | backtest | 1.5 | 26 | 42% | 50% | -2.85 | 0/2 | 0.026 | 0.191 | -688.4 | 0.675 / 56.59 |
+| R-SCALP-H6-REF | forward | 1.5 | 245 | 60% | 61% | +48.40 | 6/13 | 0.033 | 0.02 | 301.1 | 0.636 / 45.37 |
 
 ### Reach-decay curve — P(touch) by rung
 
 | arm | window | 0.25x | 0.5x | 0.75x | 1x | 1.5x |
 |---|---|---|---|---|---|---|
 | R-SCALP-H6 | backtest | 87% | 68% | 63% | 58% | 50% |
-| R-SCALP-H6 | forward | 89% | 81% | 72% | 66% | 59% |
+| R-SCALP-H6 | forward | 90% | 82% | 74% | 68% | 60% |
 | R-SCALP-H6-REF | backtest | 76% | 65% | 55% | 54% | 42% |
-| R-SCALP-H6-REF | forward | 86% | 83% | 75% | 67% | 60% |
+| R-SCALP-H6-REF | forward | 87% | 83% | 75% | 68% | 60% |
 
 ## Candidates (>= 3-of-4 forward legs clearing) and glints
 
@@ -166,40 +166,40 @@ Reconciliation (incumbent re-simulation vs journal): R-SCALP-H6: 348/348 exact, 
 
 | instrument | arm | statistic | best rung | n | value | win / median / +weeks | null (n) | sel-pct | beats null |
 |---|---|---|---|---|---|---|---|---|---|
-| uk100fut | R-SCALP-H6 | win_rate | 0.25x | 286 | 87% | 87% / +1.25 / 4/12 | members' best-over-rungs (20) | 100.0 | YES |
-| uk100fut | R-SCALP-H6 | median | 1.5x | 212 | +9.55 | 66% / +9.55 / 6/12 | members at the same rung (20) | 70.0 | no |
-| uk100fut | R-SCALP-H6 | weeks_pos | 1x | 247 | 7 | 75% / +7.35 / 7/12 | members' best-over-rungs (20) | 95.0 | YES |
-| uk100fut | R-SCALP-H6-REF | win_rate | 0.25x | 284 | 87% | 87% / +1.29 / 6/12 | members' best-over-rungs (20) | 100.0 | YES |
-| uk100fut | R-SCALP-H6-REF | median | 1.5x | 220 | +8.67 | 61% / +8.67 / 4/12 | members at the same rung (20) | 50.0 | no |
-| uk100fut | R-SCALP-H6-REF | weeks_pos | 1x | 248 | 7 | 72% / +7.33 / 7/12 | members' best-over-rungs (20) | 95.0 | YES |
-| ger40fut | R-SCALP-H6 | win_rate | 0.25x | 300 | 91% | 91% / +5.50 / 5/12 | members' best-over-rungs (20) | 100.0 | YES |
-| ger40fut | R-SCALP-H6 | median | 1.5x | 226 | +21.00 | 61% / +21.00 / 6/12 | members at the same rung (20) | 15.0 | no |
-| ger40fut | R-SCALP-H6 | weeks_pos | 0.75x | 273 | 8 | 76% / +16.18 / 8/12 | members' best-over-rungs (20) | 70.0 | no |
-| ger40fut | R-SCALP-H6-REF | win_rate | 0.25x | 294 | 89% | 89% / +5.13 / 4/12 | members' best-over-rungs (20) | 80.0 | no |
-| ger40fut | R-SCALP-H6-REF | median | 1.5x | 233 | +22.07 | 60% / +22.07 / 7/12 | members at the same rung (20) | 20.0 | no |
-| ger40fut | R-SCALP-H6-REF | weeks_pos | 1.5x | 233 | 7 | 60% / +22.07 / 7/12 | members' best-over-rungs (20) | 45.0 | no |
-| nas100fut | R-SCALP-H6 | win_rate | 0.25x | 275 | 90% | 90% / +8.29 / 4/12 | members' best-over-rungs (20) | 65.0 | no |
-| nas100fut | R-SCALP-H6 | median | 1.5x | 220 | +41.21 | 60% / +41.21 / 6/12 | members at the same rung (20) | 95.0 | YES |
-| nas100fut | R-SCALP-H6 | weeks_pos | 0.75x | 265 | 7 | 76% / +25.67 / 7/12 | members' best-over-rungs (20) | 40.0 | no |
-| nas100fut | R-SCALP-H6-REF | win_rate | 0.25x | 272 | 87% | 87% / +8.46 / 3/12 | members' best-over-rungs (20) | 0.0 | no |
-| nas100fut | R-SCALP-H6-REF | median | 1.5x | 215 | +39.83 | 59% / +39.83 / 4/12 | members at the same rung (20) | 70.0 | no |
-| nas100fut | R-SCALP-H6-REF | weeks_pos | 0.5x (incumbent) | 272 | 5 | 80% / +17.93 / 5/12 | members' best-over-rungs (20) | 15.0 | no |
-| us30fut | R-SCALP-H6 | win_rate | 0.25x | 317 | 89% | 89% / +9.90 / 5/12 | members' best-over-rungs (20) | 90.0 | no |
-| us30fut | R-SCALP-H6 | median | 1.5x | 227 | +47.91 | 60% / +47.91 / 5/12 | members at the same rung (20) | 100.0 | YES |
-| us30fut | R-SCALP-H6 | weeks_pos | 0.25x | 317 | 5 | 89% / +9.90 / 5/12 | members' best-over-rungs (20) | 20.0 | no |
-| us30fut | R-SCALP-H6-REF | win_rate | 0.25x | 319 | 86% | 86% / +9.44 / 3/12 | members' best-over-rungs (20) | 5.0 | no |
-| us30fut | R-SCALP-H6-REF | median | 1.5x | 231 | +46.79 | 61% / +46.79 / 5/12 | members at the same rung (20) | 100.0 | YES |
-| us30fut | R-SCALP-H6-REF | weeks_pos | 0.5x (incumbent) | 319 | 7 | 83% / +20.83 / 7/12 | members' best-over-rungs (20) | 65.0 | no |
+| uk100fut | R-SCALP-H6 | win_rate | 0.25x | 310 | 87% | 87% / +1.29 / 4/13 | members' best-over-rungs (20) | 100.0 | YES |
+| uk100fut | R-SCALP-H6 | median | 1.5x | 229 | +9.59 | 66% / +9.59 / 7/13 | members at the same rung (20) | 65.0 | no |
+| uk100fut | R-SCALP-H6 | weeks_pos | 1x | 268 | 7 | 75% / +7.40 / 7/13 | members' best-over-rungs (20) | 65.0 | no |
+| uk100fut | R-SCALP-H6-REF | win_rate | 0.25x | 308 | 87% | 87% / +1.38 / 6/13 | members' best-over-rungs (20) | 100.0 | YES |
+| uk100fut | R-SCALP-H6-REF | median | 1.5x | 237 | +8.70 | 61% / +8.70 / 4/13 | members at the same rung (20) | 35.0 | no |
+| uk100fut | R-SCALP-H6-REF | weeks_pos | 1x | 271 | 7 | 72% / +7.41 / 7/13 | members' best-over-rungs (20) | 65.0 | no |
+| ger40fut | R-SCALP-H6 | win_rate | 0.25x | 320 | 91% | 91% / +5.51 / 6/13 | members' best-over-rungs (20) | 100.0 | YES |
+| ger40fut | R-SCALP-H6 | median | 1.5x | 242 | +22.09 | 61% / +22.09 / 6/13 | members at the same rung (20) | 10.0 | no |
+| ger40fut | R-SCALP-H6 | weeks_pos | 0.75x | 292 | 9 | 76% / +16.36 / 9/13 | members' best-over-rungs (20) | 80.0 | no |
+| ger40fut | R-SCALP-H6-REF | win_rate | 0.25x | 313 | 90% | 90% / +5.30 / 5/13 | members' best-over-rungs (20) | 85.0 | no |
+| ger40fut | R-SCALP-H6-REF | median | 1.5x | 247 | +22.15 | 60% / +22.15 / 8/13 | members at the same rung (20) | 10.0 | no |
+| ger40fut | R-SCALP-H6-REF | weeks_pos | 1.5x | 247 | 8 | 60% / +22.15 / 8/13 | members' best-over-rungs (20) | 55.0 | no |
+| nas100fut | R-SCALP-H6 | win_rate | 0.25x | 290 | 89% | 89% / +8.45 / 4/13 | members' best-over-rungs (20) | 65.0 | no |
+| nas100fut | R-SCALP-H6 | median | 1.5x | 231 | +41.11 | 59% / +41.11 / 6/13 | members at the same rung (20) | 80.0 | no |
+| nas100fut | R-SCALP-H6 | weeks_pos | 0.75x | 278 | 7 | 74% / +25.67 / 7/13 | members' best-over-rungs (20) | 35.0 | no |
+| nas100fut | R-SCALP-H6-REF | win_rate | 0.25x | 286 | 86% | 86% / +8.46 / 3/13 | members' best-over-rungs (20) | 0.0 | no |
+| nas100fut | R-SCALP-H6-REF | median | 1.5x | 226 | +39.22 | 58% / +39.22 / 4/13 | members at the same rung (20) | 35.0 | no |
+| nas100fut | R-SCALP-H6-REF | weeks_pos | 0.5x (incumbent) | 286 | 5 | 80% / +17.93 / 5/13 | members' best-over-rungs (20) | 15.0 | no |
+| us30fut | R-SCALP-H6 | win_rate | 0.25x | 340 | 90% | 90% / +10.09 / 6/13 | members' best-over-rungs (20) | 100.0 | YES |
+| us30fut | R-SCALP-H6 | median | 1.5x | 242 | +49.50 | 61% / +49.50 / 6/13 | members at the same rung (20) | 100.0 | YES |
+| us30fut | R-SCALP-H6 | weeks_pos | 0.25x | 340 | 6 | 90% / +10.09 / 6/13 | members' best-over-rungs (20) | 35.0 | no |
+| us30fut | R-SCALP-H6-REF | win_rate | 0.25x | 337 | 87% | 87% / +9.82 / 3/13 | members' best-over-rungs (20) | 5.0 | no |
+| us30fut | R-SCALP-H6-REF | median | 1.5x | 245 | +48.40 | 61% / +48.40 / 6/13 | members at the same rung (20) | 100.0 | YES |
+| us30fut | R-SCALP-H6-REF | weeks_pos | 0.5x (incumbent) | 337 | 7 | 83% / +20.83 / 7/13 | members' best-over-rungs (20) | 50.0 | no |
 
 ## Spread burden at the incumbent (standing per-instrument fact; routed to per_market_watch.md)
 
 | instrument | arm | spread pts | n | spread / median winner's gross |
 |---|---|---|---|---|
-| ger40fut | R-SCALP-H6 | 1.5 | 300 | 10% |
-| ger40fut | R-SCALP-H6-REF | 1.5 | 294 | 10% |
-| nas100fut | R-SCALP-H6 | 1.8 | 275 | 9% |
-| nas100fut | R-SCALP-H6-REF | 1.8 | 272 | 8% |
-| uk100fut | R-SCALP-H6 | 1.3 | 286 | 24% |
-| uk100fut | R-SCALP-H6-REF | 1.3 | 284 | 24% |
-| us30fut | R-SCALP-H6 | 2.6 | 317 | 10% |
-| us30fut | R-SCALP-H6-REF | 2.6 | 319 | 10% |
+| ger40fut | R-SCALP-H6 | 1.5 | 320 | 10% |
+| ger40fut | R-SCALP-H6-REF | 1.5 | 313 | 10% |
+| nas100fut | R-SCALP-H6 | 1.8 | 290 | 8% |
+| nas100fut | R-SCALP-H6-REF | 1.8 | 286 | 8% |
+| uk100fut | R-SCALP-H6 | 1.3 | 310 | 24% |
+| uk100fut | R-SCALP-H6-REF | 1.3 | 308 | 24% |
+| us30fut | R-SCALP-H6 | 2.6 | 340 | 10% |
+| us30fut | R-SCALP-H6-REF | 2.6 | 337 | 10% |

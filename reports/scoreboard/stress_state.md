@@ -2,19 +2,14 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `66be26997` — OBSERVATIONAL ORGAN (register 123; prereg_stress_organ). CONDITIONING DIMENSION ONLY — no sizing machinery (parked, register 125). PRICES ONLY from the register-40-parked feeds (the park concerned volume semantics — untouched, stated). State per UTC day: alarms = {rvol pctile >= 0.8, |corr| pctile >= 0.8, safe-haven co-fire} (both bars FLAGGED); stressed >= 2, mixed = 1, calm = 0; uncovered days excluded, never calm. Origin: the practitioner's stacking claim (uncorrelated alarms co-firing = regime shift), recorded. The matrix's stress dimension reads day_state(); the scalp split below wears a day-state permutation luck budget. MINT-ON-LIFT ONLY.
+Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 123; prereg_stress_organ). CONDITIONING DIMENSION ONLY — no sizing machinery (parked, register 125). PRICES ONLY from the register-40-parked feeds (the park concerned volume semantics — untouched, stated). State per UTC day: alarms = {rvol pctile >= 0.8, |corr| pctile >= 0.8, safe-haven co-fire} (both bars FLAGGED); stressed >= 2, mixed = 1, calm = 0; uncovered days excluded, never calm. Origin: the practitioner's stacking claim (uncorrelated alarms co-firing = regime shift), recorded. The matrix's stress dimension reads day_state(); the scalp split below wears a day-state permutation luck budget. MINT-ON-LIFT ONLY.
 
-State days: {'calm': 254, 'mixed': 218, 'stressed': 52} (of 524 covered).
+State days: {'calm': 258, 'mixed': 219, 'stressed': 52} (of 529 covered).
 
 ## Recent days (tail of the field table; full series in the JSON)
 
 | day | state | alarms | gold mom | dollar up | rvol pctile | corr pctile |
 |---|---|---|---|---|---|---|
-| 2026-10-19 | calm | 0 | -1 | n | 0.392 | 0.204 |
-| 2026-10-20 | mixed | 1 | +1 | n | 0.505 | 0.867 |
-| 2026-10-21 | mixed | 1 | -1 | n | 0.431 | 0.867 |
-| 2026-10-22 | calm | 0 | -1 | Y | 0.622 | 0.187 |
-| 2026-10-23 | calm | 0 | -1 | Y | 0.553 | 0.072 |
 | 2026-10-26 | mixed | 1 | -1 | Y | 0.518 | 0.871 |
 | 2026-10-27 | calm | 0 | -1 | Y | 0.307 | 0.737 |
 | 2026-10-28 | stressed | 2 | +1 | Y | 0.381 | 0.845 |
@@ -24,25 +19,30 @@ State days: {'calm': 254, 'mixed': 218, 'stressed': 52} (of 524 covered).
 | 2026-11-03 | calm | 0 | -1 | n | 0.509 | 0.407 |
 | 2026-11-04 | mixed | 1 | +1 | n | 0.833 | 0.47 |
 | 2026-11-05 | mixed | 1 | +1 | n | 0.824 | 0.521 |
-| 2026-11-06 | mixed | 1 | +1 | Y | 0.696 | 0.539 |
+| 2026-11-06 | mixed | 1 | +1 | Y | 0.684 | 0.537 |
+| 2026-11-09 | calm | 0 | +1 | n | 0.658 | 0.272 |
+| 2026-11-10 | mixed | 1 | -1 | Y | 0.739 | 0.862 |
+| 2026-11-11 | calm | 0 | -1 | Y | 0.475 | 0.09 |
+| 2026-11-12 | calm | 0 | -1 | Y | 0.653 | 0.143 |
+| 2026-11-13 | calm | 0 | -1 | Y | 0.654 | 0.495 |
 
 ## Scalp cells by stress state (register-105 consistency statistics, distinct paths; gap = best-minus-worst state median among states measurable at n_distinct >= 10; luck = day-state permutation p95)
 
 | leg | arm | window | calm n(d)/med | mixed n(d)/med | stressed n(d)/med | gap (best) | null p95 | clears |
 |---|---|---|---|---|---|---|---|---|
 | ger40fut | R-SCALP-H6 | backtest | 6(6)/+11.98 | 14(14)/+13.18 | 5(5)/+17.08 | — | 5.73 | no |
-| ger40fut | R-SCALP-H6 | forward | 137(137)/+10.29 | 106(106)/+10.15 | 10(10)/+14.21 | +4.06 (stressed) | 6.38 | no |
+| ger40fut | R-SCALP-H6 | forward | 154(154)/+10.68 | 129(129)/+11.16 | 17(17)/+14.00 | +3.32 (stressed) | 6.61 | no |
 | ger40fut | R-SCALP-H6-REF | backtest | 5(5)/+10.45 | 15(15)/+17.17 | 4(4)/+16.16 | — | 7.24 | no |
-| ger40fut | R-SCALP-H6-REF | forward | 137(137)/+10.29 | 103(103)/+10.04 | 9(9)/+13.59 | +0.25 (calm) | 4.94 | no |
+| ger40fut | R-SCALP-H6-REF | forward | 154(154)/+10.68 | 124(124)/+11.11 | 16(16)/+13.61 | +2.93 (stressed) | 5.95 | no |
 | nas100fut | R-SCALP-H6 | backtest | 4(4)/-54.21 | 14(14)/+32.70 | 3(3)/+50.38 | — | 2.25 | no |
-| nas100fut | R-SCALP-H6 | forward | 136(136)/+16.88 | 82(82)/+15.37 | 10(10)/+13.55 | +3.33 (calm) | 7.54 | no |
+| nas100fut | R-SCALP-H6 | forward | 153(153)/+17.36 | 103(103)/+16.97 | 17(17)/+16.51 | +0.85 (calm) | 40.84 | no |
 | nas100fut | R-SCALP-H6-REF | backtest | 5(5)/+23.08 | 10(10)/+23.27 | 3(3)/+50.38 | — | — | no |
-| nas100fut | R-SCALP-H6-REF | forward | 133(133)/+17.93 | 85(85)/+15.76 | 9(9)/+11.10 | +2.17 (calm) | 6.91 | no |
+| nas100fut | R-SCALP-H6-REF | forward | 150(150)/+18.23 | 104(104)/+17.43 | 16(16)/+16.07 | +2.16 (calm) | 8.29 | no |
 | uk100fut | R-SCALP-H6 | backtest | 10(10)/+4.99 | 27(27)/+4.09 | 8(8)/+6.49 | +0.90 (calm) | 3.0 | no |
-| uk100fut | R-SCALP-H6 | forward | 131(131)/+3.70 | 96(96)/+2.84 | 9(9)/+3.59 | +0.86 (calm) | 1.41 | no |
+| uk100fut | R-SCALP-H6 | forward | 144(144)/+3.71 | 128(128)/+3.26 | 14(14)/+3.29 | +0.45 (calm) | 1.89 | no |
 | uk100fut | R-SCALP-H6-REF | backtest | 10(10)/+4.85 | 26(26)/+4.32 | 7(7)/+6.67 | +0.53 (calm) | 2.31 | no |
-| uk100fut | R-SCALP-H6-REF | forward | 128(128)/+3.30 | 97(97)/+3.05 | 10(10)/+3.77 | +0.72 (stressed) | 1.4 | no |
+| uk100fut | R-SCALP-H6-REF | forward | 141(141)/+3.37 | 127(127)/+3.59 | 16(16)/+3.77 | +0.40 (stressed) | 2.27 | no |
 | us30fut | R-SCALP-H6 | backtest | 9(9)/-61.80 | 13(13)/+30.15 | 8(8)/+36.88 | — | 93.7 | no |
-| us30fut | R-SCALP-H6 | forward | 150(150)/+17.30 | 98(98)/+20.88 | 4(4)/+17.68 | +3.58 (mixed) | 9.67 | no |
+| us30fut | R-SCALP-H6 | forward | 169(169)/+17.85 | 137(137)/+23.95 | 9(9)/+21.12 | +6.10 (mixed) | 16.33 | no |
 | us30fut | R-SCALP-H6-REF | backtest | 11(11)/+11.42 | 14(14)/+17.82 | 8(8)/+34.78 | +6.40 (mixed) | 42.57 | no |
-| us30fut | R-SCALP-H6-REF | forward | 155(155)/+18.26 | 99(99)/+20.83 | 4(4)/+17.68 | +2.57 (mixed) | 9.23 | no |
+| us30fut | R-SCALP-H6-REF | forward | 172(172)/+18.31 | 136(136)/+23.77 | 9(9)/+21.12 | +5.46 (mixed) | 16.22 | no |
