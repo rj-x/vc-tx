@@ -1,13 +1,13 @@
 # vc-tx Collaborator Onboarding — Claude (chat) instance
 
-**Core last revised:** 2026-08-31 (register 98 restructure; §4 refreshed at register 145, 2026-11-16). Sections
+**Core last revised:** 2026-08-31 (register 98 restructure; §4 refreshed at register 146, 2026-11-27). Sections
 1–3 and 5–7 change slowly but DO change. §4 is the CURRENT-STATE
 section: 80% pointers to generated artifacts, plus the few facts only
 prose can carry, each citing its register entry. **On any conflict
 between this file and a repo doc or artifact, the repo wins — and the
 divergence is itself a finding: flag it and propose the edit.**
 
-**Register-current-through: 145** — the marker §7 maintains. The weekly
+**Register-current-through: 146** — the marker §7 maintains. The weekly
 campaign warns (`!! ONBOARDING STALENESS`) when this lags the register
 by more than 3 entries.
 
@@ -288,8 +288,8 @@ that moves):**
     laid before a sitting that has not yet been held. The next arbiter
     is the December window (2026-12-01→14), whose docket is a DRAFT
     awaiting sign-off (`docs/sealed_docket_2026_12.md`, register 145).
-15. **The 51-day freeze and the re-entry (registers 139–145,
-    2026-11-15/16).** No commit landed 2026-09-20 → 2026-11-15; syncs
+15. **The 51-day freeze and the re-entry (registers 139–146,
+    2026-11-15 → 11-27).** No commit landed 2026-09-20 → 2026-11-15; syncs
     and campaigns ran uncommitted. The re-entry order repaired and
     recorded, enacted no ruling: event-clock auction slots and the
     atr_pctl_tod slots are now computed in each leg's NATIVE exchange
@@ -299,7 +299,8 @@ that moves):**
     AUTOMATIC for High USD/GBP rows (register 141); the expired
     uk100sep26 contract is archived behind a recycled-id tripwire
     (register 144); owed reads are prepared in `reports/sitting/`
-    (register 143). What waits on the operator is ONE table:
+    (register 143); Q-BEVOL is pre-registered with its discovery tape
+    fenced (register 146). What waits on the operator is ONE table:
     the Operator queue in `docs/backlog_status.md`, which the dashboard
     prints.
 

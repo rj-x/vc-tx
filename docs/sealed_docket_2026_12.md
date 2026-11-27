@@ -121,6 +121,23 @@ it (quoted), and what the item can and cannot do.
   item. If they reach December ungraded, the sealed slice is read as a
   consistency check beside the grade, never as the grade's base.
 
+### 8. Q-BEVOL (register 146 — added 2026-11-27 by the operator's order)
+
+- **Reads:** R-BE on nas100fut and us30fut, non-overlap sessions,
+  atr_pctl > 95 and atr_pctl_tod > 95 (native slots) — two cells.
+- **Yardstick (register 146, fixed before computing):** "(a) per-trade
+  median > 0 and win rate above its B-RANDOM members under the
+  identical filter and management, and (b) ≥ 70% positive weeks on
+  measurable weeks (≥ 3 rows)"; "graded on forward tape from 2026-12-01
+  at ≥ 30 qualifying trades per leg."
+- **What the window does for it:** Dec 1–14 are the FIRST fourteen days
+  of its graded tape, and they are sealed — forward readers skip them
+  until the window is spent, so the cell's graded count stays at zero
+  through the fortnight and jumps when the spend lands. At the
+  discovery tape's rate the fortnight alone cannot reach 30 per leg;
+  the docket reads the cell's sealed rows as the first instalment of
+  its clock, not as a grade.
+
 ## Window-level luck budget (proposed — the draft's one addition)
 
 Register 138's package judged each question against its own member
@@ -135,6 +152,7 @@ read package:
 | 4 H1 arms vs member range | 20 | ~1 in 21 | ~1.0 |
 | 5 min-vol gate vs band max | 40 | ~1 in 21 | ~1.9 |
 | 6 us30 London twins | 2 | selection-null percentile, read directly | — |
+| 8 Q-BEVOL | 2 legs, clock only | not graded in-window | — |
 | **all band/null cells** | **72** | | **~3.5** |
 
 INFERENCE, derivation shown: a random book beats the maximum of a

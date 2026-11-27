@@ -1,7 +1,7 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 145 (freshness-checked by the weekly
+table.** Register-current-through: 146 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
@@ -21,7 +21,7 @@ CHECK (an operator-side verification).
 |---|---|---|---|
 | RULING | Narrative doctrine, clause 3 | The falsification verdict on the September sealed read: H17–H19 composites deeply negative at scale on the named arbiter window (reports/sealed_read_2026_09.md, b1). Raised 2026-09-20, no sitting since. | register 138 follow-through |
 | SENTENCE | R-OP2 × vol ≥95 mechanism | The mechanism sentence for a candidate that has now cleared twice (3 of 4 legs, including sealed tape); nothing proposes without it. | register 130; register 138 (b5) |
-| SENTENCE | Per-market candidate pool (three slots) | Mechanism sentences for R-NEXIT-EARLY × open-window (ger40, nas100), us30fut × open-window, ger40fut S0-H19 reach; the us30 London scalp twins crossed the 45-row track floor with slots still empty. Note: the open-window cells were built on slots that moved at register 140 — read the re-emission first. | register 105 item 4; register 138 (b3) |
+| SENTENCE | Per-market candidate pool (three slots) | Mechanism sentences for R-NEXIT-EARLY × open-window (ger40, nas100), us30fut × open-window, ger40fut S0-H19 reach; the us30 London scalp twins crossed the 45-row track floor with slots still empty. Note: on native slots (register 140) the pool's R-NEXIT-EARLY × open-window row has LOST its founding open15 glint — decide whether the row stays in the pool before writing its sentence. | register 105 item 4; register 138 (b3) |
 | RULING | Q1-H11 grade | Clock long past its bar (≥30 forward Overlap fires). Row package prepared, not enacted: reports/sitting/. | register 58; register 143 |
 | RULING | Q2-H11 grade | Clock long past its bar (≥30 further forward London trades from 2026-08-28). Row package prepared, not enacted: reports/sitting/. | register 88; register 143 |
 | RULING | H8 expiry re-read | Negative verdict's expiry crossed 2026-08-31; the re-read is emitted (reports/sitting/h8_expiry_reread.md) and awaits a sitting. | register 126; register 143 |
@@ -30,6 +30,7 @@ CHECK (an operator-side verification).
 | DECISION | Calendar composition | The automatic gate merges High USD/GBP only; hand merges since 2026-09-16 also carried other currencies' High rows, which the held-through cut reads. Keep both tiers, or narrow the held-through cut to USD/GBP? Also: verify the unfetched feed week 2026-11-08 → 11-14 by hand. | register 141 |
 | RULING | s9 scenario | The one-line ruling owed since 2026-08-31. | register 27; register 127 |
 | DECISION | H11 node-stall grading mode | The register-46 sub-question, open since 2026-08-20. | register 46 |
+| DECISION | Q-BEVOL: schema home and the win-rate bar | Pre-registered 2026-11-27 as a counted trial-log entry. (i) It has no H-number, so it cannot enter docs/hypothesis_register.md as Q<k>-H<n> under schema v2 — mint an H for it, or leave it a study. (ii) "Win rate above its B-RANDOM members" was implemented as above the members' MAXIMUM (the register-62 full-range rule); say so if the median was meant — before the first graded row (2026-12-01). | register 146 |
 | CHECK | Thin-tape probe | One evening (~50 min); the post-close regime is unmeasured. Runbook ready. | register 40 amendments |
 | CHECK | Broker verifications | Leverage, maintenance, minis — the account lens runs on unverified defaults. | register 83 |
 | CHECK | Next UK outright contract id | uk100sep26 expired clean (scenario A). The December outright's id comes from the platform's chart URL; without it the next roll goes unmeasured too. | register 144 |
@@ -96,6 +97,7 @@ CHECK (an operator-side verification).
 | atr_pctl_tod companion column (time-of-day volatility percentile) | ORDERED + BUILT + EMITTED 2026-09-01 (register 134); SLOTS MADE NATIVE 2026-11-15 (register 140 — the UTC-minute slots mixed native half-hours across clock changes; re-emitted, moved rows marked slot_relabelled) |
 | time-of-day-bucket variants of the 130/132/133 machinery | RE-PARKED 2026-11-15 (register 143): parked-until-the-first-native-slot-emission-is-read-at-a-sitting — four emissions overdue on its register-134 "next emission" tag; the field it buckets on was defective until register 140, and the re-entry order is repairs-only ("no new analysis") |
 | event-clock auction slots → native exchange zones | FIXED + PINNED + RE-EMITTED 2026-11-15 (register 140: LSE 08:00/16:35 London, Xetra 09:00/17:35 Berlin, NYSE 09:30/16:00 New York; Evidence Regression note lists the blast radius; cells not comparable with earlier emissions) |
+| Q-BEVOL (R-BE × extreme volatility, US legs, non-overlap) | PRE-REGISTERED 2026-11-27 (register 146: discovery-tape origin fenced; graded on forward tape from 2026-12-01 at ≥30 qualifying trades per leg; weekly cell in vol_floor.md, FLAGGED post-hoc; no recipe or gate changes; docket item 8) |
 | December sealed-window docket | DRAFTED 2026-11-15 (register 145: docs/sealed_docket_2026_12.md — awaiting operator sign-off before 2026-12-01) |
 | timebase incident (microsecond axes; registers 111/119/122/130/132/133) | FOUND + FIXED + PINNED 2026-09-01 (register 135: six modules converted to explicit nanosecond axes; Evidence Regression open — re-emissions and re-reads land as follow-through notes under 135) |
 | repo-wide lookahead audit (truncation test + rotating behavioral pin) | PRE-REGISTERED 2026-09-01 (register 136: anchors and sample sizes fixed seed 136 before computing; standing pin tests/test_lookahead_truncation.py rotates weekly; findings land as the follow-through note) |
