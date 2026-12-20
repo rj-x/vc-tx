@@ -79,3 +79,64 @@ no future-dated entry.
 - The 12 rows past the live max are the already-fetched Sep 18-19
   Low/Medium tail (post-BOJ Friday + Saturday) — normal backlog under
   the High-only convention, not a lapse.
+
+## 2026-11-29 — AUTO-MERGE (register 141): 2 High USD/GBP/EUR row(s) staged -> live
+- 2026-11-25T13:30:00Z USD Core PCE Price Index m/m
+- 2026-11-25T13:30:00Z USD Prelim GDP q/q
+
+## 2026-12-08 — AUTO-MERGE (register 141): 10 High USD/GBP/EUR row(s) staged -> live
+- 2026-12-07T13:30:00Z EUR ECB President-Designate Hernandez de Cos Speaks
+- 2026-12-09T19:00:00Z USD FOMC Economic Projections
+- 2026-12-09T19:00:00Z USD FOMC Statement
+- 2026-12-09T19:00:00Z USD Federal Funds Rate
+- 2026-12-09T19:30:00Z USD FOMC Press Conference
+- 2026-12-10T13:30:00Z USD CPI m/m
+- 2026-12-10T13:30:00Z USD CPI y/y
+- 2026-12-10T13:30:00Z USD Core CPI m/m
+- 2026-12-10T13:30:00Z USD Core CPI y/y
+- 2026-12-11T07:00:00Z GBP GDP m/m
+
+## 2026-12-20 — AUTO-MERGE (register 141): 12 High USD/GBP/EUR row(s) staged -> live
+- 2026-12-15T07:00:00Z GBP Unemployment Rate
+- 2026-12-15T13:30:00Z USD Core PPI m/m
+- 2026-12-15T13:30:00Z USD PPI m/m
+- 2026-12-16T07:00:00Z GBP CPI y/y
+- 2026-12-16T13:30:00Z USD Core Retail Sales m/m
+- 2026-12-16T13:30:00Z USD Retail Sales m/m
+- 2026-12-17T12:00:00Z GBP MPC Official Bank Rate Votes
+- 2026-12-17T12:00:00Z GBP Monetary Policy Summary
+- 2026-12-17T12:00:00Z GBP Official Bank Rate
+- 2026-12-17T13:15:00Z EUR Main Refinancing Rate
+- 2026-12-17T13:15:00Z EUR Monetary Policy Statement
+- 2026-12-17T13:45:00Z EUR ECB Press Conference
+
+## 2026-12-20 — hand backfill of the week of 2026-12-13 (staging; feeds the auto-merge entry above)
+- Span: Dec 13 21:30Z → Dec 18 15:00Z (the feed week of 2026-12-13,
+  never fetched; last fetch 2026-12-08).
+- Source: operator's full-tier board screenshots (2026-12-20, range
+  Dec 6–20). Board clock verified as UTC by cross-checking its FOMC row
+  (Dec 9, 7:00pm) and US CPI row (Dec 10, 1:30pm) against the feed's
+  staged rows (19:00Z / 13:30Z); no conversion applied.
+- 127 rows added across all tiers. Forecast/previous filled AS DISPLAYED
+  on the board after the fact — "previous" is the revised figure where
+  the board marks a revision, unlike feed rows (as-of-fetch).
+- 12 High USD/GBP/EUR rows went live through `macro_fetch.py --merge`
+  (entry above). Staged-only High, other currencies: CAD CPI set
+  (Dec 14), NZD GDP q/q (Dec 16), AUD employment pair (Dec 17), BOJ set
+  (Dec 18).
+- EXCLUDED, untimed (2026-09-16 precedent): G20 Meetings Day 1/2
+  (Dec 14/15); EU Economic Summit Day 1/2 (Dec 17/18, Medium).
+- Week of Dec 7–11 NOT touched (already feed-staged). Board vs staged
+  differences left as fetched, all Low tier: CNY M2 Money Supply /
+  New Loans staged at Dec 10 09:03Z but printed Dec 14 09:02Z (the
+  Dec 10 rows are now stale placeholders beside the Dec 14 ones);
+  Federal Budget Balance staged 19:00Z, board 18:58Z; AUD MYEFO staged
+  Dec 11 00:03Z, board Dec 10 21:30Z; several "previous" values since
+  revised.
+- POSSIBLE SEAMS: screenshots break between Dec 16 21:45Z and Dec 17
+  00:00Z, and between Dec 17 23:30Z and Dec 18 00:00Z — any rows in
+  those late-evening gaps are not captured.
+
+## 2026-12-20 — AUTO-MERGE (register 141): 2 High USD/GBP/EUR row(s) staged -> live
+- 2026-12-23T13:30:00Z USD Core PCE Price Index m/m
+- 2026-12-23T13:30:00Z USD Final GDP q/q
