@@ -1,8 +1,8 @@
-# Q2-H11 row package — PREPARED, NOT ENACTED (register 143)
+# Q2-H11 row package — sitting prep (registers 143, 149); nothing enacts before the sitting
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `ca9b6632a`. Rows: `q2_h11_rows.csv` — every ger40fut S0-H11 × R-NEXIT-EARLY × London journal trade opened on or after the mint (2026-08-28), in time order with a running net, the 30th marked (`at_registered_bar`). Fill model: the journal's PESSIMISTIC rows.
+Engine `baf005b7b`. Rows: `q2_h11_rows.csv` — every ger40fut S0-H11 × R-NEXIT-EARLY × London journal trade opened on or after the mint (2026-08-28), in time order with a running net, the 30th marked (`at_registered_bar`). Fill model: the journal's PESSIMISTIC rows.
 
 ## The prediction and mechanism, quoted (docs/hypothesis_register.md)
 
@@ -15,16 +15,14 @@ Engine `ca9b6632a`. Rows: `q2_h11_rows.csv` — every ger40fut S0-H11 × R-NEXIT
 | first 30 from mint (the registered n) | 30 | +43.0 | -6.00 | 33.3% | 2026-09-04 |
 | all from mint (today's n) | 202 | -693.7 | -3.80 | 39.1% | 2026-11-13 |
 
-## Floor clearance — current emission (management_grades.csv; ALL sessions and ALL zones ex-lockbox for this variant × sentence, the only floor line the grades file carries)
+## The London-only B-RANDOM floor band (operator ruling 2026-11-28 item 6b; register 149)
 
-| n | net | median (×ATR) | matched baseline | floor median / min / max (×ATR) | clearance (×ATR) | weeks positive |
-|---|---|---|---|---|---|---|
-| 855 | -1960.9 | -0.0806 | B-RANDOM | -0.0827 / -0.0977 / -0.0695 | -0.0111 | 4 of 15 |
+20 B-RANDOM members replayed under R-NEXIT-EARLY on ger40fut by the trade layer itself (identical management, ex-lockbox, sealed days never drawn), kept to London-session entries from the mint (2026-08-28) through each cut's last trade date. Floor clearance is the registered doctrine form: the cell's median per trade in ATR units beyond the member band's MAXIMUM (trade_layer: the full member range).
 
-BASES-CONFIRM GAP, STATED: the prediction requires "floor clearance" for the LONDON, post-mint cell; the grades file prices the variant × sentence across all sessions and both windows. No artifact in the current emission carries a London-only, post-mint baseline band for this cell. The sitting either grades net alone and records the clearance clause as unmeasured, or orders the London-only band before grading — that is new computation and was not done under a repairs-only order.
+**NO GRADE — the band does not exist on this emission** (journal_baselines.json carries no member rows for the cell, or the cell is short of the registered n).
 
 SHAPE AND DISCOUNTS (74-B/C): single-cell retention after a post-hoc, two-lens discovery — the prediction's own stated discounts apply.
 
 ## What the sitting decides
 
-YES / NO / PARTIAL, once (schema v2). Not proposed here.
+Whether to enact the grade above (schema v2), once.

@@ -91,3 +91,32 @@ def test_watch_entries_carry_pool_and_census():
             "census clear"} <= kinds
     assert any("EMPTY" in e["status"] for e in w if e["kind"] == "candidate pool")
     assert fw == {}
+
+
+def test_slot_keyed_clocks_restart_at_register_140():
+    """Register 148 (operator ruling 2026-11-28 item 2): slot-keyed
+    cells restart their emission clock at the register-140 re-basing;
+    that emission's delta is a re-basing, never crossed/died."""
+    from backtest.insights import REBASE, rebase_record, slot_keyed
+    assert REBASE == ("2026-11-17", 140)
+    assert slot_keyed("event:R-ARM15|close15|nas100fut")
+    assert slot_keyed("pmw:us30fut|forward|R-BE|london|none:median")
+    assert not slot_keyed("event:R-BE|held:high|ger40fut")
+    assert not slot_keyed("event:R-ARM15|news30:native|uk100fut")
+    assert not slot_keyed("survey:x|y")
+    prev = {"date": "2026-11-09", "clearing": ["event:A|open15|x", "survey:s"],
+            "watch": [], "first_seen": {"event:A|open15|x": "2026-08-30",
+                                        "survey:s": "2026-08-30"}}
+    d = delta(prev, ["event:A|open15|x", "survey:s"], [], "2026-11-17")
+    assert d["rebased"] is True
+    assert d["first_seen"]["event:A|open15|x"] == "2026-11-17"   # restarted
+    assert d["first_seen"]["survey:s"] == "2026-08-30"           # untouched
+    later = delta({"date": "2026-11-17", "clearing": [], "watch": [],
+                   "first_seen": d["first_seen"]}, [], [], "2026-12-21")
+    assert later["rebased"] is False
+    rb = rebase_record([{"date": "2026-11-09", "clearing": ["a", "b"]},
+                        {"date": "2026-11-17", "clearing": ["b", "c", "d"]},
+                        {"date": "2026-12-21", "clearing": ["b"]}])
+    assert (rb["entered"], rb["left"], rb["carried"]) == (2, 1, 1)
+    assert rb["emissions_since"] == 2 and rb["previous_date"] == "2026-11-09"
+    assert rebase_record([{"date": "2026-11-01", "clearing": []}]) is None

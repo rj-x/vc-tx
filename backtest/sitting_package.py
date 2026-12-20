@@ -62,7 +62,7 @@ def _pct(h, n):
 
 
 def expiry_reread(perf, head):
-    L = [f"# {HN} expiry re-read — PREPARED, NOT ENACTED (register 143)",
+    L = [f"# {HN} expiry re-read — sitting prep (registers 143, 149); nothing enacts before the sitting",
          "",
          "Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).", "",
          f"Engine `{head[:9]}`. The verdict under re-read: \"{HN}: at/below "
@@ -77,12 +77,12 @@ def expiry_reread(perf, head):
          "per leg, both conventions — a consistency read across four "
          f"legs and five sessions, not one cell's extremity. {SN} shares "
          "S0-H2's fires (register 37): one condition, two gradings — do "
-         "not add the two.", "",
+         "not add the two.", "", "@@FINDING@@", "",
          "## Forward, whole day", "",
          "| leg | fires | initiation hit | initiation base | lift | "
          "participation hit | participation base | lift |",
          "|---|---|---|---|---|---|---|---|"]
-    sess_rows = []
+    sess_rows, lifts, ns = [], [], []
     for leg in LEGS:
         d = perf["instruments"][leg]
         s = d["signals"]["forward"].get(SN)
@@ -90,6 +90,8 @@ def expiry_reread(perf, head):
         if not s:
             continue
         i, p = s["initiation"], s["precision"]
+        lifts.append(i["pct"] - mv["initiation_base_either_pct"])
+        ns.append(s["n_fires"])
         L.append(f"| {leg} | {s['n_fires']} | {i['pct']}% "
                  f"| {mv['initiation_base_either_pct']}% "
                  f"| {i['pct'] - mv['initiation_base_either_pct']:+.1f}pp "
@@ -113,6 +115,15 @@ def expiry_reread(perf, head):
                  f"| {ss['initiation']['pct']}% "
                  f"| {smv['initiation_base_either_pct']}% "
                  f"| {lift:+.1f}pp |")
+    below = sum(x < 0 for x in lifts)
+    L[L.index("@@FINDING@@")] = (
+        "**FINDING, one line (operator ruling 2026-11-28 item 6c): on "
+        f"the forward record {SN} fires begin a qualifying move LESS "
+        f"often than chance on {below} of {len(lifts)} legs (initiation "
+        "lift " + " / ".join(f"{x:+.1f}pp" for x in lifts)
+        + f"; {min(ns):,}–{max(ns):,} fires per leg) and {neg} of {tot} "
+        "session cells sit below base — the forward record gives no "
+        "reason to lift the at/below-base verdict.**")
     L += ["", f"Session cells below their base: {neg} of {tot} "
           "(a count, not a test — the cells share days and fires).", "",
           "## What the sitting decides", "",
@@ -121,6 +132,48 @@ def expiry_reread(perf, head):
           "proposes none of the three.", ""]
     with open(os.path.join(OUT, HN.lower() + "_expiry_reread.md"), "w") as f:
         f.write("\n".join(L))
+
+
+def _prereg(name):
+    for l in open(os.path.join(ROOT, "reports", "lab", "trial_log.jsonl")):
+        e = json.loads(l)
+        if e.get("name") == name:
+            return e
+    return {}
+
+
+def _reg_phrase(phrase):
+    """A phrase quoted from the register only if it is there verbatim."""
+    txt = open(os.path.join(ROOT, "audit",
+                            "strategy_findings_and_risks.md")).read()
+    return phrase if phrase in txt else "(phrase not found in the register)"
+
+
+def member_band(members, lo, hi):
+    """Register 149: the B-RANDOM member band for one cell and tape —
+    members: per member [[entry_ts, pts, atr]]; rows with lo <= entry
+    date <= hi. Per member: n, net, median pts, median in ATR units,
+    win rate; the band is min / median / max across members with
+    rows."""
+    per = []
+    for m in members:
+        rr = [r for r in m if lo <= r[0][:10] <= hi]
+        if not rr:
+            continue
+        pts = sorted(r[1] for r in rr)
+        atr = sorted(r[1] / r[2] for r in rr if r[2])
+        med = lambda v: (v[len(v) // 2] if len(v) % 2 else
+                         (v[len(v) // 2 - 1] + v[len(v) // 2]) / 2)
+        per.append({"n": len(rr), "net": sum(pts), "median": med(pts),
+                    "median_atr": med(atr) if atr else None,
+                    "win": sum(x > 0 for x in pts) / len(pts)})
+    if not per:
+        return None
+    out = {"members": len(members), "with_rows": len(per)}
+    for k in ("n", "net", "median", "median_atr", "win"):
+        v = sorted(x[k] for x in per if x[k] is not None)
+        out[k] = {"min": v[0], "med": v[len(v) // 2], "max": v[-1]}
+    return out
 
 
 def q1_h11(matrix, head):
@@ -140,7 +193,7 @@ def q1_h11(matrix, head):
             "points_remaining_at_fire", "participation_hit",
             "participation_capture_pts"]
     _write_csv("q1_h11_rows.csv", fires, cols)
-    L = ["# Q1-H11 row package — PREPARED, NOT ENACTED (register 143)", "",
+    L = ["# Q1-H11 row package — sitting prep (registers 143, 149); nothing enacts before the sitting", "",
          "Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).", "",
          f"Engine `{head[:9]}`. Rows: `q1_h11_rows.csv` — every forward "
          "Overlap-session S0-H11 fire in reports/fires.csv (away legs "
@@ -150,6 +203,23 @@ def q1_h11(matrix, head):
          "so the grade can be read AT the registered n as well as at "
          "today's.", "", "## The prediction, quoted "
          "(docs/hypothesis_register.md)", "", "> " + _quote("Q1-H11"), "",
+         "## The pre-registration's hit definition, verbatim (operator "
+         "ruling 2026-11-28 item 6a)", "",
+         "The counted entry `prereg_Q1-H11` (reports/lab/trial_log.jsonl), "
+         "yardsticks and note in full:", ""]
+    pre = _prereg("prereg_Q1-H11")
+    L += ["> " + " | ".join(pre.get("yardsticks", ["(not found)"])), ">",
+          "> " + pre.get("note", ""), "",
+          "The two conventions it cites, verbatim from the register: "
+          "register 52 — \"" + _reg_phrase(
+              "episode-start-forward hits, EVERY cell lifted against its "
+              "OWN state-conditioned base") + "\"; register 53 — \""
+          + _reg_phrase("INITIATION (a qualifying episode BEGINS in the "
+                        "fire's forward window") + "\".", "",
+          "READING: NON-DIRECTIONAL. Neither the entry nor either cited "
+          "convention names the fire's direction; the hit is an episode "
+          "beginning in the forward window, lifted against the state's "
+          "own base. The matrix is built as registered.", "",
          "## Current-emission bases (conditioning_matrix.json — the "
          "registered grading instrument; initiation convention, "
          "conditioned base)", "",
@@ -175,6 +245,40 @@ def q1_h11(matrix, head):
         L.append(f"| {leg} | {len(rr)} | {h} | {_pct(h, len(rr))} "
                  f"| {h30 if len(f30) == Q_BAR else '—'} "
                  f"| {rr[Q_BAR - 1]['fire_ts'][:10] if len(rr) >= Q_BAR else 'not reached'} |")
+    home = next((r["cells"] for r in matrix["results"]
+                 if r["instrument"] == LEGS[0]), {})
+    fw = home.get("S0-H11|forward|session|overlap")
+    bt = home.get("S0-H11|backtest|session|overlap")
+    L += ["", "## Grade on the matrix (operator ruling 2026-11-28 item "
+          "6a: the definition is non-directional, so the registered "
+          "instrument grades)", ""]
+    if fw and bt and fw["n"] >= Q_BAR:
+        verdict = ("NOT CONFIRMED" if fw["lift_pp"] <= 0
+                   or fw["lift_pp"] < bt["lift_pp"] / 2 else
+                   "READ AT THE SITTING — the lift did not collapse")
+        L += [f"**{verdict}** — home leg ({LEGS[0]}), Overlap session: "
+              f"forward lift {fw['lift_pp']:+.1f}pp on n={fw['n']} "
+              f"against the backtest cell's {bt['lift_pp']:+.1f}pp "
+              f"(n={bt['n']}). The ruling quoted −6.2pp against "
+              "+38.4pp on the 2026-11-17 emission; the figures here "
+              "are this emission's. The hypothesis register's status "
+              "line is the sitting's to change; this page does not "
+              "edit it."]
+    else:
+        L += ["Not gradeable on this emission: the home forward cell "
+              f"is below {Q_BAR} fires or absent."]
+    L += ["", "DESCRIPTIVE ONLY — the directional row statistic beside "
+          "it: the table above counts hits in the fire's OWN direction "
+          "from the fire rows; it has no matched base and grades "
+          "nothing.", "",
+          "INSTRUMENT DEFECT, REGISTERED AS A FINDING (register 149): "
+          "the grading instrument and the row file do not count the "
+          "same hit. The matrix counts an episode beginning in EITHER "
+          "direction and emits cell totals only; the fire rows carry a "
+          "DIRECTIONAL flag. Rows-confirm (register 91) therefore "
+          "cannot reproduce the matrix's hit column from any row file "
+          "today. Repair, not done here: the matrix emits its per-fire "
+          "hit flag."]
     L += ["", "SHAPE AND DISCOUNTS (74-B/C): one cell's persistence, "
           "selected from a scanned matrix on a single backtest month — "
           "the prediction's own stated discounts. The backtest figure "
@@ -182,27 +286,9 @@ def q1_h11(matrix, head):
           "current emission's backtest cell; the base moved with the "
           "matrix's later dimensions, and the shift is the sitting's to "
           "note.", "",
-          "FINDING FOR THE SITTING — TWO HIT DEFINITIONS, NOT ONE: the "
-          "two tables above do not count the same thing, and they "
-          "disagree by a wide margin on the same fires. The matrix (the "
-          "registered grading instrument) counts a hit when ANY "
-          "qualifying episode begins within 60 minutes of the fire, in "
-          "either direction, and reads it against the same "
-          "direction-blind rate over all bars in the state "
-          "(conditioning_matrix.py: episode-begins-after-fire). The "
-          "fire rows' `initiation_hit` is DIRECTIONAL — an episode in "
-          "the signal's own direction. The prediction says \"INITIATION "
-          "convention; conditioned baseline; the weekly conditioning "
-          "matrix … is the grading instrument\" — so the matrix's "
-          "definition is the registered one, and the founding +39.3pp "
-          "was measured on it. Rows confirm (register 91) therefore "
-          "needs the matrix's own per-fire hit flags, which no row file "
-          "carries today; the rows here confirm WHICH fires and WHEN, "
-          "not the matrix's hit column. Whether to grade on the matrix "
-          "as registered, or to order a per-fire emission of its hit "
-          "flag first, is the sitting's call.", "",
           "## What the sitting decides", "",
-          "YES / NO / PARTIAL, once (schema v2). Not proposed here.", ""]
+          "Whether to enact the grade above (schema v2: NO), and "
+          "whether to order the per-fire hit flag.", ""]
     with open(os.path.join(OUT, "q1_h11_package.md"), "w") as f:
         f.write("\n".join(L))
 
@@ -237,7 +323,7 @@ def q2_h11(head):
               if g["instrument"] == "ger40fut"
               and g["variant"] == "R-NEXIT-EARLY"
               and g["sentence_id"] == "S0-H11"]
-    L = ["# Q2-H11 row package — PREPARED, NOT ENACTED (register 143)", "",
+    L = ["# Q2-H11 row package — sitting prep (registers 143, 149); nothing enacts before the sitting", "",
          "Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).", "",
          f"Engine `{head[:9]}`. Rows: `q2_h11_rows.csv` — every ger40fut "
          "S0-H11 × R-NEXIT-EARLY × London journal trade opened on or "
@@ -256,36 +342,89 @@ def q2_h11(head):
              tr[-1]["open_ts"][:10] if tr else "—")):
         n_, m_, w_ = stat(p)
         L.append(f"| {label} | {len(p)} | {n_} | {m_} | {w_} | {thru} |")
-    L += ["", "## Floor clearance — current emission "
-          "(management_grades.csv; ALL sessions and ALL zones ex-lockbox "
-          "for this variant × sentence, the only floor line the grades "
-          "file carries)", ""]
-    if grades:
-        g = grades[0]
-        L += ["| n | net | median (×ATR) | matched baseline | floor "
-              "median / min / max (×ATR) | clearance (×ATR) | weeks "
-              "positive |", "|---|---|---|---|---|---|---|",
-              f"| {g['n']} | {g['net_pts']} | {g['median_pts_atr']} "
-              f"| {g['matched_baseline']} | {g['floor_median_atr']} / "
-              f"{g['floor_min_atr']} / {g['floor_max_atr']} "
-              f"| {g['clearance_atr']} | {g['weeks_positive']} of "
-              f"{g['weeks_total']} |"]
+    bl_path = os.path.join(SB, "journal_baselines.json")
+    members = (json.load(open(bl_path)).get("member_rows", {})
+               .get("ger40fut|R-NEXIT-EARLY|london")
+               if os.path.exists(bl_path) else None)
+
+    def vstat(rows):
+        p = sorted(float(r["points"]) for r in rows)
+        a = sorted(float(r["points"]) / float(r["atr_entry"])
+                   for r in rows if float(r["atr_entry"] or 0))
+        med = lambda v: (v[len(v) // 2] if len(v) % 2 else
+                         (v[len(v) // 2 - 1] + v[len(v) // 2]) / 2)
+        return {"n": len(p), "net": sum(p), "median": med(p),
+                "median_atr": med(a), "win": sum(x > 0 for x in p) / len(p)}
+    L += ["", "## The London-only B-RANDOM floor band (operator ruling "
+          "2026-11-28 item 6b; register 149)", "",
+          "20 B-RANDOM members replayed under R-NEXIT-EARLY on ger40fut "
+          "by the trade layer itself (identical management, ex-lockbox, "
+          "sealed days never drawn), kept to London-session entries "
+          f"from the mint ({Q2_MINT}) through each cut's last trade "
+          "date. Floor clearance is the registered doctrine form: the "
+          "cell's median per trade in ATR units beyond the member "
+          "band's MAXIMUM (trade_layer: the full member range).", ""]
+    if not members or len(tr) < Q_BAR:
+        L += ["**NO GRADE — the band does not exist on this emission** "
+              "(journal_baselines.json carries no member rows for the "
+              "cell, or the cell is short of the registered n)."]
     else:
-        L.append("(no management_grades.csv line for this cell)")
-    L += ["", "BASES-CONFIRM GAP, STATED: the prediction requires "
-          "\"floor clearance\" for the LONDON, post-mint cell; the "
-          "grades file prices the variant × sentence across all "
-          "sessions and both windows. No artifact in the current "
-          "emission carries a London-only, post-mint baseline band for "
-          "this cell. The sitting either grades net alone and records "
-          "the clearance clause as unmeasured, or orders the "
-          "London-only band before grading — that is new computation "
-          "and was not done under a repairs-only order.", "",
+        cuts = [(f"trade {Q_BAR} (the registered n)", tr[:Q_BAR]),
+                (f"trade {len(tr)} (today)", tr),
+                (f"trades {Q_BAR + 1}–{len(tr)} (the forward read)",
+                 tr[Q_BAR:])]
+        L += ["| cut | tape | cell n | cell net | cell median | cell "
+              "median (×ATR) | cell win rate | member n [min/med/max] "
+              "| member net [min/med/max] | member median ×ATR "
+              "[min/med/max] | member win rate [min/med/max] | "
+              "clearance (×ATR) |",
+              "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+        graded = None
+        for label, rows in cuts:
+            if not rows:
+                continue
+            lo, hi = rows[0]["open_ts"][:10], rows[-1]["open_ts"][:10]
+            if rows is not tr[Q_BAR:]:
+                lo = Q2_MINT
+            v, b = vstat(rows), member_band(members, lo, hi)
+            if not b:
+                L.append(f"| {label} | {lo} → {hi} | {v['n']} | "
+                         f"{v['net']:+.1f} | {v['median']:+.2f} | "
+                         f"{v['median_atr']:+.3f} | {v['win']:.1%} | — "
+                         "| — | — | — | — |")
+                continue
+            clr = v["median_atr"] - b["median_atr"]["max"]
+            if graded is None:
+                graded = (v, b, clr)
+            f3 = lambda d, fmt: "/".join(format(d[k], fmt)
+                                         for k in ("min", "med", "max"))
+            L.append(
+                f"| {label} | {lo} → {hi} | {v['n']} | {v['net']:+.1f} "
+                f"| {v['median']:+.2f} | {v['median_atr']:+.3f} "
+                f"| {v['win']:.1%} | {f3(b['n'], '.0f')} "
+                f"| {f3(b['net'], '+.1f')} "
+                f"| {f3(b['median_atr'], '+.3f')} "
+                f"| {f3(b['win'], '.0%')} | {clr:+.3f} |")
+        v, b, clr = graded
+        ok_net, ok_clr = v["net"] > 0, clr > 0
+        L += ["", f"**GRADE AT THE REGISTERED {Q_BAR}th TRADE — "
+              + ("CONFIRMED" if ok_net and ok_clr else "NOT CONFIRMED")
+              + f"**: net {v['net']:+.1f} ("
+              + ("positive" if ok_net else "not positive")
+              + f"); floor clearance {clr:+.3f}×ATR ("
+              + ("clears" if ok_clr else "does not clear")
+              + " the member maximum). The prediction needs both. "
+              "Rows-confirm: the sitting enacts; the hypothesis "
+              "register's status line is not edited here.", "",
+              f"Trades {Q_BAR + 1}–{len(tr)} are the FORWARD READ after "
+              "the registered bar — recorded above, never part of the "
+              "grade."]
+    L += ["",
           "SHAPE AND DISCOUNTS (74-B/C): single-cell retention after a "
           "post-hoc, two-lens discovery — the prediction's own stated "
           "discounts apply.", "",
           "## What the sitting decides", "",
-          "YES / NO / PARTIAL, once (schema v2). Not proposed here.", ""]
+          "Whether to enact the grade above (schema v2), once.", ""]
     with open(os.path.join(OUT, "q2_h11_package.md"), "w") as f:
         f.write("\n".join(L))
 

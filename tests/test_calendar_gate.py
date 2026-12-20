@@ -1,4 +1,5 @@
-"""Register 141 pins (register 104 part 3 amended): High USD/GBP staged
+"""Register 141 pins (register 104 part 3 amended; EUR joined by the
+2026-11-28 ruling, a redefinition under 141): High USD/GBP/EUR staged
 rows merge into the live calendar automatically with a dated log entry;
 everything else stays staged; the gate fails only on unmerged High
 USD/GBP rows or a lapsed current-week fetch, and warns on week holes.
@@ -25,20 +26,21 @@ def _stg(tmp_path):
         "2026-08-28T14:00:00Z,USD,High,a,,",
         "2026-09-02T12:30:00Z,USD,High,b,1,2",
         "2026-09-02T13:00:00Z,EUR,High,ecb,,",
+        "2026-09-02T13:30:00Z,AUD,High,rba,,",
         "2026-09-03T06:00:00Z,GBP,High,c,,",
         "2026-09-03T12:30:00Z,USD,Medium,d,,"], ",forecast,previous")
 
 
-def test_auto_merge_moves_only_high_usd_gbp_and_logs(tmp_path):
+def test_auto_merge_moves_only_high_usd_gbp_eur_and_logs(tmp_path):
     live = _w(tmp_path, "live.csv", ["2026-08-28T14:00:00Z,USD,High,a"])
     log = str(tmp_path / "log.md")
     rows = auto_merge(live, _stg(tmp_path), log, now="2026-09-01T10:00Z")
-    assert [r["name"] for r in rows] == ["b", "c"]
+    assert [r["name"] for r in rows] == ["b", "ecb", "c"]   # AUD stays
     got = open(live).read().splitlines()
     assert got[0] == "utc_time,currency,impact,name"       # lean schema
-    assert [l.split(",")[3] for l in got[1:]] == ["a", "b", "c"]
+    assert [l.split(",")[3] for l in got[1:]] == ["a", "b", "ecb", "c"]
     text = open(log).read()
-    assert "2026-09-01 — AUTO-MERGE (register 141): 2 High" in text
+    assert "2026-09-01 — AUTO-MERGE (register 141): 3 High USD/GBP/EUR" in text
     assert "2026-09-03T06:00:00Z GBP c" in text
     # idempotent: a second run merges nothing and logs nothing
     assert auto_merge(live, _stg(tmp_path), log) == []
@@ -49,7 +51,7 @@ def test_gate_fails_on_unmerged_high_then_clears_after_merge(tmp_path):
     live = _w(tmp_path, "live.csv", ["2026-08-28T14:00:00Z,USD,High,a"])
     stg = _stg(tmp_path)
     rc, msgs = calendar_gate(live, stg, now="2026-09-01T10:00:00Z")
-    assert rc == 1 and any("UNMERGED HIGH USD/GBP: 2" in m for m in msgs)
+    assert rc == 1 and any("UNMERGED HIGH USD/GBP/EUR: 3" in m for m in msgs)
     auto_merge(live, stg, None)
     # a live max in the PAST no longer fails (the retired register-104
     # rule): Saturday after the week's last High row
@@ -76,3 +78,19 @@ def test_week_holes_finds_the_2026_11_08_shape():
                                     "2026-11-16T00:01:00Z"]})
     assert week_holes(st, pd.Timestamp("2026-11-17T10:00Z")) \
         == ["2026-11-08"]
+
+
+def test_adp_row_does_not_trip_the_nfp_anchor(tmp_path):
+    """THE INCIDENT IS THE PIN (2026-11-28 sync): an ADP Non-Farm row
+    at 12:15Z failed staging validation, so the fetch raised before the
+    automatic merge ran. The anchor belongs to the BLS release only."""
+    import pytest
+    from engine.macro import MacroCalendarError, load_and_validate
+    ok = _w(tmp_path, "ok.csv", [
+        "2026-09-30T12:15:00Z,USD,Medium,ADP Non-Farm Employment Change",
+        "2026-10-02T12:30:00Z,USD,High,Non-Farm Employment Change"])
+    assert len(load_and_validate(ok, warn_fn=lambda *_a: None)) == 2
+    bad = _w(tmp_path, "bad.csv", [
+        "2026-10-02T12:15:00Z,USD,High,Non-Farm Employment Change"])
+    with pytest.raises(MacroCalendarError):
+        load_and_validate(bad, warn_fn=lambda *_a: None)

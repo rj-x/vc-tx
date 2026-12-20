@@ -150,6 +150,11 @@ utc_time,currency,impact,name
 2026-11-06T13:30:00Z,USD,High,Unemployment Rate
 2026-11-06T16:00:00Z,JPY,High,BOJ Gov Ueda Speaks
 2026-11-06T21:45:00Z,NZD,High,Parliamentary Elections
+2026-11-10T13:30:00Z,USD,High,CPI m/m
+2026-11-10T13:30:00Z,USD,High,Core CPI m/m
+2026-11-12T07:00:00Z,GBP,High,GDP m/m
+2026-11-13T13:30:00Z,USD,High,Core PPI m/m
+2026-11-13T13:30:00Z,USD,High,PPI m/m
 2026-11-16T13:30:00Z,CAD,High,CPI m/m
 2026-11-16T13:30:00Z,CAD,High,Median CPI y/y
 2026-11-16T13:30:00Z,CAD,High,Trimmed CPI y/y
@@ -166,6 +171,9 @@ utc_time,currency,impact,name
 2026-11-19T00:30:00Z,AUD,High,Unemployment Rate
 2026-11-25T13:30:00Z,USD,High,Core PCE Price Index m/m
 2026-11-25T13:30:00Z,USD,High,Prelim GDP q/q
+2026-12-04T13:30:00Z,USD,High,Average Hourly Earnings m/m
+2026-12-04T13:30:00Z,USD,High,Non-Farm Employment Change
+2026-12-04T13:30:00Z,USD,High,Unemployment Rate
 2026-12-07T13:30:00Z,EUR,High,ECB President-Designate Hernandez de Cos Speaks
 2026-12-09T19:00:00Z,USD,High,FOMC Economic Projections
 2026-12-09T19:00:00Z,USD,High,FOMC Statement

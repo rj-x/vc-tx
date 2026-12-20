@@ -81,6 +81,15 @@ BEVOL_FROM = "2026-12-01"   # register 146: graded tape starts here
 BEVOL_MIN_N = 30         # register 146: qualifying trades per leg
 BEVOL_WEEK_MIN_ROWS = 3  # register 146: a measurable week
 BEVOL_POS_WEEKS = 0.70   # register 146: share of positive weeks
+# register 147 (operator ruling 2026-11-28; AMENDMENT_q_bevol_winrate_bar):
+# clause (a)'s comparator is ONE pooled B-RANDOM book per leg; the bar is
+# the BEVOL_BAR_PCTL-th percentile of win rate over BEVOL_BAR_DRAWS draws
+# of size N from it, N = the variant's own graded trade count at read time
+BEVOL_BAR_DRAWS = 1000
+BEVOL_BAR_PCTL = 95
+BEVOL_BAR_SEED = 147     # pinned; draws are WITH replacement (implementer
+#                          reading, FLAGGED: the ruling does not say, and
+#                          a pooled book smaller than N admits no other)
 
 
 def bevol_registered(path=None):
@@ -131,6 +140,20 @@ def bevol_stats(trades):
                                if meas else None)}
 
 
+def bevol_pooled_bar(pool_pts, n):
+    """Register 147: the win-rate bar from the pooled random book —
+    the BEVOL_BAR_PCTL-th percentile of win rate over BEVOL_BAR_DRAWS
+    seeded draws (with replacement) of size n. None when either side
+    is empty."""
+    if not pool_pts or not n:
+        return None
+    wins = (np.asarray(pool_pts, float) > 0).astype(float)
+    rs = np.random.RandomState(BEVOL_BAR_SEED)
+    idx = rs.randint(0, len(wins), size=(BEVOL_BAR_DRAWS, int(n)))
+    return round(float(np.percentile(wins[idx].mean(axis=1),
+                                     BEVOL_BAR_PCTL)), 3)
+
+
 def bevol_member_bands(instr):
     """B-RANDOM members replayed under R-BE on this leg, the IDENTICAL
     filter applied — per split, the member range of median and win
@@ -145,6 +168,7 @@ def bevol_member_bands(instr):
     recipe = specialize(RECIPE_SETS[RECIPE_SET_VERSION][BEVOL_VARIANT],
                         instr)
     per = {"discovery": [], "graded": []}
+    pool = {"discovery": [], "graded": []}
     for mf in members:
         got = {"discovery": [], "graded": []}
         for t in simulate(mf, env, recipe, A["spread"]):
@@ -162,10 +186,16 @@ def bevol_member_bands(instr):
                     {"open_ts": str(ts), "pts": float(t["pts"])})
         for k in per:
             per[k].append(bevol_stats(got[k]))
+            pool[k] += [x["pts"] for x in got[k]]   # register 147
     out = {}
     for k, sts in per.items():
         live = [s for s in sts if s["n"]]
         out[k] = {"members": len(sts), "members_with_rows": len(live),
+                  "pool_pts": [round(x, 2) for x in pool[k]],
+                  "pool_n": len(pool[k]),
+                  "pool_win_rate": (round(float(np.mean(
+                      [x > 0 for x in pool[k]])), 3) if pool[k]
+                      else None),
                   "n_median": (float(np.median([s["n"] for s in live]))
                                if live else 0.0)}
         for f in ("median", "win_rate"):
@@ -195,16 +225,19 @@ def bevol_cell(rows, bands):
             st["n_rows"] = sum(1 for r in sel
                                if bevol_split(r["open_ts"]) == split)
             band = (bands.get(instr) or {}).get(split)
-            st["member_band"] = band
+            st["member_band"] = ({k: v for k, v in band.items()
+                                  if k != "pool_pts"} if band else band)
+            # register 147: the bar at N = this split's own trade count
+            st["win_rate_bar"] = bevol_pooled_bar(
+                (band or {}).get("pool_pts"), st["n"])
             if split == "graded":
                 if st["n"] < BEVOL_MIN_N:
                     st["status"] = (f"PENDING — {st['n']} of "
                                     f"{BEVOL_MIN_N} qualifying trades")
                 else:
-                    wr_max = (band["win_rate"]["max"]
-                              if band and band.get("win_rate") else None)
-                    a_ok = bool(st["median"] > 0 and wr_max is not None
-                                and st["win_rate"] > wr_max)
+                    bar = st["win_rate_bar"]
+                    a_ok = bool(st["median"] > 0 and bar is not None
+                                and st["win_rate"] > bar)
                     b_ok = bool(st["pos_week_share"] is not None
                                 and st["pos_week_share"]
                                 >= BEVOL_POS_WEEKS)
@@ -401,7 +434,15 @@ def _emit(art, head):
               "below are the tape the idea was FOUND on and are never "
               "evidence. PREDICTION, fixed at registration: (a) "
               "per-trade median > 0 and win rate above its B-RANDOM "
-              "members under the identical filter and management; (b) "
+              "members under the identical filter and management — "
+              "AMENDED at register 147 (operator ruling 2026-11-28; "
+              "the original reading, the member maximum, was degenerate "
+              "at ~7-9 trades per member): the comparator is ONE "
+              "pooled B-RANDOM book per leg and the bar is the "
+              f"{BEVOL_BAR_PCTL}th percentile of win rate over "
+              f"{BEVOL_BAR_DRAWS} seeded draws of size N from it, N = "
+              "the variant's own trade count on that tape at read "
+              "time; (b) "
               f">= {int(100 * BEVOL_POS_WEEKS)}% positive weeks over "
               f"measurable weeks (>= {BEVOL_WEEK_MIN_ROWS} rows). "
               f"GRADED on forward tape from {BEVOL_FROM} at >= "
@@ -409,22 +450,24 @@ def _emit(art, head):
               "are absent until their window is spent; rows-confirm "
               "— this page never grades. Distinct paths (register "
               "113). No recipe or gate changes.", "",
+              "The discovery row's bar is printed for orientation "
+              "only; it grades nothing.", "",
               "| leg | tape | n rows (distinct) | median | win rate | "
-              "member win-rate band [min..max] | member median band "
-              "[min..max] | positive weeks | status |",
-              "|---|---|---|---|---|---|---|---|---|"]
+              "pooled random book n | pooled win rate | win-rate bar "
+              "(p95 at N) | positive weeks | status |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
         for instr, leg in art["q_bevol"].items():
             for split in ("discovery", "graded"):
                 st = leg[split]
                 b = st.get("member_band") or {}
-                bw, bm = b.get("win_rate"), b.get("median")
-                _rng = lambda d: (f"{d['min']}..{d['max']}"
-                                  if d else "—")
+                _v = lambda x: "—" if x is None else x
                 L.append(
                     f"| {instr} | {split} | {st['n_rows']} ({st['n']}) "
                     f"| {st['median'] if st['n'] else '—'} "
                     f"| {st['win_rate'] if st['n'] else '—'} "
-                    f"| {_rng(bw)} | {_rng(bm)} "
+                    f"| {b.get('pool_n', '—')} "
+                    f"| {_v(b.get('pool_win_rate'))} "
+                    f"| {_v(st.get('win_rate_bar'))} "
                     f"| {st['weeks_positive']} of "
                     f"{st['weeks_measurable']} | {st['status']} |")
         L.append("")

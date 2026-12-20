@@ -54,7 +54,12 @@ def load_and_validate(path, warn_fn=print):
     if not ts.is_monotonic_increasing:
         raise MacroCalendarError(f"{path}: timestamps not monotonically "
                                  f"non-decreasing")
-    nfp = df["name"].str.contains("Non-Farm", case=False, na=False)
+    # the anchor is the BLS Employment Situation's; the ADP private
+    # payroll print shares the words and releases at 12:15/13:15 UTC —
+    # a different release (register 141 follow-through, 2026-11-29: the
+    # ADP row failed staging validation and blocked the automatic merge)
+    nfp = (df["name"].str.contains("Non-Farm", case=False, na=False)
+           & ~df["name"].str.contains("ADP", case=False, na=False))
     for t in ts[nfp]:
         if (t.hour, t.minute) not in NFP_ANCHORS:
             raise MacroCalendarError(

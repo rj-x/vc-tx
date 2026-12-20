@@ -140,3 +140,43 @@ no future-dated entry.
 ## 2026-12-20 — AUTO-MERGE (register 141): 2 High USD/GBP/EUR row(s) staged -> live
 - 2026-12-23T13:30:00Z USD Core PCE Price Index m/m
 - 2026-12-23T13:30:00Z USD Final GDP q/q
+
+## 2026-12-20 — AUTO-MERGE (register 141): 8 High USD/GBP/EUR row(s) staged -> live
+- 2026-11-10T13:30:00Z USD CPI m/m
+- 2026-11-10T13:30:00Z USD Core CPI m/m
+- 2026-11-12T07:00:00Z GBP GDP m/m
+- 2026-11-13T13:30:00Z USD Core PPI m/m
+- 2026-11-13T13:30:00Z USD PPI m/m
+- 2026-12-04T13:30:00Z USD Average Hourly Earnings m/m
+- 2026-12-04T13:30:00Z USD Non-Farm Employment Change
+- 2026-12-04T13:30:00Z USD Unemployment Rate
+
+## 2026-12-20 — hand backfill of the week holes 2026-11-08 and 2026-11-29 (staging; feeds the 8-row auto-merge entry above)
+- Spans: Nov 8 22:30Z → Nov 14 11:00Z (98 rows) and Nov 29 23:50Z →
+  Dec 4 15:00Z (100 rows); 198 rows across all tiers. Both feed weeks
+  were never fetched; verified by hand here, the gate's two WEEK HOLE
+  warnings clear.
+- Source: operator's full-tier board screenshots (2026-12-20). Board
+  clock UTC (same board as the Dec 13 backfill; its US CPI row Nov 10
+  and NFP row Dec 4 sit at 1:30pm = 13:30Z, the NFP anchor); no
+  conversion applied.
+- Forecast/previous filled AS DISPLAYED after the fact ("previous" is
+  the revised figure where the board marks a revision).
+- 8 High USD/GBP/EUR rows went live through `macro_fetch.py --merge`
+  (entry above). Staged-only High, other currencies: JPY BOJ Gov Ueda
+  Speaks and CAD GDP m/m (Nov 30), AUD RBA Gov Bullock Speaks (Dec 1),
+  AUD GDP q/q and CHF CPI m/m (Dec 2), CAD Employment Change (Dec 4).
+- EXCLUDED, untimed (2026-09-16 precedent): G7 Meetings Day 1/2
+  (Nov 9/10); ECOFIN and Eurogroup Meetings All Day (Nov 9); French,
+  CAD and USD Bank Holidays (Nov 11); OPEC-JMMC Meetings, OPEC Meetings
+  and Spanish Parliamentary Election All Day (Nov 29, Medium); German
+  Prelim CPI m/m All Day (Nov 30, Medium); Omdia Total Vehicle Sales
+  All Day (Dec 1).
+- EXCLUDED, anomalous (same precedent): the "ADP Weekly Employment
+  Change" makeup row shown under Nov 10 with an "Oct 17th" label.
+- EXCLUDED, key collision: CAD Unemployment Rate (Dec 4 13:30Z, High)
+  shares (utc_time, name) with the USD row; staging upserts on that
+  key, so only one can be held — the USD row kept, as on 2026-11-06.
+- POSSIBLE SEAMS: Nov 10 23:50Z → Nov 11 06:00Z, and Dec 3 15:30Z →
+  Dec 4 07:45Z, fall between screenshots — any rows there are not
+  captured.

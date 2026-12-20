@@ -105,6 +105,31 @@ EXIT_EN = {
                               "against the position",
 }
 
+# register 147 (operator ruling 2026-11-28): QUESTIONS ON VARIANTS CARRY
+# THE VARIANT SLUG — a pre-registered question asked of a recipe (not of
+# a signal sentence) has no H-number; its schema home is the variant's
+# section here. Curated prose; every number cites its constant's home.
+QUESTIONS = {
+    "R-BE": (
+        ("Q1-RBE",
+         "H-number: none. Working name Q-BEVOL (register 146; amended "
+         "register 147). Does R-BE add anything beyond the regime on "
+         "nas100fut and us30fut, non-overlap sessions, when both "
+         "volatility percentiles sit above the registered level "
+         "(`vol_floor.py:BEVOL_X`; native time-of-day slots, register "
+         "140)? Prediction: (a) per-trade median above zero and win "
+         "rate above the pooled random-book bar "
+         "(`vol_floor.py:BEVOL_BAR_PCTL`, `BEVOL_BAR_DRAWS`); (b) the "
+         "registered share of positive measurable weeks "
+         "(`vol_floor.py:BEVOL_POS_WEEKS`). Graded on forward tape "
+         "from `vol_floor.py:BEVOL_FROM` at `vol_floor.py:BEVOL_MIN_N` "
+         "qualifying trades per leg; rows-confirm. Pre-registration: "
+         "`prereg_q_bevol` + `AMENDMENT_q_bevol_winrate_bar` in the "
+         "trial log. Weekly cell: `vol_floor.md`. FLAGGED post-hoc; no "
+         "recipe or gate changes."),
+    ),
+}
+
 AUTH_KEYS_SCALP = ("recipes.py:_SCALP_STAGES",
                    "trade_layer.py:SCALP_VARIANTS",
                    "trade_layer.py:SCALP_SENTENCE")
@@ -260,6 +285,8 @@ def _section(name, recipe, cfg_yaml):
         if st.get("reverse_on_exit"):
             L.append("  - reverses on exit (capability gated, "
                      "register 78)")
+    for slug, text in QUESTIONS.get(name, ()):
+        L.append(f"- **Question {slug}:** {text}")
     L.append("- **EOD:** flat at end of day if still open (native to "
              "the simulate engine; every variant)")
     keys = AUTH_KEYS_ALL + (AUTH_KEYS_SCALP if name in SCALP_VARIANTS

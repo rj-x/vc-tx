@@ -529,20 +529,63 @@ def load_ledger(path=LEDGER):
     return [json.loads(l) for l in open(path) if l.strip()]
 
 
+# register 148 (operator ruling 2026-11-28 item 2): every cell keyed on
+# an event-clock or time-of-day slot restarts its >= 6-emission clock at
+# register 140 — the first native-slot emission. (date, register)
+REBASE = ("2026-11-17", 140)
+EMISSION_CLOCK = 6            # the house >= 6-emissions rule
+_SLOT_TAGS = ("open15", "open30", "close15", "close30")
+
+
+def slot_keyed(key):
+    """A page key whose cell is defined by an auction or time-of-day
+    slot: event-clock auction cells, and every per-market WATCH / pool
+    cell (its slot dimension — 'none' included, since rows move in and
+    out of it when tags move). News and held-through cells are
+    calendar-keyed, not slot-keyed (IMPLEMENTER READING, FLAGGED)."""
+    src = key.split(":", 1)[0]
+    if src in ("pmw", "pool"):
+        return True
+    if src in ("event", "event-glint"):
+        return any(f"|{t}" in key or key.endswith(t) for t in _SLOT_TAGS)
+    return "tod" in key.split(":", 1)[-1].split("|")
+
+
+def rebase_record(ledger):
+    """The register-140 emission against the one before it, from the
+    ledger: a RE-BASING, never crossed/died."""
+    ledger = sorted(ledger, key=lambda l: l["date"])
+    at = [l for l in ledger if l["date"] >= REBASE[0]]
+    before = [l for l in ledger if l["date"] < REBASE[0]]
+    if not at or not before:
+        return None
+    a, b = set(at[0]["clearing"]), set(before[-1]["clearing"])
+    return {"date": at[0]["date"], "previous_date": before[-1]["date"],
+            "register": REBASE[1], "entered": len(a - b),
+            "left": len(b - a), "carried": len(a & b),
+            "emissions_since": len(at)}
+
+
 def delta(prev, clearing_keys, watch_keys, today):
     """(E) crossed / aged / died vs the previous emission; first-seen
-    dates ride forward."""
+    dates ride forward — except slot-keyed cells, whose clock restarts
+    at the register-140 re-basing (register 148)."""
     p_clear = set(prev.get("clearing", [])) if prev else set()
     p_watch = set(prev.get("watch", [])) if prev else set()
     first = dict((prev or {}).get("first_seen", {}))
     for k in set(clearing_keys) | set(watch_keys):
         first.setdefault(k, today)
+    for k, v in first.items():
+        if v < REBASE[0] and slot_keyed(k):
+            first[k] = min(REBASE[0], today) if today >= REBASE[0] else v
     return {"crossed": sorted(set(clearing_keys) - p_clear),
             "aged": sorted(set(clearing_keys) & p_clear),
             "died": sorted(p_clear - set(clearing_keys)),
             "watch_new": sorted(set(watch_keys) - p_watch),
             "watch_died": sorted(p_watch - set(watch_keys)),
             "first_seen": first,
+            "rebased": bool(prev and prev.get("date", "") < REBASE[0]
+                            <= today),
             "previous_date": (prev or {}).get("date")}
 
 
@@ -582,6 +625,11 @@ def build(today, prev=None):
         c["age_weeks"] = age_weeks(d["first_seen"], c["key"], today)
     for w in watch:
         w["age_weeks"] = age_weeks(d["first_seen"], w["key"], today)
+    led = [l for l in load_ledger() if l.get("date") != today]
+    d["rebase"] = rebase_record(led + [{"date": today, "clearing":
+                                        [c["key"] for c in clearing]}])
+    d["slot_keyed_clearing"] = sum(1 for c in clearing
+                                   if slot_keyed(c["key"]))
     return {"date": today, "clearing": clearing, "watch": watch,
             "forensics_watch": fwatch, "bench": bench, "parked": parked,
             "unbuilt_prereg": unbuilt_block(latest_register()),
@@ -649,9 +697,27 @@ def _emit(art, head):
         return s + (f"; … (+{len(ks) - cap} more, in insights.json)"
                     if len(ks) > cap else "")
     founding = d["previous_date"] is None
+    rb = d.get("rebase")
     L += ["", f"## E. DELTA since {d['previous_date'] or 'the founding emission'}",
-          "",
-          f"- CROSSED (clearing now, not last emission): {len(d['crossed'])}"
+          ""]
+    if rb:
+        L += [f"- RE-BASED at register {rb['register']} (operator ruling "
+              f"2026-11-28, register 148): the {rb['date']} emission was "
+              "the first on native-zone slots, and it also carried a "
+              "longer tape and calendar. Against "
+              f"{rb['previous_date']} it reads **re-based** — "
+              f"{rb['entered']} keys entered, {rb['left']} left, "
+              f"{rb['carried']} carried — never crossed/died. Every "
+              "slot-keyed cell (event-clock auction cells; per-market "
+              "WATCH and pool cells) restarted its emission clock there: "
+              f"{min(rb['emissions_since'], EMISSION_CLOCK)} of "
+              f"{EMISSION_CLOCK} emissions on the native clock; "
+              f"{d.get('slot_keyed_clearing', 0)} slot-keyed keys clear "
+              "today."]
+    if d.get("rebased"):
+        L += ["- THIS emission is the re-basing: the three counts below "
+              "read ENTERED / CARRIED / LEFT, not crossed / aged / died."]
+    L += [f"- CROSSED (clearing now, not last emission): {len(d['crossed'])}"
           + (" — founding emission: every key is CROSSED by construction "
              "(keys in insights.json)" if founding else _keys(d["crossed"])),
           f"- AGED (clearing both emissions): {len(d['aged'])}"

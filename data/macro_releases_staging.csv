@@ -1063,6 +1063,104 @@ utc_time,currency,impact,name,forecast,previous
 2026-11-06T18:00:00Z,USD,Low,FOMC Member Daly Speaks,,
 2026-11-06T20:00:00Z,USD,Low,Consumer Credit m/m,13.4B,8.3B
 2026-11-06T21:45:00Z,NZD,High,Parliamentary Elections,,
+2026-11-08T22:30:00Z,AUD,Low,RBA Assist Gov Hunter Speaks,,
+2026-11-09T01:30:00Z,CNY,Low,CPI y/y,0.8%,0.9%
+2026-11-09T01:30:00Z,CNY,Low,PPI y/y,5.3%,5.0%
+2026-11-09T05:00:00Z,JPY,Low,Leading Indicators,116.7%,118.0%
+2026-11-09T07:00:00Z,EUR,Low,German Trade Balance,19.2B,17.9B
+2026-11-09T09:30:00Z,EUR,Low,Sentix Investor Confidence,2.1,2.7
+2026-11-09T13:40:00Z,USD,Low,FOMC Member Bowman Speaks,,
+2026-11-09T15:00:00Z,USD,Low,FOMC Member Goolsbee Speaks,,
+2026-11-09T15:00:00Z,USD,Low,Final Wholesale Inventories m/m,0.6%,0.6%
+2026-11-09T17:15:00Z,USD,Low,FOMC Member Barkin Speaks,,
+2026-11-09T17:25:00Z,GBP,Medium,BOE Gov Bailey Speaks,,
+2026-11-09T23:30:00Z,AUD,Low,Westpac Consumer Sentiment,,-4.7%
+2026-11-09T23:30:00Z,JPY,Low,Household Spending y/y,-3.1%,-3.1%
+2026-11-09T23:50:00Z,JPY,Low,BOJ Summary of Opinions,,
+2026-11-09T23:50:00Z,JPY,Low,Bank Lending y/y,5.4%,5.2%
+2026-11-09T23:50:00Z,JPY,Low,Current Account,2.81T,2.91T
+2026-11-10T00:01:00Z,GBP,Low,BRC Retail Sales Monitor y/y,1.2%,1.0%
+2026-11-10T00:30:00Z,AUD,Low,NAB Business Confidence,,-14
+2026-11-10T02:32:00Z,CNY,Low,USD-Denominated Trade Balance,126.5B,133.5B
+2026-11-10T02:33:00Z,CNY,Low,Trade Balance,855B,906B
+2026-11-10T03:35:00Z,JPY,Low,30-y Bond Auction,,4.11|3.9
+2026-11-10T05:00:00Z,JPY,Low,Economy Watchers Sentiment,47.1,47.0
+2026-11-10T08:30:00Z,GBP,Low,MPC Member Breeden Speaks,,
+2026-11-10T09:00:00Z,USD,Medium,FOMC Member Waller Speaks,,
+2026-11-10T10:02:00Z,GBP,Low,30-y Bond Auction,,5.52|3.8
+2026-11-10T11:00:00Z,USD,Low,NFIB Small Business Index,98.0,97.9
+2026-11-10T12:30:00Z,GBP,Low,MPC Member Lombardelli Speaks,,
+2026-11-10T13:15:00Z,USD,Low,ADP Weekly Employment Change,,19.5K
+2026-11-10T13:30:00Z,USD,High,CPI m/m,0.3%,0.6%
+2026-11-10T13:30:00Z,USD,High,Core CPI m/m,0.2%,0.3%
+2026-11-10T15:50:00Z,USD,Low,FOMC Member Logan Speaks,,
+2026-11-10T18:01:00Z,USD,Low,10-y Bond Auction,,5.30|2.8
+2026-11-10T18:30:00Z,CAD,Low,BOC Summary of Deliberations,,
+2026-11-10T18:30:00Z,GBP,Low,MPC Member Pill Speaks,,
+2026-11-10T18:30:00Z,USD,Low,FOMC Member Schmid Speaks,,
+2026-11-10T20:30:00Z,USD,Low,FOMC Member Bowman Speaks,,
+2026-11-10T21:30:00Z,USD,Low,API Weekly Statistical Bulletin,,
+2026-11-10T23:30:00Z,USD,Low,FOMC Member Bowman Speaks,,
+2026-11-10T23:30:00Z,USD,Low,FOMC Member Paulson Speaks,,
+2026-11-10T23:50:00Z,JPY,Low,M2 Money Stock y/y,2.1%,1.9%
+2026-11-11T06:00:00Z,JPY,Low,Prelim Machine Tool Orders y/y,,60.4%
+2026-11-11T07:00:00Z,EUR,Low,German Final CPI m/m,-0.2%,-0.2%
+2026-11-11T08:15:00Z,EUR,Low,German Buba President Nagel Speaks,,
+2026-11-11T09:00:00Z,EUR,Low,Italian Industrial Production m/m,0.7%,-1.2%
+2026-11-11T09:45:00Z,EUR,Medium,ECB President Lagarde Speaks,,
+2026-11-11T10:35:00Z,EUR,Low,German 30-y Bond Auction,,3.80|1.4
+2026-11-11T21:45:00Z,NZD,Low,Visitor Arrivals m/m,,3.0%
+2026-11-11T23:50:00Z,JPY,Low,PPI y/y,6.5%,6.8%
+2026-11-12T00:00:00Z,AUD,Low,MI Inflation Expectations,,5.3%
+2026-11-12T00:01:00Z,GBP,Low,RICS House Price Balance,-33%,-34%
+2026-11-12T07:00:00Z,GBP,Low,Construction Output m/m,0.0%,-0.5%
+2026-11-12T07:00:00Z,GBP,High,GDP m/m,0.0%,0.0%
+2026-11-12T07:00:00Z,GBP,Low,Goods Trade Balance,-19.2B,-19.6B
+2026-11-12T07:00:00Z,GBP,Low,Index of Services 3m/3m,0.9%,0.9%
+2026-11-12T07:00:00Z,GBP,Low,Industrial Production m/m,-0.4%,0.7%
+2026-11-12T07:00:00Z,GBP,Low,Manufacturing Production m/m,-0.5%,0.7%
+2026-11-12T07:00:00Z,GBP,Low,Prelim Business Investment q/q,0.4%,1.8%
+2026-11-12T07:00:00Z,GBP,Medium,Prelim GDP q/q,0.7%,0.5%
+2026-11-12T09:00:00Z,EUR,Low,ECB Economic Bulletin,,
+2026-11-12T13:30:00Z,CAD,Low,Building Permits m/m,-4.0%,7.6%
+2026-11-12T13:30:00Z,USD,Low,FOMC Member Hammack Speaks,,
+2026-11-12T13:30:00Z,USD,Medium,Unemployment Claims,194K,191K
+2026-11-12T15:00:00Z,USD,Low,Existing Home Sales,3.89M,3.97M
+2026-11-12T15:00:00Z,USD,Low,FOMC Member Barr Speaks,,
+2026-11-12T15:30:00Z,AUD,Low,CB Leading Index m/m,,-0.5%
+2026-11-12T16:15:00Z,USD,Low,FOMC Member Goolsbee Speaks,,
+2026-11-12T17:00:00Z,USD,Low,Crude Oil Inventories,-0.6M,-0.9M
+2026-11-12T17:30:00Z,EUR,Low,German Buba President Nagel Speaks,,
+2026-11-12T18:01:00Z,USD,Low,30-y Bond Auction,,5.62|2.5
+2026-11-12T18:10:00Z,USD,Low,FOMC Member Daly Speaks,,
+2026-11-12T18:30:00Z,USD,Low,FOMC Member Schmid Speaks,,
+2026-11-12T19:00:00Z,USD,Low,Federal Budget Balance,-298.6B,-26.9B
+2026-11-12T19:30:00Z,EUR,Medium,ECB President Lagarde Speaks,,
+2026-11-12T21:30:00Z,NZD,Low,BusinessNZ Manufacturing Index,,56.3
+2026-11-12T23:30:00Z,USD,Low,FOMC Member Williams Speaks,,
+2026-11-13T07:00:00Z,EUR,Low,German WPI m/m,0.4%,1.9%
+2026-11-13T07:30:00Z,CHF,Low,PPI m/m,0.2%,0.3%
+2026-11-13T07:45:00Z,EUR,Low,French Final CPI m/m,0.4%,0.4%
+2026-11-13T09:00:00Z,CNY,Low,M2 Money Supply y/y,7.2%,7.2%
+2026-11-13T09:00:00Z,CNY,Low,New Loans,80B,1080B
+2026-11-13T09:00:00Z,EUR,Low,Italian Trade Balance,2.84B,1.82B
+2026-11-13T10:00:00Z,EUR,Low,Flash Employment Change q/q,0.2%,0.1%
+2026-11-13T10:00:00Z,EUR,Low,Flash GDP q/q,0.4%,0.4%
+2026-11-13T10:00:00Z,EUR,Low,Trade Balance,-4.5B,-7.8B
+2026-11-13T13:30:00Z,CAD,Low,Manufacturing Sales m/m,0.1%,1.8%
+2026-11-13T13:30:00Z,CAD,Low,Wholesale Sales m/m,0.5%,-1.4%
+2026-11-13T13:30:00Z,USD,High,Core PPI m/m,0.3%,0.8%
+2026-11-13T13:30:00Z,USD,High,PPI m/m,0.4%,1.4%
+2026-11-13T14:10:00Z,USD,Low,FOMC Member Collins Speaks,,
+2026-11-13T14:30:00Z,GBP,Low,CB Leading Index m/m,,0.1%
+2026-11-13T14:40:00Z,USD,Low,FOMC Member Logan Speaks,,
+2026-11-13T15:30:00Z,USD,Low,Natural Gas Storage,65B,77B
+2026-11-13T15:50:00Z,USD,Low,FOMC Member Bowman Speaks,,
+2026-11-13T16:00:00Z,EUR,Low,German Buba President Nagel Speaks,,
+2026-11-13T17:00:00Z,USD,Low,FOMC Member Daly Speaks,,
+2026-11-13T21:00:00Z,USD,Low,FOMC Financial Stability Report,,
+2026-11-14T00:00:00Z,USD,Low,FOMC Member Jefferson Speaks,,
+2026-11-14T11:00:00Z,GBP,Low,MPC Member Greene Speaks,,
 2026-11-15T21:30:00Z,NZD,Low,BusinessNZ Services Index,,50.9
 2026-11-15T23:50:00Z,JPY,Low,Prelim GDP Price Index y/y,2.6%,2.6%
 2026-11-15T23:50:00Z,JPY,Low,Prelim GDP q/q,0.1%,0.3%
@@ -1259,6 +1357,106 @@ utc_time,currency,impact,name,forecast,previous
 2026-11-27T13:30:00Z,CAD,Low,Current Account,9.5B,8.8B
 2026-11-27T13:30:00Z,USD,Low,Goods Trade Balance,-135.9B,-134.9B
 2026-11-27T13:30:00Z,USD,Low,Prelim Wholesale Inventories m/m,0.5%,0.6%
+2026-11-29T23:50:00Z,JPY,Low,Prelim Industrial Production m/m,2.0%,2.0%
+2026-11-29T23:50:00Z,JPY,Low,Retail Sales y/y,2.7%,2.4%
+2026-11-30T00:00:00Z,AUD,Low,MI Inflation Gauge m/m,,0.5%
+2026-11-30T00:00:00Z,NZD,Low,ANZ Business Confidence,,52.5
+2026-11-30T00:30:00Z,AUD,Low,Company Operating Profits q/q,1.4%,3.2%
+2026-11-30T00:30:00Z,AUD,Low,Household Spending m/m,0.3%,0.5%
+2026-11-30T00:30:00Z,AUD,Low,Private Sector Credit m/m,0.5%,0.6%
+2026-11-30T01:05:00Z,JPY,High,BOJ Gov Ueda Speaks,,
+2026-11-30T01:30:00Z,CNY,Low,Manufacturing PMI,49.4,49.3
+2026-11-30T01:30:00Z,CNY,Low,Non-Manufacturing PMI,49.6,49.7
+2026-11-30T05:00:00Z,JPY,Low,Housing Starts y/y,-6.8%,-2.7%
+2026-11-30T07:00:00Z,EUR,Low,German Import Prices m/m,1.3%,2.1%
+2026-11-30T07:00:00Z,EUR,Low,German Retail Sales m/m,1.5%,-1.8%
+2026-11-30T08:00:00Z,CHF,Low,GDP q/q,0.2%,1.7%
+2026-11-30T08:00:00Z,CHF,Low,KOF Economic Barometer,107.9,107.6
+2026-11-30T09:30:00Z,GBP,Low,M4 Money Supply m/m,0.2%,0.0%
+2026-11-30T09:30:00Z,GBP,Low,Mortgage Approvals,53K,54K
+2026-11-30T09:32:00Z,GBP,Low,Net Lending to Individuals m/m,5.6B,5.7B
+2026-11-30T10:00:00Z,EUR,Low,Italian Prelim CPI m/m,-0.2%,1.0%
+2026-11-30T13:30:00Z,CAD,High,GDP m/m,-0.1%,0.0%
+2026-11-30T14:30:00Z,EUR,Medium,ECB President Lagarde Speaks,,
+2026-11-30T14:45:00Z,USD,Low,Chicago PMI,54.2,55.3
+2026-11-30T16:30:00Z,EUR,Medium,ECB President Lagarde Speaks,,
+2026-11-30T23:30:00Z,JPY,Low,Unemployment Rate,2.4%,2.4%
+2026-11-30T23:50:00Z,JPY,Low,Capital Spending q/y,4.2%,1.6%
+2026-12-01T00:01:00Z,GBP,Low,BRC Shop Price Index y/y,2.3%,2.1%
+2026-12-01T00:30:00Z,AUD,Low,Building Approvals m/m,-3.8%,3.4%
+2026-12-01T00:30:00Z,AUD,Low,Current Account,-25.5B,-32.8B
+2026-12-01T00:30:00Z,JPY,Low,Final Manufacturing PMI,53.7,53.7
+2026-12-01T01:45:00Z,CNY,Low,RatingDog Manufacturing PMI,51.4,52.0
+2026-12-01T05:30:00Z,AUD,Low,Commodity Prices y/y,,13.9%
+2026-12-01T07:00:00Z,GBP,Low,Nationwide HPI m/m,-0.2%,-0.1%
+2026-12-01T07:30:00Z,CHF,Low,Retail Sales y/y,1.8%,2.0%
+2026-12-01T08:15:00Z,AUD,High,RBA Gov Bullock Speaks,,
+2026-12-01T08:15:00Z,EUR,Low,Spanish Manufacturing PMI,52.5,52.2
+2026-12-01T08:30:00Z,CHF,Low,Manufacturing PMI,56.2,56.7
+2026-12-01T08:45:00Z,EUR,Low,Italian Manufacturing PMI,50.0,49.4
+2026-12-01T08:50:00Z,EUR,Low,French Final Manufacturing PMI,47.9,47.9
+2026-12-01T08:55:00Z,EUR,Low,German Final Manufacturing PMI,55.0,55.0
+2026-12-01T08:55:00Z,GBP,Low,MPC Member Pill Speaks,,
+2026-12-01T09:00:00Z,EUR,Low,Final Manufacturing PMI,52.9,52.9
+2026-12-01T09:30:00Z,GBP,Low,Final Manufacturing PMI,52.7,52.7
+2026-12-01T10:00:00Z,EUR,Medium,CPI Flash Estimate y/y,3.8%,4.0%
+2026-12-01T10:00:00Z,EUR,Medium,Core CPI Flash Estimate y/y,2.6%,2.6%
+2026-12-01T12:50:00Z,GBP,Low,MPC Member Breeden Speaks,,
+2026-12-01T14:13:00Z,NZD,Low,GDT Price Index,,0.0%
+2026-12-01T14:30:00Z,CAD,Low,Manufacturing PMI,,49.6
+2026-12-01T14:45:00Z,USD,Low,Final Manufacturing PMI,54.5,54.5
+2026-12-01T15:00:00Z,USD,Low,Construction Spending m/m,0.7%,-1.2%
+2026-12-01T15:00:00Z,USD,Low,FOMC Member Bowman Speaks,,
+2026-12-01T15:00:00Z,USD,Medium,ISM Manufacturing PMI,55.0,55.5
+2026-12-01T15:00:00Z,USD,Low,ISM Manufacturing Prices,71.4,75.2
+2026-12-01T15:00:00Z,USD,Medium,JOLTS Job Openings,7.44M,7.53M
+2026-12-01T15:02:00Z,USD,Low,RCM/TIPP Economic Optimism,49.3,48.5
+2026-12-01T21:30:00Z,USD,Low,API Weekly Statistical Bulletin,,
+2026-12-01T21:45:00Z,NZD,Low,Building Consents m/m,,-8.0%
+2026-12-01T21:45:00Z,NZD,Low,Overseas Trade Index q/q,3.1%,-8.7%
+2026-12-01T23:50:00Z,JPY,Low,Monetary Base y/y,-11.2%,-13.6%
+2026-12-02T00:30:00Z,AUD,High,GDP q/q,0.5%,0.5%
+2026-12-02T05:00:00Z,JPY,Low,Consumer Confidence,34.6,35.0
+2026-12-02T07:30:00Z,CHF,High,CPI m/m,-0.2%,0.2%
+2026-12-02T07:45:00Z,EUR,Low,French Gov Budget Balance,,-159.2B
+2026-12-02T08:00:00Z,EUR,Low,Spanish Unemployment Change,14.2K,43.1K
+2026-12-02T08:40:00Z,EUR,Medium,ECB President Lagarde Speaks,,
+2026-12-02T09:00:00Z,EUR,Low,Italian Monthly Unemployment Rate,6.3%,6.4%
+2026-12-02T10:00:00Z,EUR,Low,Unemployment Rate,6.5%,6.5%
+2026-12-02T10:05:00Z,GBP,Low,MPC Member Mann Speaks,,
+2026-12-02T13:15:00Z,USD,Low,ADP Non-Farm Employment Change,80K,67K
+2026-12-02T15:30:00Z,USD,Low,Crude Oil Inventories,1.0M,1.1M
+2026-12-03T00:00:00Z,NZD,Low,ANZ Commodity Prices m/m,,0.6%
+2026-12-03T00:30:00Z,AUD,Low,Goods Trade Balance,1.55B,2.78B
+2026-12-03T01:45:00Z,CNY,Low,RatingDog Services PMI,50.7,50.8
+2026-12-03T03:35:00Z,JPY,Low,10-y Bond Auction,,2.77|3.2
+2026-12-03T08:15:00Z,EUR,Low,Spanish Services PMI,56.1,57.2
+2026-12-03T08:45:00Z,EUR,Low,Italian Services PMI,51.8,52.0
+2026-12-03T08:50:00Z,EUR,Low,French Final Services PMI,46.6,46.6
+2026-12-03T08:55:00Z,EUR,Low,German Final Services PMI,54.0,54.0
+2026-12-03T09:00:00Z,EUR,Medium,ECB President Lagarde Speaks,,
+2026-12-03T09:00:00Z,EUR,Low,Final Services PMI,51.2,51.2
+2026-12-03T09:30:00Z,GBP,Low,Final Services PMI,52.0,52.0
+2026-12-03T10:00:00Z,EUR,Low,PPI m/m,1.5%,2.6%
+2026-12-03T10:30:00Z,USD,Low,Challenger Job Cuts y/y,,-71.3%
+2026-12-03T13:30:00Z,CAD,Low,Labor Productivity q/q,-0.3%,1.2%
+2026-12-03T13:30:00Z,USD,Low,Unemployment Claims,192K,191K
+2026-12-03T14:45:00Z,USD,Low,Final Services PMI,54.7,54.7
+2026-12-03T15:00:00Z,USD,Low,Factory Orders m/m,0.4%,2.0%
+2026-12-03T15:00:00Z,USD,Medium,ISM Services PMI,54.6,54.5
+2026-12-03T15:30:00Z,USD,Low,Natural Gas Storage,-22B,-24B
+2026-12-04T07:45:00Z,EUR,Low,French Industrial Production m/m,0.2%,-0.6%
+2026-12-04T09:30:00Z,GBP,Low,Construction PMI,44.2,43.6
+2026-12-04T10:00:00Z,EUR,Low,Italian Retail Sales m/m,0.1%,0.1%
+2026-12-04T10:00:00Z,EUR,Low,Retail Sales m/m,0.3%,-0.7%
+2026-12-04T13:30:00Z,CAD,High,Employment Change,19.2K,-4.7K
+2026-12-04T13:30:00Z,USD,High,Average Hourly Earnings m/m,0.3%,0.4%
+2026-12-04T13:30:00Z,USD,High,Non-Farm Employment Change,92K,144K
+2026-12-04T13:30:00Z,USD,High,Unemployment Rate,4.1%,4.1%
+2026-12-04T14:30:00Z,EUR,Low,German Buba President Nagel Speaks,,
+2026-12-04T15:00:00Z,CAD,Low,Ivey PMI,57.5,58.3
+2026-12-04T15:00:00Z,USD,Medium,Prelim UoM Consumer Sentiment,53.4,51.5
+2026-12-04T15:00:00Z,USD,Medium,Prelim UoM Inflation Expectations,,3.7%
 2026-12-07T00:29:00Z,AUD,Low,ANZ Job Advertisements m/m,,2.2%
 2026-12-07T00:30:00Z,AUD,Low,ANZ Job Advertisements m/m,,4.1%
 2026-12-07T05:00:00Z,JPY,Low,Leading Indicators,117.0%,116.4%

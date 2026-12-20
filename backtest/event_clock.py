@@ -87,7 +87,9 @@ VERIFIED_EMPTY = (("2026-08-20", "2026-08-22"),)   # calendar log, dated
 # from news cells (the register-104 coverage rule: unverified gaps
 # exclude), until a dated entry in data/macro_releases_log.md moves the
 # span to VERIFIED_EMPTY or supplies its rows
-UNVERIFIED_GAPS = (("2026-11-08", "2026-11-14"),)  # feed week, unfetched
+UNVERIFIED_GAPS = (("2026-11-08", "2026-11-14"),   # feed weeks, unfetched
+                   ("2026-11-29", "2026-12-05"))   # (second hole, found
+#                                                    2026-12-20)
 SCALP_ARMS = ("R-SCALP-H" + str(6), "R-SCALP-H" + str(6) + "-REF")
 REACH_REASONS = ("target", "target_gap")
 STOP_REASONS = ("stop", "stop_gap")

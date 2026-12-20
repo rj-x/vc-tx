@@ -180,6 +180,14 @@ class _TagRecorder:
         engine.exec_pipe.on_close = observed
 
 
+# operator ruling 2026-11-28 item 6b (register 149): cells whose
+# B-RANDOM member TRADES are kept (not only member medians), so a
+# sitting package can cut the band to the cell's own filter and tape —
+# here Q2-H11's London-only floor. (instrument, variant, session)
+MEMBER_ROW_CELLS = (("ger40fut", "R-NEXIT-EARLY", "london"),)
+MEMBER_ROWS = {}        # "instr|variant|session" -> [[(entry_ts, pts, atr)]]
+
+
 def run_instrument(instr):
     cfg = make_cfg({"session_model.extended_hours": True,
                     "session_model.ladder": True,
@@ -337,6 +345,13 @@ def run_instrument(instr):
                         for a in [atr_of(t["entry_ts"])] if a]
                 if vals:
                     meds.append(float(np.median(vals)))
+                for _i, _v, _s in MEMBER_ROW_CELLS:
+                    if (_i, _v) == (instr, variant) and bname == "B-RANDOM":
+                        MEMBER_ROWS.setdefault(
+                            f"{_i}|{_v}|{_s}", []).append(
+                            [[str(t["entry_ts"]), round(float(t["pts"]), 2),
+                              atr_of(t["entry_ts"])]
+                             for t in bt if t["session"] == _s])
                 by_s = {}
                 for t in bt:
                     by_s.setdefault(t["session"], []).append(t["pts"])
@@ -488,7 +503,13 @@ def main():
         _json.dump({"NOTE": ("per-variant per-session baseline member "
                              "MEDIAN PTS (register 80: session-scoped "
                              "floors for the journal field survey)"),
-                    "floors": floor_sess}, f, indent=1)
+                    "floors": floor_sess,
+                    "MEMBER_ROWS_NOTE": (
+                        "B-RANDOM member trades for the cells in "
+                        "trade_layer.MEMBER_ROW_CELLS: per member, "
+                        "[entry_ts, pts, atr15] (ex-lockbox, sealed "
+                        "fires never drawn)"),
+                    "member_rows": MEMBER_ROWS}, f, indent=1)
     print(f"trade journal -> {TRADES_CSV} ({len(rows)} trades, "
           f"{len(VARIANTS)} variants) + {WEEKLY_CSV} + {GRADES_CSV}")
 

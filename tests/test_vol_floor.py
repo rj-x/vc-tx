@@ -97,3 +97,39 @@ def test_q_bevol_predicate_split_and_weeks(tmp_path):
     assert "clause_a" not in cell["us30fut"]["graded"]
     assert cell["nas100fut"]["graded"]["n"] == 0
     assert cell["us30fut"]["discovery"]["n"] == 0
+
+
+def test_q_bevol_pooled_bar_register_147():
+    """Register 147 (AMENDMENT_q_bevol_winrate_bar): clause (a)'s
+    comparator is the pooled random book — the 95th percentile of win
+    rate over 1000 seeded draws of size N; deterministic, bounded,
+    None on an empty side; and the clause reads strictly above it."""
+    from backtest.vol_floor import (BEVOL_BAR_DRAWS, BEVOL_BAR_PCTL,
+                                    BEVOL_MIN_N, bevol_cell,
+                                    bevol_pooled_bar)
+    assert (BEVOL_BAR_DRAWS, BEVOL_BAR_PCTL) == (1000, 95)
+    pool = [1.0] * 50 + [-1.0] * 50
+    bar = bevol_pooled_bar(pool, 30)
+    assert bar == bevol_pooled_bar(pool, 30)          # twin-run
+    assert 0.5 < bar < 0.8                            # above the mean
+    assert bevol_pooled_bar(pool, 300) < bar          # tightens with N
+    assert bevol_pooled_bar([], 30) is None
+    assert bevol_pooled_bar(pool, 0) is None
+    assert bevol_pooled_bar([1.0] * 9, 30) == 1.0     # small pool is fine
+
+    def rows(win_every):
+        return [{"instrument": "us30fut", "variant": "R-BE",
+                 "window": "forward", "session": "ny_only",
+                 "atr_pctl": 99.0, "atr_pctl_tod": 99.0,
+                 "open_ts": f"2026-12-{15 + i // 10:02d} "
+                            f"15:{i % 60:02d}:00+00:00",
+                 "pts": 4.0 if i % win_every else -1.0,
+                 "path": f"p{i}"} for i in range(BEVOL_MIN_N)]
+    bands = {"us30fut": {"graded": {"pool_pts": pool, "pool_n": 100,
+                                    "pool_win_rate": 0.5}}}
+    g = bevol_cell(rows(10), bands)["us30fut"]["graded"]
+    assert g["win_rate"] == 0.9 and g["win_rate_bar"] == bar
+    assert g["clause_a"] is True
+    assert "pool_pts" not in g["member_band"]
+    g = bevol_cell(rows(2), bands)["us30fut"]["graded"]   # 50% wins
+    assert g["clause_a"] is False

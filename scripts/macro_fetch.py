@@ -19,9 +19,10 @@ Operational contract:
   (log, exit nonzero, never write). Exactly one request per run, one retry
   via the mirror on failure — nothing more aggressive.
 - Writes data/macro_releases_staging.csv, then AUTO-MERGES High-impact
-  USD/GBP rows into the live file with a dated merge-log entry
+  USD/GBP/EUR rows into the live file with a dated merge-log entry
   (register 141, amending register 104 part 3: the human gate lapsed
-  twice and was the wrong design). Every other currency and tier stays
+  twice and was the wrong design; EUR joined by the 2026-11-28 ruling,
+  logged as a redefinition under 141). Every other currency and tier stays
   staged; a hand merge of those remains the operator's call.
 
 Usage: venv/bin/python scripts/macro_fetch.py           # fetch + merge
@@ -64,11 +65,15 @@ LIVE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 
 MERGE_LOG = os.path.join(os.path.dirname(LIVE), "macro_releases_log.md")
 AUTO_MERGE_IMPACT = "High"              # register 141: what merges itself
-AUTO_MERGE_CCY = ("USD", "GBP")
+# register 141 REDEFINITION (operator ruling 2026-11-28 item 4): EUR
+# joins the automatic set. Before it, EUR High rows reached the live
+# file only by the operator's hand merges (first on 2026-09-16).
+AUTO_MERGE_CCY = ("USD", "GBP", "EUR")
+AUTO_MERGE_LABEL = "/".join(AUTO_MERGE_CCY)
 
 
 def _pending(live, st):
-    """Staged rows the automatic gate owns (High x USD/GBP) that the
+    """Staged rows the automatic gate owns (High x AUTO_MERGE_CCY) that the
     live file does not hold, keyed on (utc_time, name)."""
     have = set(zip(live["utc_time"], live["name"]))
     m = ((st["impact"] == AUTO_MERGE_IMPACT)
@@ -112,7 +117,7 @@ def auto_merge(live_path=LIVE, staging_path=None, log_path=MERGE_LOG,
     if log_path:
         with open(log_path, "a") as f:
             f.write(f"\n## {now:%Y-%m-%d} — AUTO-MERGE (register 141): "
-                    f"{len(rows)} High USD/GBP row(s) staged -> live\n")
+                    f"{len(rows)} High {AUTO_MERGE_LABEL} row(s) staged -> live\n")
             for r in rows:
                 f.write(f"- {r['utc_time']} {r['currency']} "
                         f"{r['name']}\n")
@@ -166,7 +171,7 @@ def calendar_gate(live_path=LIVE, staging_path=None, now=None):
     pend = _pending(live, st)
     if len(pend):
         rc = 1
-        msgs.append(f"!!! UNMERGED HIGH USD/GBP: {len(pend)} staged "
+        msgs.append(f"!!! UNMERGED HIGH {AUTO_MERGE_LABEL}: {len(pend)} staged "
                     "row(s) not in the live calendar — the automatic "
                     "merge did not run; run scripts/macro_fetch.py "
                     "--merge")
@@ -188,7 +193,7 @@ def calendar_gate(live_path=LIVE, staging_path=None, now=None):
         n_staged = int((pd.to_datetime(st["utc_time"], utc=True)
                         > live_max).sum())
         msgs.append(f"calendar ok: live max {live_max:%Y-%m-%dT%H:%MZ}; "
-                    "High USD/GBP merged automatically; "
+                    f"High {AUTO_MERGE_LABEL} merged automatically; "
                     f"{n_staged} later row(s) staged-only by design")
     return rc, msgs
 
@@ -201,7 +206,8 @@ def main():
         sys.exit(rc)
     if "--merge" in sys.argv:           # merge what is staged, no fetch
         rows = auto_merge()
-        print(f"auto-merge: {len(rows)} High USD/GBP row(s) -> live")
+        print(f"auto-merge: {len(rows)} High {AUTO_MERGE_LABEL} row(s) "
+              "-> live")
         sys.exit(0)
     data = None
     for url in (PRIMARY, MIRROR):           # one request + one mirror retry
@@ -249,7 +255,8 @@ def main():
         for _, r in g.iterrows():
             print(f"    {r['utc_time']} {r['name'][:60]}")
     rows = auto_merge()                     # register 141
-    print(f"\nAUTO-MERGE (register 141): {len(rows)} High USD/GBP row(s) "
+    print(f"\nAUTO-MERGE (register 141): {len(rows)} High "
+          f"{AUTO_MERGE_LABEL} row(s) "
           "-> data/macro_releases.csv (logged in "
           "data/macro_releases_log.md); other currencies and tiers stay "
           "staged.")

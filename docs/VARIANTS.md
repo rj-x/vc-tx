@@ -32,6 +32,7 @@ Terms: [GLOSSARY.md](GLOSSARY.md). Regenerated every Part C run (register 116). 
 - **Stage 2 (from arming, to exit):**
   - stop: tighter-of, ratchet-only — 2.5×ATR(15min) protective stop; stop to entry (breakeven)
   - target: no target — ride until an exit condition, the stop or EOD
+- **Question Q1-RBE:** H-number: none. Working name Q-BEVOL (register 146; amended register 147). Does R-BE add anything beyond the regime on nas100fut and us30fut, non-overlap sessions, when both volatility percentiles sit above the registered level (`vol_floor.py:BEVOL_X`; native time-of-day slots, register 140)? Prediction: (a) per-trade median above zero and win rate above the pooled random-book bar (`vol_floor.py:BEVOL_BAR_PCTL`, `BEVOL_BAR_DRAWS`); (b) the registered share of positive measurable weeks (`vol_floor.py:BEVOL_POS_WEEKS`). Graded on forward tape from `vol_floor.py:BEVOL_FROM` at `vol_floor.py:BEVOL_MIN_N` qualifying trades per leg; rows-confirm. Pre-registration: `prereg_q_bevol` + `AMENDMENT_q_bevol_winrate_bar` in the trial log. Weekly cell: `vol_floor.md`. FLAGGED post-hoc; no recipe or gate changes.
 - **EOD:** flat at end of day if still open (native to the simulate engine; every variant)
 - **Authority:** `recipes.py:RECIPE_SETS`, `recipes.py:RECIPE_SET_VERSION` (trails in the appendix)
 
