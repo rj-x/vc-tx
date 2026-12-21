@@ -2,107 +2,112 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_capture_study, register 88 item 4). THE QUESTION: when a trade has shown +X, what protection maximizes kept-points per family x session x tape-character? MOTIVATING OBSERVATION: the register-87 breakeven continent split (+2.9k EU / -15.8k US at rung 0.25). EXPECTED OUTCOME, stated at commissioning: SCOPED POLICIES, NOT UNIVERSAL RULES — and no policy registers without its own Q-number and forward grade. STATISTIC SHAPES (74-B): per-policy per-cell net-delta vs the B-RANDOM member band under the identical policy (floor pattern); tape differentiation = field count vs permutation null (100 pinned seeds; gap >= 5 pts per trade, threshold FLAGGED). Base = the R-NOTRAIL slice ex-lockbox (7861 trades). Settled arming, touch fills (register-87 conventions). ° = n<25.
+Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_capture_study, register 88 item 4). THE QUESTION: when a trade has shown +X, what protection maximizes kept-points per family x session x tape-character? MOTIVATING OBSERVATION: the register-87 breakeven continent split (+2.9k EU / -15.8k US at rung 0.25). EXPECTED OUTCOME, stated at commissioning: SCOPED POLICIES, NOT UNIVERSAL RULES — and no policy registers without its own Q-number and forward grade. STATISTIC SHAPES (74-B): per-policy per-cell net-delta vs the B-RANDOM member band under the identical policy (floor pattern); tape differentiation = field count vs permutation null (100 pinned seeds; gap >= 5 pts per trade, threshold FLAGGED). Base = the R-NOTRAIL slice ex-lockbox (9246 trades). Settled arming, touch fills (register-87 conventions). ° = n<25.
 
-## ger40fut (1828 base trades)
+## ger40fut (2161 base trades)
 
-**Luck budget:** 0 measurable quiet/loud pairs differentiate at >= 5 pts/trade vs null median 0 / p95 0 (percentile 0.0).
+**Luck budget:** 1 measurable quiet/loud pairs differentiate at >= 5 pts/trade vs null median 1 / p95 1 (percentile 16.0).
 
 ### Policy totals (net delta vs actual, all base trades; floor = member band)
 
 | policy | net delta | floor med (min..max) |
 |---|---|---|
-| BE@0.25 | -12113.4 | -1229.5 (-4854.4..1553.2) |
-| BE@0.5 | -9410.9 | -1293.7 (-4690.6..3170.5) |
-| BE@1 | -7954.6 | -959.8 (-4378.6..1512.7) |
-| BE@1.5 | -9239.6 | -1037.8 (-2744.5..1300.4) |
-| TRAIL-0.5-0.5 | -13488.1 | -1278.2 (-4926.0..2887.0) |
-| TRAIL-0.5-1 | -13060.3 | -1092.5 (-4398.6..2989.6) |
-| TRAIL-1-0.5 | -11614.4 | -1179.1 (-4092.1..2169.3) |
-| TRAIL-1-1 | -12640.9 | -1025.5 (-4308.3..2311.6) |
-| RATCHET-1.0-1.0 | -12640.9 | -1025.5 (-4308.3..2311.6) |
-| RATCHET-1.0-0.5 | -11614.4 | -1179.1 (-4092.1..2169.3) |
+| BE@0.25 | -24002.9 | -1314.3 (-5518.5..1577.9) |
+| BE@0.5 | -21964.9 | -1257.8 (-4765.6..721.3) |
+| BE@1 | -18176.3 | -1028.5 (-3914.7..854.1) |
+| BE@1.5 | -15246.9 | -974.1 (-2844.0..682.3) |
+| TRAIL-0.5-0.5 | -30936.8 | -1281.8 (-5462.5..316.6) |
+| TRAIL-0.5-1 | -31756.0 | -1346.3 (-5736.2..1169.0) |
+| TRAIL-1-0.5 | -30084.7 | -1526.8 (-4831.9..608.6) |
+| TRAIL-1-1 | -31047.6 | -1678.1 (-4942.4..861.4) |
+| RATCHET-1.0-1.0 | -31047.6 | -1678.1 (-4942.4..861.4) |
+| RATCHET-1.0-0.5 | -30084.7 | -1526.8 (-4831.9..608.6) |
 
 ### Regime split — PHASE-AT-ENTRY (register 90 item 1, re-registered by operator ruling: the enrichment convention, 1M phase at the fire bar; the generalize-vs-geography test — if trails clear on trending entries regardless of continent, the scope generalizes)
 
 | regime | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| ranging-at-entry | 536 | BE@1 | -524.1 | -2868.9 |
-| trending-at-entry | 1292 | TRAIL-1-0.5 | -6930.9 | -9244.5 |
+| ranging-at-entry | 615 | BE@1 | -1422.3 | -5240.4 |
+| trending-at-entry | 1546 | BE@1.5 | -13476.1 | -18762.5 |
 
 ### Regime-gate floors (register 107: the phase-at-entry cut with the base cells' member machinery — per regime x session, every policy's PER-TRADE net delta vs the B-RANDOM members' per-trade net deltas in the identical scope; per-trade because the arm's and the members' regime shares differ). THE REGISTER-92 GATE on BE@0.25: ranging cell measurable on both regimes AND clears its member band max AND the ranging-minus-trending gap sits beyond the luck budget (regime labels permuted within session strata, 100 pinned seeds, percentile > 95).
 
-**Gate readout (BE@0.25):** ranging n=536 per-trade Δ -5.35 vs member band max 26.54 — inside the band; trending n=1292 per-trade Δ -7.16; gap 1.8 vs null median -1.03 / p95 11.32 (percentile 66.0, 100 valid seeds) — inside the luck budget; sessions where the ranging cell clears at n>=25: none. **GATE NOT PASSED.**
+**Gate readout (BE@0.25):** ranging n=615 per-trade Δ -8.52 vs member band max 34.58 — inside the band; trending n=1546 per-trade Δ -12.14; gap 3.62 vs null median -0.39 / p95 10.36 (percentile 71.0, 100 valid seeds) — inside the luck budget; sessions where the ranging cell clears at n>=25: none. **GATE NOT PASSED.**
 
 | regime | session | n | BE@0.25 Δ/trade | member band med [min..max] (members; med member n) | clears | best policy | best Δ/trade | best band max | clears |
 |---|---|---|---|---|---|---|---|---|---|
-| ranging-at-entry | asia | 120 | 1.05 | 8.89 [-153.26..53.44] (20; 8) | no | BE@1.5 | 5.52 | 34.37 | no |
-| ranging-at-entry | dead | 53 | 21.54 | 0.0 [-101.49..66.92] (19; 4) | no | BE@0.25 | 21.54 | 66.92 | no |
-| ranging-at-entry | london | 142 | -10.09 | -4.04 [-62.53..42.46] (20; 13) | no | TRAIL-1-1 | -2.83 | 32.87 | no |
-| ranging-at-entry | ny_only | 171 | -14.86 | -14.11 [-82.04..43.94] (20; 32) | no | BE@1 | -4.89 | 18.15 | no |
-| ranging-at-entry | overlap | 50 | -3.22 | 2.25 [-36.87..48.9] (19; 3) | no | BE@1.5 | 0.15 | 20.57 | no |
-| ranging-at-entry | whole | 536 | -5.35 | -10.95 [-51.61..26.54] (20; 63) | no | BE@1 | -0.98 | 10.05 | no |
-| trending-at-entry | asia | 288 | 3.84 | 16.91 [-73.64..39.44] (20; 12.5) | no | BE@0.25 | 3.84 | 39.44 | no |
-| trending-at-entry | dead | 117 | -25.62 | -12.35 [-121.84..83.54] (20; 4) | no | TRAIL-1-0.5 | -5.42 | 94.65 | no |
-| trending-at-entry | london | 350 | -10.73 | 4.92 [-46.21..44.83] (20; 25.5) | no | BE@1.5 | -3.28 | 24.84 | no |
-| trending-at-entry | ny_only | 422 | -10.48 | -16.41 [-58.55..21.35] (20; 48.5) | no | BE@1 | -6.58 | 35.34 | no |
-| trending-at-entry | overlap | 115 | 7.18 | -0.01 [-43.6..42.13] (20; 5.5) | no | BE@0.25 | 7.18 | 42.13 | no |
-| trending-at-entry | whole | 1292 | -7.16 | -1.28 [-39.77..18.57] (20; 98.5) | no | TRAIL-1-0.5 | -5.36 | 17.99 | no |
+| ranging-at-entry | asia | 137 | -3.73 | -9.24 [-191.6..55.68] (20; 10) | no | BE@1.5 | 1.74 | 37.0 | no |
+| ranging-at-entry | dead | 57 | -4.69 | -20.67 [-188.63..50.48] (20; 4) | no | BE@0.5 | -0.11 | 50.48 | no |
+| ranging-at-entry | london | 153 | -7.93 | 4.06 [-52.37..36.76] (20; 15.5) | no | TRAIL-1-1 | -3.0 | 37.46 | no |
+| ranging-at-entry | ny_only | 203 | -15.47 | -21.78 [-48.67..46.62] (20; 38) | no | BE@1 | -2.37 | 25.1 | no |
+| ranging-at-entry | overlap | 65 | -1.69 | -8.8 [-45.2..101.13] (19; 4) | no | TRAIL-1-0.5 | 1.46 | 71.83 | no |
+| ranging-at-entry | whole | 615 | -8.52 | -11.83 [-34.32..34.58] (20; 76) | no | BE@1 | -2.31 | 20.47 | no |
+| trending-at-entry | asia | 347 | -0.17 | 2.14 [-64.25..27.95] (20; 17) | no | BE@0.25 | -0.17 | 27.95 | no |
+| trending-at-entry | dead | 143 | -33.71 | 13.13 [-89.82..83.23] (20; 6.5) | no | TRAIL-1-0.5 | -22.33 | 100.38 | no |
+| trending-at-entry | london | 395 | -17.09 | -3.88 [-55.84..43.82] (20; 28) | no | BE@1.5 | -7.01 | 12.04 | no |
+| trending-at-entry | ny_only | 513 | -15.91 | -7.77 [-44.47..18.92] (20; 59.5) | no | BE@1.5 | -10.18 | 26.65 | no |
+| trending-at-entry | overlap | 148 | 6.92 | 3.71 [-19.31..40.69] (20; 8) | no | BE@0.25 | 6.92 | 40.69 | no |
+| trending-at-entry | whole | 1546 | -12.14 | -6.53 [-32.71..16.44] (20; 117) | no | BE@1.5 | -8.72 | 9.42 | no |
 
 ### Efficiency-at-entry split — the SECOND regime lens (register 122, organ #2's efficiency half: eff15 = |net move|/path over the trailing 15 x 1M bars at the fire bar, cut at the store median 0.231; parameter-free). CONTEXT beside the phase lens, never a replacement; no gate reads on it. Unmeasured (warmup) trades: 0.
 
 | entry efficiency | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| high-efficiency-at-entry | 1205 | BE@0.25 | -6226.4 | -6226.4 |
-| low-efficiency-at-entry | 623 | BE@1.5 | -1404.1 | -5887.1 |
+| high-efficiency-at-entry | 1415 | BE@1.5 | -11130.5 | -18266.6 |
+| low-efficiency-at-entry | 746 | BE@1 | -2974.9 | -5736.3 |
 
 ### Day-level regime cut — the RECORDED FIRST ATTEMPT (register 89/90: saturation finding — 98% of days classified trending on three legs, no contrast available; stands as history, superseded as the regime lens)
 
 | regime | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| ranging-day | °7 | TRAIL-1-0.5 | -257.1 | -425.2 |
-| trending-day | 1821 | BE@1 | -7529.4 | -11688.2 |
+| ranging-day | °9 | BE@0.25 | -978.8 | -978.8 |
+| trending-day | 2152 | BE@1.5 | -14268.0 | -23024.1 |
 
 ### NEVER-AGAIN pricing (register 89 item 1: the cost of guaranteeing no trade exceeds +1xATR MFE unprotected — a risk-rule pricing, separable from the edge question; guarantee holds up to the register-87 single-bar span exception). FIAT DEFERRED (register 90 item 2, operator ruling: option c) — NOT ENACTED at any scope; the per-cell grid may deliver the guarantee as a byproduct of scoped policies; this table stands as the decision's evidence base, revisit when cells measure; the +216 class remains possible in the interim — accepted, dated.
 
 | rung | qualifies | winners amputated | amputation pts | per 100 trades |
 |---|---|---|---|---|
-| BE@0.25 | YES | 565 | 79888.5 | 4370.3 |
-| BE@0.5 | YES | 479 | 66839.6 | 3656.4 |
-| BE@1 | YES | 367 | 49688.6 | 2718.2 |
-| BE@1.5 | NO (above the bound) | 289 | 39365.2 | 2153.5 |
+| BE@0.25 | YES | 675 | 109157.6 | 5051.3 |
+| BE@0.5 | YES | 577 | 93086.4 | 4307.6 |
+| BE@1 | YES | 439 | 69009.7 | 3193.4 |
+| BE@1.5 | NO (above the bound) | 338 | 51877.1 | 2400.6 |
 
 ### Best policy per cell (measurable cells; full grid in the JSON)
 
 | family | session | tape | n | best policy | best net delta | median kept |
 |---|---|---|---|---|---|---|
-| composite | asia | clean | 39 | BE@0.25 | 518.3 | -1.5 |
+| composite | asia | clean | 47 | BE@0.25 | -243.1 | -1.5 |
 | composite | asia | loud-dip | 26 | TRAIL-0.5-0.5 | 722.4 | 4.75 |
-| composite | london | clean | 55 | BE@1.5 | -555.1 | -1.5 |
-| composite | london | loud-dip | 26 | BE@1 | 431.4 | -1.5 |
-| composite | ny_only | clean | 54 | TRAIL-0.5-0.5 | 772.1 | 10.53 |
-| composite | ny_only | loud-dip | 34 | TRAIL-0.5-0.5 | 959.1 | 8.33 |
-| event-derived | overlap | clean | 43 | BE@0.5 | 53.9 | -1.5 |
-| event | asia | clean | 36 | TRAIL-1-1 | -539.9 | 6.99 |
-| event | asia | loud-dip | 31 | BE@1 | 479.1 | -1.5 |
-| event | london | clean | 61 | TRAIL-0.5-1 | 1015.4 | 10.21 |
-| event | london | loud-dip | 40 | BE@1.5 | 18.8 | -1.5 |
-| event | ny_only | clean | 108 | BE@1 | -1897.0 | -1.5 |
-| event | ny_only | loud-dip | 59 | BE@1 | 1850.5 | -1.5 |
-| map | london | clean | 34 | BE@0.25 | 0.5 | -1.5 |
-| map | london | quiet-dip | 32 | TRAIL-1-1 | -435.3 | 17.75 |
-| map | ny_only | clean | 39 | TRAIL-1-1 | -420.4 | 28.3 |
-| retest | asia | clean | 40 | BE@0.25 | 1044.9 | -1.5 |
-| retest | asia | loud-dip | 25 | TRAIL-0.5-0.5 | -543.9 | 3.17 |
-| retest | london | clean | 49 | TRAIL-1-0.5 | 47.4 | 27.48 |
-| retest | london | quiet-dip | 30 | BE@0.25 | 485.2 | -1.5 |
-| structure | asia | clean | 28 | BE@0.25 | 577.0 | -1.5 |
-| structure | ny_only | clean | 42 | BE@0.25 | -371.1 | -1.5 |
-| trend | london | clean | 26 | BE@1.5 | -206.9 | -1.5 |
-| trend | ny_only | clean | 48 | BE@1.5 | 223.7 | -1.5 |
-| trend | ny_only | quiet-dip | 33 | BE@1.5 | 262.5 | -1.5 |
+| composite | london | clean | 59 | BE@1.5 | -687.4 | -1.5 |
+| composite | london | loud-dip | 28 | BE@1 | 441.0 | -1.5 |
+| composite | ny_only | clean | 69 | BE@1.5 | -1020.5 | -1.5 |
+| composite | ny_only | loud-dip | 42 | TRAIL-0.5-0.5 | 498.5 | 5.78 |
+| event-derived | overlap | clean | 51 | TRAIL-1-0.5 | 45.5 | 9.5 |
+| event-derived | overlap | quiet-dip | 29 | BE@0.25 | 128.6 | -1.5 |
+| event | asia | clean | 39 | TRAIL-1-0.5 | -76.5 | 12.78 |
+| event | asia | loud-dip | 35 | BE@1 | 531.0 | -1.5 |
+| event | london | clean | 66 | TRAIL-0.5-0.5 | 1143.4 | 15.13 |
+| event | london | loud-dip | 44 | TRAIL-1-0.5 | -169.0 | 21.67 |
+| event | ny_only | clean | 120 | BE@1 | -1798.7 | -1.5 |
+| event | ny_only | loud-dip | 79 | BE@0.25 | 2051.9 | -1.5 |
+| map | london | clean | 35 | BE@0.25 | -228.0 | -1.5 |
+| map | london | quiet-dip | 34 | BE@0.25 | -663.0 | -1.5 |
+| map | ny_only | clean | 44 | TRAIL-1-1 | -369.0 | 28.25 |
+| retest | asia | clean | 42 | BE@0.25 | 1220.3 | -1.5 |
+| retest | asia | loud-dip | 26 | TRAIL-0.5-0.5 | -543.9 | 2.6 |
+| retest | asia | quiet-dip | 26 | BE@0.5 | 191.8 | -1.5 |
+| retest | london | clean | 57 | TRAIL-1-0.5 | -382.6 | 27.39 |
+| retest | london | quiet-dip | 35 | BE@1 | -64.0 | -1.5 |
+| structure | asia | clean | 34 | TRAIL-1-1 | 470.2 | 13.55 |
+| structure | asia | loud-dip | 29 | BE@1.5 | -998.2 | -49.32 |
+| structure | ny_only | clean | 48 | BE@0.25 | 276.5 | -1.5 |
+| texture | london | clean | 28 | BE@1 | 256.2 | -1.5 |
+| trend | asia | clean | 30 | BE@1 | -203.0 | -1.5 |
+| trend | london | clean | 27 | BE@1.5 | -206.9 | -1.5 |
+| trend | ny_only | clean | 54 | BE@1.5 | -422.8 | -1.5 |
+| trend | ny_only | quiet-dip | 44 | BE@1.5 | -18.7 | -1.5 |
 
-## nas100fut (1922 base trades)
+## nas100fut (2260 base trades)
 
 **Luck budget:** 0 measurable quiet/loud pairs differentiate at >= 5 pts/trade vs null median 0 / p95 0 (percentile 0.0).
 
@@ -110,296 +115,322 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_capture_study, regi
 
 | policy | net delta | floor med (min..max) |
 |---|---|---|
-| BE@0.25 | -12486.6 | -721.7 (-6255.2..4281.3) |
-| BE@0.5 | -12876.8 | -1212.0 (-5570.7..4924.3) |
-| BE@1 | -5665.3 | -1091.3 (-4626.7..4506.1) |
-| BE@1.5 | -1755.6 | -258.4 (-4032.0..3459.9) |
-| TRAIL-0.5-0.5 | -18901.4 | -1261.2 (-6088.1..4319.4) |
-| TRAIL-0.5-1 | -14673.6 | -176.3 (-5014.3..5366.7) |
-| TRAIL-1-0.5 | -18824.0 | -1207.5 (-6317.8..4392.3) |
-| TRAIL-1-1 | -17459.2 | -1012.9 (-5030.0..4713.2) |
-| RATCHET-1.0-1.0 | -17459.2 | -1012.9 (-5030.0..4713.2) |
-| RATCHET-1.0-0.5 | -18824.0 | -1207.5 (-6317.8..4392.3) |
+| BE@0.25 | -17951.4 | -1686.4 (-7027.9..4423.9) |
+| BE@0.5 | -16494.4 | -1353.6 (-4854.1..3741.2) |
+| BE@1 | -7036.5 | -787.8 (-5219.6..3266.5) |
+| BE@1.5 | -4256.3 | 210.4 (-4083.6..1517.7) |
+| TRAIL-0.5-0.5 | -26088.0 | -2706.1 (-8505.3..2353.4) |
+| TRAIL-0.5-1 | -25554.7 | -1414.4 (-7506.4..1989.5) |
+| TRAIL-1-0.5 | -30657.0 | -2140.4 (-6148.6..1879.9) |
+| TRAIL-1-1 | -31575.6 | -1665.5 (-5874.8..1964.2) |
+| RATCHET-1.0-1.0 | -31575.6 | -1665.5 (-5874.8..1964.2) |
+| RATCHET-1.0-0.5 | -30657.0 | -2140.4 (-6148.6..1879.9) |
 
 ### Regime split — PHASE-AT-ENTRY (register 90 item 1, re-registered by operator ruling: the enrichment convention, 1M phase at the fire bar; the generalize-vs-geography test — if trails clear on trending entries regardless of continent, the scope generalizes)
 
 | regime | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| ranging-at-entry | 617 | BE@1 | -5689.9 | -6858.8 |
-| trending-at-entry | 1305 | BE@1.5 | 4965.8 | -5627.8 |
+| ranging-at-entry | 713 | BE@1 | -7536.6 | -12020.4 |
+| trending-at-entry | 1547 | BE@1.5 | 3831.3 | -5930.9 |
 
 ### Regime-gate floors (register 107: the phase-at-entry cut with the base cells' member machinery — per regime x session, every policy's PER-TRADE net delta vs the B-RANDOM members' per-trade net deltas in the identical scope; per-trade because the arm's and the members' regime shares differ). THE REGISTER-92 GATE on BE@0.25: ranging cell measurable on both regimes AND clears its member band max AND the ranging-minus-trending gap sits beyond the luck budget (regime labels permuted within session strata, 100 pinned seeds, percentile > 95).
 
-**Gate readout (BE@0.25):** ranging n=617 per-trade Δ -11.12 vs member band max 42.46 — inside the band; trending n=1305 per-trade Δ -4.31; gap -6.8 vs null median -0.97 / p95 13.41 (percentile 22.0, 100 valid seeds) — inside the luck budget; sessions where the ranging cell clears at n>=25: none. **GATE NOT PASSED.**
+**Gate readout (BE@0.25):** ranging n=713 per-trade Δ -16.86 vs member band max 27.71 — inside the band; trending n=1547 per-trade Δ -3.83; gap -13.03 vs null median 1.37 / p95 18.79 (percentile 12.0, 100 valid seeds) — inside the luck budget; sessions where the ranging cell clears at n>=25: none. **GATE NOT PASSED.**
 
 | regime | session | n | BE@0.25 Δ/trade | member band med [min..max] (members; med member n) | clears | best policy | best Δ/trade | best band max | clears |
 |---|---|---|---|---|---|---|---|---|---|
-| ranging-at-entry | asia | 157 | -22.84 | -2.42 [-141.44..75.38] (20; 14.5) | no | TRAIL-1-0.5 | -12.16 | 86.83 | no |
-| ranging-at-entry | dead | 169 | -6.64 | -6.83 [-86.95..96.54] (20; 32) | no | BE@1 | 10.93 | 55.74 | no |
-| ranging-at-entry | london | 121 | -18.05 | -16.73 [-90.32..45.82] (20; 12) | no | BE@0.25 | -18.05 | 45.82 | no |
-| ranging-at-entry | ny_only | 85 | -11.71 | 5.84 [-53.67..114.7] (20; 5) | no | TRAIL-0.5-0.5 | -6.94 | 41.01 | no |
-| ranging-at-entry | overlap | 85 | 12.11 | 28.29 [-112.78..97.46] (20; 8) | no | TRAIL-1-0.5 | 13.97 | 90.25 | no |
-| ranging-at-entry | whole | 617 | -11.12 | -6.9 [-43.03..42.46] (20; 72.5) | no | BE@1 | -9.22 | 38.21 | no |
-| trending-at-entry | asia | 305 | 3.04 | 9.39 [-136.49..72.2] (20; 27) | no | BE@0.25 | 3.04 | 72.2 | no |
-| trending-at-entry | dead | 399 | -10.01 | -1.81 [-61.53..58.25] (20; 44.5) | no | BE@1.5 | 14.87 | 28.22 | no |
-| trending-at-entry | london | 277 | 5.0 | -7.67 [-81.81..86.58] (20; 17.5) | no | TRAIL-1-0.5 | 16.32 | 79.55 | no |
-| trending-at-entry | ny_only | 177 | -4.76 | 2.42 [-48.6..44.43] (20; 10) | no | TRAIL-0.5-0.5 | 0.56 | 48.58 | no |
-| trending-at-entry | overlap | 147 | -21.12 | -3.45 [-50.07..70.95] (20; 12.5) | no | BE@1.5 | -12.11 | 36.62 | no |
-| trending-at-entry | whole | 1305 | -4.31 | -8.49 [-42.08..28.41] (20; 113) | no | BE@1.5 | 3.81 | 22.38 | no |
+| ranging-at-entry | asia | 182 | -17.11 | -9.65 [-104.98..48.12] (20; 19) | no | BE@1.5 | -9.43 | 42.44 | no |
+| ranging-at-entry | dead | 194 | -38.25 | -29.62 [-158.79..94.82] (20; 37) | no | BE@1 | 6.46 | 48.3 | no |
+| ranging-at-entry | london | 138 | -11.43 | -8.87 [-239.68..94.69] (20; 13.5) | no | BE@0.25 | -11.43 | 94.69 | no |
+| ranging-at-entry | ny_only | 102 | -6.52 | 0.36 [-94.48..141.94] (20; 8) | no | BE@0.25 | -6.52 | 141.94 | no |
+| ranging-at-entry | overlap | 97 | 7.81 | -8.32 [-85.44..91.85] (20; 8.5) | no | BE@0.25 | 7.81 | 91.85 | no |
+| ranging-at-entry | whole | 713 | -16.86 | -11.67 [-81.97..27.71] (20; 86) | no | BE@1 | -10.57 | 17.94 | no |
+| trending-at-entry | asia | 373 | -6.68 | 9.03 [-65.77..91.5] (20; 33) | no | BE@0.5 | -5.0 | 75.22 | no |
+| trending-at-entry | dead | 457 | -4.2 | -0.65 [-79.68..66.3] (20; 52) | no | BE@1.5 | 15.45 | 27.05 | no |
+| trending-at-entry | london | 324 | 7.87 | 5.25 [-59.72..66.8] (20; 22.5) | no | TRAIL-1-0.5 | 17.82 | 57.56 | no |
+| trending-at-entry | ny_only | 220 | 1.32 | -1.26 [-58.38..85.4] (20; 12) | no | TRAIL-0.5-0.5 | 8.11 | 80.35 | no |
+| trending-at-entry | overlap | 173 | -25.2 | -0.28 [-111.53..102.75] (20; 16.5) | no | BE@1 | -13.38 | 30.41 | no |
+| trending-at-entry | whole | 1547 | -3.83 | 3.24 [-34.51..24.57] (20; 140) | no | BE@1.5 | 2.48 | 17.45 | no |
 
-### Efficiency-at-entry split — the SECOND regime lens (register 122, organ #2's efficiency half: eff15 = |net move|/path over the trailing 15 x 1M bars at the fire bar, cut at the store median 0.233; parameter-free). CONTEXT beside the phase lens, never a replacement; no gate reads on it. Unmeasured (warmup) trades: 0.
+### Efficiency-at-entry split — the SECOND regime lens (register 122, organ #2's efficiency half: eff15 = |net move|/path over the trailing 15 x 1M bars at the fire bar, cut at the store median 0.232; parameter-free). CONTEXT beside the phase lens, never a replacement; no gate reads on it. Unmeasured (warmup) trades: 0.
 
 | entry efficiency | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| high-efficiency-at-entry | 1293 | BE@1.5 | 519.4 | -6061.9 |
-| low-efficiency-at-entry | 629 | BE@1 | -1366.7 | -6424.7 |
+| high-efficiency-at-entry | 1498 | BE@1.5 | -1009.1 | -6775.5 |
+| low-efficiency-at-entry | 762 | BE@1 | -1449.5 | -11175.9 |
 
 ### Day-level regime cut — the RECORDED FIRST ATTEMPT (register 89/90: saturation finding — 98% of days classified trending on three legs, no contrast available; stands as history, superseded as the regime lens)
 
 | regime | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
 | ranging-day | °22 | BE@0.25 | 1674.6 | 1674.6 |
-| trending-day | 1900 | BE@1.5 | -2305.1 | -14161.2 |
+| trending-day | 2238 | BE@1.5 | -4805.8 | -19625.9 |
 
 ### NEVER-AGAIN pricing (register 89 item 1: the cost of guaranteeing no trade exceeds +1xATR MFE unprotected — a risk-rule pricing, separable from the edge question; guarantee holds up to the register-87 single-bar span exception). FIAT DEFERRED (register 90 item 2, operator ruling: option c) — NOT ENACTED at any scope; the per-cell grid may deliver the guarantee as a byproduct of scoped policies; this table stands as the decision's evidence base, revisit when cells measure; the +216 class remains possible in the interim — accepted, dated.
 
 | rung | qualifies | winners amputated | amputation pts | per 100 trades |
 |---|---|---|---|---|
-| BE@0.25 | YES | 531 | 129435.0 | 6734.4 |
-| BE@0.5 | YES | 469 | 112083.8 | 5831.6 |
-| BE@1 | YES | 350 | 79180.0 | 4119.7 |
-| BE@1.5 | NO (above the bound) | 284 | 58802.5 | 3059.4 |
+| BE@0.25 | YES | 631 | 170319.1 | 7536.2 |
+| BE@0.5 | YES | 556 | 145512.6 | 6438.6 |
+| BE@1 | YES | 408 | 99640.5 | 4408.9 |
+| BE@1.5 | NO (above the bound) | 333 | 75122.0 | 3324.0 |
 
 ### Best policy per cell (measurable cells; full grid in the JSON)
 
 | family | session | tape | n | best policy | best net delta | median kept |
 |---|---|---|---|---|---|---|
-| composite | asia | clean | 42 | TRAIL-0.5-0.5 | 2714.9 | 13.87 |
-| composite | asia | loud-dip | 30 | BE@0.25 | 1229.3 | -1.8 |
-| composite | dead | clean | 49 | BE@1 | 1706.4 | -1.8 |
-| composite | dead | loud-dip | 38 | BE@0.25 | 1714.9 | -1.8 |
-| composite | london | clean | 34 | BE@1.5 | -319.8 | -1.8 |
-| composite | london | loud-dip | 40 | BE@1.5 | 515.5 | -1.8 |
-| event-derived | ny_only | clean | 40 | BE@0.25 | 329.4 | -1.8 |
-| event-derived | ny_only | quiet-dip | 30 | BE@0.25 | 242.2 | -1.8 |
-| event | asia | clean | 52 | BE@1.5 | -599.2 | -1.8 |
-| event | asia | loud-dip | 45 | BE@0.5 | 238.9 | -1.8 |
-| event | dead | clean | 85 | TRAIL-1-1 | 727.6 | 23.96 |
-| event | dead | loud-dip | 80 | BE@1.5 | 1372.0 | -1.8 |
-| event | london | clean | 47 | TRAIL-1-0.5 | 2288.8 | 30.99 |
-| event | london | loud-dip | 25 | TRAIL-1-0.5 | 0.8 | 34.28 |
-| event | ny_only | clean | 33 | BE@1.5 | -964.1 | -1.8 |
-| map | asia | clean | 27 | TRAIL-1-1 | 745.3 | 9.84 |
-| map | dead | clean | 48 | BE@1 | 829.5 | -1.8 |
-| map | overlap | clean | 27 | BE@1 | -407.9 | -1.8 |
-| retest | asia | clean | 40 | BE@1.5 | 1175.2 | -1.8 |
-| retest | london | clean | 26 | BE@0.25 | 552.0 | -1.8 |
-| retest | overlap | clean | 32 | BE@1 | 1382.6 | -1.8 |
-| structure | asia | clean | 29 | BE@0.5 | -134.3 | -1.8 |
-| structure | dead | clean | 35 | TRAIL-0.5-1 | 29.0 | 5.88 |
-| trend | asia | clean | 27 | BE@0.25 | 770.2 | -1.8 |
-| trend | dead | clean | 52 | BE@1.5 | 1906.4 | -1.8 |
-| trend | dead | quiet-dip | 32 | BE@1.5 | 545.2 | -1.8 |
-| trend | london | clean | 28 | TRAIL-0.5-1 | 32.6 | 15.37 |
+| composite | asia | clean | 50 | TRAIL-0.5-0.5 | 2290.4 | 18.95 |
+| composite | asia | loud-dip | 32 | BE@0.25 | 1653.7 | -1.8 |
+| composite | dead | clean | 51 | BE@1 | 2118.4 | -1.8 |
+| composite | dead | loud-dip | 44 | BE@0.25 | 3570.3 | -1.8 |
+| composite | london | clean | 42 | TRAIL-1-0.5 | 368.9 | 27.95 |
+| composite | london | loud-dip | 46 | BE@1.5 | 1034.0 | -1.8 |
+| composite | ny_only | clean | 28 | TRAIL-1-1 | -567.7 | 50.92 |
+| event-derived | ny_only | clean | 48 | TRAIL-0.5-0.5 | 517.8 | 12.18 |
+| event-derived | ny_only | quiet-dip | 36 | BE@0.25 | 335.3 | -1.8 |
+| event | asia | clean | 61 | BE@1.5 | -582.8 | -1.8 |
+| event | asia | loud-dip | 48 | BE@0.5 | 688.5 | -1.8 |
+| event | dead | clean | 91 | BE@1 | 129.9 | -1.8 |
+| event | dead | loud-dip | 92 | BE@1.5 | 1571.5 | -1.8 |
+| event | london | clean | 51 | BE@0.25 | 2272.2 | -1.8 |
+| event | london | loud-dip | 29 | TRAIL-1-0.5 | -278.6 | 32.94 |
+| event | ny_only | clean | 36 | BE@1.5 | -964.1 | -1.8 |
+| map | asia | clean | 36 | TRAIL-1-1 | 862.5 | 23.3 |
+| map | asia | quiet-dip | 26 | BE@1 | -815.8 | -1.8 |
+| map | dead | clean | 54 | BE@1 | 14.5 | -1.8 |
+| map | dead | quiet-dip | 29 | TRAIL-0.5-0.5 | -369.4 | 5.63 |
+| map | london | clean | 27 | BE@0.25 | 1352.0 | -1.8 |
+| map | overlap | clean | 32 | BE@0.25 | -1408.5 | -1.8 |
+| retest | asia | clean | 46 | BE@1.5 | 1473.9 | -1.8 |
+| retest | london | clean | 35 | BE@0.25 | 1091.0 | -1.8 |
+| retest | overlap | clean | 37 | BE@0.25 | 643.3 | -1.8 |
+| retest | overlap | quiet-dip | 26 | BE@0.5 | 717.9 | -1.8 |
+| structure | asia | clean | 38 | BE@0.5 | -25.7 | -1.8 |
+| structure | dead | clean | 39 | TRAIL-0.5-1 | -314.2 | 5.88 |
+| texture | asia | quiet-dip | 26 | TRAIL-1-0.5 | 193.7 | 21.9 |
+| trend | asia | clean | 38 | BE@1 | -1120.3 | -1.8 |
+| trend | dead | clean | 62 | BE@1.5 | 2194.8 | -1.8 |
+| trend | dead | quiet-dip | 39 | BE@1.5 | 484.4 | -1.8 |
+| trend | london | clean | 29 | TRAIL-1-1 | -297.2 | 22.99 |
 
-## uk100fut (1913 base trades)
+## uk100fut (2240 base trades)
 
-**Luck budget:** 0 measurable quiet/loud pairs differentiate at >= 5 pts/trade vs null median 0 / p95 0 (percentile 0.0).
+**Luck budget:** 1 measurable quiet/loud pairs differentiate at >= 5 pts/trade vs null median 1 / p95 2 (percentile 11.0).
 
 ### Policy totals (net delta vs actual, all base trades; floor = member band)
 
 | policy | net delta | floor med (min..max) |
 |---|---|---|
-| BE@0.25 | -210.5 | 492.4 (-265.2..1441.7) |
-| BE@0.5 | 548.8 | 545.5 (-253.7..1564.0) |
-| BE@1 | -1336.3 | 99.2 (-372.5..1427.0) |
-| BE@1.5 | -489.6 | 4.4 (-326.1..949.6) |
-| TRAIL-0.5-0.5 | 2108.9 | 613.5 (-132.8..1541.3) |
-| TRAIL-0.5-1 | 2089.0 | 677.6 (-119.0..1780.4) |
-| TRAIL-1-0.5 | 980.3 | 606.0 (-135.5..1574.2) |
-| TRAIL-1-1 | 1363.5 | 634.0 (51.3..1802.1) |
-| RATCHET-1.0-1.0 | 1363.5 | 634.0 (51.3..1802.1) |
-| RATCHET-1.0-0.5 | 980.3 | 606.0 (-135.5..1574.2) |
+| BE@0.25 | -3011.0 | 277.4 (-750.4..1361.8) |
+| BE@0.5 | -2562.3 | 336.6 (-955.5..1197.0) |
+| BE@1 | -4138.2 | 153.7 (-1208.5..971.5) |
+| BE@1.5 | -2506.6 | 35.6 (-821.2..683.6) |
+| TRAIL-0.5-0.5 | -1303.4 | 301.2 (-928.2..1442.1) |
+| TRAIL-0.5-1 | -1443.6 | 353.9 (-787.2..1312.1) |
+| TRAIL-1-0.5 | -2660.3 | 343.3 (-622.2..1808.5) |
+| TRAIL-1-1 | -2285.7 | 389.4 (-653.0..1657.0) |
+| RATCHET-1.0-1.0 | -2285.7 | 389.4 (-653.0..1657.0) |
+| RATCHET-1.0-0.5 | -2660.3 | 343.3 (-622.2..1808.5) |
 
 ### Regime split — PHASE-AT-ENTRY (register 90 item 1, re-registered by operator ruling: the enrichment convention, 1M phase at the fire bar; the generalize-vs-geography test — if trails clear on trending entries regardless of continent, the scope generalizes)
 
 | regime | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| ranging-at-entry | 633 | TRAIL-0.5-0.5 | 884.2 | -271.4 |
-| trending-at-entry | 1280 | TRAIL-0.5-1 | 1688.5 | 60.9 |
+| ranging-at-entry | 753 | BE@1.5 | -300.5 | -652.0 |
+| trending-at-entry | 1487 | TRAIL-0.5-1 | -734.6 | -2359.0 |
 
 ### Regime-gate floors (register 107: the phase-at-entry cut with the base cells' member machinery — per regime x session, every policy's PER-TRADE net delta vs the B-RANDOM members' per-trade net deltas in the identical scope; per-trade because the arm's and the members' regime shares differ). THE REGISTER-92 GATE on BE@0.25: ranging cell measurable on both regimes AND clears its member band max AND the ranging-minus-trending gap sits beyond the luck budget (regime labels permuted within session strata, 100 pinned seeds, percentile > 95).
 
-**Gate readout (BE@0.25):** ranging n=633 per-trade Δ -0.43 vs member band max 11.27 — inside the band; trending n=1280 per-trade Δ 0.05; gap -0.48 vs null median 0.53 / p95 3.75 (percentile 29.0, 100 valid seeds) — inside the luck budget; sessions where the ranging cell clears at n>=25: none. **GATE NOT PASSED.**
+**Gate readout (BE@0.25):** ranging n=753 per-trade Δ -0.87 vs member band max 8.45 — inside the band; trending n=1487 per-trade Δ -1.59; gap 0.72 vs null median 0.08 / p95 3.62 (percentile 58.0, 100 valid seeds) — inside the luck budget; sessions where the ranging cell clears at n>=25: none. **GATE NOT PASSED.**
 
 | regime | session | n | BE@0.25 Δ/trade | member band med [min..max] (members; med member n) | clears | best policy | best Δ/trade | best band max | clears |
 |---|---|---|---|---|---|---|---|---|---|
-| ranging-at-entry | asia | 140 | 3.03 | 0.68 [-31.05..27.28] (20; 7) | no | TRAIL-0.5-1 | 4.69 | 38.25 | no |
-| ranging-at-entry | dead | 50 | -2.28 | 17.55 [-54.11..41.7] (19; 3) | no | BE@0.25 | -2.28 | 41.7 | no |
-| ranging-at-entry | london | 180 | -2.37 | 5.17 [-16.17..13.03] (20; 18) | no | TRAIL-0.5-0.5 | -1.93 | 15.22 | no |
-| ranging-at-entry | ny_only | 197 | 0.03 | 6.34 [-17.78..18.56] (20; 34.5) | no | TRAIL-0.5-1 | 4.83 | 17.51 | no |
-| ranging-at-entry | overlap | 66 | -2.44 | 1.0 [-33.2..20.85] (20; 5) | no | BE@1.5 | -1.03 | 3.75 | no |
-| ranging-at-entry | whole | 633 | -0.43 | 3.27 [-5.51..11.27] (20; 67) | no | TRAIL-0.5-0.5 | 1.4 | 11.9 | no |
-| trending-at-entry | asia | 256 | -0.57 | 1.45 [-28.79..14.86] (20; 11.5) | no | BE@1.5 | 2.75 | 14.17 | no |
-| trending-at-entry | dead | 112 | 5.22 | 14.79 [-36.0..35.67] (19; 4) | no | BE@0.5 | 5.25 | 35.67 | no |
-| trending-at-entry | london | 336 | 2.23 | -2.72 [-14.61..13.0] (20; 28) | no | BE@0.25 | 2.23 | 13.0 | no |
-| trending-at-entry | ny_only | 434 | -2.6 | 5.63 [-5.72..15.63] (20; 50) | no | TRAIL-0.5-1 | 1.6 | 18.11 | no |
-| trending-at-entry | overlap | 142 | 0.0 | -1.0 [-9.14..11.86] (20; 7) | no | BE@1 | 0.63 | 4.72 | no |
-| trending-at-entry | whole | 1280 | 0.05 | 2.51 [-3.11..8.23] (20; 101.5) | no | TRAIL-0.5-1 | 1.32 | 11.76 | no |
+| ranging-at-entry | asia | 167 | 1.08 | 4.3 [-34.23..18.34] (20; 9.5) | no | BE@0.5 | 1.98 | 15.38 | no |
+| ranging-at-entry | dead | 55 | -3.11 | 13.46 [-19.42..35.43] (19; 4) | no | BE@0.25 | -3.11 | 35.43 | no |
+| ranging-at-entry | london | 209 | -2.97 | 1.57 [-21.15..11.83] (20; 18) | no | BE@0.25 | -2.97 | 11.83 | no |
+| ranging-at-entry | ny_only | 240 | 0.66 | 4.06 [-4.91..12.56] (20; 42.5) | no | BE@1.5 | 2.9 | 6.91 | no |
+| ranging-at-entry | overlap | 82 | -2.42 | 1.9 [-18.12..15.03] (20; 5.5) | no | BE@1.5 | -0.34 | 6.87 | no |
+| ranging-at-entry | whole | 753 | -0.87 | 3.8 [-8.7..8.45] (20; 80.5) | no | BE@1.5 | -0.4 | 6.95 | no |
+| trending-at-entry | asia | 292 | -0.15 | 1.74 [-17.44..16.67] (20; 16) | no | BE@1.5 | 1.92 | 15.13 | no |
+| trending-at-entry | dead | 131 | -0.38 | 14.19 [-14.42..41.12] (20; 4) | no | BE@0.25 | -0.38 | 41.12 | no |
+| trending-at-entry | london | 376 | 0.16 | 2.21 [-11.54..14.04] (20; 30) | no | TRAIL-0.5-0.5 | 0.33 | 14.18 | no |
+| trending-at-entry | ny_only | 508 | -4.48 | -0.92 [-12.71..8.25] (20; 59) | no | TRAIL-0.5-1 | -1.29 | 14.4 | no |
+| trending-at-entry | overlap | 180 | -0.27 | 2.1 [-12.84..12.76] (20; 9) | no | TRAIL-1-0.5 | 0.66 | 12.86 | no |
+| trending-at-entry | whole | 1487 | -1.59 | 0.08 [-6.78..9.17] (20; 119) | no | TRAIL-0.5-1 | -0.49 | 9.88 | no |
 
-### Efficiency-at-entry split — the SECOND regime lens (register 122, organ #2's efficiency half: eff15 = |net move|/path over the trailing 15 x 1M bars at the fire bar, cut at the store median 0.225; parameter-free). CONTEXT beside the phase lens, never a replacement; no gate reads on it. Unmeasured (warmup) trades: 0.
+### Efficiency-at-entry split — the SECOND regime lens (register 122, organ #2's efficiency half: eff15 = |net move|/path over the trailing 15 x 1M bars at the fire bar, cut at the store median 0.227; parameter-free). CONTEXT beside the phase lens, never a replacement; no gate reads on it. Unmeasured (warmup) trades: 0.
 
 | entry efficiency | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| high-efficiency-at-entry | 1239 | TRAIL-0.5-1 | 826.0 | -913.4 |
-| low-efficiency-at-entry | 674 | TRAIL-0.5-0.5 | 1601.2 | 702.9 |
+| high-efficiency-at-entry | 1459 | BE@1.5 | -1518.9 | -2934.1 |
+| low-efficiency-at-entry | 781 | TRAIL-0.5-0.5 | 506.1 | -76.9 |
 
 ### Day-level regime cut — the RECORDED FIRST ATTEMPT (register 89/90: saturation finding — 98% of days classified trending on three legs, no contrast available; stands as history, superseded as the regime lens)
 
 | regime | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| ranging-day | 79 | TRAIL-0.5-0.5 | 392.0 | 245.7 |
-| trending-day | 1834 | TRAIL-0.5-0.5 | 1716.9 | -456.2 |
+| ranging-day | 95 | BE@0.25 | 219.6 | 219.6 |
+| trending-day | 2145 | TRAIL-0.5-0.5 | -1501.4 | -3230.6 |
 
 ### NEVER-AGAIN pricing (register 89 item 1: the cost of guaranteeing no trade exceeds +1xATR MFE unprotected — a risk-rule pricing, separable from the edge question; guarantee holds up to the register-87 single-bar span exception). FIAT DEFERRED (register 90 item 2, operator ruling: option c) — NOT ENACTED at any scope; the per-cell grid may deliver the guarantee as a byproduct of scoped policies; this table stands as the decision's evidence base, revisit when cells measure; the +216 class remains possible in the interim — accepted, dated.
 
 | rung | qualifies | winners amputated | amputation pts | per 100 trades |
 |---|---|---|---|---|
-| BE@0.25 | YES | 557 | 27846.8 | 1455.7 |
-| BE@0.5 | YES | 472 | 23187.6 | 1212.1 |
-| BE@1 | YES | 367 | 17999.4 | 940.9 |
-| BE@1.5 | NO (above the bound) | 282 | 13205.8 | 690.3 |
+| BE@0.25 | YES | 675 | 36323.8 | 1621.6 |
+| BE@0.5 | YES | 575 | 30778.9 | 1374.1 |
+| BE@1 | YES | 447 | 23745.0 | 1060.0 |
+| BE@1.5 | NO (above the bound) | 344 | 17395.8 | 776.6 |
 
 ### Best policy per cell (measurable cells; full grid in the JSON)
 
 | family | session | tape | n | best policy | best net delta | median kept |
 |---|---|---|---|---|---|---|
-| composite | asia | clean | 28 | BE@0.5 | 96.9 | -1.3 |
-| composite | london | clean | 36 | TRAIL-0.5-0.5 | 28.1 | 4.02 |
-| composite | london | loud-dip | 34 | TRAIL-1-0.5 | 281.5 | 10.11 |
-| composite | ny_only | clean | 59 | TRAIL-0.5-1 | 770.5 | -1.5 |
-| composite | ny_only | loud-dip | 46 | BE@1.5 | -73.1 | -1.3 |
-| event-derived | overlap | clean | 37 | BE@1 | 0.0 | 3.5 |
-| event-derived | overlap | quiet-dip | 30 | TRAIL-1-0.5 | 3.3 | 0.2 |
-| event | asia | clean | 37 | TRAIL-0.5-1 | 396.5 | 1.1 |
-| event | asia | loud-dip | 25 | BE@1 | 165.7 | -1.3 |
-| event | dead | clean | 28 | BE@0.25 | 294.8 | -1.3 |
-| event | london | clean | 48 | BE@1 | -93.4 | -1.3 |
-| event | london | loud-dip | 42 | BE@1.5 | -105.9 | -2.8 |
-| event | ny_only | clean | 88 | BE@1.5 | -206.7 | -1.3 |
-| event | ny_only | loud-dip | 72 | BE@0.5 | 794.7 | -1.3 |
-| map | london | clean | 37 | TRAIL-0.5-0.5 | 222.3 | 3.23 |
-| map | london | quiet-dip | 33 | BE@0.25 | 354.6 | -1.3 |
-| map | ny_only | clean | 31 | TRAIL-0.5-0.5 | 185.6 | 3.32 |
-| retest | asia | clean | 39 | BE@0.5 | 81.4 | -1.3 |
-| retest | asia | loud-dip | 25 | TRAIL-1-0.5 | 114.2 | 3.88 |
-| retest | london | clean | 58 | BE@0.5 | 297.7 | -1.3 |
-| retest | london | quiet-dip | 25 | TRAIL-0.5-0.5 | -118.7 | 2.4 |
-| structure | ny_only | clean | 34 | TRAIL-0.5-1 | 361.4 | 8.39 |
-| trend | london | clean | 39 | TRAIL-0.5-0.5 | 410.3 | 4.18 |
-| trend | ny_only | clean | 61 | TRAIL-0.5-1 | 5.0 | 2.15 |
-| trend | ny_only | quiet-dip | 46 | TRAIL-0.5-1 | -307.5 | -1.27 |
+| composite | asia | clean | 31 | BE@1 | 87.7 | -1.3 |
+| composite | london | clean | 45 | BE@1.5 | -102.1 | -1.3 |
+| composite | london | loud-dip | 36 | TRAIL-1-0.5 | 270.2 | 9.29 |
+| composite | london | quiet-dip | 25 | TRAIL-0.5-0.5 | 400.9 | 0.66 |
+| composite | ny_only | clean | 71 | TRAIL-0.5-1 | 408.0 | -1.5 |
+| composite | ny_only | loud-dip | 53 | BE@1.5 | 75.6 | -1.3 |
+| event-derived | overlap | clean | 46 | BE@1 | 0.0 | 4.85 |
+| event-derived | overlap | quiet-dip | 34 | TRAIL-1-0.5 | 24.8 | 0.85 |
+| event | asia | clean | 43 | TRAIL-0.5-1 | 664.5 | 1.1 |
+| event | asia | loud-dip | 27 | BE@1 | 203.6 | -1.3 |
+| event | dead | clean | 29 | BE@0.25 | 246.4 | -1.3 |
+| event | london | clean | 55 | BE@1 | -87.4 | -1.3 |
+| event | london | loud-dip | 48 | BE@1.5 | 0.4 | -2.05 |
+| event | ny_only | clean | 111 | BE@1.5 | -120.7 | -1.3 |
+| event | ny_only | loud-dip | 82 | TRAIL-0.5-1 | 364.5 | 2.14 |
+| event | ny_only | quiet-dip | 25 | TRAIL-0.5-1 | 236.1 | -1.55 |
+| map | asia | clean | 27 | TRAIL-0.5-0.5 | 27.0 | 2.26 |
+| map | london | clean | 40 | TRAIL-0.5-0.5 | 259.3 | 3.45 |
+| map | london | quiet-dip | 36 | BE@0.25 | 142.0 | -1.3 |
+| map | ny_only | clean | 36 | BE@0.25 | 20.7 | -1.3 |
+| retest | asia | clean | 43 | BE@0.5 | 101.5 | -1.3 |
+| retest | asia | loud-dip | 28 | TRAIL-0.5-1 | 97.2 | 0.08 |
+| retest | london | clean | 62 | BE@0.25 | 294.7 | -1.3 |
+| retest | london | quiet-dip | 30 | TRAIL-0.5-0.5 | -182.4 | 2.46 |
+| structure | asia | clean | 28 | BE@0.25 | 39.2 | -1.3 |
+| structure | ny_only | clean | 43 | TRAIL-0.5-1 | 597.6 | 5.39 |
+| structure | ny_only | loud-dip | 26 | TRAIL-1-0.5 | 5.7 | 9.52 |
+| trend | asia | clean | 28 | BE@0.5 | -171.2 | -1.3 |
+| trend | london | clean | 42 | TRAIL-0.5-0.5 | 403.7 | 4.21 |
+| trend | london | quiet-dip | 25 | TRAIL-1-1 | 226.4 | 7.44 |
+| trend | ny_only | clean | 68 | TRAIL-0.5-1 | -226.6 | 3.28 |
+| trend | ny_only | quiet-dip | 56 | BE@0.5 | -642.9 | -1.3 |
 
-## us30fut (2198 base trades)
+## us30fut (2585 base trades)
 
-**Luck budget:** 1 measurable quiet/loud pairs differentiate at >= 5 pts/trade vs null median 1 / p95 1 (percentile 14.0).
+**Luck budget:** 2 measurable quiet/loud pairs differentiate at >= 5 pts/trade vs null median 2 / p95 2 (percentile 14.0).
 
 ### Policy totals (net delta vs actual, all base trades; floor = member band)
 
 | policy | net delta | floor med (min..max) |
 |---|---|---|
-| BE@0.25 | -3164.1 | -1959.3 (-7152.6..5705.6) |
-| BE@0.5 | -4540.2 | -286.5 (-6385.3..4624.4) |
-| BE@1 | 6528.7 | 624.1 (-3764.4..4382.1) |
-| BE@1.5 | 5517.5 | 90.0 (-2982.1..3271.4) |
-| TRAIL-0.5-0.5 | -15266.5 | -1684.8 (-9316.1..2737.2) |
-| TRAIL-0.5-1 | -10679.8 | -1519.8 (-8166.2..3860.3) |
-| TRAIL-1-0.5 | -18357.1 | -1726.3 (-7450.0..1890.7) |
-| TRAIL-1-1 | -9974.8 | -1540.8 (-6658.7..2435.5) |
-| RATCHET-1.0-1.0 | -9974.8 | -1540.8 (-6658.7..2435.5) |
-| RATCHET-1.0-0.5 | -18357.1 | -1726.3 (-7450.0..1890.7) |
+| BE@0.25 | -7692.7 | -1631.4 (-9260.2..6973.6) |
+| BE@0.5 | -8854.3 | -1402.7 (-7194.9..6291.1) |
+| BE@1 | 5032.0 | 1199.7 (-3689.9..5119.3) |
+| BE@1.5 | 2357.1 | 1291.9 (-2412.2..3860.9) |
+| TRAIL-0.5-0.5 | -27653.3 | -2875.4 (-10934.7..6405.7) |
+| TRAIL-0.5-1 | -24300.5 | -3064.3 (-11546.4..6330.6) |
+| TRAIL-1-0.5 | -31064.2 | -2894.7 (-10027.2..4092.1) |
+| TRAIL-1-1 | -24072.6 | -2973.2 (-10131.6..4051.9) |
+| RATCHET-1.0-1.0 | -24072.6 | -2973.2 (-10131.6..4051.9) |
+| RATCHET-1.0-0.5 | -31064.2 | -2894.7 (-10027.2..4092.1) |
 
 ### Regime split — PHASE-AT-ENTRY (register 90 item 1, re-registered by operator ruling: the enrichment convention, 1M phase at the fire bar; the generalize-vs-geography test — if trails clear on trending entries regardless of continent, the scope generalizes)
 
 | regime | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| ranging-at-entry | 731 | BE@1 | 2073.5 | -2947.9 |
-| trending-at-entry | 1467 | BE@1 | 4455.2 | -216.1 |
+| ranging-at-entry | 865 | BE@1 | 2635.5 | -3644.0 |
+| trending-at-entry | 1720 | BE@1.5 | 2671.5 | -4048.7 |
 
 ### Regime-gate floors (register 107: the phase-at-entry cut with the base cells' member machinery — per regime x session, every policy's PER-TRADE net delta vs the B-RANDOM members' per-trade net deltas in the identical scope; per-trade because the arm's and the members' regime shares differ). THE REGISTER-92 GATE on BE@0.25: ranging cell measurable on both regimes AND clears its member band max AND the ranging-minus-trending gap sits beyond the luck budget (regime labels permuted within session strata, 100 pinned seeds, percentile > 95).
 
-**Gate readout (BE@0.25):** ranging n=731 per-trade Δ -4.03 vs member band max 43.78 — inside the band; trending n=1467 per-trade Δ -0.15; gap -3.89 vs null median 2.27 / p95 16.23 (percentile 35.0, 100 valid seeds) — inside the luck budget; sessions where the ranging cell clears at n>=25: none. **GATE NOT PASSED.**
+**Gate readout (BE@0.25):** ranging n=865 per-trade Δ -4.21 vs member band max 50.92 — inside the band; trending n=1720 per-trade Δ -2.35; gap -1.86 vs null median 1.49 / p95 15.72 (percentile 34.0, 100 valid seeds) — inside the luck budget; sessions where the ranging cell clears at n>=25: none. **GATE NOT PASSED.**
 
 | regime | session | n | BE@0.25 Δ/trade | member band med [min..max] (members; med member n) | clears | best policy | best Δ/trade | best band max | clears |
 |---|---|---|---|---|---|---|---|---|---|
-| ranging-at-entry | asia | 145 | 10.14 | 20.36 [-258.12..91.12] (20; 10) | no | TRAIL-0.5-1 | 10.84 | 105.78 | no |
-| ranging-at-entry | dead | 195 | 5.12 | -24.71 [-83.34..85.6] (20; 33) | no | BE@1.5 | 17.3 | 48.65 | no |
-| ranging-at-entry | london | 189 | -20.9 | 2.69 [-114.74..108.94] (20; 16.5) | no | BE@1.5 | 0.89 | 40.97 | no |
-| ranging-at-entry | ny_only | 100 | -19.8 | 1.79 [-125.17..64.25] (20; 6) | no | BE@1.5 | -6.04 | 8.0 | no |
-| ranging-at-entry | overlap | 102 | 5.04 | 38.93 [-384.14..92.49] (20; 9) | no | BE@1 | 11.64 | 48.19 | no |
-| ranging-at-entry | whole | 731 | -4.03 | -11.99 [-55.2..43.78] (20; 75) | no | BE@1 | 2.84 | 42.99 | no |
-| trending-at-entry | asia | 293 | 6.46 | 11.17 [-230.7..78.57] (20; 18.5) | no | BE@0.5 | 19.54 | 69.41 | no |
-| trending-at-entry | dead | 350 | -21.52 | -12.43 [-60.09..58.88] (20; 41.5) | no | TRAIL-0.5-1 | -11.45 | 54.2 | no |
-| trending-at-entry | london | 434 | 6.77 | -5.1 [-149.59..71.13] (20; 28) | no | BE@1 | 10.2 | 49.02 | no |
-| trending-at-entry | ny_only | 228 | -3.46 | 5.25 [-119.95..58.84] (20; 11) | no | BE@1.5 | 0.79 | 20.1 | no |
-| trending-at-entry | overlap | 162 | 20.22 | 33.34 [-76.32..84.39] (20; 17) | no | BE@0.25 | 20.22 | 84.39 | no |
-| trending-at-entry | whole | 1467 | -0.15 | -7.86 [-60.52..32.0] (20; 112.5) | no | BE@1 | 3.04 | 25.0 | no |
+| ranging-at-entry | asia | 177 | 9.63 | -12.75 [-269.24..166.25] (20; 12) | no | BE@0.25 | 9.63 | 166.25 | no |
+| ranging-at-entry | dead | 222 | 9.08 | 2.75 [-74.02..93.72] (20; 39) | no | BE@1.5 | 16.81 | 58.94 | no |
+| ranging-at-entry | london | 213 | -29.18 | -6.51 [-225.75..97.44] (20; 19) | no | BE@1 | -10.15 | 83.68 | no |
+| ranging-at-entry | ny_only | 124 | -3.99 | -17.94 [-93.56..59.92] (20; 7) | no | BE@1 | 5.71 | 20.25 | no |
+| ranging-at-entry | overlap | 129 | -5.08 | -13.91 [-141.84..107.67] (20; 12) | no | BE@1 | 15.35 | 66.08 | no |
+| ranging-at-entry | whole | 865 | -4.21 | -13.67 [-70.82..50.92] (20; 93) | no | BE@1 | 3.05 | 48.43 | no |
+| trending-at-entry | asia | 357 | -5.58 | 11.67 [-148.25..93.36] (20; 23) | no | BE@1 | 4.17 | 75.77 | no |
+| trending-at-entry | dead | 422 | -9.84 | 5.57 [-39.69..53.49] (20; 48.5) | no | BE@1.5 | -2.3 | 37.09 | no |
+| trending-at-entry | london | 479 | 4.86 | 2.12 [-64.91..61.28] (20; 28.5) | no | BE@1 | 11.53 | 47.55 | no |
+| trending-at-entry | ny_only | 273 | -7.6 | 11.7 [-107.05..49.55] (20; 15) | no | BE@1.5 | -1.65 | 15.25 | no |
+| trending-at-entry | overlap | 189 | 9.74 | 6.06 [-117.88..43.54] (20; 19) | no | BE@0.25 | 9.74 | 43.54 | no |
+| trending-at-entry | whole | 1720 | -2.35 | -1.19 [-56.05..38.03] (20; 133.5) | no | BE@1.5 | 1.55 | 24.02 | no |
 
-### Efficiency-at-entry split — the SECOND regime lens (register 122, organ #2's efficiency half: eff15 = |net move|/path over the trailing 15 x 1M bars at the fire bar, cut at the store median 0.224; parameter-free). CONTEXT beside the phase lens, never a replacement; no gate reads on it. Unmeasured (warmup) trades: 0.
+### Efficiency-at-entry split — the SECOND regime lens (register 122, organ #2's efficiency half: eff15 = |net move|/path over the trailing 15 x 1M bars at the fire bar, cut at the store median 0.225; parameter-free). CONTEXT beside the phase lens, never a replacement; no gate reads on it. Unmeasured (warmup) trades: 0.
 
 | entry efficiency | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
-| high-efficiency-at-entry | 1398 | BE@1 | 5944.3 | -5220.6 |
-| low-efficiency-at-entry | 800 | BE@0.25 | 2056.5 | 2056.5 |
+| high-efficiency-at-entry | 1651 | BE@1 | 2129.7 | -12387.3 |
+| low-efficiency-at-entry | 934 | BE@0.25 | 4694.6 | 4694.6 |
 
 ### Day-level regime cut — the RECORDED FIRST ATTEMPT (register 89/90: saturation finding — 98% of days classified trending on three legs, no contrast available; stands as history, superseded as the regime lens)
 
 | regime | n | best policy | best net delta | BE@0.25 net delta |
 |---|---|---|---|---|
 | ranging-day | 54 | BE@1.5 | 23.2 | -1425.1 |
-| trending-day | 2144 | BE@1 | 7115.0 | -1738.9 |
+| trending-day | 2531 | BE@1 | 5618.3 | -6267.6 |
 
 ### NEVER-AGAIN pricing (register 89 item 1: the cost of guaranteeing no trade exceeds +1xATR MFE unprotected — a risk-rule pricing, separable from the edge question; guarantee holds up to the register-87 single-bar span exception). FIAT DEFERRED (register 90 item 2, operator ruling: option c) — NOT ENACTED at any scope; the per-cell grid may deliver the guarantee as a byproduct of scoped policies; this table stands as the decision's evidence base, revisit when cells measure; the +216 class remains possible in the interim — accepted, dated.
 
 | rung | qualifies | winners amputated | amputation pts | per 100 trades |
 |---|---|---|---|---|
-| BE@0.25 | YES | 547 | 142727.4 | 6493.5 |
-| BE@0.5 | YES | 461 | 121196.5 | 5513.9 |
-| BE@1 | YES | 314 | 78515.1 | 3572.1 |
-| BE@1.5 | NO (above the bound) | 243 | 58764.7 | 2673.6 |
+| BE@0.25 | YES | 645 | 189449.4 | 7328.8 |
+| BE@0.5 | YES | 544 | 161120.4 | 6232.9 |
+| BE@1 | YES | 376 | 107685.8 | 4165.8 |
+| BE@1.5 | NO (above the bound) | 291 | 80421.3 | 3111.1 |
 
 ### Best policy per cell (measurable cells; full grid in the JSON)
 
 | family | session | tape | n | best policy | best net delta | median kept |
 |---|---|---|---|---|---|---|
-| composite | asia | clean | 34 | TRAIL-0.5-1 | 1796.7 | 2.77 |
-| composite | asia | loud-dip | 39 | TRAIL-0.5-1 | 2012.1 | -4.64 |
-| composite | dead | clean | 36 | BE@1.5 | 890.6 | -2.6 |
-| composite | dead | loud-dip | 51 | TRAIL-0.5-1 | -372.7 | -9.09 |
-| composite | london | clean | 55 | BE@0.25 | 1096.9 | -2.6 |
-| composite | london | loud-dip | 39 | BE@1 | 126.0 | -2.6 |
-| composite | ny_only | clean | 32 | BE@1.5 | -76.5 | 9.65 |
-| event-derived | ny_only | clean | 41 | TRAIL-1-1 | 108.7 | 10.9 |
-| event-derived | ny_only | quiet-dip | 25 | TRAIL-0.5-0.5 | 94.5 | -2.1 |
-| event | asia | clean | 45 | BE@0.5 | 4.0 | -2.6 |
-| event | asia | loud-dip | 41 | TRAIL-1-0.5 | 1312.5 | 13.59 |
-| event | dead | clean | 92 | TRAIL-0.5-1 | 4087.8 | -3.74 |
-| event | dead | loud-dip | 69 | BE@1.5 | -3925.1 | -2.6 |
-| event | dead | quiet-dip | 26 | BE@1.5 | 511.8 | -2.6 |
-| event | london | clean | 78 | BE@1 | -554.8 | -2.6 |
-| event | london | loud-dip | 52 | TRAIL-1-1 | 1730.4 | 8.25 |
-| event | ny_only | clean | 37 | TRAIL-0.5-0.5 | -268.3 | 30.38 |
-| event | overlap | clean | 31 | BE@0.25 | 1833.4 | -2.6 |
-| map | dead | clean | 35 | BE@1 | 257.9 | -2.6 |
-| map | london | clean | 37 | BE@1.5 | -666.7 | -2.6 |
-| retest | asia | clean | 26 | TRAIL-1-0.5 | 949.2 | 16.82 |
-| retest | london | clean | 51 | TRAIL-1-1 | 2486.7 | 34.04 |
-| retest | london | loud-dip | 31 | BE@1.5 | 58.0 | -2.6 |
-| retest | overlap | clean | 27 | TRAIL-0.5-0.5 | 982.5 | 25.32 |
-| structure | asia | clean | 33 | BE@0.5 | -196.3 | -2.6 |
-| structure | london | clean | 30 | TRAIL-1-0.5 | 1187.8 | 26.19 |
+| composite | asia | clean | 43 | BE@0.25 | 1711.1 | -2.6 |
+| composite | asia | loud-dip | 47 | TRAIL-0.5-0.5 | 1750.6 | 11.04 |
+| composite | dead | clean | 48 | BE@0.25 | 2561.0 | -2.6 |
+| composite | dead | loud-dip | 54 | TRAIL-0.5-1 | -372.7 | -11.71 |
+| composite | london | clean | 64 | BE@0.25 | 468.8 | -2.6 |
+| composite | london | loud-dip | 41 | BE@1 | 383.5 | -2.6 |
+| composite | ny_only | clean | 36 | BE@1.5 | -27.0 | 0.9 |
+| composite | overlap | clean | 25 | BE@1 | 17.1 | -2.6 |
+| event-derived | ny_only | clean | 47 | TRAIL-1-0.5 | 115.5 | 16.9 |
+| event-derived | ny_only | quiet-dip | 30 | TRAIL-1-1 | 28.4 | -0.6 |
+| event | asia | clean | 56 | TRAIL-1-1 | -20.7 | 17.59 |
+| event | asia | loud-dip | 48 | BE@0.25 | 1339.7 | -2.6 |
+| event | dead | clean | 100 | BE@0.25 | 5728.3 | -2.6 |
+| event | dead | loud-dip | 80 | BE@1.5 | -3567.8 | -2.6 |
+| event | dead | quiet-dip | 28 | TRAIL-0.5-0.5 | 1100.3 | 19.98 |
+| event | london | clean | 87 | BE@1 | 147.8 | -2.6 |
+| event | london | loud-dip | 58 | BE@1 | 1902.3 | -2.6 |
+| event | ny_only | clean | 45 | BE@0.25 | -52.1 | -2.6 |
+| event | ny_only | loud-dip | 27 | TRAIL-1-0.5 | 618.5 | 51.31 |
+| event | overlap | clean | 37 | BE@0.25 | 1848.0 | -2.6 |
+| map | dead | clean | 46 | BE@1 | 868.8 | -2.6 |
+| map | dead | loud-dip | 29 | BE@1.5 | 312.5 | -101.97 |
+| map | london | clean | 40 | BE@1.5 | -1975.2 | -2.6 |
+| retest | asia | clean | 29 | TRAIL-1-0.5 | 783.6 | 16.58 |
+| retest | london | clean | 56 | TRAIL-1-1 | 3078.0 | 34.52 |
+| retest | london | loud-dip | 33 | BE@1.5 | 487.6 | -2.6 |
+| retest | london | quiet-dip | 28 | TRAIL-0.5-1 | 853.9 | -0.8 |
+| retest | overlap | clean | 39 | BE@1 | 1269.3 | -2.6 |
+| retest | overlap | quiet-dip | 32 | TRAIL-0.5-0.5 | -88.9 | 17.9 |
+| structure | asia | clean | 45 | BE@0.5 | -545.1 | -2.6 |
+| structure | asia | loud-dip | 26 | BE@1.5 | 749.2 | -46.26 |
+| structure | dead | clean | 25 | BE@0.5 | 176.3 | -2.6 |
+| structure | london | clean | 33 | TRAIL-1-0.5 | 1930.0 | 26.93 |
+| structure | london | loud-dip | 29 | BE@1 | 1139.8 | -68.85 |
+| structure | ny_only | clean | 27 | BE@1.5 | -545.4 | 6.9 |
+| texture | asia | clean | 25 | BE@1 | -285.8 | -2.6 |
 | texture | london | clean | 27 | BE@1 | 791.0 | -2.6 |
-| trend | asia | clean | 28 | TRAIL-0.5-1 | 1496.9 | 6.52 |
-| trend | dead | clean | 55 | TRAIL-1-0.5 | 383.8 | 31.66 |
-| trend | dead | quiet-dip | 33 | TRAIL-0.5-0.5 | -267.4 | 7.48 |
-| trend | london | clean | 34 | BE@0.25 | -727.3 | -2.6 |
+| trend | asia | clean | 34 | BE@1 | 408.3 | -2.6 |
+| trend | asia | quiet-dip | 26 | TRAIL-0.5-0.5 | 1328.0 | 4.97 |
+| trend | dead | clean | 62 | TRAIL-1-0.5 | 1422.2 | 32.44 |
+| trend | dead | quiet-dip | 46 | TRAIL-0.5-0.5 | 576.4 | 11.2 |
+| trend | london | clean | 39 | BE@1.5 | -1093.2 | -2.6 |
+| trend | london | quiet-dip | 28 | BE@1 | 1481.5 | -2.6 |
+| trend | ny_only | clean | 25 | TRAIL-1-0.5 | 380.5 | 11.4 |

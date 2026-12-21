@@ -2,554 +2,563 @@
 
 Terms: [docs/GLOSSARY.md](docs/GLOSSARY.md).
 
-Engine `ca9b6632a` — emission 2026-11-17; previous 2026-11-09. AN INDEX, NEVER EVIDENCE (register 109): nothing gains evidential status by appearing here — every line points at a stamped artifact and carries that artifact's own statistic, n and null. Statistic shapes are the sources' (74-B). Ages are weeks since first appearance in this ledger (founding emission = 0). Ex-lockbox throughout (the sources are). Nothing advances from this page.
+Engine `cee0cfee8` — emission 2026-12-20; previous 2026-11-17. AN INDEX, NEVER EVIDENCE (register 109): nothing gains evidential status by appearing here — every line points at a stamped artifact and carries that artifact's own statistic, n and null. Statistic shapes are the sources' (74-B). Ages are weeks since first appearance in this ledger (founding emission = 0). Ex-lockbox throughout (the sources are). Nothing advances from this page.
 
-## A. Cells clearing a null on this emission (315)
+## A. Cells clearing a null on this emission (330)
 
 | source | instrument | window | cell | statistic | value | n | percentile | null | age (w) |
 |---|---|---|---|---|---|---|---|---|---|
-| zone_anatomy.md | uk100fut, nas100fut, us30fut | forward | loud_rate in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | +28.944; +33.008; +18.344 | 3 | — | two-sided in/out permutation p95, per leg | 8 |
-| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | narrow_loud_share in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | +12.878; +3.923; +10.501; +8.049 | 4 | — | two-sided in/out permutation p95, per leg | 8 |
-| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | nd_rate in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | -6.531; -3.45; -7.194; -5.985 | 4 | — | two-sided in/out permutation p95, per leg | 8 |
-| zone_anatomy.md | uk100fut, nas100fut, us30fut | forward | ns_rate in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | -6.346; -7.738; -5.864 | 3 | — | two-sided in/out permutation p95, per leg | 8 |
-| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | rel_volume_median in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | +0.549; +0.159; +0.529; +0.352 | 4 | — | two-sided in/out permutation p95, per leg | 11 |
-| zone_anatomy.md | uk100fut, ger40fut, nas100fut | forward | svol15_median in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | -42.291; -67.419; -522.055 | 3 | — | two-sided in/out permutation p95, per leg | 8 |
-| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | svol_sess_median in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | -1160.52; -15159.3; -9742.24; -1035.25 | 4 | — | two-sided in/out permutation p95, per leg | 11 |
-| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | loud_rate in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | -3.726; -5.258; -6.926 | 3 | — | two-sided in/out permutation p95, per leg | 3 |
-| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | narrow_loud_share in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | -1.962; -2.418; -2.778 | 3 | — | two-sided in/out permutation p95, per leg | 0 |
-| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | svol15_median in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | +36.214; +303.72; +65.432 | 3 | — | two-sided in/out permutation p95, per leg | 0 |
-| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | svol_sess_median in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | +5132.67; +10712.6; +2333.55 | 3 | — | two-sided in/out permutation p95, per leg | 8 |
-| per_market_watch.md | ger40fut | backtest | R-SCALP-H6-REF x london x none | win_rate | 0.9 | 10 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | backtest | R-SCALP-H6-REF x london x none | median | 18.21 | 10 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-ARM15 x ny_only x close15 | median | 9.24 | 120 (109) | 99.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | ger40fut | forward | R-H1-DELAY3 x overlap x none | median | 15.7 | 13 | 100.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x asia x none | win_rate | 0.804 | 97 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x asia x none | median | 6.91 | 97 | 95.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x london x open15 | win_rate | 0.784 | 37 | 98.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x london x open15 | median | 10.15 | 37 | 99.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x london x none | win_rate | 0.831 | 118 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x london x none | median | 15.55 | 118 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x overlap x none | win_rate | 0.826 | 23 | 99.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x overlap x none | median | 14.95 | 23 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x ny_only x none | win_rate | 1.0 | 13 | 100.0 | field best-of selection null p95 | 6 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x ny_only x none | median | 18.42 | 13 | 100.0 | field best-of selection null p95 | 6 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x asia x none | win_rate | 0.837 | 98 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x asia x none | median | 7.06 | 98 | 95.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x london x open15 | win_rate | 0.735 | 34 | 98.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x london x open15 | median | 8.7 | 34 | 98.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x london x none | win_rate | 0.809 | 115 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x london x none | median | 15.34 | 115 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x overlap x none | win_rate | 0.783 | 23 | 98.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x overlap x none | median | 15.44 | 23 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x ny_only x none | win_rate | 0.846 | 13 | 99.0 | field best-of selection null p95 | 6 |
-| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x ny_only x none | median | 18.49 | 13 | 100.0 | field best-of selection null p95 | 6 |
-| per_market_watch.md | nas100fut | backtest | R-ARM15 x asia x none | median | 22.92 | 58 (52) | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | backtest | R-NEXIT-FULL x overlap x open15 | median | 42.6 | 16 (15) | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | backtest | R-NEXIT-SENT x overlap x none | median | 23.9 | 66 (54) | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | backtest | R-NOTRAIL x overlap x none | median | 121.75 | 18 (16) | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | backtest | R-SCALP-H6 x overlap x none | win_rate | 0.917 | 12 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | backtest | R-SCALP-H6 x overlap x none | median | 32.97 | 12 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-NEXIT-SENT x ny_only x news15 | median | 9.05 | 46 (30) | 96.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x london x none | win_rate | 0.805 | 87 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x london x none | median | 15.76 | 87 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x overlap x open15 | win_rate | 0.706 | 34 | 99.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x overlap x open15 | median | 17.62 | 34 | 99.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x overlap x none | win_rate | 0.764 | 72 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x overlap x none | median | 23.54 | 72 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x ny_only x none | median | 28.32 | 12 | 100.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x dead x none | win_rate | 1.0 | 11 | 100.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x dead x none | median | 17.09 | 11 | 99.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x asia x none | win_rate | 0.789 | 57 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x asia x none | median | 12.94 | 57 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x london x none | win_rate | 0.807 | 83 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x london x none | median | 15.84 | 83 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x overlap x open15 | win_rate | 0.821 | 28 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x overlap x open15 | median | 17.91 | 28 | 99.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x overlap x none | win_rate | 0.782 | 78 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x overlap x none | median | 24.02 | 78 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x ny_only x none | win_rate | 0.714 | 14 | 99.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x ny_only x none | median | 28.32 | 14 | 100.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x dead x none | win_rate | 0.917 | 12 | 100.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x dead x none | median | 14.86 | 12 | 99.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x asia x none | win_rate | 0.804 | 56 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x asia x none | median | 13.13 | 56 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | backtest | R-ARM15 x ny_only x close15 | median | 1.93 | 18 (17) | 97.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | uk100fut | backtest | R-NEXIT-SENT x ny_only x close15 | median | 3.7 | 18 (17) | 99.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | uk100fut | backtest | R-SCALP-H6 x london x none | win_rate | 0.929 | 14 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | backtest | R-SCALP-H6 x london x none | median | 7.27 | 14 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | backtest | R-SCALP-H6 x asia x none | win_rate | 0.818 | 11 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | backtest | R-SCALP-H6 x asia x none | median | 3.01 | 11 | 97.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | backtest | R-SCALP-H6-REF x london x none | win_rate | 0.929 | 14 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | backtest | R-SCALP-H6-REF x london x none | median | 6.97 | 14 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-NEXIT-FULL x london x open15 | median | 1.7 | 133 (124) | 96.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x london x open15 | win_rate | 0.889 | 45 | 100.0 | field best-of selection null p95 | 6 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x london x open15 | median | 3.06 | 45 | 98.0 | field best-of selection null p95 | 6 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x london x none | win_rate | 0.896 | 106 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x london x none | median | 5.0 | 106 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x asia x none | win_rate | 0.786 | 84 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x asia x none | median | 1.74 | 84 | 97.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x asia x open15 | win_rate | 0.917 | 12 | 100.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x asia x open15 | median | 2.71 | 12 | 98.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x overlap x none | win_rate | 0.795 | 44 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x overlap x none | median | 5.01 | 44 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x london x open15 | win_rate | 0.841 | 44 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x london x open15 | median | 3.05 | 44 | 98.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x london x none | win_rate | 0.886 | 114 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x london x none | median | 4.96 | 114 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x asia x none | win_rate | 0.757 | 74 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x asia x none | median | 1.65 | 74 | 96.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x asia x open15 | win_rate | 0.867 | 15 | 100.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x asia x open15 | median | 2.61 | 15 | 98.0 | field best-of selection null p95 | 0 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x overlap x none | win_rate | 0.738 | 42 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x overlap x none | median | 5.13 | 42 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | backtest | R-ARM15 x dead x none | win_rate | 0.639 | 41 (36) | 97.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | backtest | R-ARM15 x dead x none | median | 10.82 | 41 (36) | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | backtest | R-NEXIT-EARLY x ny_only x news15 | median | 10.65 | 31 (20) | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | backtest | R-NEXIT-FULL x ny_only x news15 | median | 10.65 | 31 (20) | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | backtest | R-NEXIT-SENT x ny_only x news15 | median | 18.9 | 21 (15) | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | backtest | R-SCALP-H6 x london x none | median | 14.37 | 12 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | backtest | R-SCALP-H6-REF x london x none | median | 14.45 | 15 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-NEXIT-SENT x ny_only x news15 | median | 20.65 | 33 (26) | 100.0 | field best-of selection null p95 | 6 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x london x none | win_rate | 0.828 | 145 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x london x none | median | 19.43 | 145 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x overlap x none | win_rate | 0.812 | 64 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x overlap x none | median | 31.52 | 64 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x asia x none | win_rate | 0.83 | 47 | 99.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x asia x none | median | 11.28 | 47 | 97.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x overlap x open15 | win_rate | 0.804 | 46 | 99.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x overlap x open15 | median | 28.09 | 46 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x ny_only x none | win_rate | 0.8 | 10 | 98.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6 x ny_only x none | median | 37.82 | 10 | 100.0 | field best-of selection null p95 | 1 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x london x none | win_rate | 0.821 | 140 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x london x none | median | 18.02 | 140 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x overlap x none | win_rate | 0.808 | 73 | 99.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x overlap x none | median | 31.56 | 73 | 100.0 | field best-of selection null p95 | 11 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x asia x none | win_rate | 0.917 | 48 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x asia x none | median | 11.62 | 48 | 97.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x overlap x open15 | win_rate | 0.872 | 39 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x overlap x open15 | median | 27.41 | 39 | 100.0 | field best-of selection null p95 | 8 |
-| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x ny_only x none | median | 29.49 | 10 | 100.0 | field best-of selection null p95 | 1 |
-| scalp_tp_ladder.md (via WATCH hand-offs) | uk100fut | forward | R-SCALP-H6 @ 0.25xATR | win_rate | 0.871 | 310 | 100.0 | members' best-over-rungs | 11 |
-| scalp_tp_ladder.md (via WATCH hand-offs) | uk100fut | forward | R-SCALP-H6-REF @ 0.25xATR | win_rate | 0.867 | 308 | 100.0 | members' best-over-rungs | 11 |
-| scalp_tp_ladder.md (via WATCH hand-offs) | ger40fut | forward | R-SCALP-H6 @ 0.25xATR | win_rate | 0.909 | 320 | 100.0 | members' best-over-rungs | 11 |
-| scalp_tp_ladder.md (via WATCH hand-offs) | us30fut | forward | R-SCALP-H6 @ 0.25xATR | win_rate | 0.9 | 340 | 100.0 | members' best-over-rungs | 11 |
-| scalp_tp_ladder.md (via WATCH hand-offs) | us30fut | forward | R-SCALP-H6 @ 1.5xATR | median | 49.5 | 242 | 100.0 | members at the same rung | 11 |
-| scalp_tp_ladder.md (via WATCH hand-offs) | us30fut | forward | R-SCALP-H6-REF @ 1.5xATR | median | 48.4 | 245 | 100.0 | members at the same rung | 11 |
-| bar_persistence.md (via WATCH census clears) | uk100fut | backtest | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 28.0 | 50 | 100.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | uk100fut | forward | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 36.0 | 328 | 100.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | uk100fut | backtest | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 33.9 | 59 | 100.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | uk100fut | forward | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 36.3 | 430 | 100.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | ger40fut | backtest | S0-H11 net reach 0.5xATR@5 | net_reach_pct | 29.7 | 74 | 99.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | ger40fut | backtest | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 28.6 | 35 | 97.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | ger40fut | forward | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 33.7 | 416 | 99.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | ger40fut | backtest | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 27.8 | 36 | 96.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | ger40fut | forward | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 38.6 | 490 | 99.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | nas100fut | backtest | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 52.2 | 46 | 100.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | nas100fut | forward | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 32.6 | 438 | 99.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | nas100fut | backtest | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 44.8 | 29 | 100.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | nas100fut | forward | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 36.0 | 422 | 100.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | us30fut | backtest | S0-H1 net reach 0.5xATR@5 | net_reach_pct | 28.6 | 49 | 96.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | us30fut | forward | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 32.8 | 482 | 100.0 | census signal-label selection null p95 | 11 |
-| bar_persistence.md (via WATCH census clears) | us30fut | forward | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 33.3 | 525 | 100.0 | census signal-label selection null p95 | 11 |
-| narrative_survey.md | nas100fut | both | consistency field count | qualifying pairs | 10 | 35 | 99.0 | pair-count permutation null p95 | 11 |
-| narrative_survey.md | nas100fut | backtest | S0-H10|5|backtest|trend-flip | lift_pp (CONS) | 21.7 | 8 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H10|5|forward|trend-flip | lift_pp (CONS) | 11.8 | 47 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H10|15|backtest|trend-flip | lift_pp (CONS) | 21.3 | 50 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H10|15|forward|trend-flip | lift_pp (CONS) | 5.4 | 527 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H14|5|backtest|map-arrival | lift_pp (CONS) | 8.9 | 13 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H14|5|forward|map-arrival | lift_pp (CONS) | 7.2 | 220 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H14|15|backtest|trend-flip | lift_pp (EXT) | 31.3 | 50 | — | survey extremity / consistency null | 8 |
-| narrative_survey.md | nas100fut | backtest | S0-H14|15|backtest|map-arrival | lift_pp (CONS) | 9.3 | 24 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H14|15|forward|map-arrival | lift_pp (CONS) | 7.0 | 333 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H18|5|backtest|effortless-same | lift_pp (CONS) | -0.1 | 11 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H18|5|forward|effortless-same | lift_pp (CONS) | -7.3 | 64 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H18|15|backtest|effortless-same | lift_pp (CONS) | -12.3 | 15 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H18|15|forward|effortless-same | lift_pp (CONS) | -10.2 | 94 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H19|5|backtest|opposing | lift_pp (CONS) | -3.2 | 97 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | forward | S0-H19|5|forward|opposing | lift_pp (CONS) | -6.5 | 868 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | backtest | S0-H19|15|backtest|opposing | lift_pp (CONS) | -4.3 | 102 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | forward | S0-H19|15|forward|opposing | lift_pp (CONS) | -7.1 | 887 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | backtest | S0-H2|5|backtest|opposing | lift_pp (CONS) | -8.0 | 134 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | forward | S0-H2|5|forward|opposing | lift_pp (CONS) | -5.8 | 1117 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | backtest | S0-H2|15|backtest|opposing | lift_pp (CONS) | -7.3 | 140 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | forward | S0-H2|15|forward|opposing | lift_pp (CONS) | -6.7 | 1146 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | backtest | S0-H20|5|backtest|effortless-same | lift_pp (CONS) | 16.1 | 19 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H20|5|forward|effortless-same | lift_pp (CONS) | 7.7 | 52 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H20|15|backtest|effortless-same | lift_pp (CONS) | 6.5 | 22 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H20|15|forward|effortless-same | lift_pp (CONS) | 4.1 | 93 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H7|5|backtest|none | lift_pp (CONS) | -12.8 | 16 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H7|5|forward|none | lift_pp (CONS) | -5.5 | 118 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H7|15|backtest|none | lift_pp (CONS) | -47.1 | 1 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H7|15|forward|none | lift_pp (CONS) | -5.2 | 25 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H9|5|backtest|trend-flip | lift_pp (CONS) | 15.4 | 16 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H9|5|forward|trend-flip | lift_pp (CONS) | 8.6 | 90 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S0-H9|15|backtest|trend-flip | lift_pp (CONS) | 9.2 | 27 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S0-H9|15|forward|trend-flip | lift_pp (CONS) | 7.2 | 258 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S1-H11|5|backtest|absorption | lift_pp (CONS) | -16.0 | 30 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S1-H11|5|forward|absorption | lift_pp (CONS) | -6.1 | 336 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S1-H11|15|backtest|absorption | lift_pp (CONS) | -12.4 | 37 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | forward | S1-H11|15|forward|absorption | lift_pp (CONS) | -6.1 | 385 | — | survey extremity / consistency null | 0 |
-| narrative_survey.md | nas100fut | backtest | S1-H2|5|backtest|opposing | lift_pp (CONS) | -9.7 | 86 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | forward | S1-H2|5|forward|opposing | lift_pp (CONS) | -6.9 | 781 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | backtest | S1-H2|15|backtest|opposing | lift_pp (CONS) | -10.1 | 89 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | nas100fut | forward | S1-H2|15|forward|opposing | lift_pp (CONS) | -8.0 | 802 | — | survey extremity / consistency null | 11 |
-| narrative_survey.md | us30fut | both | consistency field count | qualifying pairs | 14 | 39 | 100.0 | pair-count permutation null p95 | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H10|5|backtest|effortless-same | lift_pp (CONS) | 9.6 | 27 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H10|5|backtest|map-arrival | lift_pp (CONS) | 11.6 | 25 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H10|5|forward|map-arrival | lift_pp (CONS) | 4.0 | 265 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H10|5|forward|effortless-same | lift_pp (CONS) | 8.2 | 198 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H10|15|backtest|effortless-same | lift_pp (CONS) | 7.4 | 42 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H10|15|backtest|map-arrival | lift_pp (CONS) | 11.2 | 30 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H10|15|forward|map-arrival | lift_pp (CONS) | 6.7 | 392 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H10|15|forward|effortless-same | lift_pp (CONS) | 8.6 | 394 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H14|5|backtest|trend-flip | lift_pp (CONS) | 20.2 | 5 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | forward | S0-H14|5|forward|trend-flip | lift_pp (CONS) | 8.7 | 59 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S0-H14|15|backtest|trend-flip | lift_pp (CONS) | 8.8 | 35 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | forward | S0-H14|15|forward|trend-flip | lift_pp (CONS) | 5.9 | 400 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S0-H19|5|backtest|opposing | lift_pp (CONS) | -14.6 | 77 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H19|5|backtest|absorption | lift_pp (CONS) | -13.8 | 66 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H19|5|forward|opposing | lift_pp (CONS) | -4.6 | 856 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H19|5|forward|absorption | lift_pp (CONS) | -5.2 | 715 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H19|15|backtest|opposing | lift_pp (CONS) | -13.9 | 80 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H19|15|backtest|absorption | lift_pp (CONS) | -14.3 | 66 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H19|15|forward|opposing | lift_pp (CONS) | -4.8 | 866 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H19|15|forward|absorption | lift_pp (CONS) | -5.6 | 729 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H2|5|backtest|absorption | lift_pp (CONS) | -7.0 | 105 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H2|5|backtest|map-arrival | lift_pp (CONS) | -5.8 | 26 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H2|5|forward|absorption | lift_pp (CONS) | -5.0 | 1129 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H2|5|forward|map-arrival | lift_pp (CONS) | -7.3 | 126 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H2|15|backtest|absorption | lift_pp (CONS) | -6.2 | 107 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H2|15|backtest|map-arrival | lift_pp (CONS) | -3.1 | 28 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H2|15|forward|absorption | lift_pp (CONS) | -5.6 | 1163 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S0-H2|15|forward|map-arrival | lift_pp (CONS) | -8.6 | 136 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S0-H20|5|backtest|none | lift_pp (CONS) | -15.2 | 24 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | forward | S0-H20|5|forward|none | lift_pp (CONS) | -12.6 | 109 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S0-H20|15|backtest|none | lift_pp (CONS) | -3.6 | 5 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | forward | S0-H20|15|forward|none | lift_pp (CONS) | -20.0 | 31 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S0-H6|5|backtest|none | lift_pp (CONS) | -10.8 | 17 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | forward | S0-H6|5|forward|none | lift_pp (CONS) | -17.6 | 135 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S0-H6|15|backtest|none | lift_pp (CONS) | -18.6 | 4 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | forward | S0-H6|15|forward|none | lift_pp (CONS) | -12.5 | 24 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S0-H7|5|backtest|none | lift_pp (CONS) | -26.9 | 15 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | forward | S0-H7|5|forward|none | lift_pp (CONS) | -11.4 | 111 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S0-H7|15|backtest|none | lift_pp (CONS) | -10.3 | 3 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | forward | S0-H7|15|forward|none | lift_pp (CONS) | -22.0 | 21 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S1-H11|5|backtest|map-arrival | lift_pp (CONS) | -8.8 | 19 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S1-H11|5|backtest|absorption | lift_pp (CONS) | -6.1 | 46 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S1-H11|5|forward|absorption | lift_pp (CONS) | -4.9 | 620 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S1-H11|5|forward|map-arrival | lift_pp (CONS) | -21.4 | 17 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S1-H11|15|backtest|map-arrival | lift_pp (CONS) | -10.8 | 25 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S1-H11|15|backtest|absorption | lift_pp (CONS) | -3.7 | 54 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S1-H11|15|forward|absorption | lift_pp (CONS) | -5.7 | 719 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S1-H11|15|forward|map-arrival | lift_pp (CONS) | -10.6 | 32 | — | survey extremity / consistency null | 3 |
-| narrative_survey.md | us30fut | backtest | S1-H2|5|backtest|opposing | lift_pp (CONS) | -12.7 | 87 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S1-H2|5|backtest|map-arrival | lift_pp (CONS) | -3.6 | 19 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S1-H2|5|forward|map-arrival | lift_pp (CONS) | -8.6 | 102 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S1-H2|5|forward|opposing | lift_pp (CONS) | -3.7 | 812 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S1-H2|15|backtest|opposing | lift_pp (CONS) | -14.3 | 89 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | backtest | S1-H2|15|backtest|map-arrival | lift_pp (CONS) | -3.8 | 20 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S1-H2|15|forward|map-arrival | lift_pp (CONS) | -9.6 | 110 | — | survey extremity / consistency null | 10 |
-| narrative_survey.md | us30fut | forward | S1-H2|15|forward|opposing | lift_pp (CONS) | -4.1 | 822 | — | survey extremity / consistency null | 10 |
-| journal_survey.md | pooled | both | max positive cells in one variant | concentration | 13 | None | 100.0 | variant-label permutation p95 | 11 |
-| journal_survey.md | pooled | both | {"sentence": "S0-H13", "variant": "R-ARM15", "session": "london", "n": 38, "medi | question candidate | None | 38 | — | session floors + concentration | 0 |
-| journal_survey.md | pooled | both | {"sentence": "S0-H13", "variant": "R-NEXIT-SENT", "session": "asia", "n": 25, "m | question candidate | None | 25 | — | session floors + concentration | 0 |
-| journal_survey.md | pooled | both | {"sentence": "S0-H13", "variant": "R-NEXIT-SENT", "session": "london", "n": 39,  | question candidate | None | 39 | — | session floors + concentration | 0 |
-| journal_survey.md | pooled | both | {"sentence": "S0-H6", "variant": "R-NEXIT-FULL", "session": "dead", "n": 44, "me | question candidate | None | 44 | — | session floors + concentration | 0 |
-| journal_survey.md | pooled | both | {"sentence": "S1-H1", "variant": "R-NEXIT-EARLY", "session": "london", "n": 57,  | question candidate | None | 57 | — | session floors + concentration | 0 |
-| journal_survey.md | pooled | both | {"sentence": "S1-H1", "variant": "R-NEXIT-FULL", "session": "london", "n": 57, " | question candidate | None | 57 | — | session floors + concentration | 0 |
-| journal_survey.md | pooled | both | {"sentence": "S1-H9", "variant": "R-NEXIT-EARLY", "session": "overlap", "n": 26, | question candidate | None | 26 | — | session floors + concentration | 0 |
-| journal_survey.md | pooled | both | {"sentence": "S1-H9", "variant": "R-NEXIT-FULL", "session": "overlap", "n": 27,  | question candidate | None | 27 | — | session floors + concentration | 0 |
-| event_clock.md | ger40fut | forward | R-ARM15|close15 | glint | 11.1 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | nas100fut | forward | R-ARM15|held:high | glint | 12.0 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | us30fut | forward | R-ARM15|held:high | glint | 10.6 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | uk100fut | forward | R-ARM15|news30:native | glint | 18.1 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | ger40fut | forward | R-ARM15|open30 | glint | -10.4 | None | — | per-leg null p95 / member band | 0 |
-| event_clock.md | ger40fut | forward | R-BE|close15 | glint | 11.0 | None | — | per-leg null p95 / member band | 0 |
-| event_clock.md | us30fut | forward | R-BE|close30 | glint | 12.0 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | ger40fut | forward | R-BE|held:high | candidate | 15.0 | None | — | per-leg null p95 / member band | 11 |
-| event_clock.md | nas100fut | forward | R-BE|held:high | candidate | 13.6 | None | — | per-leg null p95 / member band | 11 |
-| event_clock.md | uk100fut | forward | R-BE|held:high | candidate | 10.0 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | nas100fut | forward | R-BE|news15:native | glint | -17.6 | None | — | per-leg null p95 / member band | 1 |
-| event_clock.md | ger40fut | forward | R-BE|open30 | glint | -10.8 | None | — | per-leg null p95 / member band | 11 |
-| event_clock.md | us30fut | forward | R-H1-DELAY10|held:high | glint | 22.5 | None | — | per-leg null p95 / member band | 1 |
-| event_clock.md | nas100fut | forward | R-H1-DELAY3|held:high | glint | 33.3 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | us30fut | forward | R-H1-DELAY3|held:high | glint | 25.5 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | uk100fut | forward | R-H1-OWNCURVE|held:high | glint | 31.2 | None | — | per-leg null p95 / member band | 1 |
-| event_clock.md | uk100fut | forward | R-NEXIT-EARLY|close15 | glint | 10.3 | None | — | per-leg null p95 / member band | 0 |
-| event_clock.md | ger40fut | forward | R-NEXIT-EARLY|held:high | candidate | 10.5 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | nas100fut | forward | R-NEXIT-EARLY|held:high | candidate | 17.6 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | uk100fut | forward | R-NEXIT-EARLY|held:high | candidate | 11.5 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | us30fut | forward | R-NEXIT-EARLY|held:high | candidate | 10.2 | None | — | per-leg null p95 / member band | 1 |
-| event_clock.md | us30fut | forward | R-NEXIT-EARLY|news15:cross | glint | -12.6 | None | — | per-leg null p95 / member band | 1 |
-| event_clock.md | uk100fut | forward | R-NEXIT-EARLY|news15:native | glint | 16.8 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | us30fut | forward | R-NEXIT-EARLY|news30:cross | glint | -11.6 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | nas100fut | forward | R-NEXIT-FULL|news15:cross | glint | -12.7 | None | — | per-leg null p95 / member band | 0 |
-| event_clock.md | us30fut | forward | R-NEXIT-FULL|news15:cross | glint | -13.2 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | uk100fut | forward | R-NEXIT-FULL|news15:native | glint | 17.8 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | us30fut | forward | R-NEXIT-FULL|news30:cross | glint | -12.1 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | uk100fut | forward | R-NEXIT-FULL|news30:native | glint | 10.5 | None | — | per-leg null p95 / member band | 3 |
-| event_clock.md | uk100fut | forward | R-NEXIT-FULL|open15 | glint | 15.0 | None | — | per-leg null p95 / member band | 11 |
-| event_clock.md | uk100fut | forward | R-NEXIT-FULL|open30 | glint | 12.6 | None | — | per-leg null p95 / member band | 11 |
-| event_clock.md | nas100fut | forward | R-NEXIT-SENT|news15:cross | glint | -19.6 | None | — | per-leg null p95 / member band | 1 |
-| event_clock.md | uk100fut | forward | R-NEXIT-SENT|news15:cross | glint | 10.5 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | uk100fut | forward | R-NEXIT-SENT|news15:native | glint | 22.2 | None | — | per-leg null p95 / member band | 11 |
-| event_clock.md | uk100fut | forward | R-NEXIT-SENT|news30:native | glint | 14.0 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | ger40fut | forward | R-NEXIT-SENT|open15 | glint | -12.5 | None | — | per-leg null p95 / member band | 3 |
-| event_clock.md | ger40fut | forward | R-NOTRAIL|held:high | candidate | 17.2 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | nas100fut | forward | R-NOTRAIL|held:high | candidate | 20.1 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | uk100fut | forward | R-NOTRAIL|held:high | candidate | 18.3 | None | — | per-leg null p95 / member band | 11 |
-| event_clock.md | us30fut | forward | R-NOTRAIL|news30:cross | glint | -20.4 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | nas100fut | forward | R-NOTRAIL|open15 | glint | 17.4 | None | — | per-leg null p95 / member band | 3 |
-| event_clock.md | us30fut | forward | R-NOTRAIL|open15 | glint | 12.9 | None | — | per-leg null p95 / member band | 3 |
-| event_clock.md | nas100fut | forward | R-NOTRAIL|open30 | glint | 13.4 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | us30fut | forward | R-NOTRAIL|open30 | glint | 14.9 | None | — | per-leg null p95 / member band | 3 |
-| event_clock.md | ger40fut | forward | R-OP2|held:high | candidate | 25.7 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | nas100fut | forward | R-OP2|held:high | candidate | 18.6 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | uk100fut | forward | R-OP2|held:high | candidate | 32.7 | None | — | per-leg null p95 / member band | 8 |
-| event_clock.md | us30fut | forward | R-OP2|held:high | candidate | 29.7 | None | — | per-leg null p95 / member band | 6 |
-| event_clock.md | ger40fut | forward | R-SCALP-H6|held:high | glint | -29.8 | None | — | per-leg null p95 / member band | 1 |
-| scalp_risk_grid.md | nas100fut | forward | cooldown|R-SCALP-H6-REF|forward|15 | glint | 428.8 | None | — | per-leg null p95 / member band | 0 |
-| scalp_risk_grid.md | nas100fut | forward | cooldown|R-SCALP-H6-REF|forward|30 | glint | 658.4 | None | — | per-leg null p95 / member band | 0 |
-| scalp_risk_grid.md | uk100fut | forward | cooldown|R-SCALP-H6|forward|120 | glint | -171.8 | None | — | per-leg null p95 / member band | 6 |
-| scalp_risk_grid.md | nas100fut | forward | cooldown|R-SCALP-H6|forward|15 | glint | 507.1 | None | — | per-leg null p95 / member band | 11 |
-| scalp_risk_grid.md | uk100fut | forward | cooldown|R-SCALP-H6|forward|180 | glint | -141.7 | None | — | per-leg null p95 / member band | 1 |
-| scalp_risk_grid.md | uk100fut | forward | cooldown|R-SCALP-H6|forward|240 | glint | -187.8 | None | — | per-leg null p95 / member band | 10 |
-| scalp_risk_grid.md | nas100fut | forward | cooldown|R-SCALP-H6|forward|60 | glint | 1373.3 | None | — | per-leg null p95 / member band | 0 |
-| vol_regime.md | ger40fut | forward | R-H1-DELAY10|vol>=95 | glint | 28.4 | None | — | per-leg null p95 / member band | 6 |
-| vol_regime.md | ger40fut | forward | R-H1-DELAY3|vol>=95 | glint | 20.33 | None | — | per-leg null p95 / member band | 6 |
-| vol_regime.md | ger40fut | forward | R-OP2|vol>=95 | candidate | 2.62 | None | — | per-leg null p95 / member band | 11 |
-| vol_regime.md | nas100fut | forward | R-OP2|vol>=95 | candidate | 7.24 | None | — | per-leg null p95 / member band | 11 |
-| vol_regime.md | uk100fut | forward | R-OP2|vol>=95 | candidate | 0.92 | None | — | per-leg null p95 / member band | 11 |
-| vol_regime.md | us30fut | forward | R-OP2|vol>=95 | candidate | 7.28 | None | — | per-leg null p95 / member band | 11 |
-| h6_refinement.md | scalp | forward | field count of qualifying splits | field count | 67 | 157 | 100.0 | label permutation p95 | 11 |
-| event_clock.md | all | both | field count of qualifying window splits | field count | 155 | 477 | 100.0 | label permutation p95 | 11 |
+| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | loud_rate in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | +28.449; +12.106; +30.996; +18.072 | 4 | — | two-sided in/out permutation p95, per leg | 13 |
+| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | narrow_loud_share in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | +12.712; +7.733; +15.238; +7.879 | 4 | — | two-sided in/out permutation p95, per leg | 13 |
+| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | nd_rate in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | -6.507; -4.823; -8.204; -5.867 | 4 | — | two-sided in/out permutation p95, per leg | 13 |
+| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | ns_rate in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | -6.363; -4.009; -8.501; -5.892 | 4 | — | two-sided in/out permutation p95, per leg | 13 |
+| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | rel_volume_median in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | +0.535; +0.305; +0.548; +0.353 | 4 | — | two-sided in/out permutation p95, per leg | 15 |
+| zone_anatomy.md | uk100fut, ger40fut, nas100fut | forward | svol15_median in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | -39.607; -108.166; -1048.02 | 3 | — | two-sided in/out permutation p95, per leg | 13 |
+| zone_anatomy.md | uk100fut, ger40fut, nas100fut, us30fut | forward | svol_sess_median in-zone (4h/D) | anatomy shift (>=3-of-4 legs) | -1034.27; -15118.8; -12192.4; -1002.19 | 4 | — | two-sided in/out permutation p95, per leg | 15 |
+| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | loud_rate in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | -3.24; -4.127; -11.635 | 3 | — | two-sided in/out permutation p95, per leg | 8 |
+| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | narrow_loud_share in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | -1.613; -2.166; -4.643 | 3 | — | two-sided in/out permutation p95, per leg | 4 |
+| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | nd_rate in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | +1.284; +3.391; +5.484 | 3 | — | two-sided in/out permutation p95, per leg | 0 |
+| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | rel_volume_median in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | -0.062; -0.086; -0.169 | 3 | — | two-sided in/out permutation p95, per leg | 0 |
+| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | spread_pctile_median in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | -12.5; -12.5; -12.5 | 3 | — | two-sided in/out permutation p95, per leg | 0 |
+| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | svol15_median in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | +53.658; +329.291; +84.043 | 3 | — | two-sided in/out permutation p95, per leg | 4 |
+| zone_anatomy.md | ger40fut, nas100fut, us30fut | forward | svol_sess_median in-zone (4h/S) | anatomy shift (>=3-of-4 legs) | +5494.87; +11938.4; +1999.74 | 3 | — | two-sided in/out permutation p95, per leg | 13 |
+| per_market_watch.md | ger40fut | backtest | R-SCALP-H6-REF x london x none | win_rate | 0.9 | 10 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | backtest | R-SCALP-H6-REF x london x none | median | 18.21 | 10 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-ARM15 x ny_only x close15 | median | 9.24 | 144 (131) | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-H1-DELAY10 x overlap x none | median | 6.0 | 15 | 95.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | ger40fut | forward | R-H1-DELAY10 x dead x none | win_rate | 0.636 | 22 | 97.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | ger40fut | forward | R-H1-DELAY3 x overlap x none | median | 15.7 | 13 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-NEXIT-SENT x ny_only x news15 | win_rate | 0.63 | 34 (27) | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x asia x none | win_rate | 0.821 | 112 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x asia x none | median | 7.5 | 112 | 99.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x london x open15 | win_rate | 0.814 | 43 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x london x open15 | median | 11.04 | 43 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x london x none | win_rate | 0.826 | 144 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x london x none | median | 15.55 | 144 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x overlap x none | win_rate | 0.634 | 41 | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x overlap x none | median | 14.47 | 41 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x ny_only x none | win_rate | 0.9 | 20 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x ny_only x none | median | 20.21 | 20 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6 x ny_only x close15 | median | 16.41 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x asia x none | win_rate | 0.851 | 114 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x asia x none | median | 7.78 | 114 | 99.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x london x open15 | win_rate | 0.756 | 41 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x london x open15 | median | 9.77 | 41 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x london x none | win_rate | 0.803 | 142 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x london x none | median | 15.45 | 142 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x overlap x none | median | 14.14 | 39 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x ny_only x none | win_rate | 0.75 | 20 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x ny_only x none | median | 18.51 | 20 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x ny_only x close15 | win_rate | 0.8 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | ger40fut | forward | R-SCALP-H6-REF x ny_only x close15 | median | 21.59 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | nas100fut | backtest | R-ARM15 x asia x none | median | 22.92 | 58 (52) | 99.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | backtest | R-NEXIT-FULL x overlap x open15 | median | 42.6 | 16 (15) | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | backtest | R-NEXIT-SENT x overlap x none | median | 23.9 | 66 (54) | 99.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | backtest | R-NOTRAIL x overlap x none | median | 121.75 | 18 (16) | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | backtest | R-SCALP-H6 x overlap x none | win_rate | 0.917 | 12 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | backtest | R-SCALP-H6 x overlap x none | median | 32.97 | 12 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x london x none | win_rate | 0.792 | 101 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x london x none | median | 16.38 | 101 | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x overlap x open15 | win_rate | 0.738 | 42 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x overlap x open15 | median | 18.97 | 42 | 98.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x overlap x none | win_rate | 0.777 | 94 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x overlap x none | median | 25.05 | 94 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x ny_only x none | win_rate | 0.684 | 19 | 98.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x ny_only x none | median | 31.64 | 19 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x dead x none | win_rate | 1.0 | 11 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x dead x none | median | 17.09 | 11 | 98.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x asia x none | win_rate | 0.778 | 63 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6 x asia x none | median | 13.09 | 63 | 95.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x london x none | win_rate | 0.811 | 95 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x london x none | median | 17.33 | 95 | 98.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x overlap x open15 | win_rate | 0.818 | 33 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x overlap x open15 | median | 18.87 | 33 | 98.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x overlap x none | win_rate | 0.752 | 101 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x overlap x none | median | 24.9 | 101 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x ny_only x none | win_rate | 0.682 | 22 | 98.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x ny_only x none | median | 30.09 | 22 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x dead x none | win_rate | 0.917 | 12 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x dead x none | median | 14.86 | 12 | 95.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x asia x none | win_rate | 0.787 | 61 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | nas100fut | forward | R-SCALP-H6-REF x asia x none | median | 13.15 | 61 | 95.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | backtest | R-ARM15 x ny_only x close15 | median | 1.93 | 18 (17) | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | backtest | R-NEXIT-SENT x ny_only x close15 | median | 3.7 | 18 (17) | 99.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | backtest | R-SCALP-H6 x london x none | win_rate | 0.929 | 14 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | backtest | R-SCALP-H6 x london x none | median | 7.27 | 14 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | backtest | R-SCALP-H6 x asia x none | win_rate | 0.818 | 11 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | backtest | R-SCALP-H6 x asia x none | median | 3.01 | 11 | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | backtest | R-SCALP-H6-REF x london x none | win_rate | 0.929 | 14 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | backtest | R-SCALP-H6-REF x london x none | median | 6.97 | 14 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-NEXIT-FULL x london x open15 | win_rate | 0.575 | 167 (153) | 95.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-NEXIT-FULL x london x open15 | median | 2.4 | 167 (153) | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-NOTRAIL x london x news15 | median | 4.05 | 21 (20) | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x ny_only x close15 | win_rate | 0.9 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x ny_only x close15 | median | 7.38 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x london x open15 | win_rate | 0.902 | 51 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x london x open15 | median | 3.05 | 51 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x london x none | win_rate | 0.883 | 120 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x london x none | median | 4.95 | 120 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x asia x none | win_rate | 0.809 | 94 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x asia x none | median | 1.78 | 94 | 95.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x asia x open15 | win_rate | 0.933 | 15 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x asia x open15 | median | 2.63 | 15 | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x overlap x none | win_rate | 0.742 | 62 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6 x overlap x none | median | 4.78 | 62 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x ny_only x close15 | win_rate | 0.8 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x ny_only x close15 | median | 6.67 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x london x open15 | win_rate | 0.857 | 49 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x london x open15 | median | 3.05 | 49 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x london x none | win_rate | 0.868 | 129 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x london x none | median | 4.8 | 129 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x asia x none | win_rate | 0.776 | 85 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x asia x none | median | 1.77 | 85 | 95.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x asia x open15 | win_rate | 0.882 | 17 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x asia x open15 | median | 2.61 | 17 | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x overlap x none | win_rate | 0.702 | 57 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x overlap x none | median | 4.89 | 57 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x ny_only x none | win_rate | 0.75 | 12 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x ny_only x none | median | 6.18 | 12 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x dead x none | win_rate | 0.9 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | uk100fut | forward | R-SCALP-H6-REF x dead x none | median | 3.98 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | us30fut | backtest | R-ARM15 x dead x none | win_rate | 0.639 | 41 (36) | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | backtest | R-ARM15 x dead x none | median | 10.82 | 41 (36) | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | backtest | R-NEXIT-EARLY x ny_only x news15 | median | 10.65 | 31 (20) | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | backtest | R-NEXIT-FULL x ny_only x news15 | median | 10.65 | 31 (20) | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | backtest | R-NEXIT-SENT x ny_only x news15 | median | 18.9 | 21 (15) | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | backtest | R-SCALP-H6 x london x none | median | 14.37 | 12 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | backtest | R-SCALP-H6-REF x london x none | median | 14.45 | 15 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-NEXIT-SENT x ny_only x news15 | median | 20.65 | 37 (30) | 99.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x london x none | win_rate | 0.812 | 160 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x london x none | median | 19.54 | 160 | 99.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x overlap x none | win_rate | 0.798 | 89 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x overlap x none | median | 34.35 | 89 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x asia x none | win_rate | 0.815 | 54 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x asia x none | median | 11.8 | 54 | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x overlap x open15 | win_rate | 0.768 | 56 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x overlap x open15 | median | 27.8 | 56 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x ny_only x none | win_rate | 0.8 | 15 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x ny_only x none | median | 46.24 | 15 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x london x news15 | win_rate | 0.8 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x london x news15 | median | 26.31 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x dead x none | win_rate | 0.9 | 10 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6 x dead x none | median | 23.93 | 10 | 99.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x london x none | win_rate | 0.826 | 155 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x london x none | median | 19.05 | 155 | 99.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x overlap x none | win_rate | 0.789 | 95 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x overlap x none | median | 33.56 | 95 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x asia x none | win_rate | 0.891 | 55 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x asia x none | median | 12.29 | 55 | 97.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x overlap x open15 | win_rate | 0.851 | 47 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x overlap x open15 | median | 27.72 | 47 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x ny_only x none | median | 34.56 | 15 | 100.0 | field best-of selection null p95 | 4 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x london x news15 | win_rate | 0.909 | 11 | 100.0 | field best-of selection null p95 | 0 |
+| per_market_watch.md | us30fut | forward | R-SCALP-H6-REF x london x news15 | median | 24.58 | 11 | 99.0 | field best-of selection null p95 | 0 |
+| scalp_tp_ladder.md (via WATCH hand-offs) | uk100fut | forward | R-SCALP-H6 @ 0.25xATR | win_rate | 0.878 | 378 | 100.0 | members' best-over-rungs | 16 |
+| scalp_tp_ladder.md (via WATCH hand-offs) | uk100fut | forward | R-SCALP-H6-REF @ 0.25xATR | win_rate | 0.869 | 374 | 100.0 | members' best-over-rungs | 16 |
+| scalp_tp_ladder.md (via WATCH hand-offs) | us30fut | forward | R-SCALP-H6 @ 1.5xATR | median | 51.02 | 300 | 100.0 | members at the same rung | 16 |
+| scalp_tp_ladder.md (via WATCH hand-offs) | us30fut | forward | R-SCALP-H6-REF @ 1.5xATR | median | 48.82 | 299 | 95.0 | members at the same rung | 16 |
+| bar_persistence.md (via WATCH census clears) | uk100fut | backtest | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 28.0 | 50 | 100.0 | census signal-label selection null p95 | 15 |
+| bar_persistence.md (via WATCH census clears) | uk100fut | forward | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 32.7 | 444 | 100.0 | census signal-label selection null p95 | 15 |
+| bar_persistence.md (via WATCH census clears) | uk100fut | backtest | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 33.9 | 59 | 100.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | uk100fut | forward | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 35.9 | 524 | 100.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | ger40fut | backtest | S0-H11 net reach 0.5xATR@5 | net_reach_pct | 29.7 | 74 | 99.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | ger40fut | backtest | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 28.6 | 35 | 97.0 | census signal-label selection null p95 | 15 |
+| bar_persistence.md (via WATCH census clears) | ger40fut | backtest | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 27.8 | 36 | 96.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | ger40fut | forward | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 36.6 | 596 | 99.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | nas100fut | backtest | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 52.2 | 46 | 100.0 | census signal-label selection null p95 | 15 |
+| bar_persistence.md (via WATCH census clears) | nas100fut | forward | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 33.6 | 556 | 98.0 | census signal-label selection null p95 | 15 |
+| bar_persistence.md (via WATCH census clears) | nas100fut | backtest | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 44.8 | 29 | 100.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | nas100fut | forward | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 36.2 | 516 | 99.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | us30fut | backtest | S0-H1 net reach 0.5xATR@5 | net_reach_pct | 28.6 | 49 | 96.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | us30fut | forward | S0-H13 net reach 0.5xATR@5 | net_reach_pct | 30.8 | 26 | 95.0 | census signal-label selection null p95 | 16 |
+| bar_persistence.md (via WATCH census clears) | us30fut | forward | S0-H20 net reach 0.5xATR@5 | net_reach_pct | 34.2 | 612 | 96.0 | census signal-label selection null p95 | 15 |
+| bar_persistence.md (via WATCH census clears) | us30fut | forward | S0-H6 net reach 0.5xATR@5 | net_reach_pct | 33.5 | 624 | 96.0 | census signal-label selection null p95 | 16 |
+| narrative_survey.md | nas100fut | both | consistency field count | qualifying pairs | 8 | 35 | 98.0 | pair-count permutation null p95 | 15 |
+| narrative_survey.md | nas100fut | backtest | S0-H14|5|backtest|map-arrival | lift_pp (CONS) | 8.5 | 13 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H14|5|forward|map-arrival | lift_pp (CONS) | 3.7 | 336 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | backtest | S0-H14|15|backtest|trend-flip | lift_pp (EXT) | 31.7 | 50 | — | survey extremity / consistency null | 13 |
+| narrative_survey.md | nas100fut | backtest | S0-H14|15|backtest|map-arrival | lift_pp (CONS) | 9.1 | 24 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H14|15|forward|map-arrival | lift_pp (CONS) | 6.0 | 493 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | backtest | S0-H18|5|backtest|absorption | lift_pp (CONS) | 3.4 | 17 | — | survey extremity / consistency null | 0 |
+| narrative_survey.md | nas100fut | backtest | S0-H18|5|backtest|effortless-same | lift_pp (CONS) | -0.7 | 11 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H18|5|forward|effortless-same | lift_pp (CONS) | -3.1 | 110 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H18|5|forward|absorption | lift_pp (CONS) | 3.3 | 61 | — | survey extremity / consistency null | 0 |
+| narrative_survey.md | nas100fut | backtest | S0-H18|15|backtest|absorption | lift_pp (CONS) | 4.4 | 19 | — | survey extremity / consistency null | 0 |
+| narrative_survey.md | nas100fut | backtest | S0-H18|15|backtest|effortless-same | lift_pp (CONS) | -12.8 | 15 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H18|15|forward|effortless-same | lift_pp (CONS) | -4.5 | 160 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H18|15|forward|absorption | lift_pp (CONS) | 6.9 | 72 | — | survey extremity / consistency null | 0 |
+| narrative_survey.md | nas100fut | backtest | S0-H19|5|backtest|opposing | lift_pp (CONS) | -4.9 | 97 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | forward | S0-H19|5|forward|opposing | lift_pp (CONS) | -6.2 | 982 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | backtest | S0-H19|15|backtest|opposing | lift_pp (CONS) | -6.1 | 102 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | forward | S0-H19|15|forward|opposing | lift_pp (CONS) | -7.2 | 1001 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | backtest | S0-H2|5|backtest|opposing | lift_pp (CONS) | -8.9 | 134 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | forward | S0-H2|5|forward|opposing | lift_pp (CONS) | -6.2 | 1257 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | backtest | S0-H2|15|backtest|opposing | lift_pp (CONS) | -8.4 | 140 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | forward | S0-H2|15|forward|opposing | lift_pp (CONS) | -7.3 | 1288 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | backtest | S0-H7|5|backtest|none | lift_pp (CONS) | -12.6 | 16 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H7|5|forward|none | lift_pp (CONS) | -3.3 | 172 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | backtest | S0-H7|15|backtest|none | lift_pp (CONS) | -46.6 | 1 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H7|15|forward|none | lift_pp (CONS) | -8.1 | 33 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | backtest | S0-H9|5|backtest|trend-flip | lift_pp (CONS) | 15.9 | 16 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H9|5|forward|trend-flip | lift_pp (CONS) | 6.4 | 119 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | backtest | S0-H9|15|backtest|trend-flip | lift_pp (CONS) | 9.6 | 27 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | forward | S0-H9|15|forward|trend-flip | lift_pp (CONS) | 4.9 | 326 | — | survey extremity / consistency null | 4 |
+| narrative_survey.md | nas100fut | backtest | S1-H2|5|backtest|opposing | lift_pp (CONS) | -11.4 | 86 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | forward | S1-H2|5|forward|opposing | lift_pp (CONS) | -7.1 | 878 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | backtest | S1-H2|15|backtest|opposing | lift_pp (CONS) | -11.9 | 89 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | nas100fut | forward | S1-H2|15|forward|opposing | lift_pp (CONS) | -8.4 | 900 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | both | consistency field count | qualifying pairs | 14 | 39 | 99.0 | pair-count permutation null p95 | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H10|5|backtest|effortless-same | lift_pp (CONS) | 6.0 | 27 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H10|5|forward|effortless-same | lift_pp (CONS) | 10.1 | 236 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H10|15|backtest|effortless-same | lift_pp (CONS) | 5.5 | 42 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H10|15|forward|effortless-same | lift_pp (CONS) | 9.8 | 488 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H14|5|backtest|trend-flip | lift_pp (CONS) | 20.4 | 5 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S0-H14|5|forward|trend-flip | lift_pp (CONS) | 4.3 | 73 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S0-H14|15|backtest|trend-flip | lift_pp (CONS) | 9.1 | 35 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S0-H14|15|forward|trend-flip | lift_pp (CONS) | 4.3 | 506 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S0-H19|5|backtest|opposing | lift_pp (CONS) | -15.0 | 77 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H19|5|backtest|absorption | lift_pp (CONS) | -12.4 | 66 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H19|5|forward|opposing | lift_pp (CONS) | -3.6 | 1077 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H19|5|forward|absorption | lift_pp (CONS) | -5.7 | 878 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H19|15|backtest|opposing | lift_pp (CONS) | -14.4 | 80 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H19|15|backtest|absorption | lift_pp (CONS) | -12.6 | 66 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H19|15|forward|opposing | lift_pp (CONS) | -3.8 | 1089 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H19|15|forward|absorption | lift_pp (CONS) | -5.8 | 895 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H2|5|backtest|opposing | lift_pp (CONS) | -13.2 | 108 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H2|5|backtest|absorption | lift_pp (CONS) | -5.6 | 105 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H2|5|backtest|map-arrival | lift_pp (CONS) | -9.3 | 26 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H2|5|forward|absorption | lift_pp (CONS) | -4.6 | 1394 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H2|5|forward|map-arrival | lift_pp (CONS) | -5.8 | 153 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H2|5|forward|opposing | lift_pp (CONS) | -3.1 | 1392 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H2|15|backtest|opposing | lift_pp (CONS) | -14.9 | 110 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H2|15|backtest|absorption | lift_pp (CONS) | -5.4 | 107 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H2|15|backtest|map-arrival | lift_pp (CONS) | -6.8 | 28 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H2|15|forward|absorption | lift_pp (CONS) | -4.9 | 1430 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H2|15|forward|map-arrival | lift_pp (CONS) | -7.2 | 163 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S0-H2|15|forward|opposing | lift_pp (CONS) | -3.4 | 1406 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S0-H20|5|backtest|none | lift_pp (CONS) | -19.1 | 24 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S0-H20|5|backtest|effortless-same | lift_pp (CONS) | -13.4 | 8 | — | survey extremity / consistency null | 0 |
+| narrative_survey.md | us30fut | forward | S0-H20|5|forward|effortless-same | lift_pp (CONS) | -3.2 | 78 | — | survey extremity / consistency null | 0 |
+| narrative_survey.md | us30fut | forward | S0-H20|5|forward|none | lift_pp (CONS) | -12.7 | 158 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S0-H20|15|backtest|effortless-same | lift_pp (CONS) | -16.3 | 19 | — | survey extremity / consistency null | 0 |
+| narrative_survey.md | us30fut | backtest | S0-H20|15|backtest|none | lift_pp (CONS) | -23.1 | 5 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S0-H20|15|forward|effortless-same | lift_pp (CONS) | -4.3 | 113 | — | survey extremity / consistency null | 0 |
+| narrative_survey.md | us30fut | forward | S0-H20|15|forward|none | lift_pp (CONS) | -19.4 | 62 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S0-H6|5|backtest|none | lift_pp (CONS) | -10.5 | 17 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S0-H6|5|forward|none | lift_pp (CONS) | -21.1 | 164 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S0-H6|15|backtest|none | lift_pp (CONS) | -18.1 | 4 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S0-H6|15|forward|none | lift_pp (CONS) | -22.3 | 35 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S0-H7|5|backtest|none | lift_pp (CONS) | -26.6 | 15 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S0-H7|5|forward|none | lift_pp (CONS) | -9.6 | 137 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S0-H7|15|backtest|none | lift_pp (CONS) | -9.8 | 3 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S0-H7|15|forward|none | lift_pp (CONS) | -21.4 | 21 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S1-H11|5|backtest|map-arrival | lift_pp (CONS) | -13.8 | 19 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S1-H11|5|forward|map-arrival | lift_pp (CONS) | -15.3 | 21 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S1-H11|15|backtest|map-arrival | lift_pp (CONS) | -10.9 | 25 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | forward | S1-H11|15|forward|map-arrival | lift_pp (CONS) | -8.5 | 36 | — | survey extremity / consistency null | 8 |
+| narrative_survey.md | us30fut | backtest | S1-H2|5|backtest|opposing | lift_pp (CONS) | -13.1 | 87 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S1-H2|5|backtest|map-arrival | lift_pp (CONS) | -8.5 | 19 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S1-H2|5|forward|map-arrival | lift_pp (CONS) | -6.3 | 119 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S1-H2|5|forward|opposing | lift_pp (CONS) | -3.7 | 993 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S1-H2|15|backtest|opposing | lift_pp (CONS) | -14.8 | 89 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | backtest | S1-H2|15|backtest|map-arrival | lift_pp (CONS) | -8.9 | 20 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S1-H2|15|forward|map-arrival | lift_pp (CONS) | -7.6 | 127 | — | survey extremity / consistency null | 15 |
+| narrative_survey.md | us30fut | forward | S1-H2|15|forward|opposing | lift_pp (CONS) | -4.0 | 1004 | — | survey extremity / consistency null | 15 |
+| journal_survey.md | pooled | both | max positive cells in one variant | concentration | 12 | None | 100.0 | variant-label permutation p95 | 16 |
+| journal_survey.md | pooled | both | {"sentence": "S0-H13", "variant": "R-ARM15", "session": "london", "n": 43, "medi | question candidate | None | 43 | — | session floors + concentration | 0 |
+| journal_survey.md | pooled | both | {"sentence": "S0-H13", "variant": "R-NEXIT-SENT", "session": "asia", "n": 30, "m | question candidate | None | 30 | — | session floors + concentration | 0 |
+| journal_survey.md | pooled | both | {"sentence": "S0-H13", "variant": "R-NEXIT-SENT", "session": "london", "n": 44,  | question candidate | None | 44 | — | session floors + concentration | 0 |
+| journal_survey.md | pooled | both | {"sentence": "S0-H16", "variant": "R-NEXIT-EARLY", "session": "overlap", "n": 18 | question candidate | None | 184 | — | session floors + concentration | 0 |
+| journal_survey.md | pooled | both | {"sentence": "S1-H1", "variant": "R-NEXIT-EARLY", "session": "london", "n": 61,  | question candidate | None | 61 | — | session floors + concentration | 0 |
+| journal_survey.md | pooled | both | {"sentence": "S1-H1", "variant": "R-NEXIT-EARLY", "session": "ny_only", "n": 29, | question candidate | None | 29 | — | session floors + concentration | 0 |
+| journal_survey.md | pooled | both | {"sentence": "S1-H1", "variant": "R-NEXIT-FULL", "session": "london", "n": 61, " | question candidate | None | 61 | — | session floors + concentration | 0 |
+| journal_survey.md | pooled | both | {"sentence": "S1-H1", "variant": "R-NEXIT-FULL", "session": "ny_only", "n": 29,  | question candidate | None | 29 | — | session floors + concentration | 0 |
+| journal_survey.md | pooled | both | {"sentence": "S1-H9", "variant": "R-NEXIT-EARLY", "session": "overlap", "n": 31, | question candidate | None | 31 | — | session floors + concentration | 0 |
+| event_clock.md | ger40fut | forward | R-ARM15|close15 | glint | 12.0 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | ger40fut | forward | R-ARM15|held:high | candidate | 11.7 | None | — | per-leg null p95 / member band | 0 |
+| event_clock.md | nas100fut | forward | R-ARM15|held:high | candidate | 12.9 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | us30fut | forward | R-ARM15|held:high | candidate | 10.0 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | uk100fut | forward | R-ARM15|news15:cross | glint | 15.7 | None | — | per-leg null p95 / member band | 0 |
+| event_clock.md | uk100fut | forward | R-ARM15|news30:cross | glint | 13.9 | None | — | per-leg null p95 / member band | 0 |
+| event_clock.md | ger40fut | forward | R-BE|close15 | glint | 10.5 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | us30fut | forward | R-BE|close30 | glint | 10.7 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | ger40fut | forward | R-BE|held:high | candidate | 15.6 | None | — | per-leg null p95 / member band | 15 |
+| event_clock.md | nas100fut | forward | R-BE|held:high | candidate | 12.7 | None | — | per-leg null p95 / member band | 15 |
+| event_clock.md | uk100fut | forward | R-BE|held:high | candidate | 11.7 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | ger40fut | forward | R-BE|news15:cross | glint | -12.3 | None | — | per-leg null p95 / member band | 0 |
+| event_clock.md | nas100fut | forward | R-BE|news15:native | glint | -16.2 | None | — | per-leg null p95 / member band | 5 |
+| event_clock.md | ger40fut | forward | R-BE|open15 | glint | -10.5 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | ger40fut | forward | R-BE|open30 | glint | -12.8 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | us30fut | forward | R-H1-DELAY10|held:high | glint | 22.5 | None | — | per-leg null p95 / member band | 5 |
+| event_clock.md | nas100fut | forward | R-H1-DELAY3|held:high | glint | 32.3 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | us30fut | forward | R-H1-DELAY3|held:high | glint | 24.8 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | uk100fut | forward | R-H1-OWNCURVE|held:high | glint | 30.8 | None | — | per-leg null p95 / member band | 5 |
+| event_clock.md | uk100fut | forward | R-NEXIT-EARLY|close15 | glint | 11.5 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | ger40fut | forward | R-NEXIT-EARLY|held:high | candidate | 12.3 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | nas100fut | forward | R-NEXIT-EARLY|held:high | candidate | 14.8 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | uk100fut | forward | R-NEXIT-EARLY|held:high | candidate | 17.9 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | us30fut | forward | R-NEXIT-EARLY|held:high | candidate | 13.4 | None | — | per-leg null p95 / member band | 5 |
+| event_clock.md | nas100fut | forward | R-NEXIT-EARLY|news15:cross | glint | -15.5 | None | — | per-leg null p95 / member band | 5 |
+| event_clock.md | us30fut | forward | R-NEXIT-EARLY|news15:cross | glint | -15.4 | None | — | per-leg null p95 / member band | 5 |
+| event_clock.md | uk100fut | forward | R-NEXIT-EARLY|news15:native | glint | 14.4 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | nas100fut | forward | R-NEXIT-EARLY|news30:cross | glint | -10.1 | None | — | per-leg null p95 / member band | 0 |
+| event_clock.md | us30fut | forward | R-NEXIT-EARLY|news30:cross | glint | -13.6 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | uk100fut | forward | R-NEXIT-FULL|close15 | glint | 10.6 | None | — | per-leg null p95 / member band | 0 |
+| event_clock.md | nas100fut | forward | R-NEXIT-FULL|news15:cross | glint | -14.8 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | us30fut | forward | R-NEXIT-FULL|news15:cross | glint | -15.2 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | uk100fut | forward | R-NEXIT-FULL|news15:native | glint | 14.0 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | nas100fut | forward | R-NEXIT-FULL|news30:cross | glint | -11.7 | None | — | per-leg null p95 / member band | 0 |
+| event_clock.md | us30fut | forward | R-NEXIT-FULL|news30:cross | glint | -14.2 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | uk100fut | forward | R-NEXIT-FULL|open15 | glint | 15.0 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | uk100fut | forward | R-NEXIT-FULL|open30 | glint | 12.0 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | ger40fut | forward | R-NEXIT-SENT|open15 | glint | -12.6 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | ger40fut | forward | R-NOTRAIL|held:high | candidate | 17.8 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | nas100fut | forward | R-NOTRAIL|held:high | candidate | 19.0 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | uk100fut | forward | R-NOTRAIL|held:high | candidate | 18.5 | None | — | per-leg null p95 / member band | 15 |
+| event_clock.md | nas100fut | forward | R-NOTRAIL|open15 | glint | 15.3 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | nas100fut | forward | R-NOTRAIL|open30 | glint | 13.7 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | us30fut | forward | R-NOTRAIL|open30 | glint | 11.8 | None | — | per-leg null p95 / member band | 4 |
+| event_clock.md | ger40fut | forward | R-OP2|held:high | candidate | 23.1 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | nas100fut | forward | R-OP2|held:high | candidate | 18.6 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | uk100fut | forward | R-OP2|held:high | candidate | 35.4 | None | — | per-leg null p95 / member band | 13 |
+| event_clock.md | us30fut | forward | R-OP2|held:high | candidate | 31.1 | None | — | per-leg null p95 / member band | 11 |
+| event_clock.md | ger40fut | forward | R-SCALP-H6|held:high | glint | -23.6 | None | — | per-leg null p95 / member band | 5 |
+| event_clock.md | us30fut | forward | R-SCALP-H6|held:high | glint | -21.9 | None | — | per-leg null p95 / member band | 0 |
+| event_clock.md | uk100fut | forward | R-SCALP-H6-REF|held:high | glint | -32.3 | None | — | per-leg null p95 / member band | 0 |
+| scalp_risk_grid.md | us30fut | forward | stop_ladder|R-SCALP-H6-REF|forward|1.5 | glint | -1333.0 | None | — | per-leg null p95 / member band | 0 |
+| scalp_risk_grid.md | uk100fut | forward | cooldown|R-SCALP-H6-REF|forward|60 | glint | -40.1 | None | — | per-leg null p95 / member band | 0 |
+| scalp_risk_grid.md | uk100fut | forward | cooldown|R-SCALP-H6|forward|120 | glint | -196.3 | None | — | per-leg null p95 / member band | 11 |
+| scalp_risk_grid.md | uk100fut | forward | cooldown|R-SCALP-H6|forward|180 | glint | -108.9 | None | — | per-leg null p95 / member band | 5 |
+| scalp_risk_grid.md | uk100fut | forward | cooldown|R-SCALP-H6|forward|240 | glint | -159.2 | None | — | per-leg null p95 / member band | 15 |
+| scalp_risk_grid.md | uk100fut | forward | cooldown|R-SCALP-H6|forward|60 | glint | -91.5 | None | — | per-leg null p95 / member band | 0 |
+| vol_regime.md | ger40fut | forward | R-H1-DELAY10|vol>=95 | glint | 29.09 | None | — | per-leg null p95 / member band | 11 |
+| vol_regime.md | ger40fut | forward | R-OP2|vol>=95 | candidate | 2.51 | None | — | per-leg null p95 / member band | 15 |
+| vol_regime.md | nas100fut | forward | R-OP2|vol>=95 | candidate | 7.01 | None | — | per-leg null p95 / member band | 15 |
+| vol_regime.md | uk100fut | forward | R-OP2|vol>=95 | candidate | 0.88 | None | — | per-leg null p95 / member band | 15 |
+| vol_regime.md | us30fut | forward | R-OP2|vol>=95 | candidate | 7.52 | None | — | per-leg null p95 / member band | 15 |
+| h6_refinement.md | scalp | forward | field count of qualifying splits | field count | 61 | 161 | 100.0 | label permutation p95 | 16 |
+| event_clock.md | all | both | field count of qualifying window splits | field count | 168 | 495 | 100.0 | label permutation p95 | 16 |
 
-## B. WATCH / glint entries (205) — listed, never rules; age = weeks since first appearance here
+## B. WATCH / glint entries (199) — listed, never rules; age = weeks since first appearance here
 
 | kind | source | entry | legs | status | age (w) |
 |---|---|---|---|---|---|
-| anatomy finding | zone_anatomy.md | uk100fut rel_volume_median in-zone (4h/D, backtest) | uk100fut | shift +0.228 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | uk100fut loud_rate in-zone (4h/D, backtest) | uk100fut | shift +3.74 (pct 100.0); sel-pct 88.0 — inside the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | uk100fut narrow_loud_share in-zone (4h/D, backtest) | uk100fut | shift +4.5 (pct 100.0); sel-pct 98.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | uk100fut nd_rate in-zone (4h/D, backtest) | uk100fut | shift -7.351 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | uk100fut ns_rate in-zone (4h/D, backtest) | uk100fut | shift -6.435 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | uk100fut svol15_median in-zone (4h/D, backtest) | uk100fut | shift -15.869 (pct 98.0); sel-pct 66.0 — inside the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | uk100fut svol_sess_median in-zone (4h/D, backtest) | uk100fut | shift -284.74 (pct 100.0); sel-pct 98.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | uk100fut spread_pctile_median in-zone (4h/D, forward) | uk100fut | shift +17.825 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 8 |
-| anatomy finding | zone_anatomy.md | uk100fut test_rate in-zone (4h/D, forward) | uk100fut | shift +0.368 (pct 97.0); sel-pct 37.0 — inside the field's best fake | 0 |
-| anatomy finding | zone_anatomy.md | ger40fut rel_volume_median in-zone (4h/S, forward) | ger40fut | shift -0.069 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 6 |
-| anatomy finding | zone_anatomy.md | ger40fut spread_pctile_median in-zone (4h/S, forward) | ger40fut | shift -12.5 (pct 100.0); sel-pct None — inside the field's best fake | 6 |
-| anatomy finding | zone_anatomy.md | ger40fut test_rate in-zone (4h/S, forward) | ger40fut | shift +0.246 (pct 96.0); sel-pct 54.0 — inside the field's best fake | 1 |
-| anatomy finding | zone_anatomy.md | ger40fut nd_rate in-zone (4h/S, forward) | ger40fut | shift +1.79 (pct 100.0); sel-pct 96.0 — beats the field's best fake | 8 |
-| anatomy finding | zone_anatomy.md | ger40fut climax_rate in-zone (4h/S, forward) | ger40fut | shift +0.32 (pct 99.0); sel-pct 79.0 — inside the field's best fake | 8 |
-| anatomy finding | zone_anatomy.md | nas100fut rel_volume_median in-zone (4h/S, backtest) | nas100fut | shift -0.425 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut loud_rate in-zone (4h/S, backtest) | nas100fut | shift -21.766 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut spread_pctile_median in-zone (4h/S, backtest) | nas100fut | shift -18.654 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut narrow_loud_share in-zone (4h/S, backtest) | nas100fut | shift -7.579 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut test_rate in-zone (4h/S, backtest) | nas100fut | shift +0.391 (pct 100.0); sel-pct 93.0 — inside the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut nd_rate in-zone (4h/S, backtest) | nas100fut | shift +9.777 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut ns_rate in-zone (4h/S, backtest) | nas100fut | shift +10.853 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut climax_rate in-zone (4h/S, backtest) | nas100fut | shift -0.428 (pct 96.0); sel-pct 33.0 — inside the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut svol_sess_median in-zone (4h/S, backtest) | nas100fut | shift +11279.8 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | nas100fut rel_volume_median in-zone (4h/S, forward) | nas100fut | shift -0.104 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 8 |
-| anatomy finding | zone_anatomy.md | nas100fut spread_pctile_median in-zone (4h/S, forward) | nas100fut | shift -12.5 (pct 100.0); sel-pct None — inside the field's best fake | 3 |
-| anatomy finding | zone_anatomy.md | nas100fut nd_rate in-zone (4h/S, forward) | nas100fut | shift +3.614 (pct 100.0); sel-pct 99.0 — beats the field's best fake | 6 |
-| anatomy finding | zone_anatomy.md | nas100fut ns_rate in-zone (4h/S, forward) | nas100fut | shift +2.582 (pct 100.0); sel-pct 94.0 — inside the field's best fake | 8 |
-| anatomy finding | zone_anatomy.md | us30fut test_rate in-zone (4h/D, forward) | us30fut | shift +0.728 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut climax_rate in-zone (4h/D, forward) | us30fut | shift +1.085 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut rel_volume_median in-zone (4h/S, backtest) | us30fut | shift -0.715 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut loud_rate in-zone (4h/S, backtest) | us30fut | shift -29.106 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut spread_pctile_median in-zone (4h/S, backtest) | us30fut | shift -25.59 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut narrow_loud_share in-zone (4h/S, backtest) | us30fut | shift -12.419 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut test_rate in-zone (4h/S, backtest) | us30fut | shift -0.591 (pct 95.0); sel-pct 33.0 — inside the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut nd_rate in-zone (4h/S, backtest) | us30fut | shift +19.939 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut ns_rate in-zone (4h/S, backtest) | us30fut | shift +16.079 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut climax_rate in-zone (4h/S, backtest) | us30fut | shift -0.62 (pct 95.0); sel-pct 62.0 — inside the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut svol15_median in-zone (4h/S, backtest) | us30fut | shift +44.873 (pct 100.0); sel-pct 99.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut svol_sess_median in-zone (4h/S, backtest) | us30fut | shift +2102.03 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut nd_rate in-zone (4h/S, forward) | us30fut | shift -1.655 (pct 99.0); sel-pct 73.0 — inside the field's best fake | 11 |
-| anatomy finding | zone_anatomy.md | us30fut ns_rate in-zone (4h/S, forward) | us30fut | shift -1.572 (pct 99.0); sel-pct 48.0 — inside the field's best fake | 6 |
-| candidate pool | per_market_watch.md | R-NEXIT-EARLY x open-window | ger40fut, nas100fut | mechanism EMPTY | 11 |
-| candidate pool | per_market_watch.md | us30fut x open-window strength | us30fut | mechanism EMPTY | 11 |
-| candidate pool | per_market_watch.md | ger40fut S0-H19 reach | ger40fut | mechanism EMPTY | 11 |
-| HELD sentence | per_market_watch.md | nas100fut R-NEXIT-FULL x overlap | nas100fut | n=1072 (883 distinct) sel-pct win 2.0 / median 0.0; condition (b) unmet | 11 |
-| HELD sentence | per_market_watch.md | us30fut R-ARM15 x dead | us30fut | n=390 (345 distinct) sel-pct win 1.0 / median 0.0; condition (b) unmet | 11 |
-| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6 best win_rate @ 0.25x | uk100fut | n=310 sel-pct 100.0 beats null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6 best median @ 1.5x | uk100fut | n=229 sel-pct 65.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6 best weeks_pos @ 1x | uk100fut | n=268 sel-pct 65.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6-REF best win_rate @ 0.25x | uk100fut | n=308 sel-pct 100.0 beats null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6-REF best median @ 1.5x | uk100fut | n=237 sel-pct 35.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6-REF best weeks_pos @ 1x | uk100fut | n=271 sel-pct 65.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6 best win_rate @ 0.25x | ger40fut | n=320 sel-pct 100.0 beats null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6 best median @ 1.5x | ger40fut | n=242 sel-pct 10.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6 best weeks_pos @ 0.75x | ger40fut | n=292 sel-pct 80.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6-REF best win_rate @ 0.25x | ger40fut | n=313 sel-pct 85.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6-REF best median @ 1.5x | ger40fut | n=247 sel-pct 10.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6-REF best weeks_pos @ 1.5x | ger40fut | n=247 sel-pct 55.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6 best win_rate @ 0.25x | nas100fut | n=290 sel-pct 65.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6 best median @ 1.5x | nas100fut | n=231 sel-pct 80.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6 best weeks_pos @ 0.75x | nas100fut | n=278 sel-pct 35.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6-REF best win_rate @ 0.25x | nas100fut | n=286 sel-pct 0.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6-REF best median @ 1.5x | nas100fut | n=226 sel-pct 35.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6-REF best weeks_pos @ 0.5x | nas100fut | n=286 sel-pct 15.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6 best win_rate @ 0.25x | us30fut | n=340 sel-pct 100.0 beats null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6 best median @ 1.5x | us30fut | n=242 sel-pct 100.0 beats null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6 best weeks_pos @ 0.25x | us30fut | n=340 sel-pct 35.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6-REF best win_rate @ 0.25x | us30fut | n=337 sel-pct 5.0 inside null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6-REF best median @ 1.5x | us30fut | n=245 sel-pct 100.0 beats null | 11 |
-| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6-REF best weeks_pos @ 0.5x | us30fut | n=337 sel-pct 50.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H1 backtest net reach 0.5xATR@5 | uk100fut | n=69 sel-pct 14.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H1 forward net reach 0.5xATR@5 | uk100fut | n=541 sel-pct 71.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H11 backtest net reach 0.5xATR@5 | uk100fut | n=316 sel-pct 11.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H11 forward net reach 0.5xATR@5 | uk100fut | n=910 sel-pct 0.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H17 backtest net reach 0.5xATR@5 | uk100fut | n=41 sel-pct 2.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H17 forward net reach 0.5xATR@5 | uk100fut | n=284 sel-pct 0.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H18 backtest net reach 0.5xATR@5 | uk100fut | n=61 sel-pct 28.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H18 forward net reach 0.5xATR@5 | uk100fut | n=166 sel-pct 0.0 inside null | 3 |
-| census clear | bar_persistence.md | uk100fut S0-H19 backtest net reach 0.5xATR@5 | uk100fut | n=213 sel-pct 18.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H2 forward net reach 0.5xATR@5 | uk100fut | n=2277 sel-pct 0.0 inside null | 1 |
-| census clear | bar_persistence.md | uk100fut S0-H20 backtest net reach 0.5xATR@5 | uk100fut | n=50 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H20 forward net reach 0.5xATR@5 | uk100fut | n=328 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H4 forward net reach 0.5xATR@5 | uk100fut | unmeasurable n=1 (24 to go) | 3 |
-| census clear | bar_persistence.md | uk100fut S0-H6 backtest net reach 0.5xATR@5 | uk100fut | n=59 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H6 forward net reach 0.5xATR@5 | uk100fut | n=430 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H7 backtest net reach 0.5xATR@5 | uk100fut | n=112 sel-pct 21.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H7 forward net reach 0.5xATR@5 | uk100fut | n=446 sel-pct 0.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S0-H9 backtest net reach 0.5xATR@5 | uk100fut | n=55 sel-pct 28.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S1-H1 backtest net reach 0.5xATR@5 | uk100fut | unmeasurable n=5 (20 to go) | 11 |
-| census clear | bar_persistence.md | uk100fut S1-H1 forward net reach 0.5xATR@5 | uk100fut | n=39 sel-pct 45.0 inside null | 11 |
-| census clear | bar_persistence.md | uk100fut S1-H11 forward net reach 0.5xATR@5 | uk100fut | n=1652 sel-pct 0.0 inside null | 8 |
-| census clear | bar_persistence.md | uk100fut S1-H2 forward net reach 0.5xATR@5 | uk100fut | n=1674 sel-pct 0.0 inside null | 1 |
-| census clear | bar_persistence.md | uk100fut S1-H9 backtest net reach 0.5xATR@5 | uk100fut | unmeasurable n=19 (6 to go) | 11 |
-| census clear | bar_persistence.md | uk100fut S1-H9 forward net reach 0.5xATR@5 | uk100fut | n=132 sel-pct 28.0 inside null | 6 |
-| census clear | bar_persistence.md | ger40fut S0-H1 forward net reach 0.5xATR@5 | ger40fut | n=543 sel-pct 40.0 inside null | 6 |
-| census clear | bar_persistence.md | ger40fut S0-H11 backtest net reach 0.5xATR@5 | ger40fut | n=74 sel-pct 99.0 beats null | 11 |
-| census clear | bar_persistence.md | ger40fut S0-H13 backtest net reach 0.5xATR@5 | ger40fut | unmeasurable n=6 (19 to go) | 11 |
-| census clear | bar_persistence.md | ger40fut S0-H16 forward net reach 0.5xATR@5 | ger40fut | n=65 sel-pct 1.0 inside null | 3 |
-| census clear | bar_persistence.md | ger40fut S0-H17 forward net reach 0.5xATR@5 | ger40fut | n=285 sel-pct 1.0 inside null | 11 |
-| census clear | bar_persistence.md | ger40fut S0-H18 forward net reach 0.5xATR@5 | ger40fut | n=389 sel-pct 2.0 inside null | 6 |
-| census clear | bar_persistence.md | ger40fut S0-H20 backtest net reach 0.5xATR@5 | ger40fut | n=35 sel-pct 97.0 beats null | 11 |
-| census clear | bar_persistence.md | ger40fut S0-H20 forward net reach 0.5xATR@5 | ger40fut | n=416 sel-pct 99.0 beats null | 11 |
-| census clear | bar_persistence.md | ger40fut S0-H6 backtest net reach 0.5xATR@5 | ger40fut | n=36 sel-pct 96.0 beats null | 11 |
-| census clear | bar_persistence.md | ger40fut S0-H6 forward net reach 0.5xATR@5 | ger40fut | n=490 sel-pct 99.0 beats null | 11 |
-| census clear | bar_persistence.md | ger40fut S0-H7 forward net reach 0.5xATR@5 | ger40fut | n=419 sel-pct 6.0 inside null | 11 |
-| census clear | bar_persistence.md | ger40fut S1-H1 forward net reach 0.5xATR@5 | ger40fut | n=42 sel-pct 80.0 inside null | 11 |
-| census clear | bar_persistence.md | ger40fut S1-H11 forward net reach 0.5xATR@5 | ger40fut | n=2025 sel-pct 0.0 inside null | 11 |
-| census clear | bar_persistence.md | ger40fut S1-H9 backtest net reach 0.5xATR@5 | ger40fut | unmeasurable n=8 (17 to go) | 11 |
-| census clear | bar_persistence.md | ger40fut S1-H9 forward net reach 0.5xATR@5 | ger40fut | n=109 sel-pct 4.0 inside null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H1 backtest net reach 0.5xATR@5 | nas100fut | n=34 sel-pct 13.0 inside null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H1 forward net reach 0.5xATR@5 | nas100fut | n=505 sel-pct 79.0 inside null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H13 backtest net reach 0.5xATR@5 | nas100fut | unmeasurable n=1 (24 to go) | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H13 forward net reach 0.5xATR@5 | nas100fut | unmeasurable n=15 (10 to go) | 8 |
-| census clear | bar_persistence.md | nas100fut S0-H16 backtest net reach 0.5xATR@5 | nas100fut | unmeasurable n=10 (15 to go) | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H16 forward net reach 0.5xATR@5 | nas100fut | n=66 sel-pct 0.0 inside null | 6 |
-| census clear | bar_persistence.md | nas100fut S0-H17 backtest net reach 0.5xATR@5 | nas100fut | unmeasurable n=15 (10 to go) | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H17 forward net reach 0.5xATR@5 | nas100fut | n=240 sel-pct 0.0 inside null | 6 |
-| census clear | bar_persistence.md | nas100fut S0-H18 backtest net reach 0.5xATR@5 | nas100fut | n=58 sel-pct 0.0 inside null | 10 |
-| census clear | bar_persistence.md | nas100fut S0-H19 backtest net reach 0.5xATR@5 | nas100fut | n=204 sel-pct 8.0 inside null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H19 forward net reach 0.5xATR@5 | nas100fut | n=1726 sel-pct 17.0 inside null | 8 |
-| census clear | bar_persistence.md | nas100fut S0-H2 forward net reach 0.5xATR@5 | nas100fut | n=2517 sel-pct 1.0 inside null | 8 |
-| census clear | bar_persistence.md | nas100fut S0-H20 backtest net reach 0.5xATR@5 | nas100fut | n=46 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H20 forward net reach 0.5xATR@5 | nas100fut | n=438 sel-pct 99.0 beats null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H5 forward net reach 0.5xATR@5 | nas100fut | unmeasurable n=2 (23 to go) | 6 |
-| census clear | bar_persistence.md | nas100fut S0-H6 backtest net reach 0.5xATR@5 | nas100fut | n=29 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H6 forward net reach 0.5xATR@5 | nas100fut | n=422 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H7 forward net reach 0.5xATR@5 | nas100fut | n=377 sel-pct 0.0 inside null | 8 |
-| census clear | bar_persistence.md | nas100fut S0-H9 backtest net reach 0.5xATR@5 | nas100fut | n=88 sel-pct 0.0 inside null | 11 |
-| census clear | bar_persistence.md | nas100fut S0-H9 forward net reach 0.5xATR@5 | nas100fut | n=714 sel-pct 0.0 inside null | 8 |
-| census clear | bar_persistence.md | nas100fut S1-H1 backtest net reach 0.5xATR@5 | nas100fut | unmeasurable n=3 (22 to go) | 11 |
-| census clear | bar_persistence.md | nas100fut S1-H1 forward net reach 0.5xATR@5 | nas100fut | n=26 sel-pct 60.0 inside null | 11 |
-| census clear | bar_persistence.md | nas100fut S1-H2 forward net reach 0.5xATR@5 | nas100fut | n=1805 sel-pct 0.0 inside null | 8 |
-| census clear | bar_persistence.md | nas100fut S1-H9 forward net reach 0.5xATR@5 | nas100fut | n=134 sel-pct 77.0 inside null | 11 |
-| census clear | bar_persistence.md | us30fut S0-H1 backtest net reach 0.5xATR@5 | us30fut | n=49 sel-pct 96.0 beats null | 11 |
-| census clear | bar_persistence.md | us30fut S0-H1 forward net reach 0.5xATR@5 | us30fut | n=779 sel-pct 77.0 inside null | 11 |
-| census clear | bar_persistence.md | us30fut S0-H13 forward net reach 0.5xATR@5 | us30fut | unmeasurable n=22 (3 to go) | 11 |
-| census clear | bar_persistence.md | us30fut S0-H16 backtest net reach 0.5xATR@5 | us30fut | unmeasurable n=10 (15 to go) | 11 |
-| census clear | bar_persistence.md | us30fut S0-H16 forward net reach 0.5xATR@5 | us30fut | n=66 sel-pct 0.0 inside null | 11 |
-| census clear | bar_persistence.md | us30fut S0-H17 forward net reach 0.5xATR@5 | us30fut | n=396 sel-pct 14.0 inside null | 11 |
-| census clear | bar_persistence.md | us30fut S0-H18 forward net reach 0.5xATR@5 | us30fut | n=403 sel-pct 0.0 inside null | 0 |
-| census clear | bar_persistence.md | us30fut S0-H19 forward net reach 0.5xATR@5 | us30fut | n=1821 sel-pct 0.0 inside null | 6 |
-| census clear | bar_persistence.md | us30fut S0-H2 forward net reach 0.5xATR@5 | us30fut | n=2737 sel-pct 0.0 inside null | 3 |
-| census clear | bar_persistence.md | us30fut S0-H20 forward net reach 0.5xATR@5 | us30fut | n=482 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | us30fut S0-H3 forward net reach 0.5xATR@5 | us30fut | n=49 sel-pct 28.0 inside null | 11 |
-| census clear | bar_persistence.md | us30fut S0-H4 backtest net reach 0.5xATR@5 | us30fut | unmeasurable n=13 (12 to go) | 11 |
-| census clear | bar_persistence.md | us30fut S0-H5 backtest net reach 0.5xATR@5 | us30fut | unmeasurable n=1 (24 to go) | 11 |
-| census clear | bar_persistence.md | us30fut S0-H5 forward net reach 0.5xATR@5 | us30fut | unmeasurable n=4 (21 to go) | 11 |
-| census clear | bar_persistence.md | us30fut S0-H6 forward net reach 0.5xATR@5 | us30fut | n=525 sel-pct 100.0 beats null | 11 |
-| census clear | bar_persistence.md | us30fut S0-H7 forward net reach 0.5xATR@5 | us30fut | n=386 sel-pct 0.0 inside null | 11 |
-| census clear | bar_persistence.md | us30fut S1-H1 backtest net reach 0.5xATR@5 | us30fut | unmeasurable n=2 (23 to go) | 11 |
-| census clear | bar_persistence.md | us30fut S1-H1 forward net reach 0.5xATR@5 | us30fut | n=67 sel-pct 80.0 inside null | 8 |
-| census clear | bar_persistence.md | us30fut S1-H11 forward net reach 0.5xATR@5 | us30fut | n=3118 sel-pct 7.0 inside null | 11 |
-| census clear | bar_persistence.md | us30fut S1-H2 forward net reach 0.5xATR@5 | us30fut | n=1997 sel-pct 0.0 inside null | 1 |
-| census clear | bar_persistence.md | us30fut S1-H9 forward net reach 0.5xATR@5 | us30fut | n=112 sel-pct 47.0 inside null | 6 |
-| glint | event_clock.md | R-ARM15|close15 | ger40fut | glint (1 of 4 legs) | 6 |
-| glint | event_clock.md | R-ARM15|held:high | nas100fut, us30fut | glint (2 of 4 legs) | 8 |
-| glint | event_clock.md | R-ARM15|news30:native | uk100fut | glint (1 of 3 legs) | 8 |
-| glint | event_clock.md | R-ARM15|open30 | ger40fut | glint (1 of 4 legs) | 11 |
-| glint | event_clock.md | R-BE|close15 | ger40fut | glint (1 of 4 legs) | 0 |
-| glint | event_clock.md | R-BE|close30 | us30fut | glint (1 of 4 legs) | 11 |
-| glint | event_clock.md | R-BE|news15:native | nas100fut | glint (1 of 3 legs) | 1 |
-| glint | event_clock.md | R-BE|open30 | ger40fut | glint (1 of 4 legs) | 11 |
-| glint | event_clock.md | R-H1-DELAY10|held:high | us30fut | glint (1 of 4 legs) | 3 |
-| glint | event_clock.md | R-H1-DELAY3|held:high | nas100fut, us30fut | glint (2 of 4 legs) | 8 |
-| glint | event_clock.md | R-H1-OWNCURVE|held:high | uk100fut | glint (1 of 4 legs) | 1 |
-| glint | event_clock.md | R-NEXIT-EARLY|close15 | uk100fut | glint (1 of 4 legs) | 0 |
-| glint | event_clock.md | R-NEXIT-EARLY|news15:cross | us30fut | glint (1 of 4 legs) | 1 |
-| glint | event_clock.md | R-NEXIT-EARLY|news15:native | uk100fut | glint (1 of 3 legs) | 6 |
-| glint | event_clock.md | R-NEXIT-EARLY|news30:cross | us30fut | glint (1 of 4 legs) | 6 |
-| glint | event_clock.md | R-NEXIT-FULL|news15:cross | nas100fut, us30fut | glint (2 of 4 legs) | 6 |
-| glint | event_clock.md | R-NEXIT-FULL|news15:native | uk100fut | glint (1 of 3 legs) | 6 |
-| glint | event_clock.md | R-NEXIT-FULL|news30:cross | us30fut | glint (1 of 4 legs) | 6 |
-| glint | event_clock.md | R-NEXIT-FULL|news30:native | uk100fut | glint (1 of 3 legs) | 11 |
-| glint | event_clock.md | R-NEXIT-FULL|open15 | uk100fut | glint (1 of 4 legs) | 11 |
-| glint | event_clock.md | R-NEXIT-FULL|open30 | uk100fut | glint (1 of 4 legs) | 11 |
-| glint | event_clock.md | R-NEXIT-SENT|news15:cross | nas100fut, uk100fut | glint (2 of 4 legs) | 8 |
-| glint | event_clock.md | R-NEXIT-SENT|news15:native | uk100fut | glint (1 of 3 legs) | 11 |
-| glint | event_clock.md | R-NEXIT-SENT|news30:native | uk100fut | glint (1 of 3 legs) | 11 |
-| glint | event_clock.md | R-NEXIT-SENT|open15 | ger40fut | glint (1 of 4 legs) | 11 |
-| glint | event_clock.md | R-NOTRAIL|news30:cross | us30fut | glint (1 of 4 legs) | 8 |
-| glint | event_clock.md | R-NOTRAIL|open15 | nas100fut, us30fut | glint (2 of 4 legs) | 3 |
-| glint | event_clock.md | R-NOTRAIL|open30 | nas100fut, us30fut | glint (2 of 4 legs) | 8 |
-| glint | event_clock.md | R-SCALP-H6|held:high | ger40fut | glint (1 of 1 legs) | 1 |
-| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6-REF|forward|15 | nas100fut | glint (1 of 4 legs) | 8 |
-| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6-REF|forward|30 | nas100fut | glint (1 of 4 legs) | 11 |
-| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|120 | uk100fut | glint (1 of 4 legs) | 6 |
-| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|15 | nas100fut | glint (1 of 4 legs) | 11 |
-| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|180 | uk100fut | glint (1 of 4 legs) | 1 |
-| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|240 | uk100fut | glint (1 of 4 legs) | 10 |
-| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|60 | nas100fut | glint (1 of 4 legs) | 0 |
-| glint | h6_refinement.md | cofire:S0-H10 | scalp | glint | 1 |
-| glint | h6_refinement.md | cofire:S0-H11 | scalp | glint | 1 |
-| glint | h6_refinement.md | cofire:S0-H14 | scalp | glint | 6 |
-| glint | h6_refinement.md | cofire:S0-H20 | scalp | glint | 11 |
-| glint | h6_refinement.md | cofire:S0-H9 | scalp | glint | 1 |
-| glint | h6_refinement.md | cofire:S1-H11 | scalp | glint | 6 |
-| glint | h6_refinement.md | cofire:S1-H9 | scalp | glint | 3 |
-| glint | h6_refinement.md | cofire:any | scalp | glint | 3 |
-| glint | h6_refinement.md | mtf:against-15M | scalp | glint | 3 |
-| glint | h6_refinement.md | mtf:no-15M-trend | scalp | glint | 3 |
-| glint | h6_refinement.md | quadrant:narrow-quiet | scalp | glint | 11 |
-| glint | h6_refinement.md | quadrant:wide-quiet | scalp | glint | 1 |
-| glint | h6_refinement.md | session:asia | scalp | glint | 8 |
-| glint | h6_refinement.md | session:london | scalp | glint | 11 |
-| glint | h6_refinement.md | session:overlap | scalp | glint | 11 |
+| anatomy finding | zone_anatomy.md | uk100fut rel_volume_median in-zone (4h/D, backtest) | uk100fut | shift +0.228 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | uk100fut loud_rate in-zone (4h/D, backtest) | uk100fut | shift +3.74 (pct 100.0); sel-pct 89.0 — inside the field's best fake | 16 |
+| anatomy finding | zone_anatomy.md | uk100fut narrow_loud_share in-zone (4h/D, backtest) | uk100fut | shift +4.5 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | uk100fut nd_rate in-zone (4h/D, backtest) | uk100fut | shift -7.351 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | uk100fut ns_rate in-zone (4h/D, backtest) | uk100fut | shift -6.435 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | uk100fut svol15_median in-zone (4h/D, backtest) | uk100fut | shift -15.869 (pct 98.0); sel-pct 70.0 — inside the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | uk100fut svol_sess_median in-zone (4h/D, backtest) | uk100fut | shift -284.74 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | uk100fut spread_pctile_median in-zone (4h/D, forward) | uk100fut | shift +17.371 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 13 |
+| anatomy finding | zone_anatomy.md | uk100fut test_rate in-zone (4h/D, forward) | uk100fut | shift +0.475 (pct 98.0); sel-pct 54.0 — inside the field's best fake | 4 |
+| anatomy finding | zone_anatomy.md | ger40fut test_rate in-zone (4h/S, forward) | ger40fut | shift +0.327 (pct 99.0); sel-pct 94.0 — inside the field's best fake | 5 |
+| anatomy finding | zone_anatomy.md | ger40fut climax_rate in-zone (4h/S, forward) | ger40fut | shift +0.373 (pct 100.0); sel-pct 92.0 — inside the field's best fake | 13 |
+| anatomy finding | zone_anatomy.md | nas100fut rel_volume_median in-zone (4h/S, backtest) | nas100fut | shift -0.425 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut loud_rate in-zone (4h/S, backtest) | nas100fut | shift -21.766 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut spread_pctile_median in-zone (4h/S, backtest) | nas100fut | shift -18.654 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut narrow_loud_share in-zone (4h/S, backtest) | nas100fut | shift -7.579 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut test_rate in-zone (4h/S, backtest) | nas100fut | shift +0.391 (pct 100.0); sel-pct 96.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut nd_rate in-zone (4h/S, backtest) | nas100fut | shift +9.777 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut ns_rate in-zone (4h/S, backtest) | nas100fut | shift +10.853 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut climax_rate in-zone (4h/S, backtest) | nas100fut | shift -0.428 (pct 96.0); sel-pct 30.0 — inside the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut svol_sess_median in-zone (4h/S, backtest) | nas100fut | shift +11279.8 (pct 100.0); sel-pct 100.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | nas100fut ns_rate in-zone (4h/S, forward) | nas100fut | shift +2.264 (pct 100.0); sel-pct 94.0 — inside the field's best fake | 13 |
+| anatomy finding | zone_anatomy.md | us30fut test_rate in-zone (4h/D, forward) | us30fut | shift +0.783 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut climax_rate in-zone (4h/D, forward) | us30fut | shift +1.132 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut rel_volume_median in-zone (4h/S, backtest) | us30fut | shift -0.715 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut loud_rate in-zone (4h/S, backtest) | us30fut | shift -29.106 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut spread_pctile_median in-zone (4h/S, backtest) | us30fut | shift -25.59 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut narrow_loud_share in-zone (4h/S, backtest) | us30fut | shift -12.419 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut test_rate in-zone (4h/S, backtest) | us30fut | shift -0.591 (pct 95.0); sel-pct 28.0 — inside the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut nd_rate in-zone (4h/S, backtest) | us30fut | shift +19.939 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut ns_rate in-zone (4h/S, backtest) | us30fut | shift +16.079 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut climax_rate in-zone (4h/S, backtest) | us30fut | shift -0.62 (pct 95.0); sel-pct 62.0 — inside the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut svol15_median in-zone (4h/S, backtest) | us30fut | shift +44.873 (pct 100.0); sel-pct 94.0 — inside the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut svol_sess_median in-zone (4h/S, backtest) | us30fut | shift +2102.03 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 15 |
+| anatomy finding | zone_anatomy.md | us30fut ns_rate in-zone (4h/S, forward) | us30fut | shift +5.283 (pct 100.0); sel-pct 95.0 — beats the field's best fake | 11 |
+| anatomy finding | zone_anatomy.md | us30fut climax_rate in-zone (4h/S, forward) | us30fut | shift -0.405 (pct 99.0); sel-pct 64.0 — inside the field's best fake | 0 |
+| candidate pool | per_market_watch.md | R-NEXIT-EARLY x open-window | ger40fut, nas100fut | mechanism EMPTY | 4 |
+| candidate pool | per_market_watch.md | us30fut x open-window strength | us30fut | mechanism EMPTY | 4 |
+| candidate pool | per_market_watch.md | ger40fut S0-H19 reach | ger40fut | mechanism EMPTY | 4 |
+| HELD sentence | per_market_watch.md | nas100fut R-NEXIT-FULL x overlap | nas100fut | n=1238 (1035 distinct) sel-pct win 1.0 / median 0.0; condition (b) unmet | 16 |
+| HELD sentence | per_market_watch.md | us30fut R-ARM15 x dead | us30fut | n=465 (417 distinct) sel-pct win 0.0 / median 0.0; condition (b) unmet | 16 |
+| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6 best win_rate @ 0.25x | uk100fut | n=378 sel-pct 100.0 beats null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6 best median @ 1.5x | uk100fut | n=279 sel-pct 40.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6 best weeks_pos @ 1x | uk100fut | n=327 sel-pct 85.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6-REF best win_rate @ 0.25x | uk100fut | n=374 sel-pct 100.0 beats null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6-REF best median @ 1.5x | uk100fut | n=291 sel-pct 20.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | uk100fut R-SCALP-H6-REF best weeks_pos @ 0.25x | uk100fut | n=374 sel-pct 55.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6 best win_rate @ 0.25x | ger40fut | n=403 sel-pct 85.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6 best median @ 1.5x | ger40fut | n=306 sel-pct 0.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6 best weeks_pos @ 0.75x | ger40fut | n=370 sel-pct 80.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6-REF best win_rate @ 0.25x | ger40fut | n=397 sel-pct 45.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6-REF best median @ 1.5x | ger40fut | n=311 sel-pct 5.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | ger40fut R-SCALP-H6-REF best weeks_pos @ 1.5x | ger40fut | n=311 sel-pct 70.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6 best win_rate @ 0.25x | nas100fut | n=353 sel-pct 20.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6 best median @ 1.5x | nas100fut | n=281 sel-pct 55.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6 best weeks_pos @ 0.75x | nas100fut | n=337 sel-pct 35.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6-REF best win_rate @ 0.25x | nas100fut | n=349 sel-pct 0.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6-REF best median @ 1.5x | nas100fut | n=277 sel-pct 55.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | nas100fut R-SCALP-H6-REF best weeks_pos @ 0.5x | nas100fut | n=349 sel-pct 0.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6 best win_rate @ 0.25x | us30fut | n=412 sel-pct 80.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6 best median @ 1.5x | us30fut | n=300 sel-pct 100.0 beats null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6 best weeks_pos @ 0.25x | us30fut | n=412 sel-pct 50.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6-REF best win_rate @ 0.25x | us30fut | n=404 sel-pct 0.0 inside null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6-REF best median @ 1.5x | us30fut | n=299 sel-pct 95.0 beats null | 16 |
+| ladder hand-off | scalp_tp_ladder.md | us30fut R-SCALP-H6-REF best weeks_pos @ 0.5x | us30fut | n=404 sel-pct 65.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H1 backtest net reach 0.5xATR@5 | uk100fut | n=69 sel-pct 14.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H1 forward net reach 0.5xATR@5 | uk100fut | n=635 sel-pct 67.0 inside null | 15 |
+| census clear | bar_persistence.md | uk100fut S0-H11 backtest net reach 0.5xATR@5 | uk100fut | n=316 sel-pct 11.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H11 forward net reach 0.5xATR@5 | uk100fut | n=1384 sel-pct 0.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H16 backtest net reach 0.5xATR@5 | uk100fut | unmeasurable n=15 (10 to go) | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H16 forward net reach 0.5xATR@5 | uk100fut | n=79 sel-pct 23.0 inside null | 0 |
+| census clear | bar_persistence.md | uk100fut S0-H17 backtest net reach 0.5xATR@5 | uk100fut | n=41 sel-pct 2.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H17 forward net reach 0.5xATR@5 | uk100fut | n=331 sel-pct 3.0 inside null | 15 |
+| census clear | bar_persistence.md | uk100fut S0-H18 backtest net reach 0.5xATR@5 | uk100fut | n=61 sel-pct 28.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H18 forward net reach 0.5xATR@5 | uk100fut | n=236 sel-pct 0.0 inside null | 8 |
+| census clear | bar_persistence.md | uk100fut S0-H19 backtest net reach 0.5xATR@5 | uk100fut | n=213 sel-pct 18.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H2 forward net reach 0.5xATR@5 | uk100fut | n=2896 sel-pct 0.0 inside null | 5 |
+| census clear | bar_persistence.md | uk100fut S0-H20 backtest net reach 0.5xATR@5 | uk100fut | n=50 sel-pct 100.0 beats null | 15 |
+| census clear | bar_persistence.md | uk100fut S0-H20 forward net reach 0.5xATR@5 | uk100fut | n=444 sel-pct 100.0 beats null | 15 |
+| census clear | bar_persistence.md | uk100fut S0-H4 forward net reach 0.5xATR@5 | uk100fut | unmeasurable n=1 (24 to go) | 8 |
+| census clear | bar_persistence.md | uk100fut S0-H5 forward net reach 0.5xATR@5 | uk100fut | unmeasurable n=2 (23 to go) | 0 |
+| census clear | bar_persistence.md | uk100fut S0-H6 backtest net reach 0.5xATR@5 | uk100fut | n=59 sel-pct 100.0 beats null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H6 forward net reach 0.5xATR@5 | uk100fut | n=524 sel-pct 100.0 beats null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H7 backtest net reach 0.5xATR@5 | uk100fut | n=112 sel-pct 21.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S0-H7 forward net reach 0.5xATR@5 | uk100fut | n=540 sel-pct 0.0 inside null | 15 |
+| census clear | bar_persistence.md | uk100fut S0-H9 backtest net reach 0.5xATR@5 | uk100fut | n=55 sel-pct 28.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S1-H1 backtest net reach 0.5xATR@5 | uk100fut | unmeasurable n=5 (20 to go) | 16 |
+| census clear | bar_persistence.md | uk100fut S1-H1 forward net reach 0.5xATR@5 | uk100fut | n=46 sel-pct 44.0 inside null | 16 |
+| census clear | bar_persistence.md | uk100fut S1-H11 forward net reach 0.5xATR@5 | uk100fut | n=1907 sel-pct 4.0 inside null | 13 |
+| census clear | bar_persistence.md | uk100fut S1-H2 forward net reach 0.5xATR@5 | uk100fut | n=2119 sel-pct 0.0 inside null | 5 |
+| census clear | bar_persistence.md | uk100fut S1-H9 backtest net reach 0.5xATR@5 | uk100fut | unmeasurable n=19 (6 to go) | 16 |
+| census clear | bar_persistence.md | uk100fut S1-H9 forward net reach 0.5xATR@5 | uk100fut | n=161 sel-pct 18.0 inside null | 11 |
+| census clear | bar_persistence.md | ger40fut S0-H1 forward net reach 0.5xATR@5 | ger40fut | n=602 sel-pct 41.0 inside null | 11 |
+| census clear | bar_persistence.md | ger40fut S0-H11 backtest net reach 0.5xATR@5 | ger40fut | n=74 sel-pct 99.0 beats null | 16 |
+| census clear | bar_persistence.md | ger40fut S0-H11 forward net reach 0.5xATR@5 | ger40fut | n=2547 sel-pct 0.0 inside null | 11 |
+| census clear | bar_persistence.md | ger40fut S0-H13 backtest net reach 0.5xATR@5 | ger40fut | unmeasurable n=6 (19 to go) | 16 |
+| census clear | bar_persistence.md | ger40fut S0-H16 forward net reach 0.5xATR@5 | ger40fut | n=80 sel-pct 16.0 inside null | 8 |
+| census clear | bar_persistence.md | ger40fut S0-H17 forward net reach 0.5xATR@5 | ger40fut | n=310 sel-pct 4.0 inside null | 15 |
+| census clear | bar_persistence.md | ger40fut S0-H18 forward net reach 0.5xATR@5 | ger40fut | n=474 sel-pct 6.0 inside null | 11 |
+| census clear | bar_persistence.md | ger40fut S0-H19 forward net reach 0.5xATR@5 | ger40fut | n=1653 sel-pct 0.0 inside null | 16 |
+| census clear | bar_persistence.md | ger40fut S0-H20 backtest net reach 0.5xATR@5 | ger40fut | n=35 sel-pct 97.0 beats null | 15 |
+| census clear | bar_persistence.md | ger40fut S0-H20 forward net reach 0.5xATR@5 | ger40fut | n=532 sel-pct 93.0 inside null | 15 |
+| census clear | bar_persistence.md | ger40fut S0-H6 backtest net reach 0.5xATR@5 | ger40fut | n=36 sel-pct 96.0 beats null | 16 |
+| census clear | bar_persistence.md | ger40fut S0-H6 forward net reach 0.5xATR@5 | ger40fut | n=596 sel-pct 99.0 beats null | 16 |
+| census clear | bar_persistence.md | ger40fut S0-H7 forward net reach 0.5xATR@5 | ger40fut | n=546 sel-pct 11.0 inside null | 16 |
+| census clear | bar_persistence.md | ger40fut S1-H1 forward net reach 0.5xATR@5 | ger40fut | n=43 sel-pct 67.0 inside null | 16 |
+| census clear | bar_persistence.md | ger40fut S1-H11 forward net reach 0.5xATR@5 | ger40fut | n=2628 sel-pct 0.0 inside null | 16 |
+| census clear | bar_persistence.md | ger40fut S1-H9 backtest net reach 0.5xATR@5 | ger40fut | unmeasurable n=8 (17 to go) | 16 |
+| census clear | bar_persistence.md | ger40fut S1-H9 forward net reach 0.5xATR@5 | ger40fut | n=137 sel-pct 37.0 inside null | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H1 backtest net reach 0.5xATR@5 | nas100fut | n=34 sel-pct 13.0 inside null | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H1 forward net reach 0.5xATR@5 | nas100fut | n=552 sel-pct 82.0 inside null | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H13 backtest net reach 0.5xATR@5 | nas100fut | unmeasurable n=1 (24 to go) | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H13 forward net reach 0.5xATR@5 | nas100fut | unmeasurable n=21 (4 to go) | 13 |
+| census clear | bar_persistence.md | nas100fut S0-H16 backtest net reach 0.5xATR@5 | nas100fut | unmeasurable n=10 (15 to go) | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H16 forward net reach 0.5xATR@5 | nas100fut | n=81 sel-pct 2.0 inside null | 11 |
+| census clear | bar_persistence.md | nas100fut S0-H17 backtest net reach 0.5xATR@5 | nas100fut | unmeasurable n=15 (10 to go) | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H17 forward net reach 0.5xATR@5 | nas100fut | n=266 sel-pct 0.0 inside null | 11 |
+| census clear | bar_persistence.md | nas100fut S0-H19 backtest net reach 0.5xATR@5 | nas100fut | n=204 sel-pct 8.0 inside null | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H19 forward net reach 0.5xATR@5 | nas100fut | n=1937 sel-pct 17.0 inside null | 13 |
+| census clear | bar_persistence.md | nas100fut S0-H2 forward net reach 0.5xATR@5 | nas100fut | n=2843 sel-pct 5.0 inside null | 13 |
+| census clear | bar_persistence.md | nas100fut S0-H20 backtest net reach 0.5xATR@5 | nas100fut | n=46 sel-pct 100.0 beats null | 15 |
+| census clear | bar_persistence.md | nas100fut S0-H20 forward net reach 0.5xATR@5 | nas100fut | n=556 sel-pct 98.0 beats null | 15 |
+| census clear | bar_persistence.md | nas100fut S0-H5 forward net reach 0.5xATR@5 | nas100fut | unmeasurable n=3 (22 to go) | 11 |
+| census clear | bar_persistence.md | nas100fut S0-H6 backtest net reach 0.5xATR@5 | nas100fut | n=29 sel-pct 100.0 beats null | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H6 forward net reach 0.5xATR@5 | nas100fut | n=516 sel-pct 99.0 beats null | 16 |
+| census clear | bar_persistence.md | nas100fut S0-H7 forward net reach 0.5xATR@5 | nas100fut | n=521 sel-pct 2.0 inside null | 13 |
+| census clear | bar_persistence.md | nas100fut S0-H9 forward net reach 0.5xATR@5 | nas100fut | n=887 sel-pct 0.0 inside null | 13 |
+| census clear | bar_persistence.md | nas100fut S1-H1 backtest net reach 0.5xATR@5 | nas100fut | unmeasurable n=3 (22 to go) | 16 |
+| census clear | bar_persistence.md | nas100fut S1-H1 forward net reach 0.5xATR@5 | nas100fut | n=28 sel-pct 64.0 inside null | 16 |
+| census clear | bar_persistence.md | nas100fut S1-H2 forward net reach 0.5xATR@5 | nas100fut | n=2037 sel-pct 0.0 inside null | 13 |
+| census clear | bar_persistence.md | nas100fut S1-H9 forward net reach 0.5xATR@5 | nas100fut | n=154 sel-pct 82.0 inside null | 16 |
+| census clear | bar_persistence.md | us30fut S0-H1 backtest net reach 0.5xATR@5 | us30fut | n=49 sel-pct 96.0 beats null | 16 |
+| census clear | bar_persistence.md | us30fut S0-H1 forward net reach 0.5xATR@5 | us30fut | n=894 sel-pct 75.0 inside null | 15 |
+| census clear | bar_persistence.md | us30fut S0-H13 forward net reach 0.5xATR@5 | us30fut | n=26 sel-pct 95.0 beats null | 16 |
+| census clear | bar_persistence.md | us30fut S0-H16 backtest net reach 0.5xATR@5 | us30fut | unmeasurable n=10 (15 to go) | 16 |
+| census clear | bar_persistence.md | us30fut S0-H17 forward net reach 0.5xATR@5 | us30fut | n=458 sel-pct 24.0 inside null | 15 |
+| census clear | bar_persistence.md | us30fut S0-H18 forward net reach 0.5xATR@5 | us30fut | n=517 sel-pct 0.0 inside null | 4 |
+| census clear | bar_persistence.md | us30fut S0-H19 backtest net reach 0.5xATR@5 | us30fut | n=172 sel-pct 31.0 inside null | 16 |
+| census clear | bar_persistence.md | us30fut S0-H19 forward net reach 0.5xATR@5 | us30fut | n=2242 sel-pct 0.0 inside null | 11 |
+| census clear | bar_persistence.md | us30fut S0-H2 forward net reach 0.5xATR@5 | us30fut | n=3342 sel-pct 0.0 inside null | 8 |
+| census clear | bar_persistence.md | us30fut S0-H20 forward net reach 0.5xATR@5 | us30fut | n=612 sel-pct 96.0 beats null | 15 |
+| census clear | bar_persistence.md | us30fut S0-H3 forward net reach 0.5xATR@5 | us30fut | n=58 sel-pct 34.0 inside null | 15 |
+| census clear | bar_persistence.md | us30fut S0-H4 backtest net reach 0.5xATR@5 | us30fut | unmeasurable n=13 (12 to go) | 16 |
+| census clear | bar_persistence.md | us30fut S0-H4 forward net reach 0.5xATR@5 | us30fut | unmeasurable n=5 (20 to go) | 0 |
+| census clear | bar_persistence.md | us30fut S0-H5 backtest net reach 0.5xATR@5 | us30fut | unmeasurable n=1 (24 to go) | 16 |
+| census clear | bar_persistence.md | us30fut S0-H5 forward net reach 0.5xATR@5 | us30fut | unmeasurable n=5 (20 to go) | 16 |
+| census clear | bar_persistence.md | us30fut S0-H6 forward net reach 0.5xATR@5 | us30fut | n=624 sel-pct 96.0 beats null | 16 |
+| census clear | bar_persistence.md | us30fut S0-H7 forward net reach 0.5xATR@5 | us30fut | n=466 sel-pct 0.0 inside null | 15 |
+| census clear | bar_persistence.md | us30fut S1-H1 backtest net reach 0.5xATR@5 | us30fut | unmeasurable n=2 (23 to go) | 16 |
+| census clear | bar_persistence.md | us30fut S1-H1 forward net reach 0.5xATR@5 | us30fut | n=74 sel-pct 72.0 inside null | 13 |
+| census clear | bar_persistence.md | us30fut S1-H11 backtest net reach 0.5xATR@5 | us30fut | n=189 sel-pct 14.0 inside null | 16 |
+| census clear | bar_persistence.md | us30fut S1-H11 forward net reach 0.5xATR@5 | us30fut | n=3780 sel-pct 0.0 inside null | 15 |
+| census clear | bar_persistence.md | us30fut S1-H2 forward net reach 0.5xATR@5 | us30fut | n=2429 sel-pct 0.0 inside null | 5 |
+| census clear | bar_persistence.md | us30fut S1-H9 forward net reach 0.5xATR@5 | us30fut | n=142 sel-pct 10.0 inside null | 11 |
+| glint | event_clock.md | R-ARM15|close15 | ger40fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-ARM15|news15:cross | uk100fut | glint (1 of 4 legs) | 0 |
+| glint | event_clock.md | R-ARM15|news30:cross | uk100fut | glint (1 of 4 legs) | 0 |
+| glint | event_clock.md | R-BE|close15 | ger40fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-BE|close30 | us30fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-BE|news15:cross | ger40fut | glint (1 of 4 legs) | 0 |
+| glint | event_clock.md | R-BE|news15:native | nas100fut | glint (1 of 3 legs) | 5 |
+| glint | event_clock.md | R-BE|open15 | ger40fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-BE|open30 | ger40fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-H1-DELAY10|held:high | us30fut | glint (1 of 4 legs) | 8 |
+| glint | event_clock.md | R-H1-DELAY3|held:high | nas100fut, us30fut | glint (2 of 4 legs) | 13 |
+| glint | event_clock.md | R-H1-OWNCURVE|held:high | uk100fut | glint (1 of 4 legs) | 5 |
+| glint | event_clock.md | R-NEXIT-EARLY|close15 | uk100fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-NEXIT-EARLY|news15:cross | nas100fut, us30fut | glint (2 of 4 legs) | 5 |
+| glint | event_clock.md | R-NEXIT-EARLY|news15:native | uk100fut | glint (1 of 3 legs) | 11 |
+| glint | event_clock.md | R-NEXIT-EARLY|news30:cross | nas100fut, us30fut | glint (2 of 4 legs) | 11 |
+| glint | event_clock.md | R-NEXIT-FULL|close15 | uk100fut | glint (1 of 4 legs) | 0 |
+| glint | event_clock.md | R-NEXIT-FULL|news15:cross | nas100fut, us30fut | glint (2 of 4 legs) | 11 |
+| glint | event_clock.md | R-NEXIT-FULL|news15:native | uk100fut | glint (1 of 3 legs) | 11 |
+| glint | event_clock.md | R-NEXIT-FULL|news30:cross | nas100fut, us30fut | glint (2 of 4 legs) | 11 |
+| glint | event_clock.md | R-NEXIT-FULL|open15 | uk100fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-NEXIT-FULL|open30 | uk100fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-NEXIT-SENT|open15 | ger40fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-NOTRAIL|open15 | nas100fut | glint (1 of 4 legs) | 4 |
+| glint | event_clock.md | R-NOTRAIL|open30 | nas100fut, us30fut | glint (2 of 4 legs) | 4 |
+| glint | event_clock.md | R-SCALP-H6|held:high | ger40fut, us30fut | glint (2 of 4 legs) | 5 |
+| glint | event_clock.md | R-SCALP-H6-REF|held:high | uk100fut | glint (1 of 3 legs) | 0 |
+| glint | scalp_risk_grid.md | stop_ladder|R-SCALP-H6-REF|forward|1.5 | us30fut | glint (1 of 4 legs) | 0 |
+| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6-REF|forward|60 | uk100fut | glint (1 of 4 legs) | 0 |
+| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|120 | uk100fut | glint (1 of 4 legs) | 11 |
+| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|180 | uk100fut | glint (1 of 4 legs) | 5 |
+| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|240 | uk100fut | glint (1 of 4 legs) | 15 |
+| glint | scalp_risk_grid.md | cooldown|R-SCALP-H6|forward|60 | uk100fut | glint (1 of 4 legs) | 4 |
+| glint | h6_refinement.md | cofire:S0-H1 | scalp | glint | 0 |
+| glint | h6_refinement.md | cofire:S0-H14 | scalp | glint | 11 |
+| glint | h6_refinement.md | cofire:S0-H17 | scalp | glint | 11 |
+| glint | h6_refinement.md | cofire:S0-H18 | scalp | glint | 0 |
+| glint | h6_refinement.md | cofire:S0-H20 | scalp | glint | 15 |
+| glint | h6_refinement.md | cofire:S0-H7 | scalp | glint | 8 |
+| glint | h6_refinement.md | cofire:S1-H11 | scalp | glint | 11 |
+| glint | h6_refinement.md | cofire:S1-H9 | scalp | glint | 8 |
+| glint | h6_refinement.md | mtf:no-15M-trend | scalp | glint | 8 |
+| glint | h6_refinement.md | quadrant:narrow-quiet | scalp | glint | 16 |
+| glint | h6_refinement.md | session:dead | scalp | glint | 0 |
+| glint | h6_refinement.md | session:london | scalp | glint | 15 |
+| glint | h6_refinement.md | session:overlap | scalp | glint | 16 |
 
 Forensics WATCH list (reports/forensics/; thin cells tracked to measurability):
 
-- ger40fut: 3581 rows; nearest to measurable — S0-H20 R-NEXIT-EARLY overlap vwap_band=2s (1 to go); S0-H20 R-NEXIT-EARLY overlap dow=Mon (1 to go); S0-H10 R-OP2 overlap mtf=no-15M-trend (1 to go)
-- nas100fut: 3232 rows; nearest to measurable — S0-H7 R-NEXIT-EARLY dead mtf=no-15M-trend (1 to go); S0-H7 R-NEXIT-FULL dead mtf=no-15M-trend (1 to go); S0-H17 R-ARM15 ny_only vwap_band=1s (1 to go)
-- uk100fut: 4213 rows; nearest to measurable — S0-H7 R-OP2 overlap mtf=no-15M-trend (1 to go); S0-H11 R-ARM15 ny_only new_ll=False (1 to go); S0-H11 R-ARM15 ny_only new_ll=True (1 to go)
-- us30fut: 3247 rows; nearest to measurable — S0-H9 R-NOTRAIL ny_only quadrant=wide-loud (1 to go); S0-H2 R-BE ny_only dow=Wed (1 to go); S0-H19 R-BE dead retest_level=False (1 to go)
+- ger40fut: 3082 rows; nearest to measurable — S1-H9 R-OP2 ny_only dow=Wed (1 to go); S0-H3 R-OP2 asia new_lh=False (1 to go); S0-H3 R-OP2 asia new_lh=True (1 to go)
+- nas100fut: 3005 rows; nearest to measurable — S0-H7 R-NEXIT-EARLY dead mtf=no-15M-trend (1 to go); S0-H7 R-NEXIT-FULL dead mtf=no-15M-trend (1 to go); S0-H20 R-NOTRAIL overlap mtf=no-15M-trend (1 to go)
+- uk100fut: 3711 rows; nearest to measurable — S0-H11 R-NEXIT-EARLY dead phase=ranging (1 to go); S0-H11 R-NEXIT-EARLY dead phase=trending (1 to go); S0-H11 R-NEXIT-EARLY dead retest_level=False (1 to go)
+- us30fut: 2756 rows; nearest to measurable — S0-H19 R-BE ny_only vwap_signed=away (1 to go); S0-H19 R-BE ny_only vwap_signed=toward (1 to go); S1-H2 R-NOTRAIL overlap dow=Fri (1 to go)
 
 ## C. Benched candidates — gate status
 
 | candidate | register | gate | status this emission |
 |---|---|---|---|
-| R-SCOPED-BE (contingent variant) | 92 / 107 | capture_study regime gate (ranging BE@0.25 clears its member band AND the ranging-minus-trending gap beyond luck) | ger40fut not passed (pct 66.0); nas100fut not passed (pct 22.0); uk100fut not passed (pct 29.0); us30fut not passed (pct 35.0) |
+| R-SCOPED-BE (contingent variant) | 92 / 107 | capture_study regime gate (ranging BE@0.25 clears its member band AND the ranging-minus-trending gap beyond luck) | ger40fut not passed (pct 71.0); nas100fut not passed (pct 12.0); uk100fut not passed (pct 58.0); us30fut not passed (pct 34.0) |
 | v1 scalp geometry package (stop derivation + target rung) | 101 / 106 | a target rung clearing on >= 3 of 4 forward legs beside the register-101 stop derivation; one ratification | 0 target rung(s) clearing >= 3 of 4 legs |
 | H6-not-in-London suppression composite | 93 | HOLD — re-proposes only if below-chance suppression reappears on fresh accrual | gated (no live artifact) |
 | per-market candidate pool (3 seeded cells) | 105 item 4 | operator's mechanism sentence, then the track's selection-null and a >= 45-row forward clock | 3 of 3 slots EMPTY |
-| HELD sentences: nas100fut R-NEXIT-FULL x overlap; us30fut R-ARM15 x dead | 105 follow-through | condition (b): selection-percentile > 95 on a future emission | n=1072 (883 distinct) sel-pct win 2.0 / median 0.0; condition (b) unmet; n=390 (345 distinct) sel-pct win 1.0 / median 0.0; condition (b) unmet |
+| HELD sentences: nas100fut R-NEXIT-FULL x overlap; us30fut R-ARM15 x dead | 105 follow-through | condition (b): selection-percentile > 95 on a future emission | n=1238 (1035 distinct) sel-pct win 1.0 / median 0.0; condition (b) unmet; n=465 (417 distinct) sel-pct win 0.0 / median 0.0; condition (b) unmet |
 | pyramiding counterfactual | 79 / 127 | parked-until-next-sitting-prioritization (register 127 sweep: its stated gate is met; the park is a priority choice) | gated (no live artifact) |
 | H15 sweep-zone entry variant | 79 | PARKED until H15's record justifies | gated (no live artifact) |
 | zone census v3 (departure bases, D1/H4) | 111 | mint-on-lift only; scarcity check first (D1 5-15 active zones per leg expected) | uk100fut ?; ger40fut ?; nas100fut ?; us30fut ? |
@@ -558,39 +567,40 @@ Forensics WATCH list (reports/forensics/; thin cells tracked to measurability):
 
 | thread | register | standing null (current emission) | expiry / re-open condition |
 |---|---|---|---|
-| H4 key-zone census v2 — uk100fut | 97 | backtest in-zone -4.2pp (n424); forward in-zone -2.1pp (n2428) | revisitable only by re-registration on new evidence (v3 is a new definition, register 111) |
-| H4 key-zone census v2 — ger40fut | 97 | backtest in-zone -7.7pp (n104); forward in-zone -2.2pp (n1931) | revisitable only by re-registration on new evidence (v3 is a new definition, register 111) |
-| H4 key-zone census v2 — nas100fut | 97 | backtest in-zone +7.5pp (n150); forward in-zone -5.0pp (n2836) | revisitable only by re-registration on new evidence (v3 is a new definition, register 111) |
-| H4 key-zone census v2 — us30fut | 97 | backtest in-zone -6.6pp (n339); forward in-zone -3.0pp (n3187) | revisitable only by re-registration on new evidence (v3 is a new definition, register 111) |
+| H4 key-zone census v2 — uk100fut | 97 | backtest in-zone -4.5pp (n424); forward in-zone +1.8pp (n3184) | revisitable only by re-registration on new evidence (v3 is a new definition, register 111) |
+| H4 key-zone census v2 — ger40fut | 97 | backtest in-zone -7.0pp (n104); forward in-zone +0.1pp (n2470) | revisitable only by re-registration on new evidence (v3 is a new definition, register 111) |
+| H4 key-zone census v2 — nas100fut | 97 | backtest in-zone +7.2pp (n150); forward in-zone -2.9pp (n3119) | revisitable only by re-registration on new evidence (v3 is a new definition, register 111) |
+| H4 key-zone census v2 — us30fut | 97 | backtest in-zone -7.7pp (n339); forward in-zone +0.6pp (n3962) | revisitable only by re-registration on new evidence (v3 is a new definition, register 111) |
 | co-fire census | 88 item 7 | 0 qualifying pairs of 2 measurable (dated re-read) | accrual decides; archive-bound after the sitting |
 | VWAP conditioner | 51 | nothing survives the re-cut (-0.9pp) | re-read when forward fires double from the verdict date, or at the first monthly review |
 | ORB, EMA levels | 51 | examined-and-parked, no artifact | revisitable by re-registration |
 | drift census | 51 | no base-rate change | self-expiring on change |
 | flip gate | 44 | NOT PASSED (procedural) | re-openable only by re-registration |
 
-## E. DELTA since 2026-11-09
+## E. DELTA since 2026-11-17
 
-- CROSSED (clearing now, not last emission): 81 — anatomy:4h|S|forward|loud_rate; anatomy:4h|S|forward|narrow_loud_share; anatomy:4h|S|forward|svol15_median; event:R-ARM15|open30|ger40fut; event:R-BE|close15|ger40fut; event:R-BE|held:high|uk100fut; event:R-NEXIT-EARLY|close15|uk100fut; event:R-NEXIT-FULL|news15:cross|nas100fut; event:R-NEXIT-FULL|open30|uk100fut; handoff:us30fut|R-SCALP-H6|win_rate; jsurvey:candidate:True|B-RANDOM|-0.7|-2.1|0.9|{'ger40fut': {'n': 7, 'median': 1.6}, 'nas100fut': {'n': 18, 'median': 1.5}, 'uk100fut': {'n': 6, 'median': -1.25}, 'us30fut': {'n': 13, 'median': 6.4}}|S0-H6|dead|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|-0.8|-2.4|1.3|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 11, 'median': 0.0}, 'us30fut': {'n': 25, 'median': 2.4}}|S1-H1|london|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|-0.8|-3.6|1.3|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 11, 'median': 0.0}, 'us30fut': {'n': 25, 'median': 2.4}}|S1-H1|london|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|1.15|-3.6|9.05|{'ger40fut': {'n': 5, 'median': 11.8}, 'nas100fut': {'n': 10, 'median': 8.6}, 'uk100fut': {'n': 7, 'median': 4.0}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|1.58|-5.5|7.45|{'ger40fut': {'n': 12, 'median': 1.9}, 'nas100fut': {'n': 2, 'median': -34.16}, 'uk100fut': {'n': 14, 'median': 9.19}, 'us30fut': {'n': 11, 'median': 10.4}}|S0-H13|london|R-NEXIT-SENT; jsurvey:candidate:True|B-RANDOM|2.61|-3.46|2.88|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 3, 'median': -1.89}, 'uk100fut': {'n': 10, 'median': -5.08}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT; jsurvey:candidate:True|B-RANDOM|2.9|-2.42|7.4|{'ger40fut': {'n': 5, 'median': 11.8}, 'nas100fut': {'n': 11, 'median': -1.5}, 'uk100fut': {'n': 7, 'median': 4.0}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|7.59|-13.78|10.12|{'ger40fut': {'n': 11, 'median': 14.76}, 'nas100fut': {'n': 2, 'median': -34.16}, 'uk100fut': {'n': 14, 'median': 9.19}, 'us30fut': {'n': 11, 'median': 10.4}}|S0-H13|london|R-ARM15; pmw:ger40fut|forward|R-ARM15|ny_only|close15:median; pmw:nas100fut|forward|R-NEXIT-SENT|ny_only|news15:median; pmw:uk100fut|backtest|R-ARM15|ny_only|close15:median; pmw:uk100fut|backtest|R-NEXIT-SENT|ny_only|close15:median; pmw:uk100fut|forward|R-NEXIT-FULL|london|open15:median; pmw:uk100fut|forward|R-SCALP-H6-REF|asia|open15:median; pmw:uk100fut|forward|R-SCALP-H6-REF|asia|open15:win_rate; … (+56 more, in insights.json)
-- AGED (clearing both emissions): 234 — anatomy:4h|D|forward|loud_rate; anatomy:4h|D|forward|narrow_loud_share; anatomy:4h|D|forward|nd_rate; anatomy:4h|D|forward|ns_rate; anatomy:4h|D|forward|rel_volume_median; anatomy:4h|D|forward|svol15_median; anatomy:4h|D|forward|svol_sess_median; anatomy:4h|S|forward|svol_sess_median; census:ger40fut|backtest|S0-H11; census:ger40fut|backtest|S0-H20; census:ger40fut|backtest|S0-H6; census:ger40fut|forward|S0-H20; census:ger40fut|forward|S0-H6; census:nas100fut|backtest|S0-H20; census:nas100fut|backtest|S0-H6; census:nas100fut|forward|S0-H20; census:nas100fut|forward|S0-H6; census:uk100fut|backtest|S0-H20; census:uk100fut|backtest|S0-H6; census:uk100fut|forward|S0-H20; census:uk100fut|forward|S0-H6; census:us30fut|backtest|S0-H1; census:us30fut|forward|S0-H20; census:us30fut|forward|S0-H6; event:R-ARM15|close15|ger40fut; … (+209 more, in insights.json)
-- DIED (cleared last emission, not now): 34 — event:R-ARM15|close15|nas100fut; event:R-ARM15|news15:native|uk100fut; event:R-BE|open15|ger40fut; event:R-NEXIT-EARLY|news15:cross|nas100fut; event:R-NEXIT-EARLY|news30:native|uk100fut; event:R-NEXIT-EARLY|open15|uk100fut; event:R-NEXIT-FULL|held:high|nas100fut; handoff:nas100fut|R-SCALP-H6|median; handoff:uk100fut|R-SCALP-H6-REF|weeks_pos; handoff:uk100fut|R-SCALP-H6|weeks_pos; jsurvey:candidate:True|B-RANDOM|-0.5|-2.6|1.3|{'ger40fut': {'n': 13, 'median': 1.0}, 'nas100fut': {'n': 6, 'median': 3.05}, 'uk100fut': {'n': 11, 'median': 0.0}, 'us30fut': {'n': 25, 'median': 2.4}}|S1-H1|london|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|-0.85|-1.92|1.6|{'ger40fut': {'n': 7, 'median': 1.6}, 'nas100fut': {'n': 18, 'median': 1.5}, 'uk100fut': {'n': 5, 'median': -2.2}, 'us30fut': {'n': 13, 'median': 6.4}}|S0-H6|dead|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|-0.8|-3.8|1.3|{'ger40fut': {'n': 13, 'median': 1.0}, 'nas100fut': {'n': 6, 'median': 3.05}, 'uk100fut': {'n': 11, 'median': 0.0}, 'us30fut': {'n': 25, 'median': 2.4}}|S1-H1|london|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|-1.2|-2.1|0.2|{'ger40fut': {'n': 7, 'median': 1.6}, 'nas100fut': {'n': 18, 'median': -3.45}, 'uk100fut': {'n': 5, 'median': -2.2}, 'us30fut': {'n': 13, 'median': 6.4}}|S0-H6|dead|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|0.5|-3.97|0.8|{'ger40fut': {'n': 70, 'median': 1.35}, 'uk100fut': {'n': 74, 'median': 0.7}}|S0-H16|overlap|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|1.4|-6.29|4.91|{'ger40fut': {'n': 12, 'median': 1.9}, 'nas100fut': {'n': 2, 'median': -34.16}, 'uk100fut': {'n': 13, 'median': 8.54}, 'us30fut': {'n': 10, 'median': 1.65}}|S0-H13|london|R-NEXIT-SENT; jsurvey:candidate:True|B-RANDOM|12.26|-9.33|12.71|{'ger40fut': {'n': 5, 'median': -5.37}, 'nas100fut': {'n': 22, 'median': 23.57}, 'uk100fut': {'n': 2, 'median': 25.31}, 'us30fut': {'n': 24, 'median': 2.77}}|S0-H18|dead|R-ARM15; jsurvey:candidate:True|B-RANDOM|2.7|-2.33|10.7|{'ger40fut': {'n': 5, 'median': 11.8}, 'nas100fut': {'n': 10, 'median': 8.6}, 'uk100fut': {'n': 6, 'median': 4.95}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|5.11|-14.31|9.19|{'ger40fut': {'n': 11, 'median': 14.76}, 'nas100fut': {'n': 2, 'median': -34.16}, 'uk100fut': {'n': 13, 'median': 8.54}, 'us30fut': {'n': 10, 'median': -1.96}}|S0-H13|london|R-ARM15; pmw:ger40fut|forward|R-NEXIT-SENT|ny_only|news15:median; pmw:ger40fut|forward|R-NOTRAIL|london|none:median; pmw:ger40fut|forward|R-NOTRAIL|overlap|none:median; pmw:nas100fut|forward|R-ARM15|london|open15:median; pmw:uk100fut|backtest|R-NEXIT-FULL|london|open15:median; pmw:uk100fut|backtest|R-SCALP-H6-REF|asia|none:median; … (+9 more, in insights.json)
-- WATCH entries new / gone: 16 / 20 — gone:anatomy-watch:ger40fut|4h|S|forward|loud_rate; anatomy-watch:ger40fut|4h|S|forward|narrow_loud_share; anatomy-watch:ger40fut|4h|S|forward|ns_rate; anatomy-watch:ger40fut|4h|S|forward|svol15_median; anatomy-watch:us30fut|4h|D|forward|spread_pctile_median; anatomy-watch:us30fut|4h|S|forward|loud_rate; anatomy-watch:us30fut|4h|S|forward|narrow_loud_share; anatomy-watch:us30fut|4h|S|forward|svol15_median; census:ger40fut|forward|S0-H11; census:ger40fut|forward|S0-H3; census:nas100fut|forward|S0-H11; census:nas100fut|forward|S0-H18; census:nas100fut|forward|S1-H11; event-glint:R-ARM15|news15:native; event-glint:R-BE|held:high; event-glint:R-BE|open15; event-glint:R-NEXIT-EARLY|news30:native; event-glint:R-NEXIT-EARLY|open15; event-glint:R-NEXIT-FULL|held:high; srg-glint:stop_ladder|R-SCALP-H6-REF|forward|1
+- RE-BASED at register 140 (operator ruling 2026-11-28, register 148): the 2026-11-17 emission was the first on native-zone slots, and it also carried a longer tape and calendar. Against 2026-11-09 it reads **re-based** — 81 keys entered, 34 left, 234 carried — never crossed/died. Every slot-keyed cell (event-clock auction cells; per-market WATCH and pool cells) restarted its emission clock there: 2 of 6 emissions on the native clock; 144 slot-keyed keys clear today.
+- CROSSED (clearing now, not last emission): 62 — anatomy:4h|S|forward|nd_rate; anatomy:4h|S|forward|rel_volume_median; anatomy:4h|S|forward|spread_pctile_median; census:us30fut|forward|S0-H13; event:R-ARM15|held:high|ger40fut; event:R-ARM15|news15:cross|uk100fut; event:R-ARM15|news30:cross|uk100fut; event:R-BE|news15:cross|ger40fut; event:R-BE|open15|ger40fut; event:R-NEXIT-EARLY|news15:cross|nas100fut; event:R-NEXIT-EARLY|news30:cross|nas100fut; event:R-NEXIT-FULL|close15|uk100fut; event:R-NEXIT-FULL|news30:cross|nas100fut; event:R-SCALP-H6-REF|held:high|uk100fut; event:R-SCALP-H6|held:high|us30fut; jsurvey:candidate:True|B-RANDOM|-0.1|-1.8|1.5|{'ger40fut': {'n': 9, 'median': 1.2}, 'nas100fut': {'n': 5, 'median': 1.7}, 'uk100fut': {'n': 5, 'median': -0.3}, 'us30fut': {'n': 10, 'median': 16.15}}|S1-H1|ny_only|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|-0.4|-2.2|1.0|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 13, 'median': -1.8}, 'us30fut': {'n': 27, 'median': 2.4}}|S1-H1|london|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|-0.55|-2.0|1.5|{'ger40fut': {'n': 9, 'median': 1.2}, 'nas100fut': {'n': 5, 'median': 1.7}, 'uk100fut': {'n': 5, 'median': -0.3}, 'us30fut': {'n': 10, 'median': 16.15}}|S1-H1|ny_only|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|-0.77|-15.06|7.45|{'ger40fut': {'n': 11, 'median': 14.76}, 'nas100fut': {'n': 3, 'median': -73.23}, 'uk100fut': {'n': 16, 'median': 7.99}, 'us30fut': {'n': 13, 'median': -4.84}}|S0-H13|london|R-ARM15; jsurvey:candidate:True|B-RANDOM|-1.65|-3.88|1.0|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 13, 'median': -1.8}, 'us30fut': {'n': 27, 'median': 2.4}}|S1-H1|london|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|0.15|-5.58|4.32|{'ger40fut': {'n': 12, 'median': 1.9}, 'nas100fut': {'n': 3, 'median': -6.5}, 'uk100fut': {'n': 16, 'median': 7.99}, 'us30fut': {'n': 13, 'median': 10.4}}|S0-H13|london|R-NEXIT-SENT; jsurvey:candidate:True|B-RANDOM|0.9|-3.58|0.95|{'ger40fut': {'n': 90, 'median': 0.7}, 'uk100fut': {'n': 94, 'median': 1.1}}|S0-H16|overlap|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|0.9|-3.58|5.7|{'ger40fut': {'n': 6, 'median': 8.75}, 'nas100fut': {'n': 12, 'median': 8.6}, 'uk100fut': {'n': 9, 'median': -0.8}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|1.8|-4.1|2.42|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 7, 'median': -1.89}, 'uk100fut': {'n': 11, 'median': -7.42}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT; pmw:ger40fut|forward|R-H1-DELAY10|dead|none:win_rate; … (+37 more, in insights.json)
+- AGED (clearing both emissions): 268 — anatomy:4h|D|forward|loud_rate; anatomy:4h|D|forward|narrow_loud_share; anatomy:4h|D|forward|nd_rate; anatomy:4h|D|forward|ns_rate; anatomy:4h|D|forward|rel_volume_median; anatomy:4h|D|forward|svol15_median; anatomy:4h|D|forward|svol_sess_median; anatomy:4h|S|forward|loud_rate; anatomy:4h|S|forward|narrow_loud_share; anatomy:4h|S|forward|svol15_median; anatomy:4h|S|forward|svol_sess_median; census:ger40fut|backtest|S0-H11; census:ger40fut|backtest|S0-H20; census:ger40fut|backtest|S0-H6; census:ger40fut|forward|S0-H6; census:nas100fut|backtest|S0-H20; census:nas100fut|backtest|S0-H6; census:nas100fut|forward|S0-H20; census:nas100fut|forward|S0-H6; census:uk100fut|backtest|S0-H20; census:uk100fut|backtest|S0-H6; census:uk100fut|forward|S0-H20; census:uk100fut|forward|S0-H6; census:us30fut|backtest|S0-H1; census:us30fut|forward|S0-H20; … (+243 more, in insights.json)
+- DIED (cleared last emission, not now): 47 — census:ger40fut|forward|S0-H20; event:R-ARM15|news30:native|uk100fut; event:R-ARM15|open30|ger40fut; event:R-NEXIT-FULL|news30:native|uk100fut; event:R-NEXIT-SENT|news15:cross|nas100fut; event:R-NEXIT-SENT|news15:cross|uk100fut; event:R-NEXIT-SENT|news15:native|uk100fut; event:R-NEXIT-SENT|news30:native|uk100fut; event:R-NOTRAIL|news30:cross|us30fut; event:R-NOTRAIL|open15|us30fut; handoff:ger40fut|R-SCALP-H6|win_rate; handoff:us30fut|R-SCALP-H6|win_rate; jsurvey:candidate:True|B-RANDOM|-0.7|-2.1|0.9|{'ger40fut': {'n': 7, 'median': 1.6}, 'nas100fut': {'n': 18, 'median': 1.5}, 'uk100fut': {'n': 6, 'median': -1.25}, 'us30fut': {'n': 13, 'median': 6.4}}|S0-H6|dead|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|-0.8|-2.4|1.3|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 11, 'median': 0.0}, 'us30fut': {'n': 25, 'median': 2.4}}|S1-H1|london|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|-0.8|-3.6|1.3|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 11, 'median': 0.0}, 'us30fut': {'n': 25, 'median': 2.4}}|S1-H1|london|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|1.15|-3.6|9.05|{'ger40fut': {'n': 5, 'median': 11.8}, 'nas100fut': {'n': 10, 'median': 8.6}, 'uk100fut': {'n': 7, 'median': 4.0}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-EARLY; jsurvey:candidate:True|B-RANDOM|1.58|-5.5|7.45|{'ger40fut': {'n': 12, 'median': 1.9}, 'nas100fut': {'n': 2, 'median': -34.16}, 'uk100fut': {'n': 14, 'median': 9.19}, 'us30fut': {'n': 11, 'median': 10.4}}|S0-H13|london|R-NEXIT-SENT; jsurvey:candidate:True|B-RANDOM|2.61|-3.46|2.88|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 3, 'median': -1.89}, 'uk100fut': {'n': 10, 'median': -5.08}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT; jsurvey:candidate:True|B-RANDOM|2.9|-2.42|7.4|{'ger40fut': {'n': 5, 'median': 11.8}, 'nas100fut': {'n': 11, 'median': -1.5}, 'uk100fut': {'n': 7, 'median': 4.0}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-FULL; jsurvey:candidate:True|B-RANDOM|7.59|-13.78|10.12|{'ger40fut': {'n': 11, 'median': 14.76}, 'nas100fut': {'n': 2, 'median': -34.16}, 'uk100fut': {'n': 14, 'median': 9.19}, 'us30fut': {'n': 11, 'median': 10.4}}|S0-H13|london|R-ARM15; pmw:ger40fut|forward|R-SCALP-H6-REF|overlap|none:win_rate; pmw:nas100fut|forward|R-NEXIT-SENT|ny_only|news15:median; srg:cooldown|R-SCALP-H6-REF|forward|15|nas100fut; srg:cooldown|R-SCALP-H6-REF|forward|30|nas100fut; srg:cooldown|R-SCALP-H6|forward|15|nas100fut; … (+22 more, in insights.json)
+- WATCH entries new / gone: 22 / 28 — gone:anatomy-watch:ger40fut|4h|S|forward|nd_rate; anatomy-watch:ger40fut|4h|S|forward|rel_volume_median; anatomy-watch:ger40fut|4h|S|forward|spread_pctile_median; anatomy-watch:nas100fut|4h|S|forward|nd_rate; anatomy-watch:nas100fut|4h|S|forward|rel_volume_median; anatomy-watch:nas100fut|4h|S|forward|spread_pctile_median; anatomy-watch:us30fut|4h|S|forward|nd_rate; census:nas100fut|backtest|S0-H18; census:nas100fut|backtest|S0-H9; census:us30fut|forward|S0-H16; event-glint:R-ARM15|held:high; event-glint:R-ARM15|news30:native; event-glint:R-ARM15|open30; event-glint:R-NEXIT-FULL|news30:native; event-glint:R-NEXIT-SENT|news15:cross; event-glint:R-NEXIT-SENT|news15:native; event-glint:R-NEXIT-SENT|news30:native; event-glint:R-NOTRAIL|news30:cross; h6-glint:cofire:S0-H10; h6-glint:cofire:S0-H11; h6-glint:cofire:S0-H9; h6-glint:cofire:any; h6-glint:mtf:against-15M; h6-glint:quadrant:wide-quiet; h6-glint:session:asia; … (+3 more, in insights.json)
 
 
 ### Unbuilt pre-registrations (register 127 — the idea-to-data alarm; oldest first; 'pre-registered' without a build slot or a parked-until tag is not a legal state; an UNPARKED entry older than 10 registers is LOUD every week until built or re-parked with a dated reason)
 
 | item | register | age (registers / days) | tag |
 |---|---|---|---|
-| item-22 session-JSONL persistence | 22 | 123 / 92 | parked-until-operator-restart-window (a live-loop restart is operator-supervised; tagged 2026-08-31, register 127) |
-| s9 scenario | 27 | 118 / 92 | parked-until-operator-ruling (one-line ruling owed; tagged 2026-08-31) |
-| scalp location census | 64 | 81 / 86 | parked-until-next-sitting-prioritization (tagged 2026-08-31) |
-| exit-and-reverse grammar (capability) | 78 | 67 / 85 | parked-until-in-trade-census-flip-legs-read-at-a-sitting (register 78's own gate; tagged 2026-08-31) |
-| pyramiding counterfactual | 79 | 66 / 85 | parked-until-next-sitting-prioritization (its stated gate — in-trade census reads — is MET; the park is a priority choice, dated 2026-08-31) |
-| R-SCOPED-BE (contingent variant) | 92 | 53 / 82 | parked-until-gate (the register-107 readout, re-read weekly — NOT PASSED on any leg) |
-| time-of-day-bucket variants of the register-130 cut and the 132/133 counterfactuals (second field, same machinery, same fences) | 134 | 11 / 77 | parked-until-the-first-native-slot-emission-is-read-at-a-sitting (re-parked 2026-11-15, register 143: four emissions overdue on its 'next emission' tag; the field was defective across clock changes until register 140) |
+| item-22 session-JSONL persistence | 22 | 124 / 126 | parked-until-operator-restart-window (a live-loop restart is operator-supervised; tagged 2026-08-31, register 127) |
+| s9 scenario | 27 | 119 / 126 | parked-until-operator-ruling (one-line ruling owed; tagged 2026-08-31) |
+| scalp location census | 64 | 82 / 120 | parked-until-next-sitting-prioritization (tagged 2026-08-31) |
+| exit-and-reverse grammar (capability) | 78 | 68 / 119 | parked-until-in-trade-census-flip-legs-read-at-a-sitting (register 78's own gate; tagged 2026-08-31) |
+| pyramiding counterfactual | 79 | 67 / 119 | parked-until-next-sitting-prioritization (its stated gate — in-trade census reads — is MET; the park is a priority choice, dated 2026-08-31) |
+| R-SCOPED-BE (contingent variant) | 92 | 54 / 116 | parked-until-gate (the register-107 readout, re-read weekly — NOT PASSED on any leg) |
+| time-of-day-bucket variants of the register-130 cut and the 132/133 counterfactuals (second field, same machinery, same fences) | 134 | 12 / 111 | parked-until-the-first-native-slot-emission-is-read-at-a-sitting (re-parked 2026-11-15, register 143: four emissions overdue on its 'next emission' tag; the field was defective across clock changes until register 140) |
 
 ### Expiry sweep (register 126 — negative-verdict expiries vs current n; a crossed expiry emits its re-read at the next sitting and can never age silently)
 
-- **EXPIRY-CROSSED**: H8 at/below base rate (register 36/74; condition: >= 30 forward initiation episodes; current: n=2277)
+- **EXPIRY-CROSSED**: H8 at/below base rate (register 36/74; condition: >= 30 forward initiation episodes; current: n=2896)
 - hand-checked: VWAP: nothing survives the re-cut (register 51; condition: forward fires double from the verdict date, or the first monthly review (~2026-09-22); current: not machine-checkable as written (hand row stands))
 - hand-checked: quadrant persistence: class doesn't predict next close (register 68/74; condition: forward quadrant n doubles (~1400 bars/quadrant); current: not machine-checkable as written (hand row stands))
 

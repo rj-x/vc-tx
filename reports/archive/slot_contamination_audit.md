@@ -1,10 +1,10 @@
 # Slot contamination audit — registers 120-138 (register 148)
 
-Engine `baf005b`. Today's journal, tagged twice: OLD = the retired fixed-UTC auction constants (register 104), NEW = the native-zone slots (register 140). Each block is cut at the tape its verdict read. An audit, not an instrument: nothing here clears, routes or grades. The journal itself has been re-emitted since those verdicts, so OLD reproduces the old TAGGING on today's rows, not the old artifact byte for byte.
+Engine `cee0cfe`. Today's journal, tagged twice: OLD = the retired fixed-UTC auction constants (register 104), NEW = the native-zone slots (register 140). Each block is cut at the tape its verdict read. An audit, not an instrument: nothing here clears, routes or grades. The journal itself has been re-emitted since those verdicts, so OLD reproduces the old TAGGING on today's rows, not the old artifact byte for byte.
 
 ## Time-of-day percentile (registers 134, 135, 137, 138)
 
-- Journal rows whose value moved: 19763; of those opened on or before 2026-09-20: 0.
+- Journal rows whose value moved: 22579; of those opened on or before 2026-09-20: 0.
 - First day with a moved value per leg: ger40fut 2026-10-25, nas100fut 2026-11-01, uk100fut 2026-10-25, us30fut 2026-11-01.
 
 ## Event clock, tape through 2026-08-31 (registers 124, 130)

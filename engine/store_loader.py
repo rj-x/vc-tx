@@ -18,6 +18,7 @@ Two layers:
 import json
 import os
 
+import numpy as np
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -103,6 +104,19 @@ def is_sealed(ts):
         return False
     return bool(t >= SEALED_SCHEDULE_START and t.month in SEALED_MONTHS
                 and t.day <= SEALED_DAYS)
+
+
+def sealed_mask(ts_ns):
+    """Vectorised is_sealed over an int64 UTC-nanosecond array: True on
+    bars inside a standing, unspent sealed window. Register 151: a
+    bar-count denominator (a base rate) must drop the same bars its
+    numerator drops — filtering fires and episodes alone leaves the
+    sealed bars diluting, or leaking into, the base."""
+    ix = pd.DatetimeIndex(pd.to_datetime(np.asarray(ts_ns), utc=True))
+    m = ((ix >= SEALED_SCHEDULE_START) & ix.month.isin(SEALED_MONTHS)
+         & (ix.day <= SEALED_DAYS))
+    spent = pd.Index(ix.strftime("%Y-%m")).isin(SPENT_SEALED)
+    return np.asarray(m & ~spent)
 
 
 def refuse_if_sealed(ts, what="read"):

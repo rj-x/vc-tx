@@ -1,11 +1,11 @@
 {
   "STAMP": "OBSERVATIONAL organ #4 \u2014 signed-volume vocabulary; consumers price their own fields; never validation",
-  "engine_commit": "ca9b6632a53513dfa9a5087d6269149afa8f0825",
+  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
   "window_bars": 15,
   "results": [
     {
       "instrument": "uk100fut",
-      "n_bars": 119674,
+      "n_bars": 153358,
       "cells": {
         "backtest|asia": {
           "sv15": {
@@ -89,89 +89,89 @@
         },
         "forward|asia": {
           "sv15": {
-            "n": 27686,
-            "median": 7.0,
-            "p10": -161.0,
-            "p90": 189.0,
-            "share_positive": 0.526
+            "n": 39673,
+            "median": 6.0,
+            "p10": -208.0,
+            "p90": 218.0,
+            "share_positive": 0.518
           },
           "sv_sess": {
-            "n": 27686,
-            "median": 131.0,
-            "p10": -552.0,
-            "p90": 890.0,
-            "share_positive": 0.625
+            "n": 39673,
+            "median": 73.0,
+            "p10": -1042.0,
+            "p90": 896.0,
+            "share_positive": 0.558
           }
         },
         "forward|dead": {
           "sv15": {
-            "n": 8782,
-            "median": 1.0,
-            "p10": -115.9,
-            "p90": 141.0,
-            "share_positive": 0.503
+            "n": 11012,
+            "median": -1.0,
+            "p10": -197.0,
+            "p90": 194.0,
+            "share_positive": 0.492
           },
           "sv_sess": {
-            "n": 8782,
-            "median": 308.0,
-            "p10": -2124.0,
-            "p90": 4114.9,
-            "share_positive": 0.598
+            "n": 11012,
+            "median": 287.0,
+            "p10": -2683.6,
+            "p90": 4060.0,
+            "share_positive": 0.581
           }
         },
         "forward|london": {
           "sv15": {
-            "n": 24656,
-            "median": 9.0,
-            "p10": -410.0,
-            "p90": 418.0,
-            "share_positive": 0.514
+            "n": 34406,
+            "median": 3.0,
+            "p10": -437.0,
+            "p90": 452.0,
+            "share_positive": 0.504
           },
           "sv_sess": {
-            "n": 24656,
-            "median": 383.0,
-            "p10": -2365.0,
-            "p90": 2803.0,
-            "share_positive": 0.584
+            "n": 34406,
+            "median": 220.0,
+            "p10": -2636.0,
+            "p90": 2786.0,
+            "share_positive": 0.542
           }
         },
         "forward|ny_only": {
           "sv15": {
-            "n": 17155,
-            "median": 11.0,
-            "p10": -186.0,
-            "p90": 232.0,
-            "share_positive": 0.539
+            "n": 23872,
+            "median": 7.0,
+            "p10": -273.0,
+            "p90": 288.0,
+            "share_positive": 0.521
           },
           "sv_sess": {
-            "n": 17155,
-            "median": 605.0,
-            "p10": -2198.0,
-            "p90": 3897.0,
-            "share_positive": 0.646
+            "n": 23872,
+            "median": 451.5,
+            "p10": -4280.8,
+            "p90": 3918.0,
+            "share_positive": 0.593
           }
         },
         "forward|overlap": {
           "sv15": {
-            "n": 8005,
-            "median": -3.0,
-            "p10": -551.0,
-            "p90": 576.0,
+            "n": 11005,
+            "median": -5.0,
+            "p10": -655.0,
+            "p90": 634.0,
             "share_positive": 0.495
           },
           "sv_sess": {
-            "n": 8005,
-            "median": 614.0,
-            "p10": -2306.6,
-            "p90": 3711.0,
-            "share_positive": 0.594
+            "n": 11005,
+            "median": 374.0,
+            "p10": -3656.0,
+            "p90": 3712.8,
+            "share_positive": 0.556
           }
         }
       }
     },
     {
       "instrument": "ger40fut",
-      "n_bars": 112742,
+      "n_bars": 146004,
       "cells": {
         "backtest|asia": {
           "sv15": {
@@ -255,89 +255,89 @@
         },
         "forward|asia": {
           "sv15": {
-            "n": 27180,
-            "median": 11.0,
-            "p10": -686.1,
-            "p90": 687.0,
-            "share_positive": 0.512
+            "n": 38803,
+            "median": 4.0,
+            "p10": -808.0,
+            "p90": 760.8,
+            "share_positive": 0.503
           },
           "sv_sess": {
-            "n": 27180,
-            "median": 172.5,
-            "p10": -2306.1,
-            "p90": 2147.0,
-            "share_positive": 0.555
+            "n": 38803,
+            "median": 96.0,
+            "p10": -3540.8,
+            "p90": 2433.8,
+            "share_positive": 0.527
           }
         },
         "forward|dead": {
           "sv15": {
-            "n": 8612,
-            "median": -1.0,
-            "p10": -176.0,
-            "p90": 182.0,
-            "share_positive": 0.491
+            "n": 10760,
+            "median": -4.0,
+            "p10": -317.0,
+            "p90": 233.0,
+            "share_positive": 0.476
           },
           "sv_sess": {
-            "n": 8612,
-            "median": 179.0,
-            "p10": -18757.9,
-            "p90": 19965.9,
-            "share_positive": 0.572
+            "n": 10760,
+            "median": 120.0,
+            "p10": -26233.2,
+            "p90": 19867.0,
+            "share_positive": 0.544
           }
         },
         "forward|london": {
           "sv15": {
-            "n": 25050,
-            "median": 85.0,
-            "p10": -2305.1,
-            "p90": 2496.1,
-            "share_positive": 0.519
+            "n": 34800,
+            "median": 20.0,
+            "p10": -2404.1,
+            "p90": 2487.0,
+            "share_positive": 0.504
           },
           "sv_sess": {
-            "n": 25050,
-            "median": 74.0,
-            "p10": -12102.3,
-            "p90": 10807.0,
-            "share_positive": 0.505
+            "n": 34800,
+            "median": -444.0,
+            "p10": -13511.4,
+            "p90": 9388.2,
+            "share_positive": 0.476
           }
         },
         "forward|ny_only": {
           "sv15": {
-            "n": 17490,
-            "median": 20.0,
-            "p10": -1354.2,
-            "p90": 1411.0,
-            "share_positive": 0.512
+            "n": 24231,
+            "median": 0.0,
+            "p10": -1690.0,
+            "p90": 1651.0,
+            "share_positive": 0.5
           },
           "sv_sess": {
-            "n": 17490,
-            "median": 710.5,
-            "p10": -21863.2,
-            "p90": 20582.6,
-            "share_positive": 0.523
+            "n": 24231,
+            "median": -166.0,
+            "p10": -26019.0,
+            "p90": 20076.0,
+            "share_positive": 0.495
           }
         },
         "forward|overlap": {
           "sv15": {
-            "n": 8125,
-            "median": -268.0,
-            "p10": -3580.6,
-            "p90": 3431.4,
-            "share_positive": 0.465
+            "n": 11125,
+            "median": -270.0,
+            "p10": -4203.0,
+            "p90": 3897.8,
+            "share_positive": 0.467
           },
           "sv_sess": {
-            "n": 8125,
-            "median": 1525.0,
-            "p10": -19710.2,
-            "p90": 20327.0,
-            "share_positive": 0.565
+            "n": 11125,
+            "median": 407.0,
+            "p10": -21897.0,
+            "p90": 17764.4,
+            "share_positive": 0.515
           }
         }
       }
     },
     {
       "instrument": "nas100fut",
-      "n_bars": 116528,
+      "n_bars": 150428,
       "cells": {
         "backtest|asia": {
           "sv15": {
@@ -421,89 +421,89 @@
         },
         "forward|asia": {
           "sv15": {
-            "n": 28200,
-            "median": -18.0,
-            "p10": -2622.1,
-            "p90": 2480.0,
-            "share_positive": 0.495
+            "n": 40200,
+            "median": -33.0,
+            "p10": -3171.1,
+            "p90": 2922.1,
+            "share_positive": 0.493
           },
           "sv_sess": {
-            "n": 28200,
-            "median": 334.0,
-            "p10": -13469.2,
-            "p90": 10606.2,
-            "share_positive": 0.522
+            "n": 40200,
+            "median": -184.0,
+            "p10": -17586.1,
+            "p90": 12365.0,
+            "share_positive": 0.49
           }
         },
         "forward|dead": {
           "sv15": {
-            "n": 10666,
-            "median": -16.0,
-            "p10": -1659.0,
-            "p90": 1412.0,
-            "share_positive": 0.49
+            "n": 13421,
+            "median": -37.0,
+            "p10": -2274.0,
+            "p90": 1856.0,
+            "share_positive": 0.479
           },
           "sv_sess": {
-            "n": 10666,
-            "median": -1490.5,
-            "p10": -46597.0,
-            "p90": 28767.5,
-            "share_positive": 0.45
+            "n": 13421,
+            "median": -2300.0,
+            "p10": -57730.0,
+            "p90": 30184.0,
+            "share_positive": 0.432
           }
         },
         "forward|london": {
           "sv15": {
-            "n": 25046,
-            "median": 16.0,
-            "p10": -2758.0,
-            "p90": 2887.0,
-            "share_positive": 0.503
+            "n": 34786,
+            "median": 14.0,
+            "p10": -3297.0,
+            "p90": 3391.5,
+            "share_positive": 0.502
           },
           "sv_sess": {
-            "n": 25046,
-            "median": -668.0,
-            "p10": -20598.0,
-            "p90": 18583.5,
-            "share_positive": 0.48
+            "n": 34786,
+            "median": -1640.5,
+            "p10": -29605.5,
+            "p90": 24570.0,
+            "share_positive": 0.46
           }
         },
         "forward|ny_only": {
           "sv15": {
-            "n": 17340,
-            "median": -102.0,
-            "p10": -4558.2,
-            "p90": 3993.0,
-            "share_positive": 0.487
+            "n": 23745,
+            "median": -182.0,
+            "p10": -6561.6,
+            "p90": 5327.0,
+            "share_positive": 0.479
           },
           "sv_sess": {
-            "n": 17340,
-            "median": -1165.5,
-            "p10": -53287.0,
-            "p90": 34558.4,
-            "share_positive": 0.485
+            "n": 23745,
+            "median": -7299.0,
+            "p10": -72741.6,
+            "p90": 42884.2,
+            "share_positive": 0.445
           }
         },
         "forward|overlap": {
           "sv15": {
-            "n": 8125,
-            "median": -249.0,
-            "p10": -12321.2,
-            "p90": 11067.8,
+            "n": 11125,
+            "median": -303.0,
+            "p10": -16375.8,
+            "p90": 14591.8,
             "share_positive": 0.49
           },
           "sv_sess": {
-            "n": 8125,
-            "median": -287.0,
-            "p10": -41942.8,
-            "p90": 33148.2,
-            "share_positive": 0.493
+            "n": 11125,
+            "median": -1564.0,
+            "p10": -58373.2,
+            "p90": 41693.0,
+            "share_positive": 0.469
           }
         }
       }
     },
     {
       "instrument": "us30fut",
-      "n_bars": 116464,
+      "n_bars": 150374,
       "cells": {
         "backtest|asia": {
           "sv15": {
@@ -587,82 +587,82 @@
         },
         "forward|asia": {
           "sv15": {
-            "n": 28198,
-            "median": 4.0,
-            "p10": -467.0,
-            "p90": 483.0,
-            "share_positive": 0.506
+            "n": 40198,
+            "median": 2.0,
+            "p10": -706.0,
+            "p90": 697.0,
+            "share_positive": 0.502
           },
           "sv_sess": {
-            "n": 28198,
-            "median": 120.5,
-            "p10": -2425.6,
-            "p90": 2003.3,
-            "share_positive": 0.541
+            "n": 40198,
+            "median": 40.0,
+            "p10": -4704.0,
+            "p90": 2496.3,
+            "share_positive": 0.51
           }
         },
         "forward|dead": {
           "sv15": {
-            "n": 10625,
+            "n": 13380,
             "median": 1.0,
-            "p10": -378.2,
-            "p90": 382.0,
+            "p10": -515.0,
+            "p90": 627.0,
             "share_positive": 0.501
           },
           "sv_sess": {
-            "n": 10625,
-            "median": -266.0,
-            "p10": -17803.8,
-            "p90": 16875.8,
-            "share_positive": 0.448
+            "n": 13380,
+            "median": -118.5,
+            "p10": -21310.5,
+            "p90": 22327.0,
+            "share_positive": 0.476
           }
         },
         "forward|london": {
           "sv15": {
-            "n": 25048,
-            "median": 15.0,
-            "p10": -1008.3,
-            "p90": 1150.3,
-            "share_positive": 0.51
+            "n": 34798,
+            "median": 5.0,
+            "p10": -1245.0,
+            "p90": 1301.0,
+            "share_positive": 0.503
           },
           "sv_sess": {
-            "n": 25048,
-            "median": 598.5,
-            "p10": -4271.3,
-            "p90": 5238.9,
-            "share_positive": 0.576
+            "n": 34798,
+            "median": 142.0,
+            "p10": -6563.2,
+            "p90": 6488.3,
+            "share_positive": 0.515
           }
         },
         "forward|ny_only": {
           "sv15": {
-            "n": 17340,
-            "median": 42.5,
-            "p10": -1985.0,
-            "p90": 1873.1,
-            "share_positive": 0.516
+            "n": 23745,
+            "median": 14.0,
+            "p10": -2671.6,
+            "p90": 2378.0,
+            "share_positive": 0.504
           },
           "sv_sess": {
-            "n": 17340,
-            "median": -473.0,
-            "p10": -18122.4,
-            "p90": 20900.5,
-            "share_positive": 0.488
+            "n": 23745,
+            "median": -87.0,
+            "p10": -26207.8,
+            "p90": 30323.0,
+            "share_positive": 0.498
           }
         },
         "forward|overlap": {
           "sv15": {
-            "n": 8125,
-            "median": -121.0,
-            "p10": -5148.0,
-            "p90": 4406.6,
-            "share_positive": 0.481
+            "n": 11125,
+            "median": -91.0,
+            "p10": -6030.0,
+            "p90": 5697.2,
+            "share_positive": 0.488
           },
           "sv_sess": {
-            "n": 8125,
-            "median": -1104.0,
-            "p10": -16693.0,
-            "p90": 13058.6,
-            "share_positive": 0.464
+            "n": 11125,
+            "median": -819.0,
+            "p10": -19219.2,
+            "p90": 15645.2,
+            "share_positive": 0.478
           }
         }
       }

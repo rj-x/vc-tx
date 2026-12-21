@@ -1,10 +1,10 @@
 {
   "STAMP": "OBSERVATIONAL organ #5 \u2014 dwell-time vocabulary; consumers price their own fields; never validation",
-  "engine_commit": "ca9b6632a53513dfa9a5087d6269149afa8f0825",
+  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
   "results": [
     {
       "instrument": "uk100fut",
-      "n_bars": 119674,
+      "n_bars": 153358,
       "classes": {
         "session-extreme|backtest": {
           "episodes": 785,
@@ -16,13 +16,13 @@
           "in_band_bar_share": 0.182
         },
         "session-extreme|forward": {
-          "episodes": 3565,
+          "episodes": 4492,
           "dwell_median": 2.0,
           "dwell_p75": 5.0,
-          "dwell_p90": 11.0,
+          "dwell_p90": 10.0,
           "dwell_max": 108,
-          "bars_in_band": 16818,
-          "in_band_bar_share": 0.1949
+          "bars_in_band": 20833,
+          "in_band_bar_share": 0.1957
         },
         "h11-node|backtest": {
           "episodes": 241,
@@ -34,13 +34,13 @@
           "in_band_bar_share": 0.0969
         },
         "h11-node|forward": {
-          "episodes": 1670,
+          "episodes": 1925,
           "dwell_median": 2.0,
-          "dwell_p75": 6.0,
+          "dwell_p75": 5.0,
           "dwell_p90": 13.0,
-          "dwell_max": 232,
-          "bars_in_band": 10409,
-          "in_band_bar_share": 0.1206
+          "dwell_max": 244,
+          "bars_in_band": 11952,
+          "in_band_bar_share": 0.1123
         },
         "v3-zone-1d|backtest": {
           "episodes": 0,
@@ -66,13 +66,13 @@
           "dwell_p90": 68.8,
           "dwell_max": 482,
           "bars_in_band": 1106,
-          "in_band_bar_share": 0.0128
+          "in_band_bar_share": 0.0104
         }
       }
     },
     {
       "instrument": "ger40fut",
-      "n_bars": 112742,
+      "n_bars": 146004,
       "classes": {
         "session-extreme|backtest": {
           "episodes": 582,
@@ -84,13 +84,13 @@
           "in_band_bar_share": 0.1746
         },
         "session-extreme|forward": {
-          "episodes": 3649,
+          "episodes": 4526,
           "dwell_median": 2.0,
           "dwell_p75": 5.0,
           "dwell_p90": 10.0,
           "dwell_max": 119,
-          "bars_in_band": 16856,
-          "in_band_bar_share": 0.195
+          "bars_in_band": 20663,
+          "in_band_bar_share": 0.1942
         },
         "h11-node|backtest": {
           "episodes": 348,
@@ -102,13 +102,13 @@
           "in_band_bar_share": 0.085
         },
         "h11-node|forward": {
-          "episodes": 2055,
+          "episodes": 2659,
           "dwell_median": 2.0,
           "dwell_p75": 4.0,
-          "dwell_p90": 10.0,
+          "dwell_p90": 9.0,
           "dwell_max": 428,
-          "bars_in_band": 10148,
-          "in_band_bar_share": 0.1174
+          "bars_in_band": 12608,
+          "in_band_bar_share": 0.1185
         },
         "v3-zone-1d|backtest": {
           "episodes": 0,
@@ -123,19 +123,19 @@
           "in_band_bar_share": 0.0
         },
         "v3-zone-4h|forward": {
-          "episodes": 147,
-          "dwell_median": 5.0,
-          "dwell_p75": 27.0,
-          "dwell_p90": 88.2,
+          "episodes": 160,
+          "dwell_median": 4.0,
+          "dwell_p75": 24.5,
+          "dwell_p90": 85.8,
           "dwell_max": 456,
-          "bars_in_band": 5051,
-          "in_band_bar_share": 0.0584
+          "bars_in_band": 5231,
+          "in_band_bar_share": 0.0492
         }
       }
     },
     {
       "instrument": "nas100fut",
-      "n_bars": 116528,
+      "n_bars": 150428,
       "classes": {
         "session-extreme|backtest": {
           "episodes": 610,
@@ -147,13 +147,13 @@
           "in_band_bar_share": 0.1912
         },
         "session-extreme|forward": {
-          "episodes": 3410,
+          "episodes": 4192,
           "dwell_median": 2.0,
           "dwell_p75": 5.0,
           "dwell_p90": 9.0,
           "dwell_max": 118,
-          "bars_in_band": 14338,
-          "in_band_bar_share": 0.1604
+          "bars_in_band": 17503,
+          "in_band_bar_share": 0.1598
         },
         "h11-node|backtest": {
           "episodes": 266,
@@ -165,13 +165,13 @@
           "in_band_bar_share": 0.034
         },
         "h11-node|forward": {
-          "episodes": 2256,
+          "episodes": 2974,
           "dwell_median": 1.0,
           "dwell_p75": 3.0,
           "dwell_p90": 5.0,
           "dwell_max": 114,
-          "bars_in_band": 6952,
-          "in_band_bar_share": 0.0778
+          "bars_in_band": 8647,
+          "in_band_bar_share": 0.0789
         },
         "v3-zone-1d|backtest": {
           "episodes": 0,
@@ -191,19 +191,19 @@
           "in_band_bar_share": 0.0787
         },
         "v3-zone-4h|forward": {
-          "episodes": 53,
+          "episodes": 72,
           "dwell_median": 4.0,
-          "dwell_p75": 22.0,
-          "dwell_p90": 75.8,
+          "dwell_p75": 14.2,
+          "dwell_p90": 59.0,
           "dwell_max": 610,
-          "bars_in_band": 2068,
-          "in_band_bar_share": 0.0231
+          "bars_in_band": 2192,
+          "in_band_bar_share": 0.02
         }
       }
     },
     {
       "instrument": "us30fut",
-      "n_bars": 116464,
+      "n_bars": 150374,
       "classes": {
         "session-extreme|backtest": {
           "episodes": 633,
@@ -215,13 +215,13 @@
           "in_band_bar_share": 0.1657
         },
         "session-extreme|forward": {
-          "episodes": 3741,
+          "episodes": 4591,
           "dwell_median": 2.0,
           "dwell_p75": 5.0,
           "dwell_p90": 10.0,
           "dwell_max": 116,
-          "bars_in_band": 16707,
-          "in_band_bar_share": 0.187
+          "bars_in_band": 20815,
+          "in_band_bar_share": 0.1901
         },
         "h11-node|backtest": {
           "episodes": 592,
@@ -233,13 +233,13 @@
           "in_band_bar_share": 0.0873
         },
         "h11-node|forward": {
-          "episodes": 3150,
+          "episodes": 3812,
           "dwell_median": 1.0,
           "dwell_p75": 3.0,
-          "dwell_p90": 6.0,
+          "dwell_p90": 5.0,
           "dwell_max": 160,
-          "bars_in_band": 10157,
-          "in_band_bar_share": 0.1137
+          "bars_in_band": 11621,
+          "in_band_bar_share": 0.1061
         },
         "v3-zone-1d|backtest": {
           "episodes": 0,
@@ -259,13 +259,13 @@
           "in_band_bar_share": 0.0402
         },
         "v3-zone-4h|forward": {
-          "episodes": 141,
+          "episodes": 162,
           "dwell_median": 4.0,
-          "dwell_p75": 17.0,
-          "dwell_p90": 46.0,
+          "dwell_p75": 16.2,
+          "dwell_p90": 53.2,
           "dwell_max": 753,
-          "bars_in_band": 3663,
-          "in_band_bar_share": 0.041
+          "bars_in_band": 4823,
+          "in_band_bar_share": 0.044
         }
       }
     }

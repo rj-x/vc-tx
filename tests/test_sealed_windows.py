@@ -47,3 +47,19 @@ def test_forward_readout_fence_refuses_sealed_start():
 def test_legacy_lockbox_untouched():
     # the Aug 4-14 lockbox is governed by lockbox.json, not this schedule
     assert not is_sealed("2026-08-10 12:00+00:00")
+
+
+def test_sealed_mask_matches_is_sealed_register_151():
+    """Base-rate denominators drop sealed bars (register 151): the
+    vectorised mask agrees with is_sealed bar for bar, the spent
+    September window included."""
+    import numpy as np
+    import pandas as pd
+    from engine.store_loader import sealed_mask
+    stamps = ["2026-08-20 12:00", "2026-09-05 12:00", "2026-09-15 00:00",
+              "2026-11-30 23:59", "2026-12-01 00:00", "2026-12-14 23:59",
+              "2026-12-15 00:00", "2027-03-10 12:00", "2027-04-02 09:00"]
+    ts = np.array([pd.Timestamp(s, tz="UTC").value for s in stamps])
+    assert list(sealed_mask(ts)) == [is_sealed(s + "+00:00") for s in stamps]
+    assert list(sealed_mask(ts)) == [False, False, False, False, True, True,
+                                     False, True, False]

@@ -2,50 +2,50 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_open_pause, register 133). **THE HONESTY FENCE FIRST: this cell was SELECTED POST-HOC from the worst-27 forensic — all three conditions were read off the losses; the backtest result is MOTIVATING, NOT EVIDENTIAL. Enactment requires the forward / sealed-window cells clearing their floors at measurable n, PER-MARKET SCOPED (ger40/nas100's open weakness vs us30's open strength already diverge — a surviving rule likely wears two legs, not four).** (a) in-open outcomes split by the DAY'S open-window ATR percentile (the window's first bar, register-130 machinery; strata <80 / 80-95 / >=95); gap = median(<80) − median(>=95), one-sided, vs the day→bucket map permuted across days (100 pinned seeds); distinct paths (register 113). (b) the register-132 counterfactual with the CONDITIONAL predicate (skip only in-open, only at day open-pctl > X ∈ {80, 95}); B-RANDOM floors under the identical rule, scalp arms only (context floor-less, stated). Weekly under Part C beside register 132; ex-lockbox; nothing registers here.
+Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_open_pause, register 133). **THE HONESTY FENCE FIRST: this cell was SELECTED POST-HOC from the worst-27 forensic — all three conditions were read off the losses; the backtest result is MOTIVATING, NOT EVIDENTIAL. Enactment requires the forward / sealed-window cells clearing their floors at measurable n, PER-MARKET SCOPED (ger40/nas100's open weakness vs us30's open strength already diverge — a surviving rule likely wears two legs, not four).** (a) in-open outcomes split by the DAY'S open-window ATR percentile (the window's first bar, register-130 machinery; strata <80 / 80-95 / >=95); gap = median(<80) − median(>=95), one-sided, vs the day→bucket map permuted across days (100 pinned seeds); distinct paths (register 113). (b) the register-132 counterfactual with the CONDITIONAL predicate (skip only in-open, only at day open-pctl > X ∈ {80, 95}); B-RANDOM floors under the identical rule, scalp arms only (context floor-less, stated). Weekly under Part C beside register 132; ex-lockbox; nothing registers here.
 
 ## (a) Open-window strata — scalp arms headlined (gap = <80 median minus >=95 median; positive = degradation concentrates in stretched ATR)
 
 | arm | leg | window | <80 med (n) | 80-95 med (n) | >=95 med (n) | gap | null p95 | pct | clears |
 |---|---|---|---|---|---|---|---|---|---|
 | R-SCALP-H6 | ger40fut | backtest | 12.01 (6) | — (0) | None (0) | — | — | — | no |
-| R-SCALP-H6 | ger40fut | forward | 9.78 (75) | 22.55 (4) | None (0) | — | — | — | no |
+| R-SCALP-H6 | ger40fut | forward | 10.15 (80) | 22.55 (4) | None (0) | — | — | — | no |
 | R-SCALP-H6-REF | ger40fut | backtest | 13.85 (6) | — (0) | None (0) | — | — | — | no |
-| R-SCALP-H6-REF | ger40fut | forward | 9.77 (67) | 23.44 (4) | None (0) | — | — | — | no |
+| R-SCALP-H6-REF | ger40fut | forward | 9.87 (71) | 23.44 (4) | None (0) | — | — | — | no |
 | R-SCALP-H6 | nas100fut | backtest | 32.7 (9) | — (0) | None (0) | — | — | — | no |
-| R-SCALP-H6 | nas100fut | forward | 19.94 (52) | 21.48 (8) | None (0) | — | — | — | no |
+| R-SCALP-H6 | nas100fut | forward | 19.59 (61) | 21.48 (8) | None (0) | — | — | — | no |
 | R-SCALP-H6-REF | nas100fut | backtest | 23.08 (7) | — (0) | None (0) | — | — | — | no |
-| R-SCALP-H6-REF | nas100fut | forward | 20.71 (50) | 21.94 (8) | None (0) | — | — | — | no |
+| R-SCALP-H6-REF | nas100fut | forward | 20.71 (56) | 21.94 (8) | None (0) | — | — | — | no |
 | R-SCALP-H6 | uk100fut | backtest | 4.16 (12) | — (0) | None (0) | — | — | — | no |
-| R-SCALP-H6 | uk100fut | forward | 3.05 (83) | — (0) | None (0) | — | — | — | no |
+| R-SCALP-H6 | uk100fut | forward | 3.08 (92) | — (0) | None (0) | — | — | — | no |
 | R-SCALP-H6-REF | uk100fut | backtest | 4.23 (14) | — (0) | None (0) | — | — | — | no |
-| R-SCALP-H6-REF | uk100fut | forward | 2.81 (78) | — (0) | None (0) | — | — | — | no |
+| R-SCALP-H6-REF | uk100fut | forward | 2.95 (86) | — (0) | None (0) | — | — | — | no |
 | R-SCALP-H6 | us30fut | backtest | 28.25 (7) | — (0) | None (0) | — | — | — | no |
-| R-SCALP-H6 | us30fut | forward | 24.76 (60) | 40.3 (17) | 53.89 (3) | — | — | — | no |
+| R-SCALP-H6 | us30fut | forward | 24.98 (64) | 41.33 (18) | 53.89 (3) | — | — | — | no |
 | R-SCALP-H6-REF | us30fut | backtest | 20.04 (7) | — (0) | None (0) | — | — | — | no |
-| R-SCALP-H6-REF | us30fut | forward | 25.08 (56) | 36.24 (15) | 53.89 (3) | — | — | — | no |
+| R-SCALP-H6-REF | us30fut | forward | 25.1 (59) | 36.34 (16) | 53.89 (3) | — | — | — | no |
 
 ## (a) Context ladder — measurable gaps only
 
 | leg | variant | window | gap | pct vs null | clears |
 |---|---|---|---|---|---|
-| us30fut | R-NEXIT-EARLY | forward | -11.5 | 23.3 | no |
-| us30fut | R-NEXIT-FULL | forward | -6.5 | 29.2 | no |
-| us30fut | R-NEXIT-SENT | forward | -9.5 | 51.7 | no |
-| us30fut | R-OP2 | forward | 12.16 | 84.1 | no |
+| us30fut | R-NEXIT-EARLY | forward | -11.5 | 20.7 | no |
+| us30fut | R-NEXIT-FULL | forward | -6.0 | 36.7 | no |
+| us30fut | R-NEXIT-SENT | forward | -9.5 | 52.6 | no |
+| us30fut | R-OP2 | forward | 13.15 | 96.9 | YES |
 
 ## (b) The conditional counterfactual — scalp arms vs the member band (positive Δ = the rule helped)
 
 | arm | leg | window | X | skipped (of distinct) | net Δ | stops dodged (pts) | member band med [min..max] | beats band max |
 |---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | ger40fut | forward | 80 | 4 (of 300) | +57.0 | 1 (-131.2) | 0.0 [-115.3..236.1] | no |
-| R-SCALP-H6-REF | ger40fut | forward | 80 | 4 (of 294) | +46.4 | 1 (-122.4) | 0.0 [-115.3..236.1] | no |
-| R-SCALP-H6 | nas100fut | forward | 80 | 8 (of 275) | +457.4 | 3 (-604.8) | 36.9 [-226.2..215.4] | YES |
-| R-SCALP-H6-REF | nas100fut | forward | 80 | 8 (of 272) | +216.7 | 2 (-378.7) | 36.9 [-226.2..215.4] | YES |
-| R-SCALP-H6 | us30fut | forward | 80 | 20 (of 317) | -237.9 | 3 (-503.8) | -43.2 [-426.3..142.0] | no |
-| R-SCALP-H6 | us30fut | forward | 95 | 3 (of 317) | -170.5 | 0 (0.0) | 0.0 [-107.7..513.3] | no |
-| R-SCALP-H6-REF | us30fut | forward | 80 | 18 (of 319) | -68.5 | 3 (-559.6) | -43.2 [-426.3..142.0] | no |
-| R-SCALP-H6-REF | us30fut | forward | 95 | 3 (of 319) | -170.5 | 0 (0.0) | 0.0 [-107.7..513.3] | no |
+| R-SCALP-H6 | ger40fut | forward | 80 | 4 (of 320) | +57.0 | 1 (-131.2) | 0.0 [-70.1..125.1] | no |
+| R-SCALP-H6-REF | ger40fut | forward | 80 | 4 (of 313) | +46.4 | 1 (-122.4) | 0.0 [-70.1..125.1] | no |
+| R-SCALP-H6 | nas100fut | forward | 80 | 8 (of 290) | +457.4 | 3 (-604.8) | -59.6 [-178.1..218.5] | YES |
+| R-SCALP-H6-REF | nas100fut | forward | 80 | 8 (of 286) | +216.7 | 2 (-378.7) | -59.6 [-178.1..218.5] | no |
+| R-SCALP-H6 | us30fut | forward | 80 | 21 (of 340) | -289.2 | 3 (-503.8) | -266.5 [-622.4..174.1] | no |
+| R-SCALP-H6 | us30fut | forward | 95 | 3 (of 340) | -170.5 | 0 (0.0) | -54.6 [-163.6..577.5] | no |
+| R-SCALP-H6-REF | us30fut | forward | 80 | 19 (of 337) | -119.8 | 3 (-559.6) | -266.5 [-622.4..174.1] | no |
+| R-SCALP-H6-REF | us30fut | forward | 95 | 3 (of 337) | -170.5 | 0 (0.0) | -54.6 [-163.6..577.5] | no |
 
 ## (b) Context ladder counterfactual (no floors — stated; full grid in the JSON)
 
@@ -65,23 +65,23 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_open_pause, registe
 | nas100fut | R-NEXIT-SENT | forward | 80 | 54 | -413.9 |
 | nas100fut | R-NOTRAIL | forward | 80 | 14 | +1093.6 |
 | nas100fut | R-OP2 | forward | 80 | 72 | +698.0 |
-| us30fut | R-ARM15 | forward | 80 | 52 | +1131.7 |
+| us30fut | R-ARM15 | forward | 80 | 54 | +1037.6 |
 | us30fut | R-ARM15 | forward | 95 | 5 | +46.3 |
-| us30fut | R-BE | forward | 80 | 38 | +1056.2 |
+| us30fut | R-BE | forward | 80 | 40 | +1061.5 |
 | us30fut | R-BE | forward | 95 | 2 | +121.7 |
-| us30fut | R-H1-DELAY10 | forward | 80 | 2 | -91.3 |
+| us30fut | R-H1-DELAY10 | forward | 80 | 3 | +138.6 |
 | us30fut | R-H1-DELAY10 | forward | 95 | 1 | -70.0 |
 | us30fut | R-H1-DELAY3 | forward | 80 | 2 | +160.7 |
 | us30fut | R-H1-KNIFE | forward | 80 | 2 | +75.3 |
 | us30fut | R-H1-OWNCURVE | forward | 80 | 3 | +88.6 |
 | us30fut | R-H1-OWNCURVE | forward | 95 | 1 | -79.4 |
-| us30fut | R-NEXIT-EARLY | forward | 80 | 140 | +577.8 |
+| us30fut | R-NEXIT-EARLY | forward | 80 | 142 | +634.7 |
 | us30fut | R-NEXIT-EARLY | forward | 95 | 23 | +40.7 |
-| us30fut | R-NEXIT-FULL | forward | 80 | 148 | +1384.3 |
+| us30fut | R-NEXIT-FULL | forward | 80 | 150 | +1441.3 |
 | us30fut | R-NEXIT-FULL | forward | 95 | 23 | +318.7 |
-| us30fut | R-NEXIT-SENT | forward | 80 | 98 | +3491.7 |
+| us30fut | R-NEXIT-SENT | forward | 80 | 100 | +3397.5 |
 | us30fut | R-NEXIT-SENT | forward | 95 | 17 | +118.0 |
-| us30fut | R-NOTRAIL | forward | 80 | 25 | +1412.6 |
+| us30fut | R-NOTRAIL | forward | 80 | 27 | +1337.3 |
 | us30fut | R-NOTRAIL | forward | 95 | 3 | +154.2 |
-| us30fut | R-OP2 | forward | 80 | 121 | +407.9 |
+| us30fut | R-OP2 | forward | 80 | 123 | +320.3 |
 | us30fut | R-OP2 | forward | 95 | 17 | -239.9 |

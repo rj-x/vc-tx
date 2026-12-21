@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `baf005b7b`. Rows: `q1_h11_rows.csv` — every forward Overlap-session S0-H11 fire in reports/fires.csv (away legs from their validation dates, as the prediction requires: nas100 2026-08-25, ger40 and us30 2026-08-26), numbered per leg in time order, the 30th marked (`at_registered_bar`) so the grade can be read AT the registered n as well as at today's.
+Engine `cee0cfee8`. Rows: `q1_h11_rows.csv` — every forward Overlap-session S0-H11 fire in reports/fires.csv (away legs from their validation dates, as the prediction requires: nas100 2026-08-25, ger40 and us30 2026-08-26), numbered per leg in time order, the 30th marked (`at_registered_bar`) so the grade can be read AT the registered n as well as at today's.
 
 ## The prediction, quoted (docs/hypothesis_register.md)
 
@@ -25,26 +25,26 @@ READING: NON-DIRECTIONAL. Neither the entry nor either cited convention names th
 | leg | window | n | hits | hit rate | conditioned base | lift |
 |---|---|---|---|---|---|---|
 | uk100fut | backtest | 40 | 28 | 70.0% | 31.6% | +38.4pp |
-| uk100fut | forward | 126 | 28 | 22.2% | 28.4% | -6.2pp |
-| ger40fut | backtest | 16 | 0 | 0.0% | 22.7% | -22.7pp |
-| ger40fut | forward | 216 | 52 | 24.1% | 33.3% | -9.2pp |
+| uk100fut | forward | 179 | 54 | 30.2% | 30.4% | -0.2pp |
+| ger40fut | backtest | 16 | 3 | 18.8% | 27.7% | -8.9pp |
+| ger40fut | forward | 244 | 52 | 21.3% | 32.7% | -11.4pp |
 | nas100fut | backtest | 20 | 0 | 0.0% | 16.1% | -16.1pp |
-| nas100fut | forward | 280 | 51 | 18.2% | 20.3% | -2.1pp |
-| us30fut | backtest | 26 | 3 | 11.5% | 18.9% | -7.4pp |
-| us30fut | forward | 228 | 63 | 27.6% | 21.5% | +6.1pp |
+| nas100fut | forward | 381 | 83 | 21.8% | 20.3% | +1.5pp |
+| us30fut | backtest | 26 | 3 | 11.5% | 18.6% | -7.1pp |
+| us30fut | forward | 275 | 58 | 21.1% | 19.2% | +1.9pp |
 
 ## Rows, counted from the slice (the fire rows' DIRECTIONAL initiation flag — see the finding below)
 
 | leg | fires | hits | hit rate | first 30: hits | date of fire 30 |
 |---|---|---|---|---|---|
-| uk100fut | 125 | 9 | 7.2% | 3 | 2026-09-01 |
-| ger40fut | 202 | 24 | 11.9% | 0 | 2026-09-04 |
-| nas100fut | 258 | 21 | 8.1% | 6 | 2026-08-31 |
-| us30fut | 196 | 16 | 8.2% | 2 | 2026-09-02 |
+| uk100fut | 178 | 17 | 9.6% | 3 | 2026-09-01 |
+| ger40fut | 230 | 23 | 10.0% | 0 | 2026-09-04 |
+| nas100fut | 359 | 30 | 8.4% | 6 | 2026-08-31 |
+| us30fut | 243 | 19 | 7.8% | 0 | 2026-09-02 |
 
 ## Grade on the matrix (operator ruling 2026-11-28 item 6a: the definition is non-directional, so the registered instrument grades)
 
-**NOT CONFIRMED** — home leg (uk100fut), Overlap session: forward lift -6.2pp on n=126 against the backtest cell's +38.4pp (n=40). The ruling quoted −6.2pp against +38.4pp on the 2026-11-17 emission; the figures here are this emission's. The hypothesis register's status line is the sitting's to change; this page does not edit it.
+**NOT CONFIRMED** — home leg (uk100fut), Overlap session: forward lift -0.2pp on n=179 against the backtest cell's +38.4pp (n=40). The ruling quoted −6.2pp against +38.4pp on the 2026-11-17 emission; the figures here are this emission's. The hypothesis register's status line is the sitting's to change; this page does not edit it.
 
 DESCRIPTIVE ONLY — the directional row statistic beside it: the table above counts hits in the fire's OWN direction from the fire rows; it has no matched base and grades nothing.
 

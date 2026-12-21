@@ -42,7 +42,8 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from engine.signal_watch import (AGNOSTIC_ROWS, H11_BUCKET_PTS,
                                  H13_VALUE_AREA_PCT, SignalWatch)
-from engine.store_loader import is_sealed, lockbox_boundary, zones
+from engine.store_loader import (is_sealed, lockbox_boundary,
+                                 sealed_mask, zones)
 from backtest.location_census import _Profile
 from backtest.sessions import sessions_of_index
 from backtest.scoreboard import (PROVISIONAL_INSTRS, PROVISIONAL_STAMP,
@@ -258,7 +259,9 @@ def run_instrument(instr):
                            "backtest"),
                           (gl, pd.Timestamp.max.tz_localize("UTC"),
                            "forward")):
-        wmask = (ts >= w_lo.value) & (ts < w_hi.value)
+        # register 151: sealed bars leave the state-conditioned bases
+        # (their fires were already dropped; their outcomes were not)
+        wmask = (ts >= w_lo.value) & (ts < w_hi.value) & ~sealed_mask(ts)
         # state-conditioned bases per dimension value
         bases = {}
         for dim, arr in DIMS.items():

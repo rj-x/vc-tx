@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `baf005b7b`. Rows: `q2_h11_rows.csv` — every ger40fut S0-H11 × R-NEXIT-EARLY × London journal trade opened on or after the mint (2026-08-28), in time order with a running net, the 30th marked (`at_registered_bar`). Fill model: the journal's PESSIMISTIC rows.
+Engine `cee0cfee8`. Rows: `q2_h11_rows.csv` — every ger40fut S0-H11 × R-NEXIT-EARLY × London journal trade opened on or after the mint (2026-08-28), in time order with a running net, the 30th marked (`at_registered_bar`). Fill model: the journal's PESSIMISTIC rows.
 
 ## The prediction and mechanism, quoted (docs/hypothesis_register.md)
 
@@ -13,13 +13,21 @@ Engine `baf005b7b`. Rows: `q2_h11_rows.csv` — every ger40fut S0-H11 × R-NEXIT
 | cut | trades | net pts | median | win rate | through |
 |---|---|---|---|---|---|
 | first 30 from mint (the registered n) | 30 | +43.0 | -6.00 | 33.3% | 2026-09-04 |
-| all from mint (today's n) | 202 | -693.7 | -3.80 | 39.1% | 2026-11-13 |
+| all from mint (today's n) | 244 | -438.9 | -3.85 | 39.3% | 2026-12-18 |
 
 ## The London-only B-RANDOM floor band (operator ruling 2026-11-28 item 6b; register 149)
 
 20 B-RANDOM members replayed under R-NEXIT-EARLY on ger40fut by the trade layer itself (identical management, ex-lockbox, sealed days never drawn), kept to London-session entries from the mint (2026-08-28) through each cut's last trade date. Floor clearance is the registered doctrine form: the cell's median per trade in ATR units beyond the member band's MAXIMUM (trade_layer: the full member range).
 
-**NO GRADE — the band does not exist on this emission** (journal_baselines.json carries no member rows for the cell, or the cell is short of the registered n).
+| cut | tape | cell n | cell net | cell median | cell median (×ATR) | cell win rate | member n [min/med/max] | member net [min/med/max] | member median ×ATR [min/med/max] | member win rate [min/med/max] | clearance (×ATR) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| trade 30 (the registered n) | 2026-08-28 → 2026-09-04 | 30 | +43.0 | -6.00 | -0.168 | 33.3% | 22/29/47 | -314.0/-96.3/+39.9 | -0.313/-0.111/-0.028 | 24%/37%/48% | -0.139 |
+| trade 244 (today) | 2026-08-28 → 2026-12-18 | 244 | -438.9 | -3.85 | -0.081 | 39.3% | 286/311/336 | -1395.9/-34.4/+1448.5 | -0.144/-0.085/-0.043 | 36%/40%/45% | -0.038 |
+| trades 31–244 (the forward read) | 2026-08-28 → 2026-12-18 | 214 | -481.9 | -3.75 | -0.080 | 40.2% | 286/311/336 | -1395.9/-34.4/+1448.5 | -0.144/-0.085/-0.043 | 36%/40%/45% | -0.037 |
+
+**GRADE AT THE REGISTERED 30th TRADE — NOT CONFIRMED**: net +43.0 (positive); floor clearance -0.139×ATR (does not clear the member maximum). The prediction needs both. Rows-confirm: the sitting enacts; the hypothesis register's status line is not edited here.
+
+Trades 31–244 are the FORWARD READ after the registered bar — recorded above, never part of the grade.
 
 SHAPE AND DISCOUNTS (74-B/C): single-cell retention after a post-hoc, two-lens discovery — the prediction's own stated discounts apply.
 

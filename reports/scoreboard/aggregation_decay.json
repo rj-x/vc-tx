@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL aggregation-decay census \u2014 cascade arrival + per-event rv survival; counts and distributions; never validation",
-  "engine_commit": "ca9b6632a53513dfa9a5087d6269149afa8f0825",
+  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
   "ladder": [
     "1min",
     "3min",
@@ -14,25 +14,25 @@
   "results": [
     {
       "instrument": "uk100fut",
-      "onsets": 4588,
+      "onsets": 5903,
       "events_unmeasured_rv": 0,
       "arrival": {
         "backtest|false-lead|15min": {
-          "n": 645,
-          "arrived": 177,
+          "n": 644,
+          "arrived": 176,
           "arrival_min": {
-            "n": 177,
-            "median": 22.0,
+            "n": 176,
+            "median": 22.5,
             "p90": 51.0
           },
           "klag_floor_min": {
-            "n": 645,
+            "n": 644,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "backtest|false-lead|1h": {
-          "n": 645,
+          "n": 644,
           "arrived": 40,
           "arrival_min": {
             "n": 40,
@@ -40,13 +40,13 @@
             "p90": 50.0
           },
           "klag_floor_min": {
-            "n": 645,
+            "n": 644,
             "median": 32.0,
             "p90": 55.0
           }
         },
         "backtest|false-lead|30min": {
-          "n": 645,
+          "n": 644,
           "arrived": 97,
           "arrival_min": {
             "n": 97,
@@ -54,13 +54,13 @@
             "p90": 49.4
           },
           "klag_floor_min": {
-            "n": 645,
+            "n": 644,
             "median": 15.0,
             "p90": 26.0
           }
         },
         "backtest|false-lead|3min": {
-          "n": 645,
+          "n": 644,
           "arrived": 411,
           "arrival_min": {
             "n": 411,
@@ -68,13 +68,13 @@
             "p90": 37.0
           },
           "klag_floor_min": {
-            "n": 645,
+            "n": 644,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "backtest|false-lead|5min": {
-          "n": 645,
+          "n": 644,
           "arrived": 350,
           "arrival_min": {
             "n": 350,
@@ -82,27 +82,27 @@
             "p90": 47.0
           },
           "klag_floor_min": {
-            "n": 645,
+            "n": 644,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "backtest|true-lead|15min": {
-          "n": 184,
-          "arrived": 43,
+          "n": 185,
+          "arrived": 44,
           "arrival_min": {
-            "n": 43,
-            "median": 30.0,
-            "p90": 51.8
+            "n": 44,
+            "median": 28.5,
+            "p90": 51.7
           },
           "klag_floor_min": {
-            "n": 184,
+            "n": 185,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "backtest|true-lead|1h": {
-          "n": 184,
+          "n": 185,
           "arrived": 14,
           "arrival_min": {
             "n": 14,
@@ -110,13 +110,13 @@
             "p90": 52.7
           },
           "klag_floor_min": {
-            "n": 184,
+            "n": 185,
             "median": 28.0,
             "p90": 54.0
           }
         },
         "backtest|true-lead|30min": {
-          "n": 184,
+          "n": 185,
           "arrived": 12,
           "arrival_min": {
             "n": 12,
@@ -124,13 +124,13 @@
             "p90": 50.7
           },
           "klag_floor_min": {
-            "n": 184,
+            "n": 185,
             "median": 16.0,
-            "p90": 26.7
+            "p90": 26.6
           }
         },
         "backtest|true-lead|3min": {
-          "n": 184,
+          "n": 185,
           "arrived": 131,
           "arrival_min": {
             "n": 131,
@@ -138,13 +138,13 @@
             "p90": 41.0
           },
           "klag_floor_min": {
-            "n": 184,
+            "n": 185,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "backtest|true-lead|5min": {
-          "n": 184,
+          "n": 185,
           "arrived": 108,
           "arrival_min": {
             "n": 108,
@@ -152,147 +152,147 @@
             "p90": 45.3
           },
           "klag_floor_min": {
-            "n": 184,
+            "n": 185,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "forward|false-lead|15min": {
-          "n": 2721,
-          "arrived": 1100,
+          "n": 3374,
+          "arrived": 1361,
           "arrival_min": {
-            "n": 1100,
+            "n": 1361,
             "median": 25.0,
             "p90": 52.0
           },
           "klag_floor_min": {
-            "n": 2721,
+            "n": 3374,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "forward|false-lead|1h": {
-          "n": 2721,
-          "arrived": 336,
+          "n": 3374,
+          "arrived": 420,
           "arrival_min": {
-            "n": 336,
+            "n": 420,
             "median": 31.0,
             "p90": 54.0
           },
           "klag_floor_min": {
-            "n": 2721,
+            "n": 3374,
             "median": 31.0,
             "p90": 54.0
           }
         },
         "forward|false-lead|30min": {
-          "n": 2721,
-          "arrived": 656,
+          "n": 3374,
+          "arrived": 817,
           "arrival_min": {
-            "n": 656,
+            "n": 817,
             "median": 26.0,
-            "p90": 53.0
+            "p90": 53.4
           },
           "klag_floor_min": {
-            "n": 2721,
+            "n": 3374,
             "median": 16.0,
             "p90": 27.0
           }
         },
         "forward|false-lead|3min": {
-          "n": 2721,
-          "arrived": 2432,
+          "n": 3374,
+          "arrived": 2999,
           "arrival_min": {
-            "n": 2432,
+            "n": 2999,
             "median": 13.0,
             "p90": 41.0
           },
           "klag_floor_min": {
-            "n": 2721,
+            "n": 3374,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "forward|false-lead|5min": {
-          "n": 2721,
-          "arrived": 2095,
+          "n": 3374,
+          "arrived": 2575,
           "arrival_min": {
-            "n": 2095,
+            "n": 2575,
             "median": 17.0,
             "p90": 46.0
           },
           "klag_floor_min": {
-            "n": 2721,
+            "n": 3374,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "forward|true-lead|15min": {
-          "n": 589,
-          "arrived": 218,
+          "n": 743,
+          "arrived": 283,
           "arrival_min": {
-            "n": 218,
-            "median": 30.0,
+            "n": 283,
+            "median": 29.0,
             "p90": 54.0
           },
           "klag_floor_min": {
-            "n": 589,
+            "n": 743,
             "median": 8.0,
-            "p90": 14.0
+            "p90": 13.0
           }
         },
         "forward|true-lead|1h": {
-          "n": 589,
-          "arrived": 52,
+          "n": 743,
+          "arrived": 73,
           "arrival_min": {
-            "n": 52,
-            "median": 22.5,
-            "p90": 54.6
+            "n": 73,
+            "median": 26.0,
+            "p90": 55.0
           },
           "klag_floor_min": {
-            "n": 589,
-            "median": 33.0,
+            "n": 743,
+            "median": 32.0,
             "p90": 55.0
           }
         },
         "forward|true-lead|30min": {
-          "n": 589,
-          "arrived": 107,
+          "n": 743,
+          "arrived": 142,
           "arrival_min": {
-            "n": 107,
-            "median": 30.0,
+            "n": 142,
+            "median": 30.5,
             "p90": 56.0
           },
           "klag_floor_min": {
-            "n": 589,
-            "median": 16.0,
-            "p90": 27.0
+            "n": 743,
+            "median": 15.0,
+            "p90": 26.8
           }
         },
         "forward|true-lead|3min": {
-          "n": 589,
-          "arrived": 519,
+          "n": 743,
+          "arrived": 659,
           "arrival_min": {
-            "n": 519,
-            "median": 13.0,
-            "p90": 43.2
+            "n": 659,
+            "median": 14.0,
+            "p90": 44.0
           },
           "klag_floor_min": {
-            "n": 589,
+            "n": 743,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "forward|true-lead|5min": {
-          "n": 589,
-          "arrived": 448,
+          "n": 743,
+          "arrived": 571,
           "arrival_min": {
-            "n": 448,
+            "n": 571,
             "median": 19.0,
-            "p90": 47.0
+            "p90": 48.0
           },
           "klag_floor_min": {
-            "n": 589,
+            "n": 743,
             "median": 3.0,
             "p90": 5.0
           }
@@ -342,37 +342,37 @@
         },
         "backtest|rv-anomaly|false-lead": {
           "survival_depths": {
-            "1": 724,
-            "2": 210,
-            "3": 325,
+            "1": 725,
+            "2": 209,
+            "3": 326,
             "4": 173,
             "5": 347
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 845,
-              "median": 1.5,
+              "n": 846,
+              "median": 1.4,
               "p90": 33.0
             },
             "shallow": {
               "n": 934,
-              "median": 0.8,
+              "median": 0.9,
               "p90": 27.2
             }
           }
         },
         "backtest|rv-anomaly|true-lead": {
           "survival_depths": {
-            "1": 195,
-            "2": 90,
-            "3": 67,
+            "1": 194,
+            "2": 91,
+            "3": 66,
             "4": 41,
             "5": 95
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 203,
-              "median": -3.7,
+              "n": 202,
+              "median": -3.6,
               "p90": 14.7
             },
             "shallow": {
@@ -384,84 +384,84 @@
         },
         "forward|climax|false-lead": {
           "survival_depths": {
-            "1": 161,
-            "2": 83,
-            "3": 57,
-            "4": 29,
-            "5": 105
+            "1": 170,
+            "2": 86,
+            "3": 65,
+            "4": 32,
+            "5": 150
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 191,
-              "median": 1.5,
-              "p90": 26.3
+              "n": 247,
+              "median": 1.8,
+              "p90": 27.1
             },
             "shallow": {
-              "n": 244,
+              "n": 256,
               "median": -0.4,
-              "p90": 19.0
+              "p90": 19.2
             }
           }
         },
         "forward|climax|true-lead": {
           "survival_depths": {
-            "1": 45,
-            "2": 24,
-            "3": 14,
-            "4": 3,
-            "5": 20
+            "1": 46,
+            "2": 27,
+            "3": 16,
+            "4": 6,
+            "5": 37
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 37,
-              "median": -2.8,
-              "p90": 10.8
+              "n": 59,
+              "median": -2.7,
+              "p90": 16.2
             },
             "shallow": {
-              "n": 69,
-              "median": -1.5,
-              "p90": 9.7
+              "n": 73,
+              "median": -1.8,
+              "p90": 8.8
             }
           }
         },
         "forward|rv-anomaly|false-lead": {
           "survival_depths": {
-            "1": 4841,
-            "2": 1346,
-            "3": 1799,
-            "4": 1160,
-            "5": 4059
+            "1": 5743,
+            "2": 1602,
+            "3": 2229,
+            "4": 1456,
+            "5": 5819
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 7018,
-              "median": 1.0,
-              "p90": 25.4
+              "n": 9504,
+              "median": 1.5,
+              "p90": 28.5
             },
             "shallow": {
-              "n": 6187,
-              "median": 0.4,
-              "p90": 20.4
+              "n": 7345,
+              "median": 0.5,
+              "p90": 21.5
             }
           }
         },
         "forward|rv-anomaly|true-lead": {
           "survival_depths": {
-            "1": 1156,
-            "2": 310,
-            "3": 325,
-            "4": 187,
-            "5": 786
+            "1": 1349,
+            "2": 391,
+            "3": 415,
+            "4": 243,
+            "5": 1192
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 1298,
-              "median": -3.0,
-              "p90": 8.5
+              "n": 1850,
+              "median": -4.0,
+              "p90": 10.0
             },
             "shallow": {
-              "n": 1466,
-              "median": -2.2,
+              "n": 1740,
+              "median": -2.3,
               "p90": 7.6
             }
           }
@@ -470,25 +470,25 @@
     },
     {
       "instrument": "ger40fut",
-      "onsets": 4908,
+      "onsets": 6394,
       "events_unmeasured_rv": 0,
       "arrival": {
         "backtest|false-lead|15min": {
-          "n": 525,
-          "arrived": 128,
+          "n": 522,
+          "arrived": 127,
           "arrival_min": {
-            "n": 128,
-            "median": 26.5,
+            "n": 127,
+            "median": 26.0,
             "p90": 52.0
           },
           "klag_floor_min": {
-            "n": 525,
+            "n": 522,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "backtest|false-lead|1h": {
-          "n": 525,
+          "n": 522,
           "arrived": 37,
           "arrival_min": {
             "n": 37,
@@ -496,69 +496,69 @@
             "p90": 57.4
           },
           "klag_floor_min": {
-            "n": 525,
+            "n": 522,
             "median": 30.0,
             "p90": 55.0
           }
         },
         "backtest|false-lead|30min": {
-          "n": 525,
-          "arrived": 76,
+          "n": 522,
+          "arrived": 75,
           "arrival_min": {
-            "n": 76,
+            "n": 75,
             "median": 26.0,
             "p90": 55.0
           },
           "klag_floor_min": {
-            "n": 525,
+            "n": 522,
             "median": 16.0,
             "p90": 27.0
           }
         },
         "backtest|false-lead|3min": {
-          "n": 525,
-          "arrived": 259,
+          "n": 522,
+          "arrived": 257,
           "arrival_min": {
-            "n": 259,
+            "n": 257,
             "median": 12.0,
-            "p90": 37.2
+            "p90": 39.0
           },
           "klag_floor_min": {
-            "n": 525,
+            "n": 522,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "backtest|false-lead|5min": {
-          "n": 525,
-          "arrived": 223,
+          "n": 522,
+          "arrived": 221,
           "arrival_min": {
-            "n": 223,
+            "n": 221,
             "median": 15.0,
-            "p90": 44.8
+            "p90": 45.0
           },
           "klag_floor_min": {
-            "n": 525,
+            "n": 522,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "backtest|true-lead|15min": {
-          "n": 116,
-          "arrived": 24,
+          "n": 119,
+          "arrived": 25,
           "arrival_min": {
-            "n": 24,
-            "median": 20.0,
-            "p90": 49.8
+            "n": 25,
+            "median": 21.0,
+            "p90": 50.6
           },
           "klag_floor_min": {
-            "n": 116,
+            "n": 119,
             "median": 9.0,
             "p90": 15.0
           }
         },
         "backtest|true-lead|1h": {
-          "n": 116,
+          "n": 119,
           "arrived": 6,
           "arrival_min": {
             "n": 6,
@@ -566,189 +566,189 @@
             "p90": 46.0
           },
           "klag_floor_min": {
-            "n": 116,
+            "n": 119,
             "median": 31.0,
-            "p90": 52.5
+            "p90": 52.2
           }
         },
         "backtest|true-lead|30min": {
-          "n": 116,
-          "arrived": 11,
+          "n": 119,
+          "arrived": 12,
           "arrival_min": {
-            "n": 11,
-            "median": 43.0,
-            "p90": 54.0
+            "n": 12,
+            "median": 44.0,
+            "p90": 53.6
           },
           "klag_floor_min": {
-            "n": 116,
-            "median": 13.5,
+            "n": 119,
+            "median": 14.0,
             "p90": 27.0
           }
         },
         "backtest|true-lead|3min": {
-          "n": 116,
-          "arrived": 59,
+          "n": 119,
+          "arrived": 61,
           "arrival_min": {
-            "n": 59,
-            "median": 18.0,
-            "p90": 47.0
+            "n": 61,
+            "median": 13.0,
+            "p90": 46.0
           },
           "klag_floor_min": {
-            "n": 116,
+            "n": 119,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "backtest|true-lead|5min": {
-          "n": 116,
-          "arrived": 51,
+          "n": 119,
+          "arrived": 53,
           "arrival_min": {
-            "n": 51,
+            "n": 53,
             "median": 18.0,
-            "p90": 50.0
+            "p90": 49.2
           },
           "klag_floor_min": {
-            "n": 116,
+            "n": 119,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "forward|false-lead|15min": {
-          "n": 3093,
-          "arrived": 1181,
+          "n": 3837,
+          "arrived": 1517,
           "arrival_min": {
-            "n": 1181,
+            "n": 1517,
             "median": 24.0,
             "p90": 52.0
           },
           "klag_floor_min": {
-            "n": 3093,
+            "n": 3837,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "forward|false-lead|1h": {
-          "n": 3093,
-          "arrived": 334,
+          "n": 3837,
+          "arrived": 430,
           "arrival_min": {
-            "n": 334,
-            "median": 30.0,
+            "n": 430,
+            "median": 28.5,
             "p90": 53.0
           },
           "klag_floor_min": {
-            "n": 3093,
+            "n": 3837,
             "median": 29.0,
             "p90": 54.0
           }
         },
         "forward|false-lead|30min": {
-          "n": 3093,
-          "arrived": 681,
+          "n": 3837,
+          "arrived": 874,
           "arrival_min": {
-            "n": 681,
-            "median": 24.0,
+            "n": 874,
+            "median": 25.0,
             "p90": 53.0
           },
           "klag_floor_min": {
-            "n": 3093,
+            "n": 3837,
             "median": 15.0,
             "p90": 27.0
           }
         },
         "forward|false-lead|3min": {
-          "n": 3093,
-          "arrived": 2730,
+          "n": 3837,
+          "arrived": 3394,
           "arrival_min": {
-            "n": 2730,
+            "n": 3394,
             "median": 13.0,
             "p90": 41.0
           },
           "klag_floor_min": {
-            "n": 3093,
+            "n": 3837,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "forward|false-lead|5min": {
-          "n": 3093,
-          "arrived": 2277,
+          "n": 3837,
+          "arrived": 2855,
           "arrival_min": {
-            "n": 2277,
-            "median": 17.0,
-            "p90": 47.0
+            "n": 2855,
+            "median": 16.0,
+            "p90": 46.0
           },
           "klag_floor_min": {
-            "n": 3093,
+            "n": 3837,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "forward|true-lead|15min": {
-          "n": 689,
-          "arrived": 240,
+          "n": 870,
+          "arrived": 330,
           "arrival_min": {
-            "n": 240,
+            "n": 330,
             "median": 30.0,
             "p90": 54.0
           },
           "klag_floor_min": {
-            "n": 689,
+            "n": 870,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "forward|true-lead|1h": {
-          "n": 689,
-          "arrived": 63,
+          "n": 870,
+          "arrived": 76,
           "arrival_min": {
-            "n": 63,
-            "median": 30.0,
-            "p90": 53.8
+            "n": 76,
+            "median": 31.0,
+            "p90": 53.0
           },
           "klag_floor_min": {
-            "n": 689,
+            "n": 870,
             "median": 31.0,
             "p90": 55.0
           }
         },
         "forward|true-lead|30min": {
-          "n": 689,
-          "arrived": 125,
+          "n": 870,
+          "arrived": 172,
           "arrival_min": {
-            "n": 125,
+            "n": 172,
             "median": 30.0,
-            "p90": 54.6
+            "p90": 54.9
           },
           "klag_floor_min": {
-            "n": 689,
+            "n": 870,
             "median": 16.0,
             "p90": 27.0
           }
         },
         "forward|true-lead|3min": {
-          "n": 689,
-          "arrived": 616,
+          "n": 870,
+          "arrived": 782,
           "arrival_min": {
-            "n": 616,
+            "n": 782,
             "median": 14.0,
-            "p90": 46.0
+            "p90": 45.9
           },
           "klag_floor_min": {
-            "n": 689,
+            "n": 870,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "forward|true-lead|5min": {
-          "n": 689,
-          "arrived": 512,
+          "n": 870,
+          "arrived": 669,
           "arrival_min": {
-            "n": 512,
+            "n": 669,
             "median": 21.0,
             "p90": 50.0
           },
           "klag_floor_min": {
-            "n": 689,
+            "n": 870,
             "median": 3.0,
             "p90": 5.0
           }
@@ -797,127 +797,127 @@
         },
         "backtest|rv-anomaly|false-lead": {
           "survival_depths": {
-            "1": 444,
+            "1": 445,
             "2": 161,
-            "3": 186,
+            "3": 187,
             "4": 158,
-            "5": 280
+            "5": 281
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 624,
-              "median": 4.8,
-              "p90": 89.7
+              "n": 626,
+              "median": 4.6,
+              "p90": 89.2
             },
             "shallow": {
-              "n": 605,
-              "median": 5.7,
+              "n": 606,
+              "median": 5.6,
               "p90": 71.9
             }
           }
         },
         "backtest|rv-anomaly|true-lead": {
           "survival_depths": {
-            "1": 96,
+            "1": 95,
             "2": 32,
-            "3": 44,
+            "3": 43,
             "4": 23,
-            "5": 49
+            "5": 48
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 116,
-              "median": -12.0,
-              "p90": 21.2
+              "n": 114,
+              "median": -10.7,
+              "p90": 21.7
             },
             "shallow": {
-              "n": 128,
-              "median": -20.1,
-              "p90": 26.6
+              "n": 127,
+              "median": -20.3,
+              "p90": 26.7
             }
           }
         },
         "forward|climax|false-lead": {
           "survival_depths": {
-            "1": 151,
-            "2": 70,
-            "3": 71,
-            "4": 36,
-            "5": 96
+            "1": 153,
+            "2": 74,
+            "3": 78,
+            "4": 40,
+            "5": 121
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 203,
-              "median": 1.9,
-              "p90": 65.7
+              "n": 239,
+              "median": 4.1,
+              "p90": 78.0
             },
             "shallow": {
-              "n": 221,
+              "n": 227,
               "median": 1.6,
-              "p90": 54.8
+              "p90": 55.6
             }
           }
         },
         "forward|climax|true-lead": {
           "survival_depths": {
-            "1": 45,
-            "2": 30,
-            "3": 16,
-            "4": 7,
-            "5": 21
+            "1": 49,
+            "2": 35,
+            "3": 17,
+            "4": 13,
+            "5": 22
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 44,
-              "median": 3.1,
-              "p90": 39.5
+              "n": 52,
+              "median": 6.0,
+              "p90": 38.6
             },
             "shallow": {
-              "n": 75,
-              "median": -3.9,
-              "p90": 29.1
+              "n": 84,
+              "median": -6.0,
+              "p90": 25.0
             }
           }
         },
         "forward|rv-anomaly|false-lead": {
           "survival_depths": {
-            "1": 4345,
-            "2": 1531,
-            "3": 2085,
-            "4": 1271,
-            "5": 4292
+            "1": 5061,
+            "2": 1808,
+            "3": 2462,
+            "4": 1629,
+            "5": 5295
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 7648,
-              "median": 1.9,
-              "p90": 62.0
+              "n": 9386,
+              "median": 1.4,
+              "p90": 69.5
             },
             "shallow": {
-              "n": 5876,
-              "median": 2.1,
-              "p90": 55.2
+              "n": 6869,
+              "median": 2.2,
+              "p90": 59.8
             }
           }
         },
         "forward|rv-anomaly|true-lead": {
           "survival_depths": {
-            "1": 1007,
-            "2": 337,
-            "3": 395,
-            "4": 256,
-            "5": 948
+            "1": 1182,
+            "2": 400,
+            "3": 460,
+            "4": 320,
+            "5": 1132
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 1599,
-              "median": -6.3,
-              "p90": 23.7
+              "n": 1912,
+              "median": -5.4,
+              "p90": 29.2
             },
             "shallow": {
-              "n": 1344,
-              "median": -8.1,
-              "p90": 22.4
+              "n": 1582,
+              "median": -8.2,
+              "p90": 24.0
             }
           }
         }
@@ -925,11 +925,11 @@
     },
     {
       "instrument": "nas100fut",
-      "onsets": 5364,
+      "onsets": 6966,
       "events_unmeasured_rv": 0,
       "arrival": {
         "backtest|false-lead|15min": {
-          "n": 542,
+          "n": 544,
           "arrived": 137,
           "arrival_min": {
             "n": 137,
@@ -937,13 +937,13 @@
             "p90": 49.4
           },
           "klag_floor_min": {
-            "n": 542,
+            "n": 544,
             "median": 9.0,
             "p90": 14.0
           }
         },
         "backtest|false-lead|1h": {
-          "n": 542,
+          "n": 544,
           "arrived": 54,
           "arrival_min": {
             "n": 54,
@@ -951,13 +951,13 @@
             "p90": 51.7
           },
           "klag_floor_min": {
-            "n": 542,
+            "n": 544,
             "median": 31.0,
-            "p90": 56.0
+            "p90": 55.7
           }
         },
         "backtest|false-lead|30min": {
-          "n": 542,
+          "n": 544,
           "arrived": 96,
           "arrival_min": {
             "n": 96,
@@ -965,41 +965,41 @@
             "p90": 50.0
           },
           "klag_floor_min": {
-            "n": 542,
+            "n": 544,
             "median": 15.0,
             "p90": 27.0
           }
         },
         "backtest|false-lead|3min": {
-          "n": 542,
-          "arrived": 274,
+          "n": 544,
+          "arrived": 273,
           "arrival_min": {
-            "n": 274,
-            "median": 12.5,
+            "n": 273,
+            "median": 12.0,
             "p90": 37.0
           },
           "klag_floor_min": {
-            "n": 542,
+            "n": 544,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "backtest|false-lead|5min": {
-          "n": 542,
-          "arrived": 244,
+          "n": 544,
+          "arrived": 243,
           "arrival_min": {
-            "n": 244,
+            "n": 243,
             "median": 14.0,
             "p90": 44.0
           },
           "klag_floor_min": {
-            "n": 542,
+            "n": 544,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "backtest|true-lead|15min": {
-          "n": 128,
+          "n": 126,
           "arrived": 28,
           "arrival_min": {
             "n": 28,
@@ -1007,13 +1007,13 @@
             "p90": 55.3
           },
           "klag_floor_min": {
-            "n": 128,
-            "median": 7.0,
-            "p90": 13.3
+            "n": 126,
+            "median": 7.5,
+            "p90": 14.0
           }
         },
         "backtest|true-lead|1h": {
-          "n": 128,
+          "n": 126,
           "arrived": 8,
           "arrival_min": {
             "n": 8,
@@ -1021,13 +1021,13 @@
             "p90": 53.9
           },
           "klag_floor_min": {
-            "n": 128,
-            "median": 32.5,
+            "n": 126,
+            "median": 33.0,
             "p90": 55.0
           }
         },
         "backtest|true-lead|30min": {
-          "n": 128,
+          "n": 126,
           "arrived": 20,
           "arrival_min": {
             "n": 20,
@@ -1035,175 +1035,175 @@
             "p90": 56.2
           },
           "klag_floor_min": {
-            "n": 128,
-            "median": 13.5,
-            "p90": 25.3
+            "n": 126,
+            "median": 14.0,
+            "p90": 26.0
           }
         },
         "backtest|true-lead|3min": {
-          "n": 128,
-          "arrived": 59,
+          "n": 126,
+          "arrived": 60,
           "arrival_min": {
-            "n": 59,
-            "median": 14.0,
+            "n": 60,
+            "median": 14.5,
             "p90": 35.0
           },
           "klag_floor_min": {
-            "n": 128,
+            "n": 126,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "backtest|true-lead|5min": {
-          "n": 128,
-          "arrived": 54,
+          "n": 126,
+          "arrived": 55,
           "arrival_min": {
-            "n": 54,
-            "median": 20.0,
-            "p90": 48.7
+            "n": 55,
+            "median": 21.0,
+            "p90": 48.6
           },
           "klag_floor_min": {
-            "n": 128,
+            "n": 126,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "forward|false-lead|15min": {
-          "n": 3366,
-          "arrived": 1442,
+          "n": 4092,
+          "arrived": 1758,
           "arrival_min": {
-            "n": 1442,
-            "median": 24.0,
+            "n": 1758,
+            "median": 23.0,
             "p90": 51.0
           },
           "klag_floor_min": {
-            "n": 3366,
+            "n": 4092,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "forward|false-lead|1h": {
-          "n": 3366,
-          "arrived": 452,
+          "n": 4092,
+          "arrived": 552,
           "arrival_min": {
-            "n": 452,
+            "n": 552,
             "median": 31.0,
-            "p90": 54.0
+            "p90": 53.0
           },
           "klag_floor_min": {
-            "n": 3366,
+            "n": 4092,
             "median": 31.0,
             "p90": 54.0
           }
         },
         "forward|false-lead|30min": {
-          "n": 3366,
-          "arrived": 911,
+          "n": 4092,
+          "arrived": 1121,
           "arrival_min": {
-            "n": 911,
+            "n": 1121,
             "median": 26.0,
-            "p90": 53.0
+            "p90": 52.0
           },
           "klag_floor_min": {
-            "n": 3366,
+            "n": 4092,
             "median": 15.0,
             "p90": 27.0
           }
         },
         "forward|false-lead|3min": {
-          "n": 3366,
-          "arrived": 2991,
+          "n": 4092,
+          "arrived": 3656,
           "arrival_min": {
-            "n": 2991,
-            "median": 12.0,
+            "n": 3656,
+            "median": 11.0,
             "p90": 40.0
           },
           "klag_floor_min": {
-            "n": 3366,
+            "n": 4092,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "forward|false-lead|5min": {
-          "n": 3366,
-          "arrived": 2602,
+          "n": 4092,
+          "arrived": 3163,
           "arrival_min": {
-            "n": 2602,
+            "n": 3163,
             "median": 15.0,
             "p90": 44.0
           },
           "klag_floor_min": {
-            "n": 3366,
+            "n": 4092,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "forward|true-lead|15min": {
-          "n": 771,
-          "arrived": 311,
+          "n": 1004,
+          "arrived": 397,
           "arrival_min": {
-            "n": 311,
-            "median": 25.0,
+            "n": 397,
+            "median": 26.0,
             "p90": 54.0
           },
           "klag_floor_min": {
-            "n": 771,
+            "n": 1004,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "forward|true-lead|1h": {
-          "n": 771,
-          "arrived": 94,
+          "n": 1004,
+          "arrived": 120,
           "arrival_min": {
-            "n": 94,
+            "n": 120,
             "median": 28.0,
-            "p90": 53.0
+            "p90": 54.0
           },
           "klag_floor_min": {
-            "n": 771,
+            "n": 1004,
             "median": 31.0,
             "p90": 55.0
           }
         },
         "forward|true-lead|30min": {
-          "n": 771,
-          "arrived": 184,
+          "n": 1004,
+          "arrived": 235,
           "arrival_min": {
-            "n": 184,
-            "median": 25.0,
+            "n": 235,
+            "median": 26.0,
             "p90": 54.0
           },
           "klag_floor_min": {
-            "n": 771,
+            "n": 1004,
             "median": 16.0,
-            "p90": 28.0
+            "p90": 27.0
           }
         },
         "forward|true-lead|3min": {
-          "n": 771,
-          "arrived": 701,
+          "n": 1004,
+          "arrived": 907,
           "arrival_min": {
-            "n": 701,
+            "n": 907,
             "median": 13.0,
-            "p90": 43.0
+            "p90": 43.4
           },
           "klag_floor_min": {
-            "n": 771,
+            "n": 1004,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "forward|true-lead|5min": {
-          "n": 771,
-          "arrived": 591,
+          "n": 1004,
+          "arrived": 770,
           "arrival_min": {
-            "n": 591,
-            "median": 18.0,
+            "n": 770,
+            "median": 19.0,
             "p90": 48.0
           },
           "klag_floor_min": {
-            "n": 771,
+            "n": 1004,
             "median": 3.0,
             "p90": 5.0
           }
@@ -1253,63 +1253,63 @@
         },
         "backtest|rv-anomaly|false-lead": {
           "survival_depths": {
-            "1": 484,
-            "2": 181,
-            "3": 221,
+            "1": 481,
+            "2": 178,
+            "3": 219,
             "4": 180,
             "5": 509
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 910,
-              "median": 3.2,
-              "p90": 155.1
+              "n": 908,
+              "median": 3.4,
+              "p90": 155.3
             },
             "shallow": {
-              "n": 665,
-              "median": 5.6,
-              "p90": 122.9
+              "n": 659,
+              "median": 6.0,
+              "p90": 123.2
             }
           }
         },
         "backtest|rv-anomaly|true-lead": {
           "survival_depths": {
-            "1": 90,
-            "2": 26,
-            "3": 22,
+            "1": 93,
+            "2": 29,
+            "3": 24,
             "4": 37,
             "5": 154
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 213,
-              "median": -16.1,
+              "n": 215,
+              "median": -16.5,
               "p90": 67.3
             },
             "shallow": {
-              "n": 116,
-              "median": -29.2,
-              "p90": 59.5
+              "n": 122,
+              "median": -25.8,
+              "p90": 59.0
             }
           }
         },
         "forward|climax|false-lead": {
           "survival_depths": {
-            "1": 120,
-            "2": 64,
-            "3": 55,
-            "4": 34,
-            "5": 123
+            "1": 122,
+            "2": 72,
+            "3": 62,
+            "4": 40,
+            "5": 137
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 212,
-              "median": 13.8,
-              "p90": 157.9
+              "n": 239,
+              "median": 17.8,
+              "p90": 169.4
             },
             "shallow": {
-              "n": 184,
-              "median": 12.7,
+              "n": 194,
+              "median": 11.8,
               "p90": 99.3
             }
           }
@@ -1318,62 +1318,62 @@
           "survival_depths": {
             "1": 26,
             "2": 17,
-            "3": 21,
-            "4": 13,
-            "5": 32
+            "3": 23,
+            "4": 16,
+            "5": 37
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 66,
-              "median": 0.0,
-              "p90": 68.5
+              "n": 76,
+              "median": 6.0,
+              "p90": 73.0
             },
             "shallow": {
               "n": 43,
               "median": -17.4,
-              "p90": 37.5
+              "p90": 35.0
             }
           }
         },
         "forward|rv-anomaly|false-lead": {
           "survival_depths": {
-            "1": 3475,
-            "2": 1331,
-            "3": 2033,
-            "4": 1353,
-            "5": 6173
+            "1": 4045,
+            "2": 1539,
+            "3": 2349,
+            "4": 1506,
+            "5": 6908
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 9559,
-              "median": 4.0,
-              "p90": 114.4
+              "n": 10763,
+              "median": 4.1,
+              "p90": 127.2
             },
             "shallow": {
-              "n": 4806,
-              "median": 8.7,
-              "p90": 97.3
+              "n": 5584,
+              "median": 8.6,
+              "p90": 104.1
             }
           }
         },
         "forward|rv-anomaly|true-lead": {
           "survival_depths": {
-            "1": 812,
-            "2": 248,
-            "3": 382,
-            "4": 254,
-            "5": 1106
+            "1": 988,
+            "2": 309,
+            "3": 466,
+            "4": 287,
+            "5": 1349
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 1742,
-              "median": -17.2,
-              "p90": 48.2
+              "n": 2102,
+              "median": -16.9,
+              "p90": 56.6
             },
             "shallow": {
-              "n": 1060,
-              "median": -21.0,
-              "p90": 35.3
+              "n": 1297,
+              "median": -21.6,
+              "p90": 40.5
             }
           }
         }
@@ -1381,39 +1381,39 @@
     },
     {
       "instrument": "us30fut",
-      "onsets": 4903,
+      "onsets": 6418,
       "events_unmeasured_rv": 0,
       "arrival": {
         "backtest|false-lead|15min": {
-          "n": 521,
-          "arrived": 134,
+          "n": 523,
+          "arrived": 135,
           "arrival_min": {
-            "n": 134,
-            "median": 20.5,
+            "n": 135,
+            "median": 20.0,
             "p90": 49.0
           },
           "klag_floor_min": {
-            "n": 521,
+            "n": 523,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "backtest|false-lead|1h": {
-          "n": 521,
-          "arrived": 47,
+          "n": 523,
+          "arrived": 46,
           "arrival_min": {
-            "n": 47,
-            "median": 28.0,
-            "p90": 58.4
+            "n": 46,
+            "median": 27.5,
+            "p90": 58.5
           },
           "klag_floor_min": {
-            "n": 521,
+            "n": 523,
             "median": 31.0,
             "p90": 54.0
           }
         },
         "backtest|false-lead|30min": {
-          "n": 521,
+          "n": 523,
           "arrived": 98,
           "arrival_min": {
             "n": 98,
@@ -1421,69 +1421,69 @@
             "p90": 50.6
           },
           "klag_floor_min": {
-            "n": 521,
+            "n": 523,
             "median": 15.0,
             "p90": 27.0
           }
         },
         "backtest|false-lead|3min": {
-          "n": 521,
-          "arrived": 267,
+          "n": 523,
+          "arrived": 269,
           "arrival_min": {
-            "n": 267,
-            "median": 10.0,
-            "p90": 34.2
+            "n": 269,
+            "median": 11.0,
+            "p90": 36.0
           },
           "klag_floor_min": {
-            "n": 521,
+            "n": 523,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "backtest|false-lead|5min": {
-          "n": 521,
-          "arrived": 234,
+          "n": 523,
+          "arrived": 235,
           "arrival_min": {
-            "n": 234,
+            "n": 235,
             "median": 13.0,
             "p90": 42.0
           },
           "klag_floor_min": {
-            "n": 521,
+            "n": 523,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "backtest|true-lead|15min": {
-          "n": 121,
-          "arrived": 32,
+          "n": 119,
+          "arrived": 31,
           "arrival_min": {
-            "n": 32,
+            "n": 31,
             "median": 26.0,
-            "p90": 57.8
+            "p90": 58.0
           },
           "klag_floor_min": {
-            "n": 121,
+            "n": 119,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "backtest|true-lead|1h": {
-          "n": 121,
-          "arrived": 6,
+          "n": 119,
+          "arrived": 7,
           "arrival_min": {
-            "n": 6,
-            "median": 29.0,
-            "p90": 42.5
+            "n": 7,
+            "median": 30.0,
+            "p90": 52.4
           },
           "klag_floor_min": {
-            "n": 121,
+            "n": 119,
             "median": 34.0,
             "p90": 56.0
           }
         },
         "backtest|true-lead|30min": {
-          "n": 121,
+          "n": 119,
           "arrived": 15,
           "arrival_min": {
             "n": 15,
@@ -1491,175 +1491,175 @@
             "p90": 57.8
           },
           "klag_floor_min": {
-            "n": 121,
+            "n": 119,
             "median": 16.0,
-            "p90": 28.0
+            "p90": 27.2
           }
         },
         "backtest|true-lead|3min": {
-          "n": 121,
-          "arrived": 57,
+          "n": 119,
+          "arrived": 55,
           "arrival_min": {
-            "n": 57,
-            "median": 15.0,
-            "p90": 47.8
+            "n": 55,
+            "median": 14.0,
+            "p90": 46.6
           },
           "klag_floor_min": {
-            "n": 121,
+            "n": 119,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "backtest|true-lead|5min": {
-          "n": 121,
-          "arrived": 46,
+          "n": 119,
+          "arrived": 45,
           "arrival_min": {
-            "n": 46,
+            "n": 45,
             "median": 24.0,
-            "p90": 49.5
+            "p90": 49.6
           },
           "klag_floor_min": {
-            "n": 121,
+            "n": 119,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "forward|false-lead|15min": {
-          "n": 3078,
-          "arrived": 1318,
+          "n": 3793,
+          "arrived": 1668,
           "arrival_min": {
-            "n": 1318,
+            "n": 1668,
             "median": 23.0,
             "p90": 51.0
           },
           "klag_floor_min": {
-            "n": 3078,
+            "n": 3793,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "forward|false-lead|1h": {
-          "n": 3078,
-          "arrived": 412,
+          "n": 3793,
+          "arrived": 529,
           "arrival_min": {
-            "n": 412,
+            "n": 529,
             "median": 28.0,
-            "p90": 52.0
+            "p90": 52.2
           },
           "klag_floor_min": {
-            "n": 3078,
-            "median": 31.0,
+            "n": 3793,
+            "median": 30.0,
             "p90": 55.0
           }
         },
         "forward|false-lead|30min": {
-          "n": 3078,
-          "arrived": 786,
+          "n": 3793,
+          "arrived": 1016,
           "arrival_min": {
-            "n": 786,
+            "n": 1016,
             "median": 26.0,
-            "p90": 52.0
+            "p90": 53.0
           },
           "klag_floor_min": {
-            "n": 3078,
-            "median": 15.0,
+            "n": 3793,
+            "median": 16.0,
             "p90": 27.0
           }
         },
         "forward|false-lead|3min": {
-          "n": 3078,
-          "arrived": 2799,
+          "n": 3793,
+          "arrived": 3455,
           "arrival_min": {
-            "n": 2799,
-            "median": 12.0,
-            "p90": 40.0
+            "n": 3455,
+            "median": 11.0,
+            "p90": 39.0
           },
           "klag_floor_min": {
-            "n": 3078,
+            "n": 3793,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "forward|false-lead|5min": {
-          "n": 3078,
-          "arrived": 2417,
+          "n": 3793,
+          "arrived": 3001,
           "arrival_min": {
-            "n": 2417,
+            "n": 3001,
             "median": 16.0,
             "p90": 46.0
           },
           "klag_floor_min": {
-            "n": 3078,
+            "n": 3793,
             "median": 3.0,
             "p90": 5.0
           }
         },
         "forward|true-lead|15min": {
-          "n": 688,
-          "arrived": 289,
+          "n": 863,
+          "arrived": 370,
           "arrival_min": {
-            "n": 289,
-            "median": 30.0,
+            "n": 370,
+            "median": 29.0,
             "p90": 54.0
           },
           "klag_floor_min": {
-            "n": 688,
+            "n": 863,
             "median": 8.0,
             "p90": 14.0
           }
         },
         "forward|true-lead|1h": {
-          "n": 688,
-          "arrived": 86,
+          "n": 863,
+          "arrived": 115,
           "arrival_min": {
-            "n": 86,
+            "n": 115,
             "median": 28.0,
-            "p90": 52.5
+            "p90": 52.6
           },
           "klag_floor_min": {
-            "n": 688,
+            "n": 863,
             "median": 31.0,
             "p90": 54.0
           }
         },
         "forward|true-lead|30min": {
-          "n": 688,
-          "arrived": 177,
+          "n": 863,
+          "arrived": 219,
           "arrival_min": {
-            "n": 177,
-            "median": 30.0,
+            "n": 219,
+            "median": 31.0,
             "p90": 55.0
           },
           "klag_floor_min": {
-            "n": 688,
+            "n": 863,
             "median": 16.0,
             "p90": 27.0
           }
         },
         "forward|true-lead|3min": {
-          "n": 688,
-          "arrived": 634,
+          "n": 863,
+          "arrived": 794,
           "arrival_min": {
-            "n": 634,
+            "n": 794,
             "median": 12.0,
-            "p90": 42.0
+            "p90": 43.0
           },
           "klag_floor_min": {
-            "n": 688,
+            "n": 863,
             "median": 2.0,
             "p90": 3.0
           }
         },
         "forward|true-lead|5min": {
-          "n": 688,
-          "arrived": 528,
+          "n": 863,
+          "arrived": 676,
           "arrival_min": {
-            "n": 528,
-            "median": 18.0,
+            "n": 676,
+            "median": 19.0,
             "p90": 45.0
           },
           "klag_floor_min": {
-            "n": 688,
+            "n": 863,
             "median": 3.0,
             "p90": 5.0
           }
@@ -1710,127 +1710,127 @@
         },
         "backtest|rv-anomaly|false-lead": {
           "survival_depths": {
-            "1": 365,
+            "1": 368,
             "2": 148,
-            "3": 228,
+            "3": 231,
             "4": 169,
             "5": 790
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 1187,
+              "n": 1190,
               "median": 4.0,
-              "p90": 107.2
+              "p90": 107.1
             },
             "shallow": {
-              "n": 513,
-              "median": 3.0,
-              "p90": 108.9
+              "n": 516,
+              "median": 3.5,
+              "p90": 108.8
             }
           }
         },
         "backtest|rv-anomaly|true-lead": {
           "survival_depths": {
-            "1": 86,
+            "1": 83,
             "2": 22,
-            "3": 31,
+            "3": 28,
             "4": 2,
             "5": 154
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 187,
+              "n": 184,
               "median": -23.5,
               "p90": 34.0
             },
             "shallow": {
-              "n": 108,
-              "median": -2.5,
-              "p90": 47.9
+              "n": 105,
+              "median": -3.0,
+              "p90": 48.4
             }
           }
         },
         "forward|climax|false-lead": {
           "survival_depths": {
-            "1": 187,
-            "2": 109,
-            "3": 98,
-            "4": 42,
-            "5": 172
+            "1": 191,
+            "2": 119,
+            "3": 105,
+            "4": 47,
+            "5": 224
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 312,
-              "median": 4.2,
-              "p90": 108.4
+              "n": 376,
+              "median": 7.8,
+              "p90": 148.7
             },
             "shallow": {
-              "n": 296,
+              "n": 310,
               "median": 4.5,
-              "p90": 111.0
+              "p90": 119.0
             }
           }
         },
         "forward|climax|true-lead": {
           "survival_depths": {
-            "1": 55,
-            "2": 25,
-            "3": 27,
-            "4": 11,
-            "5": 53
+            "1": 60,
+            "2": 31,
+            "3": 28,
+            "4": 15,
+            "5": 74
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 91,
-              "median": -3.0,
-              "p90": 36.1
+              "n": 117,
+              "median": -9.5,
+              "p90": 48.6
             },
             "shallow": {
-              "n": 80,
-              "median": -6.8,
-              "p90": 41.4
+              "n": 91,
+              "median": -9.5,
+              "p90": 41.0
             }
           }
         },
         "forward|rv-anomaly|false-lead": {
           "survival_depths": {
-            "1": 4432,
-            "2": 1567,
-            "3": 2186,
-            "4": 1708,
-            "5": 6320
+            "1": 5164,
+            "2": 1881,
+            "3": 2551,
+            "4": 2010,
+            "5": 8214
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 10214,
-              "median": 3.5,
-              "p90": 122.0
+              "n": 12775,
+              "median": 5.0,
+              "p90": 140.5
             },
             "shallow": {
-              "n": 5999,
-              "median": 4.5,
-              "p90": 94.0
+              "n": 7045,
+              "median": 5.0,
+              "p90": 102.8
             }
           }
         },
         "forward|rv-anomaly|true-lead": {
           "survival_depths": {
-            "1": 952,
-            "2": 356,
-            "3": 399,
-            "4": 236,
-            "5": 1127
+            "1": 1105,
+            "2": 407,
+            "3": 454,
+            "4": 303,
+            "5": 1720
           },
           "outcome_by_depth": {
             "deep": {
-              "n": 1762,
-              "median": -17.5,
-              "p90": 50.0
+              "n": 2477,
+              "median": -20.0,
+              "p90": 56.0
             },
             "shallow": {
-              "n": 1308,
-              "median": -13.0,
-              "p90": 30.5
+              "n": 1512,
+              "median": -14.0,
+              "p90": 33.0
             }
           }
         }

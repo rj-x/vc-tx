@@ -2,9 +2,9 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 119; prereg_organ_signed_volume; register-16 family). VOCABULARY, not a signal: per-bar close-direction signed volume — sv15 (trailing 15 x 1M bars, the signal-TF window) and sv_sess (session-to-date, UTC-day reset — FLAGGED vs the native ldate session). Customers: H12's clauses (future operator proposal), the conditioning matrix (sv_sess sign dimension — field size restated there), arrival-anatomy (a)/(b). No luck budget here: consumers price their own fields. Distributions below are the vocabulary's range, not findings.
+Engine `cee0cfee8` — OBSERVATIONAL ORGAN (register 119; prereg_organ_signed_volume; register-16 family). VOCABULARY, not a signal: per-bar close-direction signed volume — sv15 (trailing 15 x 1M bars, the signal-TF window) and sv_sess (session-to-date, UTC-day reset — FLAGGED vs the native ldate session). Customers: H12's clauses (future operator proposal), the conditioning matrix (sv_sess sign dimension — field size restated there), arrival-anatomy (a)/(b). No luck budget here: consumers price their own fields. Distributions below are the vocabulary's range, not findings.
 
-## uk100fut (119674 1M bars)
+## uk100fut (153358 1M bars)
 
 | window | session | sv15 med [p10..p90] | sv15 +share | sv_sess med [p10..p90] | sv_sess +share | n |
 |---|---|---|---|---|---|---|
@@ -13,13 +13,13 @@ Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 119; prereg_organ_signed_vo
 | backtest | london | 19 [-366.1..424] | 53% | 630 [-1148.1..3126.1] | 68% | 6240 |
 | backtest | ny_only | 4 [-201.1..236] | 51% | 768 [-225..5019] | 84% | 4320 |
 | backtest | overlap | 54 [-469..579.1] | 56% | 880.5 [-806.7..3627.1] | 73% | 1920 |
-| forward | asia | 7 [-161..189] | 53% | 131 [-552..890] | 62% | 27686 |
-| forward | dead | 1 [-115.9..141] | 50% | 308 [-2124..4114.9] | 60% | 8782 |
-| forward | london | 9 [-410..418] | 51% | 383 [-2365..2803] | 58% | 24656 |
-| forward | ny_only | 11 [-186..232] | 54% | 605 [-2198..3897] | 65% | 17155 |
-| forward | overlap | -3 [-551..576] | 50% | 614 [-2306.6..3711] | 59% | 8005 |
+| forward | asia | 6 [-208..218] | 52% | 73 [-1042..896] | 56% | 39673 |
+| forward | dead | -1 [-197..194] | 49% | 287 [-2683.6..4060] | 58% | 11012 |
+| forward | london | 3 [-437..452] | 50% | 220 [-2636..2786] | 54% | 34406 |
+| forward | ny_only | 7 [-273..288] | 52% | 451.5 [-4280.8..3918] | 59% | 23872 |
+| forward | overlap | -5 [-655..634] | 50% | 374 [-3656..3712.8] | 56% | 11005 |
 
-## ger40fut (112742 1M bars)
+## ger40fut (146004 1M bars)
 
 | window | session | sv15 med [p10..p90] | sv15 +share | sv_sess med [p10..p90] | sv_sess +share | n |
 |---|---|---|---|---|---|---|
@@ -28,13 +28,13 @@ Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 119; prereg_organ_signed_vo
 | backtest | london | 69.5 [-1693..2076.1] | 52% | 4040 [-3286.8..10261.5] | 77% | 4290 |
 | backtest | ny_only | 71 [-1090..1239.1] | 53% | 8999 [-914.9..19146.1] | 88% | 2970 |
 | backtest | overlap | 486 [-3038.8..4077.6] | 56% | 4857 [-2978.4..15720.2] | 82% | 1320 |
-| forward | asia | 11 [-686.1..687] | 51% | 172.5 [-2306.1..2147] | 56% | 27180 |
-| forward | dead | -1 [-176..182] | 49% | 179 [-18757.9..19965.9] | 57% | 8612 |
-| forward | london | 85 [-2305.1..2496.1] | 52% | 74 [-12102.3..10807] | 50% | 25050 |
-| forward | ny_only | 20 [-1354.2..1411] | 51% | 710.5 [-21863.2..20582.6] | 52% | 17490 |
-| forward | overlap | -268 [-3580.6..3431.4] | 46% | 1525 [-19710.2..20327] | 56% | 8125 |
+| forward | asia | 4 [-808..760.8] | 50% | 96 [-3540.8..2433.8] | 53% | 38803 |
+| forward | dead | -4 [-317..233] | 48% | 120 [-26233.2..19867] | 54% | 10760 |
+| forward | london | 20 [-2404.1..2487] | 50% | -444 [-13511.4..9388.2] | 48% | 34800 |
+| forward | ny_only | 0 [-1690..1651] | 50% | -166 [-26019..20076] | 50% | 24231 |
+| forward | overlap | -270 [-4203..3897.8] | 47% | 407 [-21897..17764.4] | 52% | 11125 |
 
-## nas100fut (116528 1M bars)
+## nas100fut (150428 1M bars)
 
 | window | session | sv15 med [p10..p90] | sv15 +share | sv_sess med [p10..p90] | sv_sess +share | n |
 |---|---|---|---|---|---|---|
@@ -43,13 +43,13 @@ Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 119; prereg_organ_signed_vo
 | backtest | london | -2 [-2622.5..2606.6] | 50% | -1582.5 [-20241.4..13403.6] | 47% | 4290 |
 | backtest | ny_only | -106.5 [-6628.1..6951.8] | 50% | -16870.5 [-75194.1..62042.8] | 44% | 2970 |
 | backtest | overlap | -930 [-21455.5..17710.8] | 48% | -14921.5 [-77303..47295.4] | 42% | 1320 |
-| forward | asia | -18 [-2622.1..2480] | 50% | 334 [-13469.2..10606.2] | 52% | 28200 |
-| forward | dead | -16 [-1659..1412] | 49% | -1490.5 [-46597..28767.5] | 45% | 10666 |
-| forward | london | 16 [-2758..2887] | 50% | -668 [-20598..18583.5] | 48% | 25046 |
-| forward | ny_only | -102 [-4558.2..3993] | 49% | -1165.5 [-53287..34558.4] | 48% | 17340 |
-| forward | overlap | -249 [-12321.2..11067.8] | 49% | -287 [-41942.8..33148.2] | 49% | 8125 |
+| forward | asia | -33 [-3171.1..2922.1] | 49% | -184 [-17586.1..12365] | 49% | 40200 |
+| forward | dead | -37 [-2274..1856] | 48% | -2300 [-57730..30184] | 43% | 13421 |
+| forward | london | 14 [-3297..3391.5] | 50% | -1640.5 [-29605.5..24570] | 46% | 34786 |
+| forward | ny_only | -182 [-6561.6..5327] | 48% | -7299 [-72741.6..42884.2] | 44% | 23745 |
+| forward | overlap | -303 [-16375.8..14591.8] | 49% | -1564 [-58373.2..41693] | 47% | 11125 |
 
-## us30fut (116464 1M bars)
+## us30fut (150374 1M bars)
 
 | window | session | sv15 med [p10..p90] | sv15 +share | sv_sess med [p10..p90] | sv_sess +share | n |
 |---|---|---|---|---|---|---|
@@ -58,8 +58,8 @@ Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 119; prereg_organ_signed_vo
 | backtest | london | 25.5 [-827.1..962.4] | 52% | 1216.5 [-2571.2..5673.1] | 63% | 4290 |
 | backtest | ny_only | 142.5 [-2116.2..2140.3] | 54% | 1069 [-20827.9..19143.1] | 54% | 2970 |
 | backtest | overlap | -436.5 [-6395.2..5055.5] | 46% | -520.5 [-19424..7671.2] | 46% | 1320 |
-| forward | asia | 4 [-467..483] | 51% | 120.5 [-2425.6..2003.3] | 54% | 28198 |
-| forward | dead | 1 [-378.2..382] | 50% | -266 [-17803.8..16875.8] | 45% | 10625 |
-| forward | london | 15 [-1008.3..1150.3] | 51% | 598.5 [-4271.3..5238.9] | 58% | 25048 |
-| forward | ny_only | 42.5 [-1985..1873.1] | 52% | -473 [-18122.4..20900.5] | 49% | 17340 |
-| forward | overlap | -121 [-5148..4406.6] | 48% | -1104 [-16693..13058.6] | 46% | 8125 |
+| forward | asia | 2 [-706..697] | 50% | 40 [-4704..2496.3] | 51% | 40198 |
+| forward | dead | 1 [-515..627] | 50% | -118.5 [-21310.5..22327] | 48% | 13380 |
+| forward | london | 5 [-1245..1301] | 50% | 142 [-6563.2..6488.3] | 52% | 34798 |
+| forward | ny_only | 14 [-2671.6..2378] | 50% | -87 [-26207.8..30323] | 50% | 23745 |
+| forward | overlap | -91 [-6030..5697.2] | 49% | -819 [-19219.2..15645.2] | 48% | 11125 |

@@ -2,211 +2,215 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_cofire_census). QUESTION: does cross-family agreement buy precision worth its coverage cost? Confirming fire = same-direction, within [t-w, t]. Joint n<20 dimmed (°); n<10 UNMEASURABLE (reported, never read). Any pair with real lift becomes a registered composite (H13+) BEFORE any row exists.
+Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_cofire_census). QUESTION: does cross-family agreement buy precision worth its coverage cost? Confirming fire = same-direction, within [t-w, t]. Joint n<20 dimmed (°); n<10 UNMEASURABLE (reported, never read). Any pair with real lift becomes a registered composite (H13+) BEFORE any row exists.
 
 ## uk100fut (CANONICAL)
 
 | pair | w | window | with: pct (hits/n) | without: pct (hits/n) | Δpp |
 |---|---|---|---|---|---|
-| S0-H1->S0-H3 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 25.2% (136/540) | -25.2 |
-| S0-H1->S0-H7 | w5 | backtest | UNMEASURABLE 0.0% (0/1) | 23.5% (16/68) | -23.5 |
-| S0-H1->S0-H7 | w5 | forward | UNMEASURABLE 0.0% (0/2) | 25.2% (136/539) | -25.2 |
-| S0-H1->S0-H7 | w15 | backtest | UNMEASURABLE 42.9% (3/7) | 21.0% (13/62) | +21.9 |
-| S0-H1->S0-H7 | w15 | forward | (°15.4% (2/13)) | 25.4% (134/528) | -10.0 |
-| S0-H1->S0-H9 | w5 | backtest | UNMEASURABLE 100.0% (3/3) | 19.7% (13/66) | +80.3 |
-| S0-H1->S0-H9 | w5 | forward | UNMEASURABLE 40.0% (2/5) | 25.0% (134/536) | +15.0 |
-| S0-H1->S0-H9 | w15 | backtest | UNMEASURABLE 100.0% (4/4) | 18.5% (12/65) | +81.5 |
-| S0-H1->S0-H9 | w15 | forward | (°20.0% (3/15)) | 25.3% (133/526) | -5.3 |
-| S0-H2->S0-H3 | w5 | forward | UNMEASURABLE 28.6% (2/7) | 24.2% (550/2270) | +4.4 |
-| S0-H2->S0-H3 | w15 | forward | (°26.7% (4/15)) | 24.2% (548/2262) | +2.5 |
-| S0-H2->S0-H7 | w5 | backtest | UNMEASURABLE 0.0% (0/2) | 25.2% (87/345) | -25.2 |
-| S0-H2->S0-H7 | w5 | forward | (°25.0% (4/16)) | 24.2% (548/2261) | +0.8 |
-| S0-H2->S0-H7 | w15 | backtest | (°22.2% (4/18)) | 25.2% (83/329) | -3.0 |
-| S0-H2->S0-H7 | w15 | forward | 32.2% (19/59) | 24.0% (533/2218) | +8.2 |
-| S0-H2->S0-H9 | w5 | backtest | UNMEASURABLE 60.0% (3/5) | 24.6% (84/342) | +35.4 |
-| S0-H2->S0-H9 | w5 | forward | 11.8% (4/34) | 24.4% (548/2243) | -12.6 |
-| S0-H2->S0-H9 | w15 | backtest | UNMEASURABLE 50.0% (4/8) | 24.5% (83/339) | +25.5 |
-| S0-H2->S0-H9 | w15 | forward | 19.2% (20/104) | 24.5% (532/2173) | -5.3 |
-| S0-H3->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 30.6% (15/49) | -30.6 |
-| S0-H3->S0-H1 | w15 | forward | UNMEASURABLE 0.0% (0/2) | 31.2% (15/48) | -31.2 |
-| S0-H3->S0-H2 | w5 | forward | UNMEASURABLE 50.0% (2/4) | 28.3% (13/46) | +21.7 |
-| S0-H3->S0-H2 | w15 | forward | (°35.7% (5/14)) | 27.8% (10/36) | +7.9 |
-| S0-H3->S0-H7 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 30.6% (15/49) | -30.6 |
+| S0-H1->S0-H3 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 25.1% (159/634) | -25.1 |
+| S0-H1->S0-H3 | w15 | forward | UNMEASURABLE 33.3% (1/3) | 25.0% (158/632) | +8.3 |
+| S0-H1->S0-H7 | w5 | backtest | UNMEASURABLE 0.0% (0/1) | 25.0% (17/68) | -25.0 |
+| S0-H1->S0-H7 | w5 | forward | UNMEASURABLE 0.0% (0/2) | 25.1% (159/633) | -25.1 |
+| S0-H1->S0-H7 | w15 | backtest | UNMEASURABLE 42.9% (3/7) | 22.6% (14/62) | +20.3 |
+| S0-H1->S0-H7 | w15 | forward | (°15.4% (2/13)) | 25.2% (157/622) | -9.8 |
+| S0-H1->S0-H9 | w5 | backtest | UNMEASURABLE 100.0% (3/3) | 21.2% (14/66) | +78.8 |
+| S0-H1->S0-H9 | w5 | forward | UNMEASURABLE 25.0% (2/8) | 25.0% (157/627) | +0.0 |
+| S0-H1->S0-H9 | w15 | backtest | UNMEASURABLE 100.0% (4/4) | 20.0% (13/65) | +80.0 |
+| S0-H1->S0-H9 | w15 | forward | 24.0% (6/25) | 25.1% (153/610) | -1.1 |
+| S0-H2->S0-H3 | w5 | forward | (°40.0% (4/10)) | 23.7% (685/2886) | +16.3 |
+| S0-H2->S0-H3 | w15 | forward | 38.1% (8/21) | 23.7% (681/2875) | +14.4 |
+| S0-H2->S0-H7 | w5 | backtest | UNMEASURABLE 0.0% (0/2) | 25.5% (88/345) | -25.5 |
+| S0-H2->S0-H7 | w5 | forward | (°22.2% (4/18)) | 23.8% (685/2878) | -1.6 |
+| S0-H2->S0-H7 | w15 | backtest | (°22.2% (4/18)) | 25.5% (84/329) | -3.3 |
+| S0-H2->S0-H7 | w15 | forward | 25.7% (19/74) | 23.7% (670/2822) | +2.0 |
+| S0-H2->S0-H9 | w5 | backtest | UNMEASURABLE 60.0% (3/5) | 24.9% (85/342) | +35.1 |
+| S0-H2->S0-H9 | w5 | forward | 16.0% (8/50) | 23.9% (681/2846) | -7.9 |
+| S0-H2->S0-H9 | w15 | backtest | UNMEASURABLE 50.0% (4/8) | 24.8% (84/339) | +25.2 |
+| S0-H2->S0-H9 | w15 | forward | 22.6% (30/133) | 23.9% (659/2763) | -1.3 |
+| S0-H3->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 28.1% (18/64) | -28.1 |
+| S0-H3->S0-H1 | w15 | forward | UNMEASURABLE 0.0% (0/2) | 28.6% (18/63) | -28.6 |
+| S0-H3->S0-H2 | w5 | forward | UNMEASURABLE 33.3% (2/6) | 27.1% (16/59) | +6.2 |
+| S0-H3->S0-H2 | w15 | forward | 38.1% (8/21) | 22.7% (10/44) | +15.4 |
+| S0-H3->S0-H7 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 28.1% (18/64) | -28.1 |
 | S0-H7->S0-H1 | w5 | backtest | UNMEASURABLE 50.0% (1/2) | 31.8% (35/110) | +18.2 |
-| S0-H7->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/4) | 28.3% (125/442) | -28.3 |
+| S0-H7->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/4) | 28.2% (151/536) | -28.2 |
 | S0-H7->S0-H1 | w15 | backtest | UNMEASURABLE 20.0% (1/5) | 32.7% (35/107) | -12.7 |
-| S0-H7->S0-H1 | w15 | forward | (°33.3% (6/18)) | 27.8% (119/428) | +5.5 |
+| S0-H7->S0-H1 | w15 | forward | (°36.8% (7/19)) | 27.6% (144/521) | +9.2 |
 | S0-H7->S0-H2 | w5 | backtest | UNMEASURABLE 0.0% (0/2) | 32.7% (36/110) | -32.7 |
-| S0-H7->S0-H2 | w5 | forward | 25.0% (6/24) | 28.2% (119/422) | -3.2 |
+| S0-H7->S0-H2 | w5 | forward | 25.0% (6/24) | 28.1% (145/516) | -3.1 |
 | S0-H7->S0-H2 | w15 | backtest | (°18.2% (2/11)) | 33.7% (34/101) | -15.5 |
-| S0-H7->S0-H2 | w15 | forward | 24.2% (15/62) | 28.6% (110/384) | -4.4 |
+| S0-H7->S0-H2 | w15 | forward | 22.9% (16/70) | 28.7% (135/470) | -5.8 |
 | S0-H7->S0-H9 | w5 | backtest | UNMEASURABLE 100.0% (1/1) | 31.5% (35/111) | +68.5 |
-| S0-H7->S0-H9 | w5 | forward | UNMEASURABLE 0.0% (0/4) | 28.3% (125/442) | -28.3 |
+| S0-H7->S0-H9 | w5 | forward | UNMEASURABLE 0.0% (0/4) | 28.2% (151/536) | -28.2 |
 | S0-H7->S0-H9 | w15 | backtest | UNMEASURABLE 100.0% (2/2) | 30.9% (34/110) | +69.1 |
-| S0-H7->S0-H9 | w15 | forward | UNMEASURABLE 12.5% (1/8) | 28.3% (124/438) | -15.8 |
+| S0-H7->S0-H9 | w15 | forward | UNMEASURABLE 12.5% (1/8) | 28.2% (150/532) | -15.7 |
 | S0-H9->S0-H1 | w5 | backtest | UNMEASURABLE 100.0% (1/1) | 27.8% (15/54) | +72.2 |
-| S0-H9->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 24.2% (93/384) | -24.2 |
+| S0-H9->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 23.1% (118/511) | -23.1 |
 | S0-H9->S0-H1 | w15 | backtest | UNMEASURABLE 50.0% (1/2) | 28.3% (15/53) | +21.7 |
-| S0-H9->S0-H1 | w15 | forward | 10.0% (2/20) | 24.9% (91/365) | -14.9 |
+| S0-H9->S0-H1 | w15 | forward | 10.0% (2/20) | 23.6% (116/492) | -13.6 |
 | S0-H9->S0-H2 | w5 | backtest | UNMEASURABLE 75.0% (6/8) | 21.3% (10/47) | +53.7 |
-| S0-H9->S0-H2 | w5 | forward | 19.4% (13/67) | 25.2% (80/318) | -5.8 |
+| S0-H9->S0-H2 | w5 | forward | 19.5% (16/82) | 23.7% (102/430) | -4.2 |
 | S0-H9->S0-H2 | w15 | backtest | (°66.7% (8/12)) | 18.6% (8/43) | +48.1 |
-| S0-H9->S0-H2 | w15 | forward | 24.5% (23/94) | 24.1% (70/291) | +0.4 |
+| S0-H9->S0-H2 | w15 | forward | 23.3% (27/116) | 23.0% (91/396) | +0.3 |
 | S0-H9->S0-H7 | w15 | backtest | UNMEASURABLE 0.0% (0/1) | 29.6% (16/54) | -29.6 |
-| S0-H9->S0-H7 | w15 | forward | UNMEASURABLE 50.0% (2/4) | 23.9% (91/381) | +26.1 |
+| S0-H9->S0-H7 | w15 | forward | UNMEASURABLE 50.0% (2/4) | 22.8% (116/508) | +27.2 |
 
 ## ger40fut (CANONICAL)
 
 | pair | w | window | with: pct (hits/n) | without: pct (hits/n) | Δpp |
 |---|---|---|---|---|---|
-| S0-H1->S0-H3 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 26.2% (142/542) | -26.2 |
-| S0-H1->S0-H3 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 26.2% (142/542) | -26.2 |
+| S0-H1->S0-H3 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 26.0% (156/601) | -26.0 |
+| S0-H1->S0-H3 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 26.0% (156/601) | -26.0 |
 | S0-H1->S0-H7 | w5 | backtest | UNMEASURABLE 0.0% (0/1) | 35.4% (17/48) | -35.4 |
-| S0-H1->S0-H7 | w5 | forward | UNMEASURABLE 40.0% (2/5) | 26.0% (140/538) | +14.0 |
+| S0-H1->S0-H7 | w5 | forward | UNMEASURABLE 42.9% (3/7) | 25.7% (153/595) | +17.2 |
 | S0-H1->S0-H7 | w15 | backtest | UNMEASURABLE 0.0% (0/2) | 36.2% (17/47) | -36.2 |
-| S0-H1->S0-H7 | w15 | forward | 15.0% (3/20) | 26.6% (139/523) | -11.6 |
-| S0-H1->S0-H9 | w5 | forward | UNMEASURABLE 22.2% (2/9) | 26.2% (140/534) | -4.0 |
+| S0-H1->S0-H7 | w15 | forward | 18.2% (4/22) | 26.2% (152/580) | -8.0 |
+| S0-H1->S0-H9 | w5 | forward | (°18.2% (2/11)) | 26.1% (154/591) | -7.9 |
 | S0-H1->S0-H9 | w15 | backtest | UNMEASURABLE 0.0% (0/2) | 36.2% (17/47) | -36.2 |
-| S0-H1->S0-H9 | w15 | forward | (°18.8% (3/16)) | 26.4% (139/527) | -7.6 |
+| S0-H1->S0-H9 | w15 | forward | 19.0% (4/21) | 26.2% (152/581) | -7.2 |
 | S0-H2->S0-H3 | w5 | backtest | UNMEASURABLE 0.0% (0/2) | 26.3% (61/232) | -26.3 |
-| S0-H2->S0-H3 | w5 | forward | UNMEASURABLE 20.0% (1/5) | 24.0% (533/2217) | -4.0 |
+| S0-H2->S0-H3 | w5 | forward | UNMEASURABLE 20.0% (1/5) | 23.3% (625/2680) | -3.3 |
 | S0-H2->S0-H3 | w15 | backtest | UNMEASURABLE 0.0% (0/5) | 26.6% (61/229) | -26.6 |
-| S0-H2->S0-H3 | w15 | forward | (°37.5% (6/16)) | 23.9% (528/2206) | +13.6 |
-| S0-H2->S0-H7 | w5 | forward | 27.3% (6/22) | 24.0% (528/2200) | +3.3 |
+| S0-H2->S0-H3 | w15 | forward | (°37.5% (6/16)) | 23.2% (620/2669) | +14.3 |
+| S0-H2->S0-H7 | w5 | forward | 23.5% (8/34) | 23.3% (618/2651) | +0.2 |
 | S0-H2->S0-H7 | w15 | backtest | UNMEASURABLE 0.0% (0/4) | 26.5% (61/230) | -26.5 |
-| S0-H2->S0-H7 | w15 | forward | 24.6% (15/61) | 24.0% (519/2161) | +0.6 |
+| S0-H2->S0-H7 | w15 | forward | 22.1% (19/86) | 23.4% (607/2599) | -1.3 |
 | S0-H2->S0-H9 | w5 | backtest | UNMEASURABLE 100.0% (1/1) | 25.8% (60/233) | +74.2 |
-| S0-H2->S0-H9 | w5 | forward | 39.3% (11/28) | 23.8% (523/2194) | +15.5 |
+| S0-H2->S0-H9 | w5 | forward | 31.6% (12/38) | 23.2% (614/2647) | +8.4 |
 | S0-H2->S0-H9 | w15 | backtest | (°54.5% (6/11)) | 24.7% (55/223) | +29.8 |
-| S0-H2->S0-H9 | w15 | forward | 35.4% (29/82) | 23.6% (505/2140) | +11.8 |
-| S0-H3->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 25.3% (22/87) | -25.3 |
-| S0-H3->S0-H1 | w15 | forward | UNMEASURABLE 75.0% (3/4) | 22.6% (19/84) | +52.4 |
+| S0-H2->S0-H9 | w15 | forward | 30.1% (31/103) | 23.0% (595/2582) | +7.1 |
+| S0-H3->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 24.7% (24/97) | -24.7 |
+| S0-H3->S0-H1 | w15 | forward | UNMEASURABLE 75.0% (3/4) | 22.3% (21/94) | +52.7 |
 | S0-H3->S0-H2 | w5 | backtest | UNMEASURABLE 0.0% (0/2) | 16.7% (1/6) | -16.7 |
-| S0-H3->S0-H2 | w5 | forward | UNMEASURABLE 44.4% (4/9) | 22.8% (18/79) | +21.6 |
+| S0-H3->S0-H2 | w5 | forward | UNMEASURABLE 44.4% (4/9) | 22.5% (20/89) | +21.9 |
 | S0-H3->S0-H2 | w15 | backtest | UNMEASURABLE 33.3% (1/3) | 0.0% (0/5) | +33.3 |
-| S0-H3->S0-H2 | w15 | forward | 34.5% (10/29) | 20.3% (12/59) | +14.2 |
-| S0-H3->S0-H7 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 25.3% (22/87) | -25.3 |
+| S0-H3->S0-H2 | w15 | forward | 35.5% (11/31) | 19.4% (13/67) | +16.1 |
+| S0-H3->S0-H7 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 24.7% (24/97) | -24.7 |
 | S0-H4->S0-H9 | w5 | backtest | UNMEASURABLE 0.0% (0/3) | 35.5% (11/31) | -35.5 |
 | S0-H4->S0-H9 | w5 | forward | UNMEASURABLE 100.0% (1/1) | 0.0% (0/34) | +100.0 |
 | S0-H4->S0-H9 | w15 | backtest | UNMEASURABLE 0.0% (0/3) | 35.5% (11/31) | -35.5 |
 | S0-H4->S0-H9 | w15 | forward | UNMEASURABLE 33.3% (1/3) | 0.0% (0/32) | +33.3 |
-| S0-H7->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/4) | 26.0% (108/415) | -26.0 |
+| S0-H7->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/4) | 24.7% (134/542) | -24.7 |
 | S0-H7->S0-H1 | w15 | backtest | UNMEASURABLE 0.0% (0/3) | 37.5% (21/56) | -37.5 |
-| S0-H7->S0-H1 | w15 | forward | (°11.8% (2/17)) | 26.4% (106/402) | -14.6 |
+| S0-H7->S0-H1 | w15 | forward | (°11.8% (2/17)) | 25.0% (132/529) | -13.2 |
 | S0-H7->S0-H2 | w5 | backtest | UNMEASURABLE 0.0% (0/1) | 36.2% (21/58) | -36.2 |
-| S0-H7->S0-H2 | w5 | forward | (°7.7% (1/13)) | 26.4% (107/406) | -18.7 |
+| S0-H7->S0-H2 | w5 | forward | (°10.5% (2/19)) | 25.0% (132/527) | -14.5 |
 | S0-H7->S0-H2 | w15 | backtest | UNMEASURABLE 0.0% (0/5) | 38.9% (21/54) | -38.9 |
-| S0-H7->S0-H2 | w15 | forward | 18.4% (7/38) | 26.5% (101/381) | -8.1 |
-| S0-H7->S0-H9 | w5 | forward | UNMEASURABLE 0.0% (0/2) | 25.9% (108/417) | -25.9 |
-| S0-H7->S0-H9 | w15 | forward | UNMEASURABLE 0.0% (0/5) | 26.1% (108/414) | -26.1 |
-| S0-H9->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/2) | 20.9% (74/354) | -20.9 |
+| S0-H7->S0-H2 | w15 | forward | 15.1% (8/53) | 25.6% (126/493) | -10.5 |
+| S0-H7->S0-H9 | w5 | forward | UNMEASURABLE 0.0% (0/2) | 24.6% (134/544) | -24.6 |
+| S0-H7->S0-H9 | w15 | forward | UNMEASURABLE 12.5% (1/8) | 24.7% (133/538) | -12.2 |
+| S0-H9->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/2) | 20.9% (112/537) | -20.9 |
 | S0-H9->S0-H1 | w15 | backtest | UNMEASURABLE 0.0% (0/3) | 16.3% (8/49) | -16.3 |
-| S0-H9->S0-H1 | w15 | forward | (°14.3% (2/14)) | 21.1% (72/342) | -6.8 |
+| S0-H9->S0-H1 | w15 | forward | (°18.8% (3/16)) | 20.8% (109/523) | -2.0 |
 | S0-H9->S0-H2 | w5 | backtest | UNMEASURABLE 0.0% (0/4) | 16.7% (8/48) | -16.7 |
-| S0-H9->S0-H2 | w5 | forward | 7.0% (3/43) | 22.7% (71/313) | -15.7 |
+| S0-H9->S0-H2 | w5 | forward | 13.1% (8/61) | 21.8% (104/478) | -8.7 |
 | S0-H9->S0-H2 | w15 | backtest | UNMEASURABLE 20.0% (1/5) | 14.9% (7/47) | +5.1 |
-| S0-H9->S0-H2 | w15 | forward | 14.1% (9/64) | 22.3% (65/292) | -8.2 |
+| S0-H9->S0-H2 | w15 | forward | 16.1% (14/87) | 21.7% (98/452) | -5.6 |
 | S0-H9->S0-H4 | w5 | backtest | UNMEASURABLE 33.3% (1/3) | 14.3% (7/49) | +19.0 |
-| S0-H9->S0-H4 | w5 | forward | UNMEASURABLE 0.0% (0/3) | 21.0% (74/353) | -21.0 |
+| S0-H9->S0-H4 | w5 | forward | UNMEASURABLE 0.0% (0/3) | 20.9% (112/536) | -20.9 |
 | S0-H9->S0-H4 | w15 | backtest | UNMEASURABLE 25.0% (1/4) | 14.6% (7/48) | +10.4 |
-| S0-H9->S0-H4 | w15 | forward | UNMEASURABLE 0.0% (0/3) | 21.0% (74/353) | -21.0 |
-| S0-H9->S0-H7 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 20.8% (74/355) | -20.8 |
+| S0-H9->S0-H4 | w15 | forward | UNMEASURABLE 0.0% (0/3) | 20.9% (112/536) | -20.9 |
+| S0-H9->S0-H7 | w15 | forward | UNMEASURABLE 20.0% (1/5) | 20.8% (111/534) | -0.8 |
 
 ## nas100fut (CANONICAL)
 
 | pair | w | window | with: pct (hits/n) | without: pct (hits/n) | Δpp |
 |---|---|---|---|---|---|
-| S0-H1->S0-H7 | w5 | forward | UNMEASURABLE 62.5% (5/8) | 32.2% (160/497) | +30.3 |
-| S0-H1->S0-H7 | w15 | forward | (°50.0% (7/14)) | 32.2% (158/491) | +17.8 |
+| S0-H1->S0-H7 | w5 | forward | UNMEASURABLE 62.5% (5/8) | 31.8% (173/544) | +30.7 |
+| S0-H1->S0-H7 | w15 | forward | (°50.0% (7/14)) | 31.8% (171/538) | +18.2 |
 | S0-H1->S0-H9 | w5 | backtest | UNMEASURABLE 0.0% (0/1) | 39.4% (13/33) | -39.4 |
-| S0-H1->S0-H9 | w5 | forward | UNMEASURABLE 40.0% (2/5) | 32.6% (163/500) | +7.4 |
+| S0-H1->S0-H9 | w5 | forward | UNMEASURABLE 33.3% (2/6) | 32.2% (176/546) | +1.1 |
 | S0-H1->S0-H9 | w15 | backtest | UNMEASURABLE 0.0% (0/2) | 40.6% (13/32) | -40.6 |
-| S0-H1->S0-H9 | w15 | forward | (°50.0% (6/12)) | 32.3% (159/493) | +17.7 |
-| S0-H2->S0-H3 | w5 | forward | UNMEASURABLE 0.0% (0/3) | 27.7% (696/2514) | -27.7 |
-| S0-H2->S0-H3 | w15 | forward | UNMEASURABLE 11.1% (1/9) | 27.7% (695/2508) | -16.6 |
-| S0-H2->S0-H7 | w5 | backtest | UNMEASURABLE 100.0% (2/2) | 19.2% (61/318) | +80.8 |
-| S0-H2->S0-H7 | w5 | forward | 45.5% (10/22) | 27.5% (686/2495) | +18.0 |
-| S0-H2->S0-H7 | w15 | backtest | (°36.4% (4/11)) | 19.1% (59/309) | +17.3 |
-| S0-H2->S0-H7 | w15 | forward | 32.2% (19/59) | 27.5% (677/2458) | +4.7 |
-| S0-H2->S0-H9 | w5 | backtest | UNMEASURABLE 12.5% (1/8) | 19.9% (62/312) | -7.4 |
-| S0-H2->S0-H9 | w5 | forward | 29.3% (17/58) | 27.6% (679/2459) | +1.7 |
-| S0-H2->S0-H9 | w15 | backtest | 21.7% (5/23) | 19.5% (58/297) | +2.2 |
-| S0-H2->S0-H9 | w15 | forward | 31.4% (38/121) | 27.5% (658/2396) | +3.9 |
-| S0-H3->S0-H2 | w5 | forward | UNMEASURABLE 0.0% (0/3) | 40.0% (6/15) | -40.0 |
-| S0-H3->S0-H2 | w15 | forward | UNMEASURABLE 25.0% (2/8) | 40.0% (4/10) | -15.0 |
+| S0-H1->S0-H9 | w15 | forward | (°42.9% (6/14)) | 32.0% (172/538) | +10.9 |
+| S0-H2->S0-H3 | w5 | forward | UNMEASURABLE 28.6% (2/7) | 26.7% (757/2836) | +1.9 |
+| S0-H2->S0-H3 | w15 | forward | (°23.1% (3/13)) | 26.7% (756/2830) | -3.6 |
+| S0-H2->S0-H7 | w5 | backtest | UNMEASURABLE 100.0% (2/2) | 19.5% (62/318) | +80.5 |
+| S0-H2->S0-H7 | w5 | forward | 42.9% (12/28) | 26.5% (747/2815) | +16.4 |
+| S0-H2->S0-H7 | w15 | backtest | (°36.4% (4/11)) | 19.4% (60/309) | +17.0 |
+| S0-H2->S0-H7 | w15 | forward | 32.4% (23/71) | 26.6% (736/2772) | +5.8 |
+| S0-H2->S0-H9 | w5 | backtest | UNMEASURABLE 12.5% (1/8) | 20.2% (63/312) | -7.7 |
+| S0-H2->S0-H9 | w5 | forward | 27.0% (17/63) | 26.7% (742/2780) | +0.3 |
+| S0-H2->S0-H9 | w15 | backtest | 21.7% (5/23) | 19.9% (59/297) | +1.8 |
+| S0-H2->S0-H9 | w15 | forward | 29.3% (39/133) | 26.6% (720/2710) | +2.7 |
+| S0-H3->S0-H1 | w15 | forward | UNMEASURABLE 100.0% (1/1) | 31.2% (10/32) | +68.8 |
+| S0-H3->S0-H2 | w5 | forward | UNMEASURABLE 16.7% (1/6) | 37.0% (10/27) | -20.3 |
+| S0-H3->S0-H2 | w15 | forward | (°38.5% (5/13)) | 30.0% (6/20) | +8.5 |
 | S0-H4->S0-H9 | w5 | forward | UNMEASURABLE 100.0% (5/5) | 47.3% (26/55) | +52.7 |
 | S0-H4->S0-H9 | w15 | forward | UNMEASURABLE 100.0% (9/9) | 43.1% (22/51) | +56.9 |
-| S0-H7->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 26.1% (98/376) | -26.1 |
+| S0-H7->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 26.0% (135/520) | -26.0 |
 | S0-H7->S0-H1 | w15 | backtest | UNMEASURABLE 0.0% (0/2) | 22.9% (11/48) | -22.9 |
-| S0-H7->S0-H1 | w15 | forward | UNMEASURABLE 16.7% (1/6) | 26.1% (97/371) | -9.4 |
+| S0-H7->S0-H1 | w15 | forward | UNMEASURABLE 28.6% (2/7) | 25.9% (133/514) | +2.7 |
 | S0-H7->S0-H2 | w5 | backtest | UNMEASURABLE 20.0% (1/5) | 22.2% (10/45) | -2.2 |
-| S0-H7->S0-H2 | w5 | forward | UNMEASURABLE 37.5% (3/8) | 25.7% (95/369) | +11.8 |
+| S0-H7->S0-H2 | w5 | forward | (°36.4% (4/11)) | 25.7% (131/510) | +10.7 |
 | S0-H7->S0-H2 | w15 | backtest | (°36.4% (4/11)) | 17.9% (7/39) | +18.5 |
-| S0-H7->S0-H2 | w15 | forward | 18.2% (8/44) | 27.0% (90/333) | -8.8 |
+| S0-H7->S0-H2 | w15 | forward | 18.9% (10/53) | 26.7% (125/468) | -7.8 |
 | S0-H7->S0-H3 | w15 | backtest | UNMEASURABLE 100.0% (1/1) | 20.4% (10/49) | +79.6 |
-| S0-H7->S0-H9 | w5 | forward | UNMEASURABLE 100.0% (1/1) | 25.8% (97/376) | +74.2 |
+| S0-H7->S0-H9 | w5 | forward | UNMEASURABLE 50.0% (1/2) | 25.8% (134/519) | +24.2 |
 | S0-H7->S0-H9 | w15 | backtest | UNMEASURABLE 100.0% (1/1) | 20.4% (10/49) | +79.6 |
-| S0-H7->S0-H9 | w15 | forward | (°40.0% (4/10)) | 25.6% (94/367) | +14.4 |
-| S0-H9->S0-H1 | w5 | forward | UNMEASURABLE 33.3% (1/3) | 21.2% (151/711) | +12.1 |
+| S0-H7->S0-H9 | w15 | forward | (°41.2% (7/17)) | 25.4% (128/504) | +15.8 |
+| S0-H9->S0-H1 | w5 | forward | UNMEASURABLE 33.3% (1/3) | 21.2% (187/884) | +12.1 |
 | S0-H9->S0-H1 | w15 | backtest | UNMEASURABLE 33.3% (1/3) | 22.4% (19/85) | +10.9 |
-| S0-H9->S0-H1 | w15 | forward | (°15.8% (3/19)) | 21.4% (149/695) | -5.6 |
+| S0-H9->S0-H1 | w15 | forward | 14.3% (3/21) | 21.4% (185/866) | -7.1 |
 | S0-H9->S0-H2 | w5 | backtest | UNMEASURABLE 25.0% (2/8) | 22.5% (18/80) | +2.5 |
-| S0-H9->S0-H2 | w5 | forward | 11.3% (8/71) | 22.4% (144/643) | -11.1 |
+| S0-H9->S0-H2 | w5 | forward | 11.0% (9/82) | 22.2% (179/805) | -11.2 |
 | S0-H9->S0-H2 | w15 | backtest | (°42.9% (6/14)) | 18.9% (14/74) | +24.0 |
-| S0-H9->S0-H2 | w15 | forward | 17.0% (16/94) | 21.9% (136/620) | -4.9 |
-| S0-H9->S0-H4 | w5 | forward | UNMEASURABLE 75.0% (3/4) | 21.0% (149/710) | +54.0 |
-| S0-H9->S0-H4 | w15 | forward | (°50.0% (5/10)) | 20.9% (147/704) | +29.1 |
-| S0-H9->S0-H7 | w5 | forward | UNMEASURABLE 100.0% (2/2) | 21.1% (150/712) | +78.9 |
+| S0-H9->S0-H2 | w15 | forward | 15.7% (17/108) | 22.0% (171/779) | -6.3 |
+| S0-H9->S0-H4 | w5 | forward | UNMEASURABLE 75.0% (3/4) | 21.0% (185/883) | +54.0 |
+| S0-H9->S0-H4 | w15 | forward | (°50.0% (5/10)) | 20.9% (183/877) | +29.1 |
+| S0-H9->S0-H7 | w5 | forward | UNMEASURABLE 66.7% (2/3) | 21.0% (186/884) | +45.7 |
 | S0-H9->S0-H7 | w15 | backtest | UNMEASURABLE 100.0% (1/1) | 21.8% (19/87) | +78.2 |
-| S0-H9->S0-H7 | w15 | forward | UNMEASURABLE 100.0% (3/3) | 21.0% (149/711) | +79.0 |
+| S0-H9->S0-H7 | w15 | forward | UNMEASURABLE 60.0% (3/5) | 21.0% (185/882) | +39.0 |
 
 ## us30fut (CANONICAL)
 
 | pair | w | window | with: pct (hits/n) | without: pct (hits/n) | Δpp |
 |---|---|---|---|---|---|
-| S0-H1->S0-H3 | w5 | forward | UNMEASURABLE 100.0% (1/1) | 29.0% (226/778) | +71.0 |
-| S0-H1->S0-H3 | w15 | forward | UNMEASURABLE 100.0% (3/3) | 28.9% (224/776) | +71.1 |
+| S0-H1->S0-H3 | w5 | forward | UNMEASURABLE 50.0% (1/2) | 28.8% (257/892) | +21.2 |
+| S0-H1->S0-H3 | w15 | forward | UNMEASURABLE 75.0% (3/4) | 28.7% (255/890) | +46.3 |
 | S0-H1->S0-H7 | w5 | backtest | UNMEASURABLE 0.0% (0/2) | 36.2% (17/47) | -36.2 |
-| S0-H1->S0-H7 | w5 | forward | UNMEASURABLE 44.4% (4/9) | 29.0% (223/770) | +15.4 |
+| S0-H1->S0-H7 | w5 | forward | UNMEASURABLE 44.4% (4/9) | 28.7% (254/885) | +15.7 |
 | S0-H1->S0-H7 | w15 | backtest | UNMEASURABLE 0.0% (0/3) | 37.0% (17/46) | -37.0 |
-| S0-H1->S0-H7 | w15 | forward | 30.3% (10/33) | 29.1% (217/746) | +1.2 |
+| S0-H1->S0-H7 | w15 | forward | 30.3% (10/33) | 28.8% (248/861) | +1.5 |
 | S0-H1->S0-H9 | w5 | backtest | UNMEASURABLE 100.0% (1/1) | 33.3% (16/48) | +66.7 |
-| S0-H1->S0-H9 | w5 | forward | UNMEASURABLE 25.0% (2/8) | 29.2% (225/771) | -4.2 |
+| S0-H1->S0-H9 | w5 | forward | (°27.3% (3/11)) | 28.9% (255/883) | -1.6 |
 | S0-H1->S0-H9 | w15 | backtest | UNMEASURABLE 50.0% (1/2) | 34.0% (16/47) | +16.0 |
-| S0-H1->S0-H9 | w15 | forward | (°17.6% (3/17)) | 29.4% (224/762) | -11.8 |
-| S0-H2->S0-H3 | w5 | forward | UNMEASURABLE 83.3% (5/6) | 27.4% (748/2731) | +55.9 |
-| S0-H2->S0-H3 | w15 | backtest | UNMEASURABLE 50.0% (1/2) | 26.2% (73/279) | +23.8 |
-| S0-H2->S0-H3 | w15 | forward | (°61.1% (11/18)) | 27.3% (742/2719) | +33.8 |
-| S0-H2->S0-H7 | w5 | backtest | UNMEASURABLE 0.0% (0/4) | 26.7% (74/277) | -26.7 |
-| S0-H2->S0-H7 | w5 | forward | 47.8% (11/23) | 27.3% (742/2714) | +20.5 |
-| S0-H2->S0-H7 | w15 | backtest | UNMEASURABLE 0.0% (0/9) | 27.2% (74/272) | -27.2 |
-| S0-H2->S0-H7 | w15 | forward | 34.8% (24/69) | 27.3% (729/2668) | +7.5 |
-| S0-H2->S0-H9 | w5 | backtest | UNMEASURABLE 40.0% (2/5) | 26.1% (72/276) | +13.9 |
-| S0-H2->S0-H9 | w5 | forward | 30.9% (17/55) | 27.4% (736/2682) | +3.5 |
-| S0-H2->S0-H9 | w15 | backtest | (°27.3% (3/11)) | 26.3% (71/270) | +1.0 |
-| S0-H2->S0-H9 | w15 | forward | 26.9% (28/104) | 27.5% (725/2633) | -0.6 |
-| S0-H3->S0-H1 | w15 | forward | UNMEASURABLE 33.3% (1/3) | 43.5% (20/46) | -10.2 |
+| S0-H1->S0-H9 | w15 | forward | 23.1% (6/26) | 29.0% (252/868) | -5.9 |
+| S0-H2->S0-H3 | w5 | forward | UNMEASURABLE 62.5% (5/8) | 26.7% (890/3334) | +35.8 |
+| S0-H2->S0-H3 | w15 | backtest | UNMEASURABLE 50.0% (1/2) | 26.5% (74/279) | +23.5 |
+| S0-H2->S0-H3 | w15 | forward | 59.1% (13/22) | 26.6% (882/3320) | +32.5 |
+| S0-H2->S0-H7 | w5 | backtest | UNMEASURABLE 0.0% (0/4) | 27.1% (75/277) | -27.1 |
+| S0-H2->S0-H7 | w5 | forward | 47.8% (11/23) | 26.6% (884/3319) | +21.2 |
+| S0-H2->S0-H7 | w15 | backtest | UNMEASURABLE 0.0% (0/9) | 27.6% (75/272) | -27.6 |
+| S0-H2->S0-H7 | w15 | forward | 34.7% (25/72) | 26.6% (870/3270) | +8.1 |
+| S0-H2->S0-H9 | w5 | backtest | UNMEASURABLE 40.0% (2/5) | 26.4% (73/276) | +13.6 |
+| S0-H2->S0-H9 | w5 | forward | 28.6% (18/63) | 26.7% (877/3279) | +1.9 |
+| S0-H2->S0-H9 | w15 | backtest | (°27.3% (3/11)) | 26.7% (72/270) | +0.6 |
+| S0-H2->S0-H9 | w15 | forward | 24.0% (30/125) | 26.9% (865/3217) | -2.9 |
+| S0-H3->S0-H1 | w5 | forward | UNMEASURABLE 100.0% (1/1) | 42.1% (24/57) | +57.9 |
+| S0-H3->S0-H1 | w15 | forward | UNMEASURABLE 50.0% (2/4) | 42.6% (23/54) | +7.4 |
 | S0-H3->S0-H2 | w5 | backtest | UNMEASURABLE 100.0% (1/1) | 0.0% (0/3) | +100.0 |
-| S0-H3->S0-H2 | w5 | forward | UNMEASURABLE 57.1% (4/7) | 40.5% (17/42) | +16.6 |
+| S0-H3->S0-H2 | w5 | forward | (°50.0% (5/10)) | 41.7% (20/48) | +8.3 |
 | S0-H3->S0-H2 | w15 | backtest | UNMEASURABLE 33.3% (1/3) | 0.0% (0/1) | +33.3 |
-| S0-H3->S0-H2 | w15 | forward | (°69.2% (9/13)) | 33.3% (12/36) | +35.9 |
-| S0-H3->S0-H7 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 43.8% (21/48) | -43.8 |
-| S0-H4->S0-H1 | w15 | backtest | UNMEASURABLE 100.0% (1/1) | 33.3% (4/12) | +66.7 |
-| S0-H7->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 27.0% (104/385) | -27.0 |
-| S0-H7->S0-H1 | w15 | forward | UNMEASURABLE 16.7% (1/6) | 27.1% (103/380) | -10.4 |
-| S0-H7->S0-H2 | w5 | forward | (°9.1% (1/11)) | 27.5% (103/375) | -18.4 |
+| S0-H3->S0-H2 | w15 | forward | (°66.7% (12/18)) | 32.5% (13/40) | +34.2 |
+| S0-H3->S0-H7 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 43.9% (25/57) | -43.9 |
+| S0-H4->S0-H1 | w15 | backtest | UNMEASURABLE 100.0% (1/1) | 41.7% (5/12) | +58.3 |
+| S0-H7->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/1) | 26.0% (121/465) | -26.0 |
+| S0-H7->S0-H1 | w15 | forward | UNMEASURABLE 22.2% (2/9) | 26.0% (119/457) | -3.8 |
+| S0-H7->S0-H2 | w5 | forward | (°16.7% (2/12)) | 26.2% (119/454) | -9.5 |
 | S0-H7->S0-H2 | w15 | backtest | UNMEASURABLE 0.0% (0/3) | 23.7% (9/38) | -23.7 |
-| S0-H7->S0-H2 | w15 | forward | 17.8% (8/45) | 28.2% (96/341) | -10.4 |
+| S0-H7->S0-H2 | w15 | forward | 21.2% (11/52) | 26.6% (110/414) | -5.4 |
 | S0-H7->S0-H9 | w5 | backtest | UNMEASURABLE 0.0% (0/1) | 22.5% (9/40) | -22.5 |
-| S0-H7->S0-H9 | w5 | forward | UNMEASURABLE 0.0% (0/2) | 27.1% (104/384) | -27.1 |
+| S0-H7->S0-H9 | w5 | forward | UNMEASURABLE 0.0% (0/3) | 26.1% (121/463) | -26.1 |
 | S0-H7->S0-H9 | w15 | backtest | UNMEASURABLE 50.0% (1/2) | 20.5% (8/39) | +29.5 |
-| S0-H7->S0-H9 | w15 | forward | (°27.3% (3/11)) | 26.9% (101/375) | +0.4 |
-| S0-H9->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/3) | 23.1% (112/484) | -23.1 |
-| S0-H9->S0-H1 | w15 | forward | (°25.0% (4/16)) | 22.9% (108/471) | +2.1 |
+| S0-H7->S0-H9 | w15 | forward | (°26.7% (4/15)) | 25.9% (117/451) | +0.8 |
+| S0-H9->S0-H1 | w5 | forward | UNMEASURABLE 0.0% (0/4) | 21.0% (136/647) | -21.0 |
+| S0-H9->S0-H1 | w15 | forward | (°27.8% (5/18)) | 20.7% (131/633) | +7.1 |
 | S0-H9->S0-H2 | w5 | backtest | UNMEASURABLE 50.0% (1/2) | 21.1% (8/38) | +28.9 |
-| S0-H9->S0-H2 | w5 | forward | 23.6% (13/55) | 22.9% (99/432) | +0.7 |
+| S0-H9->S0-H2 | w5 | forward | 17.6% (13/74) | 21.3% (123/577) | -3.7 |
 | S0-H9->S0-H2 | w15 | backtest | UNMEASURABLE 25.0% (1/4) | 22.2% (8/36) | +2.8 |
-| S0-H9->S0-H2 | w15 | forward | 24.1% (21/87) | 22.8% (91/400) | +1.3 |
+| S0-H9->S0-H2 | w15 | forward | 19.8% (21/106) | 21.1% (115/545) | -1.3 |
+| S0-H9->S0-H7 | w15 | forward | UNMEASURABLE 0.0% (0/1) | 20.9% (136/650) | -20.9 |
 
 ---
 

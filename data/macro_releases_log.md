@@ -180,3 +180,20 @@ no future-dated entry.
 - POSSIBLE SEAMS: Nov 10 23:50Z → Nov 11 06:00Z, and Dec 3 15:30Z →
   Dec 4 07:45Z, fall between screenshots — any rows there are not
   captured.
+
+## 2026-12-20 — REDEFINITION under register 141: the automatic merge now carries EUR High rows (operator ruling 2026-11-28 item 4; register 150)
+- Before: the gate merged High USD and GBP rows only; EUR High rows went
+  live by hand merges (2026-09-16 onward).
+- Now: `AUTO_MERGE_CCY = ("USD", "GBP", "EUR")` in scripts/macro_fetch.py.
+  Every EUR High row in staging is live (10 of 10 at this date). The
+  gate itself has merged four of them: one on 2026-12-08 (the operator's
+  sync ran the then-uncommitted code) and the three 2026-12-17 ECB rows
+  on 2026-12-20.
+- Re-emitted 2026-12-20, before the first December campaign run (no
+  campaign ran between 2026-11-17 and that run).
+- Feed weeks 2026-11-08 → 11-14 and 2026-11-29 → 12-05 stay EXCLUDED from
+  the event clock (`UNVERIFIED_GAPS`, backtest/event_clock.py) until the
+  operator hand-verifies them.
+- Same day, an incident: the ADP "Non-Farm Employment Change" row tripped
+  the payroll anchor check and blocked the 2026-11-28 merge; names
+  containing "ADP" no longer count as the payroll row (engine/macro.py).

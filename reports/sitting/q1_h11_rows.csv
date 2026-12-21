@@ -64,8 +64,8 @@ ger40fut,62,False,2026-10-01 13:35:00+00:00,-1,overlap,,,False,,,True,170.299999
 ger40fut,63,False,2026-10-01 13:40:00+00:00,-1,overlap,,,False,,,True,125.09999999999854
 ger40fut,64,False,2026-10-01 13:42:00+00:00,1,overlap,,,False,,,False,
 ger40fut,65,False,2026-10-01 13:53:00+00:00,1,overlap,,,False,,,False,
-ger40fut,66,False,2026-10-02 13:31:00+00:00,-1,overlap,,,True,2026-10-02 13:46:00+00:00,56.3,False,
-ger40fut,67,False,2026-10-02 13:40:00+00:00,-1,overlap,,,True,2026-10-02 13:46:00+00:00,54.9,False,
+ger40fut,66,False,2026-10-02 13:31:00+00:00,-1,overlap,,,True,2026-10-02 13:47:00+00:00,56.3,False,
+ger40fut,67,False,2026-10-02 13:40:00+00:00,-1,overlap,,,True,2026-10-02 13:47:00+00:00,54.9,False,
 ger40fut,68,False,2026-10-02 13:46:00+00:00,1,overlap,,,False,,,False,
 ger40fut,69,False,2026-10-02 13:52:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,70,False,2026-10-02 13:58:00+00:00,1,overlap,,,False,,,False,
@@ -133,7 +133,7 @@ ger40fut,131,False,2026-10-23 14:41:00+00:00,1,overlap,,,False,,,True,109.5
 ger40fut,132,False,2026-10-23 14:44:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,133,False,2026-10-23 15:27:00+00:00,1,overlap,,,False,,,False,
 ger40fut,134,False,2026-10-27 14:37:00+00:00,1,overlap,,,False,,,True,47.599999999998545
-ger40fut,135,False,2026-10-27 14:40:00+00:00,1,overlap,,,False,,,False,
+ger40fut,135,False,2026-10-27 14:40:00+00:00,1,overlap,,,False,,,True,48.5
 ger40fut,136,False,2026-10-27 14:48:00+00:00,1,overlap,,,False,,,True,55.19999999999709
 ger40fut,137,False,2026-10-27 14:54:00+00:00,1,overlap,,,False,,,True,63.10000000000218
 ger40fut,138,False,2026-10-27 15:01:00+00:00,1,overlap,,,False,,,True,62.29999999999927
@@ -160,9 +160,9 @@ ger40fut,158,False,2026-10-30 16:11:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,159,False,2026-10-30 16:21:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,160,False,2026-11-05 14:31:00+00:00,-1,overlap,,,False,,,True,266.09999999999854
 ger40fut,161,False,2026-11-05 14:33:00+00:00,1,overlap,,,False,,,False,
-ger40fut,162,False,2026-11-05 15:16:00+00:00,1,overlap,,,True,2026-11-05 15:48:00+00:00,22.9,False,
+ger40fut,162,False,2026-11-05 15:16:00+00:00,1,overlap,,,True,2026-11-05 15:47:00+00:00,22.9,False,
 ger40fut,163,False,2026-11-05 15:27:00+00:00,-1,overlap,,,False,,,True,101.90000000000146
-ger40fut,164,False,2026-11-05 15:32:00+00:00,1,overlap,,,True,2026-11-05 15:48:00+00:00,26.6,False,
+ger40fut,164,False,2026-11-05 15:32:00+00:00,1,overlap,,,True,2026-11-05 15:47:00+00:00,26.6,False,
 ger40fut,165,False,2026-11-05 15:48:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,166,False,2026-11-05 15:51:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,167,False,2026-11-05 16:00:00+00:00,1,overlap,,,False,,,True,92.10000000000218
@@ -173,25 +173,25 @@ ger40fut,171,False,2026-11-05 16:26:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,172,False,2026-11-06 14:34:00+00:00,-1,overlap,,,True,2026-11-06 15:23:00+00:00,-70.0,False,
 ger40fut,173,False,2026-11-10 14:34:00+00:00,1,overlap,,,False,,,False,
 ger40fut,174,False,2026-11-10 14:55:00+00:00,1,overlap,,,False,,,False,
-ger40fut,175,False,2026-11-10 15:03:00+00:00,-1,overlap,,,False,,,True,54.30000000000291
+ger40fut,175,False,2026-11-10 15:03:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,176,False,2026-11-10 15:05:00+00:00,1,overlap,,,False,,,False,
 ger40fut,177,False,2026-11-10 15:07:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,178,False,2026-11-10 15:14:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,179,False,2026-11-10 15:25:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,180,False,2026-11-10 15:32:00+00:00,1,overlap,,,False,,,False,
 ger40fut,181,False,2026-11-10 15:42:00+00:00,1,overlap,,,False,,,False,
-ger40fut,182,False,2026-11-10 16:00:00+00:00,-1,overlap,,,False,,,True,66.5
+ger40fut,182,False,2026-11-10 16:00:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,183,False,2026-11-10 16:05:00+00:00,-1,overlap,,,False,,,True,68.70000000000073
 ger40fut,184,False,2026-11-10 16:08:00+00:00,1,overlap,,,False,,,False,
 ger40fut,185,False,2026-11-10 16:16:00+00:00,1,overlap,,,False,,,False,
 ger40fut,186,False,2026-11-10 16:21:00+00:00,1,overlap,,,False,,,False,
 ger40fut,187,False,2026-11-12 14:33:00+00:00,-1,overlap,,,False,,,True,101.20000000000073
-ger40fut,188,False,2026-11-12 14:36:00+00:00,1,overlap,,,True,2026-11-12 14:55:00+00:00,47.0,False,
-ger40fut,189,False,2026-11-12 14:41:00+00:00,1,overlap,,,True,2026-11-12 14:55:00+00:00,38.2,False,
-ger40fut,190,False,2026-11-12 14:43:00+00:00,1,overlap,,,True,2026-11-12 14:55:00+00:00,47.8,False,
-ger40fut,191,False,2026-11-12 14:49:00+00:00,1,overlap,,,True,2026-11-12 14:55:00+00:00,48.3,False,
-ger40fut,192,False,2026-11-12 14:52:00+00:00,1,overlap,,,True,2026-11-12 14:55:00+00:00,70.3,False,
-ger40fut,193,False,2026-11-12 14:54:00+00:00,1,overlap,,,True,2026-11-12 14:55:00+00:00,73.3,False,
+ger40fut,188,False,2026-11-12 14:36:00+00:00,1,overlap,,,True,2026-11-12 14:51:00+00:00,47.0,False,
+ger40fut,189,False,2026-11-12 14:41:00+00:00,1,overlap,,,True,2026-11-12 14:51:00+00:00,38.2,False,
+ger40fut,190,False,2026-11-12 14:43:00+00:00,1,overlap,,,True,2026-11-12 14:51:00+00:00,47.8,False,
+ger40fut,191,False,2026-11-12 14:49:00+00:00,1,overlap,,,True,2026-11-12 14:51:00+00:00,48.3,False,
+ger40fut,192,False,2026-11-12 14:52:00+00:00,1,overlap,,,False,,,False,
+ger40fut,193,False,2026-11-12 14:54:00+00:00,1,overlap,,,False,,,False,
 ger40fut,194,False,2026-11-12 14:56:00+00:00,-1,overlap,,,False,,,False,
 ger40fut,195,False,2026-11-12 15:05:00+00:00,1,overlap,,,False,,,True,104.60000000000218
 ger40fut,196,False,2026-11-12 15:12:00+00:00,1,overlap,,,False,,,True,104.60000000000218
@@ -201,6 +201,34 @@ ger40fut,199,False,2026-11-12 15:28:00+00:00,1,overlap,,,False,,,True,99.8000000
 ger40fut,200,False,2026-11-12 15:31:00+00:00,1,overlap,,,False,,,False,
 ger40fut,201,False,2026-11-12 15:34:00+00:00,1,overlap,,,False,,,False,
 ger40fut,202,False,2026-11-12 15:38:00+00:00,1,overlap,,,False,,,False,
+ger40fut,203,False,2026-11-16 15:05:00+00:00,-1,overlap,,,False,,,False,
+ger40fut,204,False,2026-11-16 15:10:00+00:00,-1,overlap,,,False,,,False,
+ger40fut,205,False,2026-11-16 15:55:00+00:00,1,overlap,,,False,,,False,
+ger40fut,206,False,2026-11-19 15:06:00+00:00,-1,overlap,,,False,,,True,193.5
+ger40fut,207,False,2026-11-23 14:51:00+00:00,1,overlap,,,False,,,False,
+ger40fut,208,False,2026-11-24 15:20:00+00:00,-1,overlap,,,False,,,True,124.90000000000146
+ger40fut,209,False,2026-11-24 15:24:00+00:00,1,overlap,,,True,2026-11-24 16:03:00+00:00,126.0,False,
+ger40fut,210,False,2026-11-24 15:26:00+00:00,-1,overlap,,,False,,,True,123.70000000000073
+ger40fut,211,False,2026-11-24 15:36:00+00:00,-1,overlap,,,False,,,True,122.29999999999927
+ger40fut,212,False,2026-11-25 15:31:00+00:00,1,overlap,,,False,,,False,
+ger40fut,213,False,2026-11-25 15:40:00+00:00,-1,overlap,,,False,,,True,131.29999999999927
+ger40fut,214,False,2026-11-25 16:10:00+00:00,-1,overlap,,,False,,,False,
+ger40fut,215,False,2026-11-25 16:17:00+00:00,1,overlap,,,False,,,True,182.79999999999927
+ger40fut,216,False,2026-11-25 16:20:00+00:00,1,overlap,,,False,,,True,199.09999999999854
+ger40fut,217,False,2026-11-27 15:46:00+00:00,1,overlap,,,False,,,False,
+ger40fut,218,False,2026-11-27 15:56:00+00:00,1,overlap,,,False,,,False,
+ger40fut,219,False,2026-11-27 15:59:00+00:00,-1,overlap,,,False,,,False,
+ger40fut,220,False,2026-11-27 16:06:00+00:00,-1,overlap,,,False,,,False,
+ger40fut,221,False,2026-11-27 16:08:00+00:00,-1,overlap,,,False,,,False,
+ger40fut,222,False,2026-11-27 16:17:00+00:00,1,overlap,,,False,,,False,
+ger40fut,223,False,2026-11-30 14:33:00+00:00,-1,overlap,,,False,,,True,80.20000000000073
+ger40fut,224,False,2026-11-30 14:36:00+00:00,1,overlap,,,False,,,False,
+ger40fut,225,False,2026-11-30 14:42:00+00:00,1,overlap,,,False,,,False,
+ger40fut,226,False,2026-11-30 14:45:00+00:00,1,overlap,,,False,,,False,
+ger40fut,227,False,2026-11-30 14:49:00+00:00,-1,overlap,,,False,,,True,80.40000000000146
+ger40fut,228,False,2026-11-30 14:57:00+00:00,1,overlap,,,False,,,False,
+ger40fut,229,False,2026-12-15 16:02:00+00:00,1,overlap,,,False,,,True,95.59999999999854
+ger40fut,230,False,2026-12-16 14:33:00+00:00,-1,overlap,,,False,,,True,93.60000000000218
 nas100fut,1,False,2026-08-27 13:31:00+00:00,1,overlap,,,False,,,False,
 nas100fut,2,False,2026-08-27 13:46:00+00:00,1,overlap,,,False,,,False,
 nas100fut,3,False,2026-08-27 13:52:00+00:00,1,overlap,,,False,,,True,64.69999999999709
@@ -210,14 +238,14 @@ nas100fut,6,False,2026-08-27 14:11:00+00:00,1,overlap,,,False,,,False,
 nas100fut,7,False,2026-08-27 14:14:00+00:00,1,overlap,,,False,,,False,
 nas100fut,8,False,2026-08-27 14:21:00+00:00,1,overlap,,,False,,,False,
 nas100fut,9,False,2026-08-27 14:24:00+00:00,1,overlap,,,False,,,False,
-nas100fut,10,False,2026-08-27 14:31:00+00:00,-1,overlap,,,True,2026-08-27 15:09:00+00:00,60.7,False,
-nas100fut,11,False,2026-08-27 14:35:00+00:00,-1,overlap,,,True,2026-08-27 15:09:00+00:00,61.7,False,
+nas100fut,10,False,2026-08-27 14:31:00+00:00,-1,overlap,,,True,2026-08-27 15:10:00+00:00,60.7,False,
+nas100fut,11,False,2026-08-27 14:35:00+00:00,-1,overlap,,,True,2026-08-27 15:10:00+00:00,61.7,False,
 nas100fut,12,False,2026-08-27 14:41:00+00:00,1,overlap,,,False,,,False,
 nas100fut,13,False,2026-08-27 14:43:00+00:00,1,overlap,,,False,,,False,
-nas100fut,14,False,2026-08-27 14:46:00+00:00,-1,overlap,,,True,2026-08-27 15:09:00+00:00,39.4,False,
+nas100fut,14,False,2026-08-27 14:46:00+00:00,-1,overlap,,,True,2026-08-27 15:10:00+00:00,39.4,False,
 nas100fut,15,False,2026-08-27 14:50:00+00:00,1,overlap,,,True,2026-08-27 15:44:00+00:00,65.4,False,
-nas100fut,16,False,2026-08-27 14:56:00+00:00,-1,overlap,,,True,2026-08-27 15:09:00+00:00,46.4,False,
-nas100fut,17,False,2026-08-27 15:04:00+00:00,-1,overlap,,,True,2026-08-27 15:09:00+00:00,81.4,False,
+nas100fut,16,False,2026-08-27 14:56:00+00:00,-1,overlap,,,True,2026-08-27 15:10:00+00:00,46.4,False,
+nas100fut,17,False,2026-08-27 15:04:00+00:00,-1,overlap,,,True,2026-08-27 15:10:00+00:00,81.4,False,
 nas100fut,18,False,2026-08-27 15:26:00+00:00,-1,overlap,,,False,,,False,
 nas100fut,19,False,2026-08-28 13:42:00+00:00,1,overlap,,,False,,,False,
 nas100fut,20,False,2026-08-28 13:47:00+00:00,-1,overlap,,,False,,,True,151.79999999999927
@@ -323,7 +351,7 @@ nas100fut,119,False,2026-10-05 15:12:00+00:00,-1,overlap,,,False,,,False,
 nas100fut,120,False,2026-10-05 15:16:00+00:00,-1,overlap,,,False,,,False,
 nas100fut,121,False,2026-10-07 15:15:00+00:00,-1,overlap,,,False,,,False,
 nas100fut,122,False,2026-10-07 15:19:00+00:00,-1,overlap,,,False,,,False,
-nas100fut,123,False,2026-10-08 14:22:00+00:00,-1,overlap,,,False,,,True,65.90000000000146
+nas100fut,123,False,2026-10-08 14:22:00+00:00,-1,overlap,,,False,,,False,
 nas100fut,124,False,2026-10-08 14:40:00+00:00,-1,overlap,,,False,,,True,120.70000000000073
 nas100fut,125,False,2026-10-08 14:44:00+00:00,-1,overlap,,,False,,,True,106.5
 nas100fut,126,False,2026-10-08 14:46:00+00:00,-1,overlap,,,False,,,True,98.79999999999927
@@ -459,6 +487,107 @@ nas100fut,255,False,2026-11-11 16:11:00+00:00,1,overlap,,,False,,,True,136.70000
 nas100fut,256,False,2026-11-11 16:17:00+00:00,1,overlap,,,False,,,True,127.89999999999782
 nas100fut,257,False,2026-11-12 16:10:00+00:00,1,overlap,,,False,,,False,
 nas100fut,258,False,2026-11-12 16:15:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,259,False,2026-11-16 14:35:00+00:00,-1,overlap,,,False,,,True,184.5
+nas100fut,260,False,2026-11-16 14:37:00+00:00,1,overlap,,,False,,,True,158.5
+nas100fut,261,False,2026-11-16 14:55:00+00:00,-1,overlap,,,False,,,True,210.70000000000073
+nas100fut,262,False,2026-11-16 15:53:00+00:00,1,overlap,,,False,,,False,
+nas100fut,263,False,2026-11-16 15:55:00+00:00,1,overlap,,,False,,,False,
+nas100fut,264,False,2026-11-16 16:01:00+00:00,-1,overlap,,,True,2026-11-16 16:24:00+00:00,313.2,False,
+nas100fut,265,False,2026-11-16 16:07:00+00:00,1,overlap,,,False,,,False,
+nas100fut,266,False,2026-11-16 16:19:00+00:00,1,overlap,,,False,,,False,
+nas100fut,267,False,2026-11-17 14:30:00+00:00,-1,overlap,,,False,,,True,191.59999999999854
+nas100fut,268,False,2026-11-17 14:35:00+00:00,-1,overlap,,,False,,,True,218.3000000000029
+nas100fut,269,False,2026-11-17 14:39:00+00:00,-1,overlap,,,False,,,True,243.40000000000146
+nas100fut,270,False,2026-11-17 14:43:00+00:00,-1,overlap,,,False,,,True,446.0
+nas100fut,271,False,2026-11-17 14:46:00+00:00,1,overlap,,,False,,,False,
+nas100fut,272,False,2026-11-17 14:49:00+00:00,-1,overlap,,,False,,,True,502.90000000000146
+nas100fut,273,False,2026-11-17 14:51:00+00:00,-1,overlap,,,False,,,True,506.2999999999993
+nas100fut,274,False,2026-11-17 14:57:00+00:00,1,overlap,,,False,,,False,
+nas100fut,275,False,2026-11-17 15:02:00+00:00,-1,overlap,,,False,,,True,567.5
+nas100fut,276,False,2026-11-17 15:04:00+00:00,1,overlap,,,False,,,False,
+nas100fut,277,False,2026-11-18 14:38:00+00:00,-1,overlap,,,False,,,True,144.40000000000146
+nas100fut,278,False,2026-11-18 14:40:00+00:00,1,overlap,,,False,,,True,165.79999999999927
+nas100fut,279,False,2026-11-18 14:42:00+00:00,1,overlap,,,False,,,True,206.1999999999971
+nas100fut,280,False,2026-11-18 14:45:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,281,False,2026-11-18 14:53:00+00:00,1,overlap,,,False,,,True,181.6999999999971
+nas100fut,282,False,2026-11-18 14:57:00+00:00,1,overlap,,,False,,,True,143.6999999999971
+nas100fut,283,False,2026-11-18 15:15:00+00:00,1,overlap,,,False,,,False,
+nas100fut,284,False,2026-11-18 15:17:00+00:00,-1,overlap,,,False,,,True,180.59999999999854
+nas100fut,285,False,2026-11-18 15:32:00+00:00,-1,overlap,,,False,,,True,192.70000000000073
+nas100fut,286,False,2026-11-18 15:36:00+00:00,-1,overlap,,,False,,,True,168.3000000000029
+nas100fut,287,False,2026-11-18 15:43:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,288,False,2026-11-18 15:52:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,289,False,2026-11-18 15:54:00+00:00,1,overlap,,,True,2026-11-18 16:21:00+00:00,265.6,False,
+nas100fut,290,False,2026-11-18 15:56:00+00:00,1,overlap,,,True,2026-11-18 16:21:00+00:00,211.7,False,
+nas100fut,291,False,2026-11-18 16:05:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,292,False,2026-11-18 16:08:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,293,False,2026-11-18 16:10:00+00:00,-1,overlap,,,False,,,True,198.40000000000146
+nas100fut,294,False,2026-11-18 16:15:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,295,False,2026-11-19 14:40:00+00:00,-1,overlap,,,False,,,True,581.1999999999971
+nas100fut,296,False,2026-11-19 14:47:00+00:00,-1,overlap,,,False,,,True,613.5
+nas100fut,297,False,2026-11-19 15:01:00+00:00,1,overlap,,,False,,,False,
+nas100fut,298,False,2026-11-19 15:04:00+00:00,1,overlap,,,False,,,False,
+nas100fut,299,False,2026-11-19 15:06:00+00:00,-1,overlap,,,False,,,True,630.3999999999978
+nas100fut,300,False,2026-11-19 15:13:00+00:00,-1,overlap,,,False,,,True,524.6999999999971
+nas100fut,301,False,2026-11-19 15:16:00+00:00,-1,overlap,,,False,,,True,388.59999999999854
+nas100fut,302,False,2026-11-24 15:22:00+00:00,-1,overlap,,,False,,,True,224.70000000000073
+nas100fut,303,False,2026-11-24 15:45:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,304,False,2026-11-24 15:49:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,305,False,2026-11-24 15:59:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,306,False,2026-11-24 16:05:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,307,False,2026-11-24 16:09:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,308,False,2026-11-24 16:19:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,309,False,2026-11-24 16:21:00+00:00,1,overlap,,,False,,,False,
+nas100fut,310,False,2026-11-25 14:39:00+00:00,-1,overlap,,,False,,,True,131.29999999999927
+nas100fut,311,False,2026-11-25 14:48:00+00:00,1,overlap,,,False,,,True,272.7999999999993
+nas100fut,312,False,2026-11-25 14:58:00+00:00,1,overlap,,,False,,,False,
+nas100fut,313,False,2026-11-25 15:02:00+00:00,1,overlap,,,False,,,False,
+nas100fut,314,False,2026-11-25 15:07:00+00:00,1,overlap,,,False,,,False,
+nas100fut,315,False,2026-11-25 15:17:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,316,False,2026-11-25 15:57:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,317,False,2026-11-25 16:28:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,318,False,2026-11-27 14:30:00+00:00,-1,overlap,,,False,,,True,343.8000000000029
+nas100fut,319,False,2026-11-27 15:36:00+00:00,1,overlap,,,False,,,True,143.1999999999971
+nas100fut,320,False,2026-11-27 15:41:00+00:00,1,overlap,,,False,,,False,
+nas100fut,321,False,2026-11-27 15:49:00+00:00,1,overlap,,,False,,,False,
+nas100fut,322,False,2026-11-27 15:53:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,323,False,2026-11-27 15:57:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,324,False,2026-11-27 15:59:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,325,False,2026-11-27 16:04:00+00:00,1,overlap,,,False,,,False,
+nas100fut,326,False,2026-11-27 16:09:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,327,False,2026-11-27 16:17:00+00:00,1,overlap,,,False,,,False,
+nas100fut,328,False,2026-11-27 16:19:00+00:00,1,overlap,,,False,,,True,157.60000000000218
+nas100fut,329,False,2026-11-27 16:22:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,330,False,2026-11-27 16:26:00+00:00,1,overlap,,,False,,,False,
+nas100fut,331,False,2026-11-27 16:29:00+00:00,1,overlap,,,False,,,False,
+nas100fut,332,False,2026-11-30 14:35:00+00:00,-1,overlap,,,False,,,True,114.70000000000073
+nas100fut,333,False,2026-11-30 14:50:00+00:00,-1,overlap,,,False,,,True,130.3000000000029
+nas100fut,334,False,2026-11-30 14:54:00+00:00,1,overlap,,,False,,,False,
+nas100fut,335,False,2026-11-30 14:57:00+00:00,1,overlap,,,False,,,False,
+nas100fut,336,False,2026-11-30 15:00:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,337,False,2026-11-30 15:04:00+00:00,1,overlap,,,False,,,False,
+nas100fut,338,False,2026-11-30 15:08:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,339,False,2026-11-30 15:11:00+00:00,1,overlap,,,False,,,True,115.20000000000073
+nas100fut,340,False,2026-11-30 15:13:00+00:00,1,overlap,,,False,,,True,124.20000000000073
+nas100fut,341,False,2026-11-30 15:26:00+00:00,-1,overlap,,,True,2026-11-30 16:19:00+00:00,3.9,False,
+nas100fut,342,False,2026-11-30 15:29:00+00:00,1,overlap,,,False,,,True,166.90000000000146
+nas100fut,343,False,2026-11-30 15:36:00+00:00,-1,overlap,,,True,2026-11-30 16:19:00+00:00,-26.2,False,
+nas100fut,344,False,2026-11-30 15:49:00+00:00,1,overlap,,,True,2026-11-30 16:45:00+00:00,198.4,False,
+nas100fut,345,False,2026-11-30 15:54:00+00:00,-1,overlap,,,True,2026-11-30 16:19:00+00:00,78.8,False,
+nas100fut,346,False,2026-11-30 16:04:00+00:00,-1,overlap,,,True,2026-11-30 16:19:00+00:00,40.4,False,
+nas100fut,347,False,2026-11-30 16:06:00+00:00,-1,overlap,,,True,2026-11-30 16:19:00+00:00,39.4,False,
+nas100fut,348,False,2026-11-30 16:28:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,349,False,2026-12-15 15:16:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,350,False,2026-12-15 15:35:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,351,False,2026-12-15 15:38:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,352,False,2026-12-15 15:47:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,353,False,2026-12-15 15:55:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,354,False,2026-12-15 15:58:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,355,False,2026-12-16 14:53:00+00:00,-1,overlap,,,False,,,False,
+nas100fut,356,False,2026-12-17 14:31:00+00:00,1,overlap,,,False,,,True,341.3000000000029
+nas100fut,357,False,2026-12-18 14:41:00+00:00,1,overlap,,,False,,,True,167.5
+nas100fut,358,False,2026-12-18 14:59:00+00:00,1,overlap,,,False,,,True,257.7999999999993
+nas100fut,359,False,2026-12-18 15:13:00+00:00,1,overlap,,,False,,,True,340.40000000000146
 uk100fut,1,False,2026-08-17 13:37:00+00:00,-1,overlap,,,True,2026-08-17 14:00:00+00:00,22.8,False,
 uk100fut,2,False,2026-08-17 14:16:00+00:00,-1,overlap,,,False,,,True,16.5
 uk100fut,3,False,2026-08-17 14:23:00+00:00,-1,overlap,,,False,,,True,16.5
@@ -482,7 +611,7 @@ uk100fut,20,False,2026-08-27 13:43:00+00:00,-1,overlap,,,False,,,True,34.8000000
 uk100fut,21,False,2026-08-27 14:43:00+00:00,1,overlap,,,False,,,False,
 uk100fut,22,False,2026-08-27 15:29:00+00:00,1,overlap,,,False,,,False,
 uk100fut,23,False,2026-08-28 13:42:00+00:00,-1,overlap,,,False,,,False,
-uk100fut,24,False,2026-09-01 13:31:00+00:00,1,overlap,,,False,,,False,
+uk100fut,24,False,2026-09-01 13:31:00+00:00,1,overlap,,,False,,,True,23.69999999999891
 uk100fut,25,False,2026-09-01 13:48:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,26,False,2026-09-01 13:51:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,27,False,2026-09-01 13:53:00+00:00,1,overlap,,,False,,,False,
@@ -540,7 +669,7 @@ uk100fut,78,False,2026-10-14 13:46:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,79,False,2026-10-14 13:52:00+00:00,1,overlap,,,False,,,False,
 uk100fut,80,False,2026-10-14 13:54:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,81,False,2026-10-14 14:34:00+00:00,1,overlap,,,False,,,True,45.5
-uk100fut,82,False,2026-10-14 14:39:00+00:00,-1,overlap,,,True,2026-10-14 15:22:00+00:00,-13.2,False,
+uk100fut,82,False,2026-10-14 14:39:00+00:00,-1,overlap,,,True,2026-10-14 15:23:00+00:00,-13.2,False,
 uk100fut,83,False,2026-10-14 14:42:00+00:00,1,overlap,,,False,,,True,38.0
 uk100fut,84,False,2026-10-14 14:48:00+00:00,1,overlap,,,False,,,True,38.19999999999891
 uk100fut,85,False,2026-10-14 14:52:00+00:00,1,overlap,,,False,,,True,36.19999999999891
@@ -548,10 +677,10 @@ uk100fut,86,False,2026-10-16 14:05:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,87,False,2026-10-16 14:07:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,88,False,2026-10-16 14:13:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,89,False,2026-10-19 13:34:00+00:00,-1,overlap,,,True,2026-10-19 13:35:00+00:00,31.5,False,
-uk100fut,90,False,2026-10-19 14:01:00+00:00,-1,overlap,,,False,,,True,20.0
+uk100fut,90,False,2026-10-19 14:01:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,91,False,2026-10-19 14:08:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,92,False,2026-10-19 14:17:00+00:00,-1,overlap,,,False,,,True,22.5
-uk100fut,93,False,2026-10-19 14:22:00+00:00,-1,overlap,,,False,,,True,19.5
+uk100fut,93,False,2026-10-19 14:22:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,94,False,2026-10-19 14:25:00+00:00,1,overlap,,,True,2026-10-19 14:35:00+00:00,16.2,False,
 uk100fut,95,False,2026-10-19 14:27:00+00:00,1,overlap,,,True,2026-10-19 14:35:00+00:00,18.5,False,
 uk100fut,96,False,2026-10-19 14:29:00+00:00,1,overlap,,,True,2026-10-19 14:35:00+00:00,17.0,False,
@@ -584,6 +713,59 @@ uk100fut,122,False,2026-11-06 15:41:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,123,False,2026-11-06 15:46:00+00:00,-1,overlap,,,False,,,False,
 uk100fut,124,False,2026-11-13 15:33:00+00:00,1,overlap,,,False,,,False,
 uk100fut,125,False,2026-11-13 16:19:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,126,False,2026-11-16 15:17:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,127,False,2026-11-16 15:19:00+00:00,-1,overlap,,,False,,,True,18.30000000000109
+uk100fut,128,False,2026-11-16 15:23:00+00:00,-1,overlap,,,False,,,True,20.80000000000109
+uk100fut,129,False,2026-11-16 15:32:00+00:00,-1,overlap,,,False,,,True,31.19999999999891
+uk100fut,130,False,2026-11-16 15:40:00+00:00,-1,overlap,,,False,,,True,34.69999999999891
+uk100fut,131,False,2026-11-16 15:45:00+00:00,1,overlap,,,False,,,False,
+uk100fut,132,False,2026-11-16 15:51:00+00:00,1,overlap,,,False,,,False,
+uk100fut,133,False,2026-11-17 14:30:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,134,False,2026-11-17 15:02:00+00:00,-1,overlap,,,False,,,True,67.0
+uk100fut,135,False,2026-11-17 15:08:00+00:00,1,overlap,,,False,,,False,
+uk100fut,136,False,2026-11-17 15:15:00+00:00,1,overlap,,,False,,,False,
+uk100fut,137,False,2026-11-17 15:26:00+00:00,1,overlap,,,True,2026-11-17 16:23:00+00:00,-24.0,False,
+uk100fut,138,False,2026-11-17 15:28:00+00:00,1,overlap,,,True,2026-11-17 16:23:00+00:00,-25.2,False,
+uk100fut,139,False,2026-11-17 15:39:00+00:00,-1,overlap,,,False,,,True,60.0
+uk100fut,140,False,2026-11-17 15:41:00+00:00,-1,overlap,,,False,,,True,53.30000000000109
+uk100fut,141,False,2026-11-19 14:34:00+00:00,1,overlap,,,False,,,False,
+uk100fut,142,False,2026-11-23 15:32:00+00:00,1,overlap,,,False,,,False,
+uk100fut,143,False,2026-11-23 15:54:00+00:00,1,overlap,,,False,,,False,
+uk100fut,144,False,2026-11-23 16:01:00+00:00,1,overlap,,,False,,,False,
+uk100fut,145,False,2026-11-23 16:06:00+00:00,1,overlap,,,False,,,False,
+uk100fut,146,False,2026-11-23 16:11:00+00:00,-1,overlap,,,True,2026-11-23 16:15:00+00:00,25.2,False,
+uk100fut,147,False,2026-11-23 16:15:00+00:00,1,overlap,,,False,,,False,
+uk100fut,148,False,2026-11-23 16:17:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,149,False,2026-11-23 16:21:00+00:00,1,overlap,,,False,,,False,
+uk100fut,150,False,2026-11-23 16:24:00+00:00,1,overlap,,,False,,,False,
+uk100fut,151,False,2026-11-23 16:26:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,152,False,2026-11-30 14:37:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,153,False,2026-11-30 14:40:00+00:00,1,overlap,,,False,,,False,
+uk100fut,154,False,2026-11-30 14:42:00+00:00,1,overlap,,,False,,,False,
+uk100fut,155,False,2026-11-30 14:44:00+00:00,1,overlap,,,False,,,False,
+uk100fut,156,False,2026-11-30 14:56:00+00:00,1,overlap,,,False,,,False,
+uk100fut,157,False,2026-11-30 14:58:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,158,False,2026-11-30 15:07:00+00:00,-1,overlap,,,False,,,True,20.200000000000728
+uk100fut,159,False,2026-11-30 15:14:00+00:00,-1,overlap,,,False,,,True,20.80000000000109
+uk100fut,160,False,2026-11-30 15:18:00+00:00,-1,overlap,,,False,,,True,20.700000000000728
+uk100fut,161,False,2026-11-30 15:24:00+00:00,-1,overlap,,,False,,,True,20.0
+uk100fut,162,False,2026-11-30 15:52:00+00:00,1,overlap,,,True,2026-11-30 16:01:00+00:00,5.0,False,
+uk100fut,163,False,2026-11-30 16:17:00+00:00,1,overlap,,,False,,,False,
+uk100fut,164,False,2026-11-30 16:20:00+00:00,-1,overlap,,,False,,,True,36.0
+uk100fut,165,False,2026-12-15 14:52:00+00:00,1,overlap,,,False,,,False,
+uk100fut,166,False,2026-12-15 14:57:00+00:00,-1,overlap,,,False,,,True,68.39999999999964
+uk100fut,167,False,2026-12-15 15:01:00+00:00,1,overlap,,,False,,,False,
+uk100fut,168,False,2026-12-17 15:27:00+00:00,1,overlap,,,False,,,False,
+uk100fut,169,False,2026-12-17 15:30:00+00:00,1,overlap,,,False,,,False,
+uk100fut,170,False,2026-12-17 15:34:00+00:00,1,overlap,,,True,2026-12-17 16:31:00+00:00,34.5,False,
+uk100fut,171,False,2026-12-17 15:53:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,172,False,2026-12-17 16:11:00+00:00,1,overlap,,,True,2026-12-17 16:31:00+00:00,35.0,False,
+uk100fut,173,False,2026-12-17 16:13:00+00:00,1,overlap,,,True,2026-12-17 16:31:00+00:00,34.0,False,
+uk100fut,174,False,2026-12-17 16:27:00+00:00,-1,overlap,,,False,,,False,
+uk100fut,175,False,2026-12-18 15:10:00+00:00,1,overlap,,,False,,,True,31.19999999999891
+uk100fut,176,False,2026-12-18 15:38:00+00:00,1,overlap,,,False,,,True,35.0
+uk100fut,177,False,2026-12-18 15:43:00+00:00,-1,overlap,,,True,2026-12-18 16:00:00+00:00,7.3,False,
+uk100fut,178,False,2026-12-18 16:00:00+00:00,1,overlap,,,False,,,False,
 us30fut,1,False,2026-08-27 15:17:00+00:00,1,overlap,,,False,,,False,
 us30fut,2,False,2026-08-27 15:21:00+00:00,1,overlap,,,False,,,False,
 us30fut,3,False,2026-08-27 15:24:00+00:00,1,overlap,,,False,,,False,
@@ -596,12 +778,12 @@ us30fut,9,False,2026-08-31 13:33:00+00:00,-1,overlap,,,False,,,True,121.5
 us30fut,10,False,2026-08-31 13:35:00+00:00,-1,overlap,,,False,,,True,108.0
 us30fut,11,False,2026-08-31 13:38:00+00:00,-1,overlap,,,False,,,True,121.5
 us30fut,12,False,2026-08-31 13:43:00+00:00,-1,overlap,,,False,,,True,114.0
-us30fut,13,False,2026-08-31 13:52:00+00:00,1,overlap,,,True,2026-08-31 14:24:00+00:00,56.5,False,
+us30fut,13,False,2026-08-31 13:52:00+00:00,1,overlap,,,False,,,False,
 us30fut,14,False,2026-08-31 14:04:00+00:00,-1,overlap,,,False,,,False,
 us30fut,15,False,2026-08-31 14:07:00+00:00,-1,overlap,,,False,,,False,
 us30fut,16,False,2026-08-31 14:10:00+00:00,-1,overlap,,,False,,,False,
 us30fut,17,False,2026-08-31 14:17:00+00:00,-1,overlap,,,False,,,False,
-us30fut,18,False,2026-08-31 14:22:00+00:00,1,overlap,,,True,2026-08-31 14:24:00+00:00,69.0,False,
+us30fut,18,False,2026-08-31 14:22:00+00:00,1,overlap,,,False,,,False,
 us30fut,19,False,2026-08-31 14:39:00+00:00,1,overlap,,,False,,,False,
 us30fut,20,False,2026-08-31 14:44:00+00:00,-1,overlap,,,False,,,False,
 us30fut,21,False,2026-08-31 14:51:00+00:00,1,overlap,,,False,,,False,
@@ -780,3 +962,50 @@ us30fut,193,False,2026-11-12 16:14:00+00:00,-1,overlap,,,False,,,False,
 us30fut,194,False,2026-11-12 16:19:00+00:00,1,overlap,,,False,,,False,
 us30fut,195,False,2026-11-12 16:22:00+00:00,-1,overlap,,,False,,,False,
 us30fut,196,False,2026-11-12 16:26:00+00:00,1,overlap,,,False,,,False,
+us30fut,197,False,2026-11-18 14:33:00+00:00,1,overlap,,,True,2026-11-18 14:41:00+00:00,-85.5,False,
+us30fut,198,False,2026-11-20 16:09:00+00:00,1,overlap,,,False,,,False,
+us30fut,199,False,2026-11-20 16:19:00+00:00,-1,overlap,,,False,,,True,289.5
+us30fut,200,False,2026-11-20 16:25:00+00:00,-1,overlap,,,False,,,True,336.5
+us30fut,201,False,2026-11-20 16:27:00+00:00,1,overlap,,,False,,,False,
+us30fut,202,False,2026-11-20 16:29:00+00:00,-1,overlap,,,False,,,True,299.0
+us30fut,203,False,2026-11-25 15:02:00+00:00,1,overlap,,,False,,,False,
+us30fut,204,False,2026-11-26 15:14:00+00:00,-1,overlap,,,False,,,False,
+us30fut,205,False,2026-11-26 15:28:00+00:00,-1,overlap,,,False,,,False,
+us30fut,206,False,2026-11-26 15:31:00+00:00,-1,overlap,,,False,,,False,
+us30fut,207,False,2026-11-26 15:46:00+00:00,-1,overlap,,,False,,,False,
+us30fut,208,False,2026-11-26 16:00:00+00:00,1,overlap,,,False,,,False,
+us30fut,209,False,2026-11-26 16:04:00+00:00,-1,overlap,,,False,,,False,
+us30fut,210,False,2026-11-26 16:18:00+00:00,-1,overlap,,,False,,,False,
+us30fut,211,False,2026-11-26 16:24:00+00:00,1,overlap,,,False,,,False,
+us30fut,212,False,2026-11-27 14:42:00+00:00,-1,overlap,,,False,,,True,120.59999999999854
+us30fut,213,False,2026-11-27 14:47:00+00:00,-1,overlap,,,False,,,True,116.09999999999854
+us30fut,214,False,2026-11-27 14:50:00+00:00,-1,overlap,,,False,,,True,117.5
+us30fut,215,False,2026-11-27 14:56:00+00:00,1,overlap,,,False,,,True,226.5
+us30fut,216,False,2026-11-27 15:08:00+00:00,1,overlap,,,False,,,True,236.09999999999854
+us30fut,217,False,2026-11-27 15:10:00+00:00,-1,overlap,,,False,,,False,
+us30fut,218,False,2026-11-27 15:22:00+00:00,-1,overlap,,,False,,,False,
+us30fut,219,False,2026-11-30 14:33:00+00:00,-1,overlap,,,False,,,True,158.40000000000146
+us30fut,220,False,2026-11-30 14:36:00+00:00,1,overlap,,,False,,,False,
+us30fut,221,False,2026-11-30 14:42:00+00:00,1,overlap,,,False,,,False,
+us30fut,222,False,2026-11-30 14:47:00+00:00,-1,overlap,,,False,,,True,186.0
+us30fut,223,False,2026-11-30 14:52:00+00:00,-1,overlap,,,False,,,True,156.0
+us30fut,224,False,2026-11-30 14:55:00+00:00,1,overlap,,,False,,,False,
+us30fut,225,False,2026-11-30 14:57:00+00:00,1,overlap,,,False,,,False,
+us30fut,226,False,2026-11-30 15:03:00+00:00,1,overlap,,,False,,,False,
+us30fut,227,False,2026-11-30 15:07:00+00:00,1,overlap,,,False,,,False,
+us30fut,228,False,2026-11-30 15:17:00+00:00,1,overlap,,,False,,,False,
+us30fut,229,False,2026-11-30 15:21:00+00:00,1,overlap,,,False,,,False,
+us30fut,230,False,2026-11-30 16:12:00+00:00,1,overlap,,,True,2026-11-30 16:52:00+00:00,113.0,False,
+us30fut,231,False,2026-11-30 16:19:00+00:00,1,overlap,,,True,2026-11-30 16:52:00+00:00,67.1,False,
+us30fut,232,False,2026-12-15 14:30:00+00:00,-1,overlap,,,False,,,True,509.09999999999854
+us30fut,233,False,2026-12-15 14:32:00+00:00,1,overlap,,,True,2026-12-15 14:49:00+00:00,-110.5,False,
+us30fut,234,False,2026-12-15 14:37:00+00:00,1,overlap,,,True,2026-12-15 14:49:00+00:00,-30.5,False,
+us30fut,235,False,2026-12-15 14:42:00+00:00,-1,overlap,,,False,,,True,390.59999999999854
+us30fut,236,False,2026-12-15 14:52:00+00:00,1,overlap,,,False,,,False,
+us30fut,237,False,2026-12-16 15:24:00+00:00,1,overlap,,,False,,,False,
+us30fut,238,False,2026-12-16 15:29:00+00:00,-1,overlap,,,False,,,False,
+us30fut,239,False,2026-12-16 16:22:00+00:00,1,overlap,,,False,,,False,
+us30fut,240,False,2026-12-17 14:36:00+00:00,-1,overlap,,,False,,,False,
+us30fut,241,False,2026-12-18 14:33:00+00:00,-1,overlap,,,False,,,False,
+us30fut,242,False,2026-12-18 14:37:00+00:00,1,overlap,,,False,,,True,353.09999999999854
+us30fut,243,False,2026-12-18 14:41:00+00:00,-1,overlap,,,False,,,False,

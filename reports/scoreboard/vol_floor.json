@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL minimum-volatility gate counterfactual \u2014 pivot-cut origin recorded, motivating not evidential; vol_gate(min=X) composes, never clones; never validation",
-  "engine_commit": "2fe7f364b01f2021e31bef54e5682a496b4436ee",
+  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
   "floor_x": [
     30,
     50
@@ -6674,145 +6674,145 @@
       "R-SCALP-H6": {
         "backtest|joint|50": {
           "members": 20,
-          "median": 43.1,
-          "min": -31.4,
-          "max": 146.3,
+          "median": 43.0,
+          "min": -25.1,
+          "max": 196.4,
           "median_skip_share": 0.136
         },
         "backtest|pooled|30": {
           "members": 20,
-          "median": 42.8,
-          "min": -65.5,
-          "max": 183.8,
-          "median_skip_share": 0.144
+          "median": 32.7,
+          "min": -33.5,
+          "max": 153.0,
+          "median_skip_share": 0.163
         },
         "backtest|pooled|50": {
           "members": 20,
-          "median": 93.4,
-          "min": -52.2,
-          "max": 229.8,
-          "median_skip_share": 0.34
+          "median": 102.2,
+          "min": -67.6,
+          "max": 397.6,
+          "median_skip_share": 0.337
         },
         "backtest|tod|30": {
           "members": 20,
-          "median": 23.9,
-          "min": -51.0,
-          "max": 78.4,
-          "median_skip_share": 0.11
+          "median": 26.4,
+          "min": -36.5,
+          "max": 128.9,
+          "median_skip_share": 0.104
         },
         "backtest|tod|50": {
           "members": 20,
-          "median": 35.5,
-          "min": -70.1,
-          "max": 179.3,
-          "median_skip_share": 0.249
+          "median": 35.9,
+          "min": -107.8,
+          "max": 312.8,
+          "median_skip_share": 0.238
         },
         "forward|joint|50": {
           "members": 20,
-          "median": 184.6,
-          "min": -34.0,
-          "max": 388.6,
-          "median_skip_share": 0.153
+          "median": 261.9,
+          "min": 69.2,
+          "max": 500.4,
+          "median_skip_share": 0.165
         },
         "forward|pooled|30": {
           "members": 20,
-          "median": 177.0,
-          "min": 46.8,
-          "max": 338.2,
-          "median_skip_share": 0.169
+          "median": 214.8,
+          "min": 126.5,
+          "max": 364.4,
+          "median_skip_share": 0.179
         },
         "forward|pooled|50": {
           "members": 20,
-          "median": 444.6,
-          "min": 220.2,
-          "max": 710.3,
-          "median_skip_share": 0.392
+          "median": 543.0,
+          "min": 264.4,
+          "max": 967.3,
+          "median_skip_share": 0.394
         },
         "forward|tod|30": {
           "members": 20,
-          "median": 210.6,
-          "min": -15.8,
-          "max": 412.8,
-          "median_skip_share": 0.209
+          "median": 321.1,
+          "min": 13.7,
+          "max": 722.7,
+          "median_skip_share": 0.211
         },
         "forward|tod|50": {
           "members": 20,
-          "median": 352.9,
-          "min": 61.0,
-          "max": 738.7,
-          "median_skip_share": 0.372
+          "median": 605.7,
+          "min": 211.0,
+          "max": 962.4,
+          "median_skip_share": 0.37
         }
       },
       "R-SCALP-H6-REF": {
         "backtest|joint|50": {
           "members": 20,
-          "median": 43.1,
-          "min": -31.4,
-          "max": 146.3,
+          "median": 43.0,
+          "min": -25.1,
+          "max": 196.4,
           "median_skip_share": 0.136
         },
         "backtest|pooled|30": {
           "members": 20,
-          "median": 42.8,
-          "min": -65.5,
-          "max": 183.8,
-          "median_skip_share": 0.144
+          "median": 32.7,
+          "min": -33.5,
+          "max": 153.0,
+          "median_skip_share": 0.163
         },
         "backtest|pooled|50": {
           "members": 20,
-          "median": 93.4,
-          "min": -52.2,
-          "max": 229.8,
-          "median_skip_share": 0.34
+          "median": 102.2,
+          "min": -67.6,
+          "max": 397.6,
+          "median_skip_share": 0.337
         },
         "backtest|tod|30": {
           "members": 20,
-          "median": 23.9,
-          "min": -51.0,
-          "max": 78.4,
-          "median_skip_share": 0.11
+          "median": 26.4,
+          "min": -36.5,
+          "max": 128.9,
+          "median_skip_share": 0.104
         },
         "backtest|tod|50": {
           "members": 20,
-          "median": 35.5,
-          "min": -70.1,
-          "max": 179.3,
-          "median_skip_share": 0.249
+          "median": 35.9,
+          "min": -107.8,
+          "max": 312.8,
+          "median_skip_share": 0.238
         },
         "forward|joint|50": {
           "members": 20,
-          "median": 184.6,
-          "min": -34.0,
-          "max": 388.6,
-          "median_skip_share": 0.153
+          "median": 261.9,
+          "min": 69.2,
+          "max": 500.4,
+          "median_skip_share": 0.165
         },
         "forward|pooled|30": {
           "members": 20,
-          "median": 177.0,
-          "min": 46.8,
-          "max": 338.2,
-          "median_skip_share": 0.169
+          "median": 214.8,
+          "min": 126.5,
+          "max": 364.4,
+          "median_skip_share": 0.179
         },
         "forward|pooled|50": {
           "members": 20,
-          "median": 444.6,
-          "min": 220.2,
-          "max": 710.3,
-          "median_skip_share": 0.392
+          "median": 543.0,
+          "min": 264.4,
+          "max": 967.3,
+          "median_skip_share": 0.394
         },
         "forward|tod|30": {
           "members": 20,
-          "median": 210.6,
-          "min": -15.8,
-          "max": 412.8,
-          "median_skip_share": 0.209
+          "median": 321.1,
+          "min": 13.7,
+          "max": 722.7,
+          "median_skip_share": 0.211
         },
         "forward|tod|50": {
           "members": 20,
-          "median": 352.9,
-          "min": 61.0,
-          "max": 738.7,
-          "median_skip_share": 0.372
+          "median": 605.7,
+          "min": 211.0,
+          "max": 962.4,
+          "median_skip_share": 0.37
         }
       }
     },
@@ -6820,145 +6820,145 @@
       "R-SCALP-H6": {
         "backtest|joint|50": {
           "members": 20,
-          "median": -21.9,
-          "min": -179.6,
-          "max": 280.3,
-          "median_skip_share": 0.194
+          "median": 22.8,
+          "min": -200.4,
+          "max": 569.6,
+          "median_skip_share": 0.173
         },
         "backtest|pooled|30": {
           "members": 20,
-          "median": 35.0,
-          "min": -176.1,
-          "max": 185.2,
-          "median_skip_share": 0.177
+          "median": 17.0,
+          "min": -124.4,
+          "max": 412.8,
+          "median_skip_share": 0.166
         },
         "backtest|pooled|50": {
           "members": 20,
-          "median": 215.9,
-          "min": -84.8,
-          "max": 603.3,
-          "median_skip_share": 0.37
+          "median": 232.4,
+          "min": -385.7,
+          "max": 692.6,
+          "median_skip_share": 0.345
         },
         "backtest|tod|30": {
           "members": 20,
-          "median": -20.7,
-          "min": -348.3,
-          "max": 203.9,
-          "median_skip_share": 0.174
+          "median": 8.8,
+          "min": -301.1,
+          "max": 320.4,
+          "median_skip_share": 0.171
         },
         "backtest|tod|50": {
           "members": 20,
-          "median": 66.5,
-          "min": -594.9,
-          "max": 504.9,
-          "median_skip_share": 0.384
+          "median": 60.3,
+          "min": -742.0,
+          "max": 632.9,
+          "median_skip_share": 0.368
         },
         "forward|joint|50": {
           "members": 20,
-          "median": 126.6,
-          "min": -260.1,
-          "max": 825.3,
-          "median_skip_share": 0.16
+          "median": 255.6,
+          "min": -290.3,
+          "max": 729.3,
+          "median_skip_share": 0.165
         },
         "forward|pooled|30": {
           "members": 20,
-          "median": 149.1,
-          "min": -272.2,
-          "max": 436.5,
-          "median_skip_share": 0.185
+          "median": 185.8,
+          "min": -279.0,
+          "max": 581.5,
+          "median_skip_share": 0.18
         },
         "forward|pooled|50": {
           "members": 20,
-          "median": 412.3,
-          "min": -617.5,
-          "max": 1788.9,
-          "median_skip_share": 0.405
+          "median": 426.5,
+          "min": -62.0,
+          "max": 1593.9,
+          "median_skip_share": 0.402
         },
         "forward|tod|30": {
           "members": 20,
-          "median": 198.8,
-          "min": -335.0,
-          "max": 647.3,
-          "median_skip_share": 0.153
+          "median": 195.9,
+          "min": -399.6,
+          "max": 846.5,
+          "median_skip_share": 0.17
         },
         "forward|tod|50": {
           "members": 20,
-          "median": 482.4,
-          "min": -321.8,
-          "max": 1249.0,
-          "median_skip_share": 0.339
+          "median": 463.8,
+          "min": -32.1,
+          "max": 1265.6,
+          "median_skip_share": 0.343
         }
       },
       "R-SCALP-H6-REF": {
         "backtest|joint|50": {
           "members": 20,
-          "median": -21.9,
-          "min": -179.6,
-          "max": 280.3,
-          "median_skip_share": 0.194
+          "median": 22.8,
+          "min": -200.4,
+          "max": 569.6,
+          "median_skip_share": 0.173
         },
         "backtest|pooled|30": {
           "members": 20,
-          "median": 35.0,
-          "min": -176.1,
-          "max": 185.2,
-          "median_skip_share": 0.177
+          "median": 17.0,
+          "min": -124.4,
+          "max": 412.8,
+          "median_skip_share": 0.166
         },
         "backtest|pooled|50": {
           "members": 20,
-          "median": 215.9,
-          "min": -84.8,
-          "max": 603.3,
-          "median_skip_share": 0.37
+          "median": 232.4,
+          "min": -385.7,
+          "max": 692.6,
+          "median_skip_share": 0.345
         },
         "backtest|tod|30": {
           "members": 20,
-          "median": -20.7,
-          "min": -348.3,
-          "max": 203.9,
-          "median_skip_share": 0.174
+          "median": 8.8,
+          "min": -301.1,
+          "max": 320.4,
+          "median_skip_share": 0.171
         },
         "backtest|tod|50": {
           "members": 20,
-          "median": 66.5,
-          "min": -594.9,
-          "max": 504.9,
-          "median_skip_share": 0.384
+          "median": 60.3,
+          "min": -742.0,
+          "max": 632.9,
+          "median_skip_share": 0.368
         },
         "forward|joint|50": {
           "members": 20,
-          "median": 126.6,
-          "min": -260.1,
-          "max": 825.3,
-          "median_skip_share": 0.16
+          "median": 255.6,
+          "min": -290.3,
+          "max": 729.3,
+          "median_skip_share": 0.165
         },
         "forward|pooled|30": {
           "members": 20,
-          "median": 149.1,
-          "min": -272.2,
-          "max": 436.5,
-          "median_skip_share": 0.185
+          "median": 185.8,
+          "min": -279.0,
+          "max": 581.5,
+          "median_skip_share": 0.18
         },
         "forward|pooled|50": {
           "members": 20,
-          "median": 412.3,
-          "min": -617.5,
-          "max": 1788.9,
-          "median_skip_share": 0.405
+          "median": 426.5,
+          "min": -62.0,
+          "max": 1593.9,
+          "median_skip_share": 0.402
         },
         "forward|tod|30": {
           "members": 20,
-          "median": 198.8,
-          "min": -335.0,
-          "max": 647.3,
-          "median_skip_share": 0.153
+          "median": 195.9,
+          "min": -399.6,
+          "max": 846.5,
+          "median_skip_share": 0.17
         },
         "forward|tod|50": {
           "members": 20,
-          "median": 482.4,
-          "min": -321.8,
-          "max": 1249.0,
-          "median_skip_share": 0.339
+          "median": 463.8,
+          "min": -32.1,
+          "max": 1265.6,
+          "median_skip_share": 0.343
         }
       }
     },
@@ -6966,145 +6966,145 @@
       "R-SCALP-H6": {
         "backtest|joint|50": {
           "members": 20,
-          "median": -53.5,
-          "min": -630.4,
-          "max": 744.6,
-          "median_skip_share": 0.28
+          "median": -122.8,
+          "min": -425.4,
+          "max": 290.8,
+          "median_skip_share": 0.279
         },
         "backtest|pooled|30": {
           "members": 20,
-          "median": -93.0,
-          "min": -278.1,
-          "max": 166.8,
-          "median_skip_share": 0.217
+          "median": -75.4,
+          "min": -406.4,
+          "max": 304.0,
+          "median_skip_share": 0.219
         },
         "backtest|pooled|50": {
           "members": 20,
-          "median": -6.0,
-          "min": -484.7,
-          "max": 633.3,
-          "median_skip_share": 0.392
+          "median": -172.6,
+          "min": -727.2,
+          "max": 462.9,
+          "median_skip_share": 0.416
         },
         "backtest|tod|30": {
           "members": 20,
-          "median": -55.8,
-          "min": -582.5,
-          "max": 290.5,
-          "median_skip_share": 0.222
+          "median": -125.2,
+          "min": -481.8,
+          "max": 368.8,
+          "median_skip_share": 0.231
         },
         "backtest|tod|50": {
           "members": 20,
-          "median": -168.8,
-          "min": -581.1,
-          "max": 744.9,
-          "median_skip_share": 0.352
+          "median": -6.0,
+          "min": -816.3,
+          "max": 627.2,
+          "median_skip_share": 0.357
         },
         "forward|joint|50": {
           "members": 20,
-          "median": 517.9,
-          "min": -861.2,
-          "max": 1559.5,
-          "median_skip_share": 0.3
+          "median": 752.0,
+          "min": -353.3,
+          "max": 1826.8,
+          "median_skip_share": 0.298
         },
         "forward|pooled|30": {
           "members": 20,
-          "median": 482.7,
-          "min": -71.8,
-          "max": 1214.0,
-          "median_skip_share": 0.234
+          "median": 645.3,
+          "min": -73.0,
+          "max": 1647.1,
+          "median_skip_share": 0.232
         },
         "forward|pooled|50": {
           "members": 20,
-          "median": 1142.8,
-          "min": -196.2,
-          "max": 1812.3,
-          "median_skip_share": 0.429
+          "median": 1233.3,
+          "min": 172.3,
+          "max": 2294.3,
+          "median_skip_share": 0.427
         },
         "forward|tod|30": {
           "members": 20,
-          "median": 268.0,
-          "min": -292.2,
-          "max": 1182.1,
-          "median_skip_share": 0.216
+          "median": 876.6,
+          "min": -285.9,
+          "max": 2089.2,
+          "median_skip_share": 0.217
         },
         "forward|tod|50": {
           "members": 20,
-          "median": 684.9,
-          "min": -611.9,
-          "max": 1300.0,
-          "median_skip_share": 0.394
+          "median": 942.8,
+          "min": -1480.7,
+          "max": 3626.4,
+          "median_skip_share": 0.391
         }
       },
       "R-SCALP-H6-REF": {
         "backtest|joint|50": {
           "members": 20,
-          "median": -53.5,
-          "min": -630.4,
-          "max": 744.6,
-          "median_skip_share": 0.28
+          "median": -122.8,
+          "min": -425.4,
+          "max": 290.8,
+          "median_skip_share": 0.279
         },
         "backtest|pooled|30": {
           "members": 20,
-          "median": -93.0,
-          "min": -278.1,
-          "max": 166.8,
-          "median_skip_share": 0.217
+          "median": -75.4,
+          "min": -406.4,
+          "max": 304.0,
+          "median_skip_share": 0.219
         },
         "backtest|pooled|50": {
           "members": 20,
-          "median": -6.0,
-          "min": -484.7,
-          "max": 633.3,
-          "median_skip_share": 0.392
+          "median": -172.6,
+          "min": -727.2,
+          "max": 462.9,
+          "median_skip_share": 0.416
         },
         "backtest|tod|30": {
           "members": 20,
-          "median": -55.8,
-          "min": -582.5,
-          "max": 290.5,
-          "median_skip_share": 0.222
+          "median": -125.2,
+          "min": -481.8,
+          "max": 368.8,
+          "median_skip_share": 0.231
         },
         "backtest|tod|50": {
           "members": 20,
-          "median": -168.8,
-          "min": -581.1,
-          "max": 744.9,
-          "median_skip_share": 0.352
+          "median": -6.0,
+          "min": -816.3,
+          "max": 627.2,
+          "median_skip_share": 0.357
         },
         "forward|joint|50": {
           "members": 20,
-          "median": 517.9,
-          "min": -861.2,
-          "max": 1559.5,
-          "median_skip_share": 0.3
+          "median": 752.0,
+          "min": -353.3,
+          "max": 1826.8,
+          "median_skip_share": 0.298
         },
         "forward|pooled|30": {
           "members": 20,
-          "median": 482.7,
-          "min": -71.8,
-          "max": 1214.0,
-          "median_skip_share": 0.234
+          "median": 645.3,
+          "min": -73.0,
+          "max": 1647.1,
+          "median_skip_share": 0.232
         },
         "forward|pooled|50": {
           "members": 20,
-          "median": 1142.8,
-          "min": -196.2,
-          "max": 1812.3,
-          "median_skip_share": 0.429
+          "median": 1233.3,
+          "min": 172.3,
+          "max": 2294.3,
+          "median_skip_share": 0.427
         },
         "forward|tod|30": {
           "members": 20,
-          "median": 268.0,
-          "min": -292.2,
-          "max": 1182.1,
-          "median_skip_share": 0.216
+          "median": 876.6,
+          "min": -285.9,
+          "max": 2089.2,
+          "median_skip_share": 0.217
         },
         "forward|tod|50": {
           "members": 20,
-          "median": 684.9,
-          "min": -611.9,
-          "max": 1300.0,
-          "median_skip_share": 0.394
+          "median": 942.8,
+          "min": -1480.7,
+          "max": 3626.4,
+          "median_skip_share": 0.391
         }
       }
     },
@@ -7112,145 +7112,145 @@
       "R-SCALP-H6": {
         "backtest|joint|50": {
           "members": 20,
-          "median": 60.4,
-          "min": -353.0,
-          "max": 343.7,
-          "median_skip_share": 0.203
+          "median": 136.8,
+          "min": -257.8,
+          "max": 498.7,
+          "median_skip_share": 0.206
         },
         "backtest|pooled|30": {
           "members": 20,
-          "median": 8.1,
-          "min": -212.4,
-          "max": 270.0,
-          "median_skip_share": 0.199
+          "median": -28.9,
+          "min": -320.1,
+          "max": 151.3,
+          "median_skip_share": 0.215
         },
         "backtest|pooled|50": {
           "members": 20,
-          "median": 148.7,
-          "min": -452.0,
-          "max": 735.1,
-          "median_skip_share": 0.375
+          "median": 138.6,
+          "min": -331.2,
+          "max": 674.7,
+          "median_skip_share": 0.396
         },
         "backtest|tod|30": {
           "members": 20,
-          "median": 95.2,
-          "min": -431.6,
-          "max": 578.7,
-          "median_skip_share": 0.221
+          "median": 163.8,
+          "min": -474.6,
+          "max": 924.5,
+          "median_skip_share": 0.217
         },
         "backtest|tod|50": {
           "members": 20,
-          "median": 228.2,
-          "min": -557.5,
-          "max": 1020.1,
-          "median_skip_share": 0.378
+          "median": 263.3,
+          "min": -381.4,
+          "max": 1184.8,
+          "median_skip_share": 0.369
         },
         "forward|joint|50": {
           "members": 20,
-          "median": 547.2,
-          "min": -122.1,
-          "max": 1525.6,
-          "median_skip_share": 0.204
+          "median": 612.0,
+          "min": -401.0,
+          "max": 1704.1,
+          "median_skip_share": 0.203
         },
         "forward|pooled|30": {
           "members": 20,
-          "median": 539.9,
-          "min": 97.6,
-          "max": 1392.6,
-          "median_skip_share": 0.211
+          "median": 670.9,
+          "min": -128.9,
+          "max": 1543.3,
+          "median_skip_share": 0.208
         },
         "forward|pooled|50": {
           "members": 20,
-          "median": 1132.6,
-          "min": 328.0,
-          "max": 2355.5,
+          "median": 1038.1,
+          "min": 81.0,
+          "max": 2822.5,
           "median_skip_share": 0.41
         },
         "forward|tod|30": {
           "members": 20,
-          "median": 192.1,
-          "min": -724.7,
-          "max": 1436.3,
-          "median_skip_share": 0.174
+          "median": 496.2,
+          "min": -614.3,
+          "max": 1574.0,
+          "median_skip_share": 0.164
         },
         "forward|tod|50": {
           "members": 20,
-          "median": 805.5,
-          "min": -1073.8,
-          "max": 2028.5,
-          "median_skip_share": 0.346
+          "median": 1224.3,
+          "min": -1386.9,
+          "max": 3571.3,
+          "median_skip_share": 0.34
         }
       },
       "R-SCALP-H6-REF": {
         "backtest|joint|50": {
           "members": 20,
-          "median": 60.4,
-          "min": -353.0,
-          "max": 343.7,
-          "median_skip_share": 0.203
+          "median": 136.8,
+          "min": -257.8,
+          "max": 498.7,
+          "median_skip_share": 0.206
         },
         "backtest|pooled|30": {
           "members": 20,
-          "median": 8.1,
-          "min": -212.4,
-          "max": 270.0,
-          "median_skip_share": 0.199
+          "median": -28.9,
+          "min": -320.1,
+          "max": 151.3,
+          "median_skip_share": 0.215
         },
         "backtest|pooled|50": {
           "members": 20,
-          "median": 148.7,
-          "min": -452.0,
-          "max": 735.1,
-          "median_skip_share": 0.375
+          "median": 138.6,
+          "min": -331.2,
+          "max": 674.7,
+          "median_skip_share": 0.396
         },
         "backtest|tod|30": {
           "members": 20,
-          "median": 95.2,
-          "min": -431.6,
-          "max": 578.7,
-          "median_skip_share": 0.221
+          "median": 163.8,
+          "min": -474.6,
+          "max": 924.5,
+          "median_skip_share": 0.217
         },
         "backtest|tod|50": {
           "members": 20,
-          "median": 228.2,
-          "min": -557.5,
-          "max": 1020.1,
-          "median_skip_share": 0.378
+          "median": 263.3,
+          "min": -381.4,
+          "max": 1184.8,
+          "median_skip_share": 0.369
         },
         "forward|joint|50": {
           "members": 20,
-          "median": 547.2,
-          "min": -122.1,
-          "max": 1525.6,
-          "median_skip_share": 0.204
+          "median": 612.0,
+          "min": -401.0,
+          "max": 1704.1,
+          "median_skip_share": 0.203
         },
         "forward|pooled|30": {
           "members": 20,
-          "median": 539.9,
-          "min": 97.6,
-          "max": 1392.6,
-          "median_skip_share": 0.211
+          "median": 670.9,
+          "min": -128.9,
+          "max": 1543.3,
+          "median_skip_share": 0.208
         },
         "forward|pooled|50": {
           "members": 20,
-          "median": 1132.6,
-          "min": 328.0,
-          "max": 2355.5,
+          "median": 1038.1,
+          "min": 81.0,
+          "max": 2822.5,
           "median_skip_share": 0.41
         },
         "forward|tod|30": {
           "members": 20,
-          "median": 192.1,
-          "min": -724.7,
-          "max": 1436.3,
-          "median_skip_share": 0.174
+          "median": 496.2,
+          "min": -614.3,
+          "max": 1574.0,
+          "median_skip_share": 0.164
         },
         "forward|tod|50": {
           "members": 20,
-          "median": 805.5,
-          "min": -1073.8,
-          "max": 2028.5,
-          "median_skip_share": 0.346
+          "median": 1224.3,
+          "min": -1386.9,
+          "max": 3571.3,
+          "median_skip_share": 0.34
         }
       }
     }
@@ -7269,18 +7269,21 @@
         "member_band": {
           "members": 20,
           "members_with_rows": 20,
-          "n_median": 9.0,
+          "pool_n": 205,
+          "pool_win_rate": 0.434,
+          "n_median": 10.0,
           "median": {
-            "min": -89.0,
+            "min": -140.15,
             "median": -1.8,
-            "max": 306.5
+            "max": 278.55
           },
           "win_rate": {
-            "min": 0.0,
-            "median": 0.422,
-            "max": 1.0
+            "min": 0.083,
+            "median": 0.43,
+            "max": 0.667
           }
         },
+        "win_rate_bar": 0.537,
         "status": "DISCOVERY TAPE \u2014 never evidence"
       },
       "graded": {
@@ -7294,10 +7297,13 @@
         "member_band": {
           "members": 20,
           "members_with_rows": 0,
+          "pool_n": 0,
+          "pool_win_rate": null,
           "n_median": 0.0,
           "median": null,
           "win_rate": null
         },
+        "win_rate_bar": null,
         "status": "PENDING \u2014 0 of 30 qualifying trades"
       }
     },
@@ -7314,18 +7320,21 @@
         "member_band": {
           "members": 20,
           "members_with_rows": 20,
-          "n_median": 7.0,
+          "pool_n": 175,
+          "pool_win_rate": 0.429,
+          "n_median": 9.0,
           "median": {
-            "min": -414.78,
-            "median": -6.35,
-            "max": 10.65
+            "min": -288.69,
+            "median": -2.6,
+            "max": 101.65
           },
           "win_rate": {
-            "min": 0.0,
-            "median": 0.35,
-            "max": 0.5
+            "min": 0.167,
+            "median": 0.455,
+            "max": 0.667
           }
         },
+        "win_rate_bar": 0.528,
         "status": "DISCOVERY TAPE \u2014 never evidence"
       },
       "graded": {
@@ -7339,10 +7348,13 @@
         "member_band": {
           "members": 20,
           "members_with_rows": 0,
+          "pool_n": 0,
+          "pool_win_rate": null,
           "n_median": 0.0,
           "median": null,
           "win_rate": null
         },
+        "win_rate_bar": null,
         "status": "PENDING \u2014 0 of 30 qualifying trades"
       }
     }

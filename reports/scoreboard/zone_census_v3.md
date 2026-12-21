@@ -2,33 +2,33 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, register 111). A NEW DEFINITION AND SOURCE — not a rerun of the parked v2 (register 97 stands; extreme-based ≠ departure-based). Zones = DEPARTURE BASES: a consolidation of >= swing_k source-TF bars (range <= 1xATR — the unit multiple, FLAGGED) that breaks impulsively (close >= {1.5, 3}xATR beyond the edge within swing_k bars); the zone IS the base's range; active from the next bar's open; dead on a close through the far edge. Source TF: D1 primary / H4 secondary. EXPECTED SCARCITY (stated at registration): D1 ~5-15 active zones per leg; hundreds = the definition FAILED, and this page says so. STATISTIC SHAPES (74-B): pooled in-zone initiation vs the zone-conditioned directional base (conditioned lift); journal in-zone cells on the register-105 CONSISTENCY statistics with a SELECTION-NULL (in/out labels permuted, best-of-variants per seed, 100 pinned seeds). Cells n<10 unmeasurable; journal measurable at n>=10. MINT-ON-LIFT ONLY, front door; no pooling across instruments; ex-lockbox.
+Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, register 111). A NEW DEFINITION AND SOURCE — not a rerun of the parked v2 (register 97 stands; extreme-based ≠ departure-based). Zones = DEPARTURE BASES: a consolidation of >= swing_k source-TF bars (range <= 1xATR — the unit multiple, FLAGGED) that breaks impulsively (close >= {1.5, 3}xATR beyond the edge within swing_k bars); the zone IS the base's range; active from the next bar's open; dead on a close through the far edge. Source TF: D1 primary / H4 secondary. EXPECTED SCARCITY (stated at registration): D1 ~5-15 active zones per leg; hundreds = the definition FAILED, and this page says so. STATISTIC SHAPES (74-B): pooled in-zone initiation vs the zone-conditioned directional base (conditioned lift); journal in-zone cells on the register-105 CONSISTENCY statistics with a SELECTION-NULL (in/out labels permuted, best-of-variants per seed, 100 pinned seeds). Cells n<10 unmeasurable; journal measurable at n>=10. MINT-ON-LIFT ONLY, front door; no pooling across instruments; ex-lockbox.
 
-## uk100fut — D1 1354 bars, H4 3537 bars
+## uk100fut — D1 1379 bars, H4 3692 bars
 
 ### Scarcity and density (the stated check)
 
 | rung | zones total | alive over 1M span | max active at once | scarcity | in-zone bars % |
 |---|---|---|---|---|---|
-| 1d/x1.5 | 1 | 0 | 0 | BELOW the stated band [5-15] | 0.0 |
+| 1d/x1.5 | 2 | 1 | 1 | BELOW the stated band [5-15] | 1.9 |
 | 1d/x3 | 0 | 0 | 0 | BELOW the stated band [5-15] | 0.0 |
-| 4h/x1.5 | 26 | 6 | 6 | (H4 secondary — no stated band; 6 at once) | 1.6 |
+| 4h/x1.5 | 27 | 7 | 6 | (H4 secondary — no stated band; 6 at once) | 1.8 |
 | 4h/x3 | 4 | 0 | 0 | (H4 secondary — no stated band; 0 at once) | 0.0 |
 
 ### Pooled in-zone initiation vs the zone-conditioned base
 
 | rung | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| 1d/x1.5 | backtest | out | 2365 | 20.6 | 23.6 | -3.0pp |
-| 1d/x1.5 | forward | out | 13907 | 18.4 | 21.2 | -2.8pp |
-| 1d/x3 | backtest | out | 2365 | 20.6 | 23.6 | -3.0pp |
-| 1d/x3 | forward | out | 13907 | 18.4 | 21.2 | -2.8pp |
-| 4h/x1.5 | backtest | in | 97 | 24.7 | 20.4 | +4.3pp |
-| 4h/x1.5 | backtest | out | 2268 | 20.4 | 23.7 | -3.3pp |
-| 4h/x1.5 | forward | in | 275 | 14.5 | 14.2 | +0.3pp |
-| 4h/x1.5 | forward | out | 13632 | 18.5 | 21.3 | -2.8pp |
-| 4h/x3 | backtest | out | 2365 | 20.6 | 23.6 | -3.0pp |
-| 4h/x3 | forward | out | 13907 | 18.4 | 21.2 | -2.8pp |
+| 1d/x1.5 | backtest | out | 2365 | 20.4 | 23.7 | -3.3pp |
+| 1d/x1.5 | forward | out | 17623 | 18.6 | 19.3 | -0.7pp |
+| 1d/x3 | backtest | out | 2365 | 20.4 | 23.7 | -3.3pp |
+| 1d/x3 | forward | out | 17623 | 18.6 | 18.8 | -0.2pp |
+| 4h/x1.5 | backtest | in | 97 | 23.7 | 20.4 | +3.3pp |
+| 4h/x1.5 | backtest | out | 2268 | 20.3 | 23.9 | -3.6pp |
+| 4h/x1.5 | forward | in | 275 | 14.5 | 8.0 | +6.5pp |
+| 4h/x1.5 | forward | out | 17348 | 18.7 | 19.0 | -0.3pp |
+| 4h/x3 | backtest | out | 2365 | 20.4 | 23.7 | -3.3pp |
+| 4h/x3 | forward | out | 17623 | 18.6 | 18.8 | -0.2pp |
 
 ### Journal in-zone cells (register-105 consistency statistics; selection-null in-zone only; measurable n>=10)
 
@@ -38,15 +38,15 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 | 4h/x1.5 | R-NEXIT-FULL | backtest | in | 77 (65) | -1.30 | 35% | 1/1 | 23.0 / 40.0 | no / no | TAIL |
 | 4h/x1.5 | R-NEXIT-SENT | backtest | in | 37 (30) | -2.35 | 40% | 1/1 | 37.0 / 8.0 | no / no | TAIL |
 | 4h/x1.5 | R-OP2 | backtest | in | 68 (57) | -2.79 | 32% | 0/1 | 9.0 / 5.0 | no / no |  |
-| 4h/x1.5 | R-ARM15 | forward | in | 45 (40) | -1.30 | 50% | 1/3 | 59.0 / 10.0 | no / no | TAIL |
-| 4h/x1.5 | R-BE | forward | in | 29 (25) | -1.30 | 40% | 2/3 | 8.0 / 10.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-EARLY | forward | in | 199 (150) | -1.10 | 23% | 0/3 | 0.0 / 34.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-FULL | forward | in | 204 (154) | -1.10 | 24% | 0/3 | 0.0 / 34.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-SENT | forward | in | 123 (95) | +0.30 | 50% | 1/3 | 61.0 / 64.0 | no / no |  |
-| 4h/x1.5 | R-NOTRAIL | forward | in | 22 (20) | +36.30 | 65% | 2/3 | 78.0 / 100.0 | no / YES |  |
+| 4h/x1.5 | R-ARM15 | forward | in | 45 (40) | -1.30 | 50% | 1/3 | 64.0 / 6.0 | no / no | TAIL |
+| 4h/x1.5 | R-BE | forward | in | 29 (25) | -1.30 | 40% | 2/3 | 8.0 / 6.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-EARLY | forward | in | 199 (150) | -1.10 | 23% | 0/3 | 0.0 / 26.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-FULL | forward | in | 204 (154) | -1.10 | 24% | 0/3 | 0.0 / 26.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-SENT | forward | in | 123 (95) | +0.30 | 50% | 1/3 | 65.0 / 66.0 | no / no |  |
+| 4h/x1.5 | R-NOTRAIL | forward | in | 22 (20) | +36.30 | 65% | 2/3 | 82.0 / 100.0 | no / YES |  |
 | 4h/x1.5 | R-OP2 | forward | in | 160 (119) | -2.20 | 18% | 1/3 | 0.0 / 0.0 | no / no |  |
 
-## ger40fut — D1 2824 bars, H4 3410 bars
+## ger40fut — D1 2849 bars, H4 3560 bars
 
 ### Scarcity and density (the stated check)
 
@@ -54,42 +54,42 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 |---|---|---|---|---|---|
 | 1d/x1.5 | 6 | 0 | 0 | BELOW the stated band [5-15] | 0.0 |
 | 1d/x3 | 1 | 0 | 0 | BELOW the stated band [5-15] | 0.0 |
-| 4h/x1.5 | 28 | 7 | 4 | (H4 secondary — no stated band; 4 at once) | 4.5 |
+| 4h/x1.5 | 28 | 7 | 4 | (H4 secondary — no stated band; 4 at once) | 3.6 |
 | 4h/x3 | 3 | 0 | 0 | (H4 secondary — no stated band; 0 at once) | 0.0 |
 
 ### Pooled in-zone initiation vs the zone-conditioned base
 
 | rung | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| 1d/x1.5 | backtest | out | 1530 | 17.1 | 20.8 | -3.7pp |
-| 1d/x1.5 | forward | out | 15492 | 18.5 | 20.4 | -1.9pp |
-| 1d/x3 | backtest | out | 1530 | 17.1 | 20.8 | -3.7pp |
-| 1d/x3 | forward | out | 15492 | 18.5 | 20.4 | -1.9pp |
-| 4h/x1.5 | backtest | out | 1530 | 17.1 | 20.8 | -3.7pp |
-| 4h/x1.5 | forward | in | 828 | 15.2 | 19.8 | -4.6pp |
-| 4h/x1.5 | forward | out | 14664 | 18.6 | 20.4 | -1.8pp |
-| 4h/x3 | backtest | out | 1530 | 17.1 | 20.8 | -3.7pp |
-| 4h/x3 | forward | out | 15492 | 18.5 | 20.4 | -1.9pp |
+| 1d/x1.5 | backtest | out | 1530 | 17.4 | 21.0 | -3.6pp |
+| 1d/x1.5 | forward | out | 19239 | 18.1 | 18.1 | +0.0pp |
+| 1d/x3 | backtest | out | 1530 | 17.4 | 21.0 | -3.6pp |
+| 1d/x3 | forward | out | 19239 | 18.1 | 18.1 | +0.0pp |
+| 4h/x1.5 | backtest | out | 1530 | 17.4 | 21.0 | -3.6pp |
+| 4h/x1.5 | forward | in | 900 | 15.9 | 20.4 | -4.5pp |
+| 4h/x1.5 | forward | out | 18339 | 18.2 | 18.0 | +0.2pp |
+| 4h/x3 | backtest | out | 1530 | 17.4 | 21.0 | -3.6pp |
+| 4h/x3 | forward | out | 19239 | 18.1 | 18.1 | +0.0pp |
 
 ### Journal in-zone cells (register-105 consistency statistics; selection-null in-zone only; measurable n>=10)
 
 | rung | variant | window | zone | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats null win / median | tail |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 4h/x1.5 | R-ARM15 | forward | in | 169 (151) | -7.20 | 43% | 4/9 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-BE | forward | in | 148 (135) | -1.50 | 23% | 3/9 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-ARM15 | forward | in | 177 (157) | -8.00 | 43% | 4/10 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-BE | forward | in | 154 (140) | -1.50 | 23% | 4/10 | 0.0 / 0.0 | no / no |  |
 | 4h/x1.5 | R-H1-DELAY10 | forward | in | 15 (15) | -11.20 | 40% | 1/2 | 0.0 / 0.0 | no / no | TAIL |
 | 4h/x1.5 | R-H1-DELAY3 | forward | in | 14 (14) | -13.82 | 43% | 1/2 | 0.0 / 0.0 | no / no | TAIL |
-| 4h/x1.5 | R-H1-KNIFE | forward | in | 24 (24) | +0.46 | 50% | 2/5 | 0.0 / 0.0 | no / no | TAIL |
+| 4h/x1.5 | R-H1-KNIFE | forward | in | 26 (26) | -1.40 | 46% | 2/5 | 0.0 / 0.0 | no / no | TAIL |
 | 4h/x1.5 | R-H1-OWNCURVE | forward | in | 10 (10) | -108.12 | 20% | 0/0 | 0.0 / 0.0 | no / no | TAIL |
-| 4h/x1.5 | R-NEXIT-EARLY | forward | in | 483 (394) | -2.10 | 38% | 4/9 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-FULL | forward | in | 519 (429) | -1.80 | 39% | 3/9 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-SENT | forward | in | 287 (243) | -2.90 | 47% | 3/9 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-NOTRAIL | forward | in | 120 (108) | -40.05 | 32% | 4/8 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-OP2 | forward | in | 485 (409) | -4.87 | 31% | 2/9 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-SCALP-H6 | forward | in | 21 (21) | +14.46 | 100% | 3/3 | 92.0 / 79.0 | no / no |  |
-| 4h/x1.5 | R-SCALP-H6-REF | forward | in | 18 (18) | +14.76 | 89% | 4/4 | 57.0 / 83.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-EARLY | forward | in | 533 (433) | -2.10 | 39% | 5/10 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-FULL | forward | in | 569 (468) | -1.80 | 39% | 3/10 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-SENT | forward | in | 307 (262) | -2.55 | 47% | 4/10 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-NOTRAIL | forward | in | 126 (113) | -40.91 | 32% | 5/9 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-OP2 | forward | in | 521 (437) | -4.97 | 31% | 3/10 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-SCALP-H6 | forward | in | 21 (21) | +14.46 | 100% | 3/3 | 99.0 / 65.0 | YES / no |  |
+| 4h/x1.5 | R-SCALP-H6-REF | forward | in | 18 (18) | +14.76 | 89% | 4/4 | 75.0 / 72.0 | no / no |  |
 
-## nas100fut — D1 1235 bars, H4 3458 bars
+## nas100fut — D1 1260 bars, H4 3607 bars
 
 ### Scarcity and density (the stated check)
 
@@ -97,24 +97,24 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 |---|---|---|---|---|---|
 | 1d/x1.5 | 2 | 0 | 0 | BELOW the stated band [5-15] | 0.0 |
 | 1d/x3 | 0 | 0 | 0 | BELOW the stated band [5-15] | 0.0 |
-| 4h/x1.5 | 51 | 13 | 7 | (H4 secondary — no stated band; 7 at once) | 5.0 |
-| 4h/x3 | 7 | 1 | 1 | (H4 secondary — no stated band; 1 at once) | 0.5 |
+| 4h/x1.5 | 53 | 15 | 7 | (H4 secondary — no stated band; 7 at once) | 4.0 |
+| 4h/x3 | 7 | 1 | 1 | (H4 secondary — no stated band; 1 at once) | 0.4 |
 
 ### Pooled in-zone initiation vs the zone-conditioned base
 
 | rung | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| 1d/x1.5 | backtest | out | 1885 | 18.2 | 21.9 | -3.7pp |
-| 1d/x1.5 | forward | out | 17749 | 17.6 | 21.1 | -3.5pp |
-| 1d/x3 | backtest | out | 1885 | 18.2 | 21.9 | -3.7pp |
-| 1d/x3 | forward | out | 17749 | 17.6 | 21.1 | -3.5pp |
-| 4h/x1.5 | backtest | in | 254 | 32.7 | 26.1 | +6.6pp |
-| 4h/x1.5 | backtest | out | 1631 | 16.0 | 21.6 | -5.6pp |
-| 4h/x1.5 | forward | in | 371 | 16.4 | 21.8 | -5.4pp |
-| 4h/x1.5 | forward | out | 17378 | 17.6 | 21.1 | -3.5pp |
-| 4h/x3 | backtest | out | 1885 | 18.2 | 21.9 | -3.7pp |
+| 1d/x1.5 | backtest | out | 1885 | 18.6 | 21.7 | -3.1pp |
+| 1d/x1.5 | forward | out | 22132 | 18.4 | 19.2 | -0.8pp |
+| 1d/x3 | backtest | out | 1885 | 18.6 | 21.7 | -3.1pp |
+| 1d/x3 | forward | out | 22132 | 18.4 | 19.2 | -0.8pp |
+| 4h/x1.5 | backtest | in | 254 | 32.7 | 26.0 | +6.7pp |
+| 4h/x1.5 | backtest | out | 1631 | 16.4 | 21.4 | -5.0pp |
+| 4h/x1.5 | forward | in | 391 | 16.9 | 20.7 | -3.8pp |
+| 4h/x1.5 | forward | out | 21741 | 18.4 | 19.2 | -0.8pp |
+| 4h/x3 | backtest | out | 1885 | 18.6 | 21.7 | -3.1pp |
 | 4h/x3 | forward | in | 86 | 25.6 | 28.3 | -2.7pp |
-| 4h/x3 | forward | out | 17663 | 17.6 | 21.1 | -3.5pp |
+| 4h/x3 | forward | out | 22046 | 18.3 | 19.2 | -0.9pp |
 
 ### Journal in-zone cells (register-105 consistency statistics; selection-null in-zone only; measurable n>=10)
 
@@ -127,18 +127,18 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 | 4h/x1.5 | R-NEXIT-SENT | backtest | in | 44 (42) | -3.05 | 38% | 1/2 | 0.0 / 4.0 | no / no | TAIL |
 | 4h/x1.5 | R-NOTRAIL | backtest | in | 13 (13) | -130.10 | 15% | 0/2 | 0.0 / 0.0 | no / no | TAIL |
 | 4h/x1.5 | R-OP2 | backtest | in | 104 (102) | -8.50 | 31% | 0/2 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-ARM15 | forward | in | 42 (37) | -9.10 | 49% | 5/7 | 35.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-BE | forward | in | 34 (30) | -1.80 | 43% | 5/6 | 1.0 / 9.0 | no / no | TAIL |
-| 4h/x1.5 | R-NEXIT-EARLY | forward | in | 199 (160) | -0.10 | 49% | 2/7 | 48.0 / 52.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-FULL | forward | in | 218 (175) | +1.00 | 52% | 2/7 | 70.0 / 70.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-SENT | forward | in | 115 (90) | +4.15 | 58% | 3/7 | 90.0 / 86.0 | no / no |  |
-| 4h/x1.5 | R-NOTRAIL | forward | in | 31 (28) | +50.40 | 57% | 5/6 | 90.0 / 100.0 | no / YES |  |
-| 4h/x1.5 | R-OP2 | forward | in | 184 (157) | -8.52 | 27% | 2/7 | 0.0 / 0.0 | no / no |  |
-| 4h/x3 | R-NEXIT-EARLY | forward | in | 21 (21) | +4.10 | 57% | 0/1 | 75.0 / 83.3 | no / no |  |
-| 4h/x3 | R-NEXIT-FULL | forward | in | 28 (28) | +5.35 | 64% | 0/1 | 93.8 / 89.6 | no / no |  |
-| 4h/x3 | R-OP2 | forward | in | 42 (42) | -8.82 | 31% | 0/1 | 4.2 / 2.1 | no / no |  |
+| 4h/x1.5 | R-ARM15 | forward | in | 50 (43) | -18.40 | 44% | 5/8 | 10.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-BE | forward | in | 41 (37) | -1.80 | 40% | 5/7 | 0.0 / 21.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-EARLY | forward | in | 217 (173) | +0.00 | 50% | 3/8 | 59.0 / 63.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-FULL | forward | in | 239 (191) | +1.60 | 53% | 4/9 | 82.0 / 77.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-SENT | forward | in | 126 (100) | +4.15 | 57% | 4/8 | 88.0 / 83.0 | no / no |  |
+| 4h/x1.5 | R-NOTRAIL | forward | in | 35 (32) | +13.15 | 50% | 5/7 | 60.0 / 90.0 | no / no |  |
+| 4h/x1.5 | R-OP2 | forward | in | 202 (173) | -8.61 | 28% | 2/9 | 0.0 / 0.0 | no / no |  |
+| 4h/x3 | R-NEXIT-EARLY | forward | in | 21 (21) | +4.10 | 57% | 0/1 | 72.3 / 76.9 | no / no |  |
+| 4h/x3 | R-NEXIT-FULL | forward | in | 28 (28) | +5.35 | 64% | 0/1 | 84.6 / 80.0 | no / no |  |
+| 4h/x3 | R-OP2 | forward | in | 42 (42) | -8.82 | 31% | 0/1 | 3.1 / 4.6 | no / no |  |
 
-## us30fut — D1 1386 bars, H4 3458 bars
+## us30fut — D1 1411 bars, H4 3607 bars
 
 ### Scarcity and density (the stated check)
 
@@ -146,24 +146,24 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 |---|---|---|---|---|---|
 | 1d/x1.5 | 3 | 2 | 2 | BELOW the stated band [5-15] | 0.0 |
 | 1d/x3 | 0 | 0 | 0 | BELOW the stated band [5-15] | 0.0 |
-| 4h/x1.5 | 70 | 13 | 5 | (H4 secondary — no stated band; 5 at once) | 3.7 |
-| 4h/x3 | 13 | 2 | 1 | (H4 secondary — no stated band; 1 at once) | 1.5 |
+| 4h/x1.5 | 74 | 17 | 6 | (H4 secondary — no stated band; 6 at once) | 3.6 |
+| 4h/x3 | 14 | 3 | 2 | (H4 secondary — no stated band; 2 at once) | 1.9 |
 
 ### Pooled in-zone initiation vs the zone-conditioned base
 
 | rung | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| 1d/x1.5 | backtest | out | 1950 | 18.5 | 20.6 | -2.1pp |
-| 1d/x1.5 | forward | out | 19894 | 17.1 | 20.7 | -3.6pp |
-| 1d/x3 | backtest | out | 1950 | 18.5 | 20.6 | -2.1pp |
-| 1d/x3 | forward | out | 19894 | 17.1 | 20.7 | -3.6pp |
-| 4h/x1.5 | backtest | in | 132 | 22.7 | 14.7 | +8.0pp |
-| 4h/x1.5 | backtest | out | 1818 | 18.2 | 20.8 | -2.6pp |
-| 4h/x1.5 | forward | in | 865 | 13.5 | 17.6 | -4.1pp |
-| 4h/x1.5 | forward | out | 19029 | 17.3 | 20.8 | -3.5pp |
-| 4h/x3 | backtest | out | 1950 | 18.5 | 20.6 | -2.1pp |
-| 4h/x3 | forward | in | 400 | 15.5 | 17.3 | -1.8pp |
-| 4h/x3 | forward | out | 19494 | 17.2 | 20.8 | -3.6pp |
+| 1d/x1.5 | backtest | out | 1950 | 18.0 | 20.4 | -2.4pp |
+| 1d/x1.5 | forward | out | 24576 | 18.0 | 18.7 | -0.7pp |
+| 1d/x3 | backtest | out | 1950 | 18.0 | 20.4 | -2.4pp |
+| 1d/x3 | forward | out | 24576 | 18.0 | 18.7 | -0.7pp |
+| 4h/x1.5 | backtest | in | 132 | 23.5 | 14.7 | +8.8pp |
+| 4h/x1.5 | backtest | out | 1818 | 17.6 | 20.6 | -3.0pp |
+| 4h/x1.5 | forward | in | 1082 | 12.7 | 18.9 | -6.2pp |
+| 4h/x1.5 | forward | out | 23494 | 18.3 | 18.6 | -0.3pp |
+| 4h/x3 | backtest | out | 1950 | 18.0 | 20.4 | -2.4pp |
+| 4h/x3 | forward | in | 617 | 13.3 | 19.7 | -6.4pp |
+| 4h/x3 | forward | out | 23959 | 18.2 | 18.6 | -0.4pp |
 
 ### Journal in-zone cells (register-105 consistency statistics; selection-null in-zone only; measurable n>=10)
 
@@ -176,23 +176,25 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 | 4h/x1.5 | R-NEXIT-SENT | backtest | in | 28 (25) | -19.50 | 36% | 1/2 | 7.7 / 0.0 | no / no | TAIL |
 | 4h/x1.5 | R-NOTRAIL | backtest | in | 12 (10) | +227.10 | 50% | 2/2 | 75.8 / 100.0 | no / YES |  |
 | 4h/x1.5 | R-OP2 | backtest | in | 68 (64) | -5.99 | 38% | 1/2 | 13.2 / 12.1 | no / no |  |
-| 4h/x1.5 | R-ARM15 | forward | in | 152 (135) | -12.35 | 42% | 3/8 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-BE | forward | in | 130 (117) | -2.60 | 14% | 2/6 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-H1-DELAY10 | forward | in | 14 (14) | -5.05 | 50% | 0/2 | 0.0 / 0.0 | no / no | TAIL |
-| 4h/x1.5 | R-H1-DELAY3 | forward | in | 12 (12) | +4.75 | 58% | 0/1 | 0.0 / 0.0 | no / no | TAIL |
+| 4h/x1.5 | R-ARM15 | forward | in | 175 (158) | -8.07 | 44% | 4/9 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-BE | forward | in | 152 (139) | -2.60 | 14% | 2/7 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-H1-DELAY10 | forward | in | 14 (14) | -5.05 | 50% | 0/2 | 1.0 / 0.0 | no / no | TAIL |
+| 4h/x1.5 | R-H1-DELAY3 | forward | in | 12 (12) | +4.75 | 58% | 0/1 | 1.0 / 1.0 | no / no | TAIL |
 | 4h/x1.5 | R-H1-KNIFE | forward | in | 24 (24) | -4.88 | 29% | 0/3 | 0.0 / 0.0 | no / no | TAIL |
-| 4h/x1.5 | R-NEXIT-EARLY | forward | in | 561 (452) | -3.10 | 36% | 2/8 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-FULL | forward | in | 577 (466) | -2.40 | 40% | 1/8 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-NEXIT-SENT | forward | in | 340 (270) | -4.60 | 42% | 3/8 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-NOTRAIL | forward | in | 88 (76) | -75.81 | 24% | 1/6 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-OP2 | forward | in | 475 (397) | -6.54 | 27% | 2/8 | 0.0 / 0.0 | no / no |  |
-| 4h/x1.5 | R-SCALP-H6 | forward | in | 11 (11) | +15.99 | 73% | 1/1 | 0.0 / 1.0 | no / no | TAIL |
-| 4h/x1.5 | R-SCALP-H6-REF | forward | in | 11 (11) | +14.03 | 82% | 0/1 | 17.0 / 0.0 | no / no |  |
-| 4h/x3 | R-ARM15 | forward | in | 72 (61) | -24.36 | 33% | 0/1 | 0.0 / 0.0 | no / no |  |
-| 4h/x3 | R-BE | forward | in | 67 (59) | -2.60 | 10% | 0/1 | 0.0 / 7.0 | no / no | TAIL |
+| 4h/x1.5 | R-NEXIT-EARLY | forward | in | 631 (517) | -3.10 | 38% | 2/9 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-FULL | forward | in | 659 (543) | -2.10 | 41% | 1/9 | 0.0 / 1.0 | no / no |  |
+| 4h/x1.5 | R-NEXIT-SENT | forward | in | 369 (297) | -4.10 | 44% | 4/9 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-NOTRAIL | forward | in | 103 (91) | -73.76 | 26% | 2/7 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-OP2 | forward | in | 569 (488) | -7.68 | 27% | 2/9 | 0.0 / 0.0 | no / no |  |
+| 4h/x1.5 | R-SCALP-H6 | forward | in | 14 (14) | +15.01 | 64% | 1/2 | 2.0 / 1.0 | no / no |  |
+| 4h/x1.5 | R-SCALP-H6-REF | forward | in | 14 (14) | +15.01 | 86% | 1/2 | 40.0 / 1.0 | no / no |  |
+| 4h/x3 | R-ARM15 | forward | in | 95 (84) | -14.66 | 39% | 1/2 | 0.0 / 0.0 | no / no |  |
+| 4h/x3 | R-BE | forward | in | 89 (81) | -2.60 | 11% | 0/2 | 0.0 / 1.0 | no / no | TAIL |
 | 4h/x3 | R-H1-KNIFE | forward | in | 13 (13) | -4.65 | 23% | 0/1 | 0.0 / 0.0 | no / no | TAIL |
-| 4h/x3 | R-NEXIT-EARLY | forward | in | 282 (220) | -3.10 | 34% | 0/1 | 0.0 / 1.0 | no / no |  |
-| 4h/x3 | R-NEXIT-FULL | forward | in | 293 (229) | -2.60 | 35% | 0/1 | 0.0 / 7.0 | no / no |  |
-| 4h/x3 | R-NEXIT-SENT | forward | in | 180 (142) | -6.10 | 36% | 0/1 | 0.0 / 0.0 | no / no |  |
-| 4h/x3 | R-NOTRAIL | forward | in | 37 (31) | -64.12 | 19% | 0/1 | 0.0 / 0.0 | no / no | TAIL |
-| 4h/x3 | R-OP2 | forward | in | 247 (197) | -5.62 | 22% | 0/1 | 0.0 / 0.0 | no / no |  |
+| 4h/x3 | R-NEXIT-EARLY | forward | in | 352 (285) | -3.10 | 38% | 0/2 | 0.0 / 0.0 | no / no |  |
+| 4h/x3 | R-NEXIT-FULL | forward | in | 375 (306) | -2.60 | 40% | 0/2 | 0.0 / 1.0 | no / no |  |
+| 4h/x3 | R-NEXIT-SENT | forward | in | 209 (169) | -4.60 | 40% | 1/2 | 0.0 / 0.0 | no / no |  |
+| 4h/x3 | R-NOTRAIL | forward | in | 52 (46) | -63.45 | 26% | 1/2 | 0.0 / 0.0 | no / no |  |
+| 4h/x3 | R-OP2 | forward | in | 341 (288) | -7.09 | 23% | 0/2 | 0.0 / 0.0 | no / no |  |
+| 4h/x3 | R-SCALP-H6 | forward | in | 10 (10) | +15.86 | 70% | 1/2 | 29.0 / 30.0 | no / no |  |
+| 4h/x3 | R-SCALP-H6-REF | forward | in | 11 (11) | +19.05 | 82% | 1/2 | 44.0 / 38.0 | no / no |  |

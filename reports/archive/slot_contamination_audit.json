@@ -820,7 +820,7 @@
   ]
  },
  "tod": {
-  "rows_moved": 19763,
+  "rows_moved": 22579,
   "rows_moved_through_2026-09-20": 0,
   "first_moved_day": {
    "ger40fut": "2026-10-25",
@@ -829,5 +829,5 @@
    "us30fut": "2026-11-01"
   }
  },
- "engine": "baf005b"
+ "engine": "cee0cfe"
 }

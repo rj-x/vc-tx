@@ -7,7 +7,7 @@ prose can carry, each citing its register entry. **On any conflict
 between this file and a repo doc or artifact, the repo wins — and the
 divergence is itself a finding: flag it and propose the edit.**
 
-**Register-current-through: 146** — the marker §7 maintains. The weekly
+**Register-current-through: 151** — the marker §7 maintains. The weekly
 campaign warns (`!! ONBOARDING STALENESS`) when this lags the register
 by more than 3 entries.
 
@@ -177,10 +177,13 @@ that moves):**
    context are the edge thesis, atoms are vocabulary, entries and exits
    are both sentences; falsifiable both ways — clause 3 (registers 69,
    82).
-4. **frozen_v1 is the unchanged null.** The paper baseline,
-   grandfathered by chronology (specified before any data), never
-   validated; zero trades ever; it stays the null until a champion
-   passes a lockbox exam (README; `docs/hypothesis_lifecycle.md`).
+4. **frozen_v1 is the unchanged null — its paper run is RETIRED.** The
+   paper baseline, grandfathered by chronology (specified before any
+   data), never validated; zero trades ever. The paper loop ended at
+   the 2026-08-27 stop and is retired (operator ruling 2026-11-28,
+   register 150); as a configuration it stays the null until a
+   champion passes a lockbox exam (README;
+   `docs/hypothesis_lifecycle.md`).
 5. **Standing prohibitions** (README): never touch thresholds or config
    to "get more trades"; never act on tracked signals; never read
    lockbox data outside `--narrative-only` narrate.
@@ -307,8 +310,8 @@ that moves):**
 **Live processes: NONE RUNNING (register 142).** The two detached loops
 (narrate, paper) stopped on 2026-08-27 at ~12:34Z and were not
 restarted; the paper ledger and the narration record are holes from
-that minute on, never backfilled. Whether frozen_v1 paper is retired
-is an open operator decision (the Operator queue). The operator's
+that minute on, never backfilled. frozen_v1 paper is RETIRED, end =
+the 2026-08-27 stop (register 150); nothing is to be restarted. The operator's
 manual sync is the only live process — the ~30-day 1M retention floor
 is the one hard deadline (`README_standing_operations.md`, `DATA.md`);
 the sync now also fetches and auto-merges the macro calendar

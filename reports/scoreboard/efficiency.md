@@ -2,9 +2,9 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 122; prereg_organ_efficiency; register-16 family; the built half is the register-95 deceleration class). VOCABULARY, not a signal: efficiency ratio = |net move| / path length over the trailing 15 x 1M bars (eff15) and the UTC trading day to date (eff_sess, day convention FLAGGED). A SECOND LENS beside the 1M phase tracker, never a replacement. Customers: the capture study's efficiency-at-entry split (cut at the store's own median — parameter-free), the per-market track (future). Consumers price their own fields.
+Engine `cee0cfee8` — OBSERVATIONAL ORGAN (register 122; prereg_organ_efficiency; register-16 family; the built half is the register-95 deceleration class). VOCABULARY, not a signal: efficiency ratio = |net move| / path length over the trailing 15 x 1M bars (eff15) and the UTC trading day to date (eff_sess, day convention FLAGGED). A SECOND LENS beside the 1M phase tracker, never a replacement. Customers: the capture study's efficiency-at-entry split (cut at the store's own median — parameter-free), the per-market track (future). Consumers price their own fields.
 
-## uk100fut (119674 1M bars; eff15 store median 0.225)
+## uk100fut (153358 1M bars; eff15 store median 0.227)
 
 | window | session | eff15 med [p10..p90] | eff_sess med [p10..p90] | n |
 |---|---|---|---|---|
@@ -13,13 +13,13 @@ Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 122; prereg_organ_efficienc
 | backtest | london | 0.232 [0.043..0.559] | 0.023 [0.004..0.077] | 6240 |
 | backtest | ny_only | 0.227 [0.039..0.554] | 0.029 [0.004..0.067] | 4320 |
 | backtest | overlap | 0.237 [0.048..0.533] | 0.025 [0.007..0.061] | 1920 |
-| forward | asia | 0.224 [0.041..0.549] | 0.066 [0.011..0.203] | 27686 |
-| forward | dead | 0.25 [0.048..0.6] | 0.028 [0.005..0.116] | 8782 |
-| forward | london | 0.219 [0.041..0.52] | 0.034 [0.005..0.098] | 24656 |
-| forward | ny_only | 0.22 [0.04..0.52] | 0.025 [0.005..0.073] | 17155 |
-| forward | overlap | 0.226 [0.041..0.545] | 0.026 [0.005..0.078] | 8005 |
+| forward | asia | 0.222 [0.041..0.54] | 0.066 [0.011..0.194] | 39673 |
+| forward | dead | 0.244 [0.046..0.591] | 0.028 [0.005..0.115] | 11012 |
+| forward | london | 0.226 [0.043..0.53] | 0.033 [0.005..0.092] | 34406 |
+| forward | ny_only | 0.224 [0.042..0.53] | 0.027 [0.005..0.082] | 23872 |
+| forward | overlap | 0.236 [0.045..0.552] | 0.028 [0.006..0.08] | 11005 |
 
-## ger40fut (112742 1M bars; eff15 store median 0.231)
+## ger40fut (146004 1M bars; eff15 store median 0.231)
 
 | window | session | eff15 med [p10..p90] | eff_sess med [p10..p90] | n |
 |---|---|---|---|---|
@@ -28,13 +28,13 @@ Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 122; prereg_organ_efficienc
 | backtest | london | 0.226 [0.042..0.515] | 0.046 [0.006..0.091] | 4290 |
 | backtest | ny_only | 0.226 [0.039..0.516] | 0.028 [0.004..0.075] | 2970 |
 | backtest | overlap | 0.21 [0.041..0.487] | 0.031 [0.006..0.069] | 1320 |
-| forward | asia | 0.233 [0.044..0.55] | 0.068 [0.013..0.207] | 27180 |
-| forward | dead | 0.262 [0.051..0.635] | 0.034 [0.005..0.104] | 8612 |
-| forward | london | 0.229 [0.043..0.536] | 0.042 [0.007..0.102] | 25050 |
-| forward | ny_only | 0.228 [0.044..0.529] | 0.034 [0.005..0.077] | 17490 |
-| forward | overlap | 0.221 [0.041..0.528] | 0.037 [0.005..0.082] | 8125 |
+| forward | asia | 0.229 [0.043..0.549] | 0.067 [0.012..0.2] | 38803 |
+| forward | dead | 0.26 [0.05..0.627] | 0.034 [0.005..0.102] | 10760 |
+| forward | london | 0.233 [0.043..0.54] | 0.039 [0.008..0.097] | 34800 |
+| forward | ny_only | 0.226 [0.043..0.531] | 0.034 [0.005..0.076] | 24231 |
+| forward | overlap | 0.224 [0.042..0.526] | 0.037 [0.006..0.078] | 11125 |
 
-## nas100fut (116528 1M bars; eff15 store median 0.233)
+## nas100fut (150428 1M bars; eff15 store median 0.232)
 
 | window | session | eff15 med [p10..p90] | eff_sess med [p10..p90] | n |
 |---|---|---|---|---|
@@ -43,13 +43,13 @@ Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 122; prereg_organ_efficienc
 | backtest | london | 0.241 [0.046..0.523] | 0.03 [0.007..0.091] | 4290 |
 | backtest | ny_only | 0.224 [0.039..0.534] | 0.039 [0.004..0.086] | 2970 |
 | backtest | overlap | 0.263 [0.06..0.594] | 0.051 [0.013..0.089] | 1320 |
-| forward | asia | 0.229 [0.044..0.537] | 0.07 [0.013..0.184] | 28200 |
-| forward | dead | 0.255 [0.048..0.592] | 0.034 [0.006..0.159] | 10666 |
-| forward | london | 0.231 [0.044..0.537] | 0.039 [0.006..0.096] | 25046 |
-| forward | ny_only | 0.23 [0.043..0.526] | 0.03 [0.005..0.078] | 17340 |
-| forward | overlap | 0.232 [0.042..0.553] | 0.031 [0.005..0.084] | 8125 |
+| forward | asia | 0.228 [0.043..0.533] | 0.071 [0.012..0.192] | 40200 |
+| forward | dead | 0.253 [0.048..0.585] | 0.034 [0.006..0.148] | 13421 |
+| forward | london | 0.233 [0.044..0.538] | 0.039 [0.007..0.093] | 34786 |
+| forward | ny_only | 0.227 [0.044..0.52] | 0.033 [0.006..0.077] | 23745 |
+| forward | overlap | 0.227 [0.042..0.553] | 0.034 [0.007..0.084] | 11125 |
 
-## us30fut (116464 1M bars; eff15 store median 0.224)
+## us30fut (150374 1M bars; eff15 store median 0.225)
 
 | window | session | eff15 med [p10..p90] | eff_sess med [p10..p90] | n |
 |---|---|---|---|---|
@@ -58,8 +58,8 @@ Engine `ca9b6632a` — OBSERVATIONAL ORGAN (register 122; prereg_organ_efficienc
 | backtest | london | 0.227 [0.04..0.541] | 0.054 [0.01..0.095] | 4290 |
 | backtest | ny_only | 0.208 [0.041..0.501] | 0.041 [0.013..0.08] | 2970 |
 | backtest | overlap | 0.229 [0.041..0.526] | 0.04 [0.01..0.104] | 1320 |
-| forward | asia | 0.234 [0.043..0.543] | 0.08 [0.013..0.204] | 28198 |
-| forward | dead | 0.216 [0.039..0.543] | 0.026 [0.008..0.128] | 10625 |
-| forward | london | 0.226 [0.043..0.534] | 0.041 [0.008..0.107] | 25048 |
-| forward | ny_only | 0.219 [0.041..0.522] | 0.031 [0.009..0.078] | 17340 |
-| forward | overlap | 0.237 [0.042..0.567] | 0.037 [0.007..0.088] | 8125 |
+| forward | asia | 0.232 [0.043..0.538] | 0.074 [0.013..0.199] | 40198 |
+| forward | dead | 0.221 [0.04..0.545] | 0.032 [0.008..0.125] | 13380 |
+| forward | london | 0.228 [0.043..0.538] | 0.038 [0.007..0.099] | 34798 |
+| forward | ny_only | 0.222 [0.042..0.527] | 0.033 [0.009..0.083] | 23745 |
+| forward | overlap | 0.233 [0.042..0.554] | 0.035 [0.006..0.087] | 11125 |

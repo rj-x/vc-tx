@@ -29,7 +29,7 @@ import backtest.open_pause as op
 import backtest.per_market_watch as pmw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "reports", "scoreboard")
+OUT = os.path.join(ROOT, "reports", "archive")    # a one-shot audit (register 75 rule)
 ENRICHED = os.path.join(ROOT, "reports", "trades_enriched.csv")
 LEGS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
 # the tape each audited verdict read (inclusive UTC date of open_ts)

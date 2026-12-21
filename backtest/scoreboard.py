@@ -57,7 +57,7 @@ from engine.signal_watch import (AGNOSTIC_ROWS, CONDITIONED_ROWS,
                                  EVENT_DERIVED_ROWS, FIRING_CONDITIONS,
                                  H9_CHAIN_DEPTH_MIN, SignalWatch)
 from backtest.sessions import SESSIONS, session_of, sessions_of_index
-from engine.store_loader import (in_lockbox_span, is_sealed,
+from engine.store_loader import (in_lockbox_span, is_sealed, sealed_mask,
                                  lockbox_boundary, zones)
 from backtest.forward_migration import _replay
 from backtest.campaign import make_cfg
@@ -462,6 +462,9 @@ def score(fires, qual, episodes, series, lo_ts, hi_ts, label,
     episode BEGINS after the fire — the strict exam). Baselines computed
     per convention."""
     ts, cl, hi_a, lo_a = series[0], series[1], None, None
+    # register 151: sealed bars leave every base-rate denominator — the
+    # fires and episodes inside them are already gone (register 30)
+    live = ~sealed_mask(ts)
     win = pd.Timedelta(minutes=MOVE_WINDOW_MIN)
     F = [f for f in fires if lo_ts <= f["ts"] < hi_ts]
     E = [e for e in episodes if lo_ts <= e["start"] < hi_ts]
@@ -511,7 +514,7 @@ def score(fires, qual, episodes, series, lo_ts, hi_ts, label,
         worst = max(misses, key=lambda m: m["adverse_pts"], default=None)
         cond_chance = cond_chance_init = None
         if cls_mask is not None:
-            wsel = (ts >= lo_ts.value) & (ts < hi_ts.value)
+            wsel = (ts >= lo_ts.value) & (ts < hi_ts.value) & live
             if bar_mask is not None:
                 wsel = wsel & bar_mask
             wsel = wsel & cls_mask
@@ -580,7 +583,7 @@ def score(fires, qual, episodes, series, lo_ts, hi_ts, label,
                       "episodes_covered_by_any_row": union_cov,
                       "of": len(E),
                       "pct": round(100 * union_cov / len(E), 1) if E else None}
-    w = (ts >= lo_ts.value) & (ts < hi_ts.value)
+    w = (ts >= lo_ts.value) & (ts < hi_ts.value) & live
     if bar_mask is not None:
         w = w & bar_mask
     either = (round(100 * float(np.mean(qual[1][w] | qual[-1][w])), 1)

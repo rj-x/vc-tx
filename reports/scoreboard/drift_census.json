@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL drift census \u2014 descriptive; grading-fairness first; never validation",
-  "engine_commit": "ca9b6632a53513dfa9a5087d6269149afa8f0825",
+  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
   "results": [
     {
       "instrument": "uk100fut",
@@ -20,14 +20,14 @@
         },
         "forward": {
           "overnight": {
-            "n": 64,
-            "mean_bps": 4.23,
-            "median_bps": 6.82
+            "n": 89,
+            "mean_bps": 3.69,
+            "median_bps": 6.04
           },
           "intraday": {
-            "n": 64,
-            "mean_bps": -1.76,
-            "median_bps": -2.61
+            "n": 89,
+            "mean_bps": -3.96,
+            "median_bps": -3.89
           }
         }
       },
@@ -61,27 +61,27 @@
         },
         "forward": {
           "london": {
-            "n": 24656,
-            "mean_bps": 0.01,
+            "n": 34406,
+            "mean_bps": 0.0,
             "median_bps": 0.0
           },
           "overlap": {
-            "n": 8005,
+            "n": 11005,
             "mean_bps": -0.05,
             "median_bps": 0.0
           },
           "ny_only": {
-            "n": 17155,
-            "mean_bps": 0.01,
+            "n": 23872,
+            "mean_bps": 0.0,
             "median_bps": 0.0
           },
           "dead": {
-            "n": 8782,
-            "mean_bps": 0.02,
+            "n": 11012,
+            "mean_bps": 0.04,
             "median_bps": 0.0
           },
           "asia": {
-            "n": 27686,
+            "n": 39673,
             "mean_bps": -0.0,
             "median_bps": 0.0
           }
@@ -106,13 +106,13 @@
         },
         "forward": {
           "overnight": {
-            "n": 65,
-            "mean_bps": -1.12,
-            "median_bps": -2.15
+            "n": 90,
+            "mean_bps": 2.35,
+            "median_bps": 4.25
           },
           "intraday": {
-            "n": 65,
-            "mean_bps": 3.35,
+            "n": 90,
+            "mean_bps": -5.31,
             "median_bps": -7.33
           }
         }
@@ -147,27 +147,27 @@
         },
         "forward": {
           "london": {
-            "n": 25050,
-            "mean_bps": 0.03,
-            "median_bps": 0.04
+            "n": 34800,
+            "mean_bps": 0.01,
+            "median_bps": 0.0
           },
           "overlap": {
-            "n": 8125,
-            "mean_bps": -0.05,
-            "median_bps": -0.04
+            "n": 11125,
+            "mean_bps": -0.07,
+            "median_bps": -0.08
           },
           "ny_only": {
-            "n": 17490,
+            "n": 24231,
             "mean_bps": 0.0,
             "median_bps": 0.0
           },
           "dead": {
-            "n": 8612,
-            "mean_bps": 0.02,
+            "n": 10760,
+            "mean_bps": 0.05,
             "median_bps": 0.0
           },
           "asia": {
-            "n": 27180,
+            "n": 38803,
             "mean_bps": -0.01,
             "median_bps": 0.0
           }
@@ -192,14 +192,14 @@
         },
         "forward": {
           "overnight": {
-            "n": 65,
-            "mean_bps": -4.58,
-            "median_bps": 0.88
+            "n": 90,
+            "mean_bps": 2.58,
+            "median_bps": 14.47
           },
           "intraday": {
-            "n": 65,
-            "mean_bps": -5.64,
-            "median_bps": -3.55
+            "n": 90,
+            "mean_bps": -8.69,
+            "median_bps": -4.52
           }
         }
       },
@@ -233,27 +233,27 @@
         },
         "forward": {
           "london": {
-            "n": 25046,
-            "mean_bps": -0.01,
+            "n": 34786,
+            "mean_bps": -0.0,
             "median_bps": 0.0
           },
           "overlap": {
-            "n": 8125,
-            "mean_bps": 0.03,
-            "median_bps": 0.03
-          },
-          "ny_only": {
-            "n": 17340,
-            "mean_bps": -0.04,
+            "n": 11125,
+            "mean_bps": 0.0,
             "median_bps": 0.0
           },
+          "ny_only": {
+            "n": 23745,
+            "mean_bps": -0.03,
+            "median_bps": -0.03
+          },
           "dead": {
-            "n": 10666,
-            "mean_bps": -0.01,
+            "n": 13421,
+            "mean_bps": 0.04,
             "median_bps": 0.0
           },
           "asia": {
-            "n": 28200,
+            "n": 40200,
             "mean_bps": -0.0,
             "median_bps": 0.0
           }
@@ -278,14 +278,14 @@
         },
         "forward": {
           "overnight": {
-            "n": 65,
-            "mean_bps": 6.8,
-            "median_bps": -2.95
+            "n": 90,
+            "mean_bps": 6.34,
+            "median_bps": 1.84
           },
           "intraday": {
-            "n": 65,
-            "mean_bps": -10.39,
-            "median_bps": -5.95
+            "n": 90,
+            "mean_bps": -13.87,
+            "median_bps": -4.5
           }
         }
       },
@@ -319,28 +319,28 @@
         },
         "forward": {
           "london": {
-            "n": 25048,
-            "mean_bps": 0.0,
-            "median_bps": 0.0
-          },
-          "overlap": {
-            "n": 8125,
-            "mean_bps": -0.07,
-            "median_bps": 0.0
-          },
-          "ny_only": {
-            "n": 17340,
+            "n": 34798,
             "mean_bps": -0.01,
             "median_bps": 0.0
           },
+          "overlap": {
+            "n": 11125,
+            "mean_bps": -0.06,
+            "median_bps": 0.0
+          },
+          "ny_only": {
+            "n": 23745,
+            "mean_bps": -0.02,
+            "median_bps": 0.0
+          },
           "dead": {
-            "n": 10625,
-            "mean_bps": 0.02,
+            "n": 13380,
+            "mean_bps": 0.04,
             "median_bps": 0.0
           },
           "asia": {
-            "n": 28198,
-            "mean_bps": 0.01,
+            "n": 40198,
+            "mean_bps": 0.0,
             "median_bps": 0.0
           }
         }

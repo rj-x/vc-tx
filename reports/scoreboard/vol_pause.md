@@ -2,44 +2,44 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_vol_pause, register 132; extends register 130). SEEING vs BELIEVING (the operator's ruling, the standing expectation for measurement builds): the change is VISIBLE here on all data at the next campaign; ENACTMENT BARS READ FORWARD — any pause still requires the register-130 forward/top-bucket evidence (unmeasurable at n=1-2 this emission; the sealed window accrues it). The counterfactual: journal rows replayed in strict fill order, entries SKIPPED at atr_pctl > X, X in [80, 95] (the register-130 field verbatim; row-level per registers 102/103 — skipped = foregone, no resurrection of unblocked trades, stated). DISTINCT PATHS throughout (register 113). FLOORS: B-RANDOM members under the identical pause, SCALP ARMS ONLY (the evidence rows; the context ladder prints without floors — implementer-scoped, FLAGGED). NOTHING changes in any live recipe; a surviving cell proposes vol_gate(X) — a COMPOSABLE ENTRY-GATE component ratified onto specific variant x market combinations, NEVER cloned variants (the scoping ruling, register 132). Ex-lockbox; weekly under Part C.
+Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_vol_pause, register 132; extends register 130). SEEING vs BELIEVING (the operator's ruling, the standing expectation for measurement builds): the change is VISIBLE here on all data at the next campaign; ENACTMENT BARS READ FORWARD — any pause still requires the register-130 forward/top-bucket evidence (unmeasurable at n=1-2 this emission; the sealed window accrues it). The counterfactual: journal rows replayed in strict fill order, entries SKIPPED at atr_pctl > X, X in [80, 95] (the register-130 field verbatim; row-level per registers 102/103 — skipped = foregone, no resurrection of unblocked trades, stated). DISTINCT PATHS throughout (register 113). FLOORS: B-RANDOM members under the identical pause, SCALP ARMS ONLY (the evidence rows; the context ladder prints without floors — implementer-scoped, FLAGGED). NOTHING changes in any live recipe; a surviving cell proposes vol_gate(X) — a COMPOSABLE ENTRY-GATE component ratified onto specific variant x market combinations, NEVER cloned variants (the scoping ruling, register 132). Ex-lockbox; weekly under Part C.
 
 ## Scalp arms — the evidence rows (net delta vs the member band; positive delta = the pause helped)
 
 | arm | leg | window | X | n (distinct) | skipped (share) | foregone wins | avoided losses | net Δ | member band med [min..max] (skip share) | beats band max | stops dodged (pts; worst) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6 | ger40fut | backtest | 80 | 25 (25) | 1 (0.04) | 26.0 | -0.0 | -26.0 | 82.8 [-655.3..1015.8] (0.254) | no | 0 (0.0; None) |
-| R-SCALP-H6 | ger40fut | backtest | 95 | 25 (25) | 0 (0.0) | 0.0 | 0.0 | +0.0 | -73.9 [-267.0..350.9] (0.038) | no | 0 (0.0; None) |
-| R-SCALP-H6 | ger40fut | forward | 80 | 300 (300) | 70 (0.233) | 1324.9 | 1353.2 | +28.4 | 273.4 [-1092.9..2193.9] (0.295) | no | 9 (-1170.2; -173.1) |
-| R-SCALP-H6 | ger40fut | forward | 95 | 300 (300) | 26 (0.087) | 560.2 | 555.0 | -5.1 | -94.8 [-1100.5..647.1] (0.108) | no | 4 (-555.0; -173.1) |
-| R-SCALP-H6-REF | ger40fut | backtest | 80 | 24 (24) | 1 (0.042) | 27.2 | -0.0 | -27.2 | 82.8 [-655.3..1015.8] (0.254) | no | 0 (0.0; None) |
-| R-SCALP-H6-REF | ger40fut | backtest | 95 | 24 (24) | 0 (0.0) | 0.0 | 0.0 | +0.0 | -73.9 [-267.0..350.9] (0.038) | no | 0 (0.0; None) |
-| R-SCALP-H6-REF | ger40fut | forward | 80 | 294 (294) | 71 (0.241) | 1285.6 | 1476.3 | +190.7 | 273.4 [-1092.9..2193.9] (0.295) | no | 10 (-1300.5; -180.4) |
-| R-SCALP-H6-REF | ger40fut | forward | 95 | 294 (294) | 28 (0.095) | 603.1 | 449.8 | -153.3 | -94.8 [-1100.5..647.1] (0.108) | no | 3 (-449.8; -180.4) |
-| R-SCALP-H6 | nas100fut | backtest | 80 | 21 (21) | 6 (0.286) | 298.3 | -0.0 | -298.3 | 37.9 [-1123.9..1346.6] (0.238) | no | 0 (0.0; None) |
-| R-SCALP-H6 | nas100fut | backtest | 95 | 21 (21) | 1 (0.048) | 81.2 | -0.0 | -81.2 | 52.8 [-514.2..1199.7] (0.104) | no | 0 (0.0; None) |
-| R-SCALP-H6 | nas100fut | forward | 80 | 275 (275) | 66 (0.24) | 1663.8 | 3413.8 | +1750.0 | 932.7 [-1789.1..2900.6] (0.246) | no | 15 (-3406.7; -509.3) |
-| R-SCALP-H6 | nas100fut | forward | 95 | 275 (275) | 16 (0.058) | 492.1 | 1674.6 | +1182.5 | 452.6 [-991.5..1925.8] (0.071) | no | 5 (-1667.5; -509.3) |
-| R-SCALP-H6-REF | nas100fut | backtest | 80 | 18 (18) | 6 (0.333) | 298.3 | -0.0 | -298.3 | 37.9 [-1123.9..1346.6] (0.238) | no | 0 (0.0; None) |
-| R-SCALP-H6-REF | nas100fut | backtest | 95 | 18 (18) | 1 (0.056) | 81.2 | -0.0 | -81.2 | 52.8 [-514.2..1199.7] (0.104) | no | 0 (0.0; None) |
-| R-SCALP-H6-REF | nas100fut | forward | 80 | 272 (272) | 69 (0.254) | 1916.1 | 3080.7 | +1164.6 | 932.7 [-1789.1..2900.6] (0.246) | no | 13 (-3080.7; -542.7) |
-| R-SCALP-H6-REF | nas100fut | forward | 95 | 272 (272) | 19 (0.07) | 657.7 | 1699.2 | +1041.4 | 452.6 [-991.5..1925.8] (0.071) | no | 5 (-1699.2; -542.7) |
-| R-SCALP-H6 | uk100fut | backtest | 80 | 45 (45) | 10 (0.222) | 84.7 | -0.0 | -84.7 | -26.6 [-211.9..329.4] (0.355) | no | 0 (0.0; None) |
-| R-SCALP-H6 | uk100fut | backtest | 95 | 45 (45) | 2 (0.044) | 24.9 | -0.0 | -24.9 | 2.6 [-143.7..401.7] (0.118) | no | 0 (0.0; None) |
-| R-SCALP-H6 | uk100fut | forward | 80 | 286 (286) | 50 (0.175) | 320.5 | 323.8 | +3.4 | 239.4 [-234.5..654.5] (0.269) | no | 5 (-241.1; -54.5) |
-| R-SCALP-H6 | uk100fut | forward | 95 | 286 (286) | 15 (0.052) | 95.7 | 164.6 | +68.9 | 86.8 [-206.3..452.2] (0.092) | no | 2 (-102.2; -54.5) |
-| R-SCALP-H6-REF | uk100fut | backtest | 80 | 43 (43) | 10 (0.233) | 67.2 | 56.4 | -10.7 | -26.6 [-211.9..329.4] (0.355) | no | 1 (-55.4; -55.4) |
-| R-SCALP-H6-REF | uk100fut | backtest | 95 | 43 (43) | 2 (0.047) | 24.9 | -0.0 | -24.9 | 2.6 [-143.7..401.7] (0.118) | no | 0 (0.0; None) |
-| R-SCALP-H6-REF | uk100fut | forward | 80 | 284 (284) | 52 (0.183) | 315.9 | 431.4 | +115.5 | 239.4 [-234.5..654.5] (0.269) | no | 6 (-296.2; -64.7) |
-| R-SCALP-H6-REF | uk100fut | forward | 95 | 284 (284) | 18 (0.063) | 98.0 | 290.7 | +192.8 | 86.8 [-206.3..452.2] (0.092) | no | 4 (-210.3; -64.7) |
-| R-SCALP-H6 | us30fut | backtest | 80 | 31 (31) | 10 (0.323) | 383.2 | 279.3 | -103.9 | 194.8 [-431.1..1258.1] (0.222) | no | 1 (-237.7; -237.7) |
-| R-SCALP-H6 | us30fut | backtest | 95 | 31 (31) | 2 (0.065) | 75.8 | 41.6 | -34.2 | 86.9 [-366.1..814.5] (0.081) | no | 0 (0.0; None) |
-| R-SCALP-H6 | us30fut | forward | 80 | 317 (317) | 89 (0.281) | 3107.7 | 2768.3 | -339.4 | 1341.5 [-1852.0..3459.6] (0.242) | no | 13 (-2588.6; -286.6) |
-| R-SCALP-H6 | us30fut | forward | 95 | 317 (317) | 21 (0.066) | 1102.1 | 439.2 | -662.9 | 401.2 [-1159.7..2318.8] (0.067) | no | 1 (-286.6; -286.6) |
-| R-SCALP-H6-REF | us30fut | backtest | 80 | 34 (34) | 10 (0.294) | 360.4 | 231.9 | -128.6 | 194.8 [-431.1..1258.1] (0.222) | no | 1 (-220.3; -220.3) |
-| R-SCALP-H6-REF | us30fut | backtest | 95 | 34 (34) | 3 (0.088) | 138.4 | -0.0 | -138.4 | 86.9 [-366.1..814.5] (0.081) | no | 0 (0.0; None) |
-| R-SCALP-H6-REF | us30fut | forward | 80 | 319 (319) | 91 (0.285) | 3070.6 | 2756.6 | -314.0 | 1341.5 [-1852.0..3459.6] (0.242) | no | 11 (-2391.2; -286.6) |
-| R-SCALP-H6-REF | us30fut | forward | 95 | 319 (319) | 21 (0.066) | 875.4 | 1122.4 | +247.0 | 401.2 [-1159.7..2318.8] (0.067) | no | 3 (-787.1; -286.6) |
+| R-SCALP-H6 | ger40fut | backtest | 80 | 25 (25) | 1 (0.04) | 26.0 | -0.0 | -26.0 | 118.2 [-352.3..565.0] (0.246) | no | 0 (0.0; None) |
+| R-SCALP-H6 | ger40fut | backtest | 95 | 25 (25) | 0 (0.0) | 0.0 | 0.0 | +0.0 | -42.1 [-151.0..273.7] (0.038) | no | 0 (0.0; None) |
+| R-SCALP-H6 | ger40fut | forward | 80 | 320 (320) | 72 (0.225) | 1348.3 | 1476.0 | +127.7 | 1005.4 [-1848.1..3169.0] (0.286) | no | 10 (-1293.0; -173.1) |
+| R-SCALP-H6 | ger40fut | forward | 95 | 320 (320) | 26 (0.081) | 560.2 | 555.0 | -5.1 | 2.1 [-1121.9..1307.8] (0.104) | no | 4 (-555.0; -173.1) |
+| R-SCALP-H6-REF | ger40fut | backtest | 80 | 24 (24) | 1 (0.042) | 27.2 | -0.0 | -27.2 | 118.2 [-352.3..565.0] (0.246) | no | 0 (0.0; None) |
+| R-SCALP-H6-REF | ger40fut | backtest | 95 | 24 (24) | 0 (0.0) | 0.0 | 0.0 | +0.0 | -42.1 [-151.0..273.7] (0.038) | no | 0 (0.0; None) |
+| R-SCALP-H6-REF | ger40fut | forward | 80 | 313 (313) | 73 (0.233) | 1309.0 | 1599.1 | +290.0 | 1005.4 [-1848.1..3169.0] (0.286) | no | 11 (-1423.3; -180.4) |
+| R-SCALP-H6-REF | ger40fut | forward | 95 | 313 (313) | 28 (0.089) | 603.1 | 449.8 | -153.3 | 2.1 [-1121.9..1307.8] (0.104) | no | 3 (-449.8; -180.4) |
+| R-SCALP-H6 | nas100fut | backtest | 80 | 21 (21) | 6 (0.286) | 298.3 | -0.0 | -298.3 | 249.1 [-742.4..2180.1] (0.236) | no | 0 (0.0; None) |
+| R-SCALP-H6 | nas100fut | backtest | 95 | 21 (21) | 1 (0.048) | 81.2 | -0.0 | -81.2 | 119.3 [-398.9..809.5] (0.101) | no | 0 (0.0; None) |
+| R-SCALP-H6 | nas100fut | forward | 80 | 290 (290) | 70 (0.241) | 1815.9 | 3635.9 | +1820.0 | 861.5 [-1479.0..3109.4] (0.248) | no | 16 (-3628.8; -509.3) |
+| R-SCALP-H6 | nas100fut | forward | 95 | 290 (290) | 16 (0.055) | 492.1 | 1674.6 | +1182.5 | -49.6 [-2379.7..1920.9] (0.073) | no | 5 (-1667.5; -509.3) |
+| R-SCALP-H6-REF | nas100fut | backtest | 80 | 18 (18) | 6 (0.333) | 298.3 | -0.0 | -298.3 | 249.1 [-742.4..2180.1] (0.236) | no | 0 (0.0; None) |
+| R-SCALP-H6-REF | nas100fut | backtest | 95 | 18 (18) | 1 (0.056) | 81.2 | -0.0 | -81.2 | 119.3 [-398.9..809.5] (0.101) | no | 0 (0.0; None) |
+| R-SCALP-H6-REF | nas100fut | forward | 80 | 286 (286) | 72 (0.252) | 2012.4 | 3302.8 | +1290.4 | 861.5 [-1479.0..3109.4] (0.248) | no | 14 (-3302.8; -542.7) |
+| R-SCALP-H6-REF | nas100fut | forward | 95 | 286 (286) | 19 (0.066) | 657.7 | 1699.2 | +1041.4 | -49.6 [-2379.7..1920.9] (0.073) | no | 5 (-1699.2; -542.7) |
+| R-SCALP-H6 | uk100fut | backtest | 80 | 45 (45) | 10 (0.222) | 84.7 | -0.0 | -84.7 | 33.9 [-352.9..268.6] (0.364) | no | 0 (0.0; None) |
+| R-SCALP-H6 | uk100fut | backtest | 95 | 45 (45) | 2 (0.044) | 24.9 | -0.0 | -24.9 | 17.9 [-197.5..219.7] (0.123) | no | 0 (0.0; None) |
+| R-SCALP-H6 | uk100fut | forward | 80 | 310 (310) | 52 (0.168) | 327.6 | 366.2 | +38.6 | 420.6 [-92.7..1052.2] (0.271) | no | 6 (-283.5; -54.5) |
+| R-SCALP-H6 | uk100fut | forward | 95 | 310 (310) | 15 (0.048) | 95.7 | 164.6 | +68.9 | 261.4 [-7.1..514.0] (0.093) | no | 2 (-102.2; -54.5) |
+| R-SCALP-H6-REF | uk100fut | backtest | 80 | 43 (43) | 10 (0.233) | 67.2 | 56.4 | -10.7 | 33.9 [-352.9..268.6] (0.364) | no | 1 (-55.4; -55.4) |
+| R-SCALP-H6-REF | uk100fut | backtest | 95 | 43 (43) | 2 (0.047) | 24.9 | -0.0 | -24.9 | 17.9 [-197.5..219.7] (0.123) | no | 0 (0.0; None) |
+| R-SCALP-H6-REF | uk100fut | forward | 80 | 308 (308) | 54 (0.175) | 330.6 | 431.4 | +100.8 | 420.6 [-92.7..1052.2] (0.271) | no | 6 (-296.2; -64.7) |
+| R-SCALP-H6-REF | uk100fut | forward | 95 | 308 (308) | 18 (0.058) | 98.0 | 290.7 | +192.8 | 261.4 [-7.1..514.0] (0.093) | no | 4 (-210.3; -64.7) |
+| R-SCALP-H6 | us30fut | backtest | 80 | 31 (31) | 10 (0.323) | 383.2 | 279.3 | -103.9 | 100.4 [-812.2..1167.4] (0.22) | no | 1 (-237.7; -237.7) |
+| R-SCALP-H6 | us30fut | backtest | 95 | 31 (31) | 2 (0.065) | 75.8 | 41.6 | -34.2 | 198.8 [-697.8..1112.3] (0.079) | no | 0 (0.0; None) |
+| R-SCALP-H6 | us30fut | forward | 80 | 340 (340) | 93 (0.274) | 3271.7 | 3006.5 | -265.2 | 1878.3 [-262.3..5984.2] (0.248) | no | 14 (-2826.8; -286.6) |
+| R-SCALP-H6 | us30fut | forward | 95 | 340 (340) | 22 (0.065) | 1167.7 | 439.2 | -728.5 | 214.3 [-1766.9..3941.3] (0.077) | no | 1 (-286.6; -286.6) |
+| R-SCALP-H6-REF | us30fut | backtest | 80 | 34 (34) | 10 (0.294) | 360.4 | 231.9 | -128.6 | 100.4 [-812.2..1167.4] (0.22) | no | 1 (-220.3; -220.3) |
+| R-SCALP-H6-REF | us30fut | backtest | 95 | 34 (34) | 3 (0.088) | 138.4 | -0.0 | -138.4 | 198.8 [-697.8..1112.3] (0.079) | no | 0 (0.0; None) |
+| R-SCALP-H6-REF | us30fut | forward | 80 | 337 (337) | 95 (0.282) | 3234.6 | 2994.8 | -239.8 | 1878.3 [-262.3..5984.2] (0.248) | no | 12 (-2629.4; -286.6) |
+| R-SCALP-H6-REF | us30fut | forward | 95 | 337 (337) | 22 (0.065) | 941.0 | 1122.4 | +181.4 | 214.3 [-1766.9..3941.3] (0.077) | no | 3 (-787.1; -286.6) |
 
 ## Context ladder (all arms; characterization — no floors here, stated; full grid in the JSON)
 
@@ -47,188 +47,188 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_vol_pause, register
 |---|---|---|---|---|---|---|---|
 | ger40fut | R-ARM15 | backtest | 80 | 275 (248) | 48 (0.194) | -63.7 | 38 (-214.6) |
 | ger40fut | R-ARM15 | backtest | 95 | 275 (248) | 6 (0.024) | -84.9 | 5 (-2.7) |
-| ger40fut | R-ARM15 | forward | 80 | 2611 (2349) | 770 (0.328) | -5473.6 | 532 (-7050.0) |
-| ger40fut | R-ARM15 | forward | 95 | 2611 (2349) | 297 (0.126) | -3981.2 | 197 (-700.7) |
+| ger40fut | R-ARM15 | forward | 80 | 2787 (2514) | 798 (0.317) | -6502.2 | 552 (-7759.1) |
+| ger40fut | R-ARM15 | forward | 95 | 2787 (2514) | 297 (0.118) | -4839.0 | 202 (-581.2) |
 | ger40fut | R-BE | backtest | 80 | 222 (200) | 40 (0.2) | +351.9 | 25 (-1489.0) |
 | ger40fut | R-BE | backtest | 95 | 222 (200) | 5 (0.025) | -10.9 | 3 (-160.9) |
-| ger40fut | R-BE | forward | 80 | 2087 (1899) | 639 (0.336) | -5350.4 | 340 (-21477.3) |
-| ger40fut | R-BE | forward | 95 | 2087 (1899) | 253 (0.133) | -2958.6 | 126 (-8933.7) |
+| ger40fut | R-BE | forward | 80 | 2217 (2020) | 661 (0.327) | -6060.7 | 355 (-22561.7) |
+| ger40fut | R-BE | forward | 95 | 2217 (2020) | 253 (0.125) | -4088.0 | 130 (-9094.8) |
 | ger40fut | R-H1-CONFIRM | backtest | 80 | 6 (6) | 2 (0.333) | +37.2 | 2 (-37.2) |
-| ger40fut | R-H1-CONFIRM | forward | 80 | 40 (40) | 7 (0.175) | -153.5 | 6 (100.1) |
-| ger40fut | R-H1-CONFIRM | forward | 95 | 40 (40) | 4 (0.1) | -128.3 | 3 (74.9) |
+| ger40fut | R-H1-CONFIRM | forward | 80 | 41 (41) | 7 (0.171) | -153.5 | 6 (100.1) |
+| ger40fut | R-H1-CONFIRM | forward | 95 | 41 (41) | 4 (0.098) | -128.3 | 3 (74.9) |
 | ger40fut | R-H1-DELAY10 | backtest | 80 | 12 (12) | 5 (0.417) | +74.2 | 5 (-74.2) |
 | ger40fut | R-H1-DELAY10 | backtest | 95 | 12 (12) | 1 (0.083) | +10.7 | 1 (-10.7) |
-| ger40fut | R-H1-DELAY10 | forward | 80 | 180 (180) | 67 (0.372) | -291.4 | 48 (-831.1) |
-| ger40fut | R-H1-DELAY10 | forward | 95 | 180 (180) | 35 (0.194) | -499.8 | 23 (-231.3) |
+| ger40fut | R-H1-DELAY10 | forward | 80 | 186 (186) | 69 (0.371) | -612.8 | 50 (-726.6) |
+| ger40fut | R-H1-DELAY10 | forward | 95 | 186 (186) | 35 (0.188) | -584.5 | 24 (-182.3) |
 | ger40fut | R-H1-DELAY3 | backtest | 80 | 14 (14) | 5 (0.357) | +56.3 | 5 (-56.3) |
 | ger40fut | R-H1-DELAY3 | backtest | 95 | 14 (14) | 1 (0.071) | +21.3 | 1 (-21.3) |
-| ger40fut | R-H1-DELAY3 | forward | 80 | 189 (189) | 72 (0.381) | -571.0 | 55 (-589.4) |
-| ger40fut | R-H1-DELAY3 | forward | 95 | 189 (189) | 33 (0.175) | -875.5 | 23 (95.3) |
+| ger40fut | R-H1-DELAY3 | forward | 80 | 195 (195) | 74 (0.379) | -903.3 | 57 (-501.3) |
+| ger40fut | R-H1-DELAY3 | forward | 95 | 195 (195) | 33 (0.169) | -959.7 | 24 (138.8) |
 | ger40fut | R-H1-KNIFE | backtest | 80 | 22 (22) | 5 (0.227) | -97.0 | 2 (89.0) |
 | ger40fut | R-H1-KNIFE | backtest | 95 | 22 (22) | 1 (0.045) | -0.7 | 0 (0.0) |
-| ger40fut | R-H1-KNIFE | forward | 80 | 299 (299) | 113 (0.378) | -479.9 | 34 (-251.8) |
-| ger40fut | R-H1-KNIFE | forward | 95 | 299 (299) | 59 (0.197) | +323.8 | 17 (-208.0) |
+| ger40fut | R-H1-KNIFE | forward | 80 | 307 (307) | 116 (0.378) | -659.5 | 34 (-251.8) |
+| ger40fut | R-H1-KNIFE | forward | 95 | 307 (307) | 59 (0.192) | +323.8 | 17 (-208.0) |
 | ger40fut | R-H1-OWNCURVE | backtest | 80 | 6 (6) | 3 (0.5) | +243.4 | 2 (-321.2) |
-| ger40fut | R-H1-OWNCURVE | forward | 80 | 113 (113) | 48 (0.425) | +294.8 | 21 (-3008.0) |
-| ger40fut | R-H1-OWNCURVE | forward | 95 | 113 (113) | 22 (0.195) | -93.0 | 7 (-1142.6) |
+| ger40fut | R-H1-OWNCURVE | forward | 80 | 117 (117) | 49 (0.419) | -195.4 | 21 (-3008.0) |
+| ger40fut | R-H1-OWNCURVE | forward | 95 | 117 (117) | 22 (0.188) | -679.9 | 7 (-1142.6) |
 | ger40fut | R-NEXIT-EARLY | backtest | 80 | 870 (716) | 161 (0.225) | -51.5 | 5 (171.8) |
 | ger40fut | R-NEXIT-EARLY | backtest | 95 | 870 (716) | 10 (0.014) | -161.2 | 1 (81.5) |
-| ger40fut | R-NEXIT-EARLY | forward | 80 | 8551 (6977) | 2274 (0.326) | +3857.1 | 56 (733.0) |
-| ger40fut | R-NEXIT-EARLY | forward | 95 | 8551 (6977) | 1086 (0.156) | +2914.7 | 8 (99.8) |
+| ger40fut | R-NEXIT-EARLY | forward | 80 | 8909 (7307) | 2325 (0.318) | +4488.9 | 58 (555.9) |
+| ger40fut | R-NEXIT-EARLY | forward | 95 | 8909 (7307) | 1086 (0.149) | +2914.7 | 8 (99.8) |
 | ger40fut | R-NEXIT-FULL | backtest | 80 | 951 (786) | 173 (0.22) | -36.2 | 0 (0.0) |
 | ger40fut | R-NEXIT-FULL | backtest | 95 | 951 (786) | 13 (0.017) | -121.1 | 0 (0.0) |
-| ger40fut | R-NEXIT-FULL | forward | 80 | 9143 (7522) | 2387 (0.317) | +3525.2 | 7 (-307.9) |
-| ger40fut | R-NEXIT-FULL | forward | 95 | 9143 (7522) | 1114 (0.148) | +2784.4 | 2 (60.8) |
+| ger40fut | R-NEXIT-FULL | forward | 80 | 9584 (7934) | 2442 (0.308) | +4192.2 | 8 (-443.0) |
+| ger40fut | R-NEXIT-FULL | forward | 95 | 9584 (7934) | 1114 (0.14) | +2784.4 | 2 (60.8) |
 | ger40fut | R-NEXIT-SENT | backtest | 80 | 509 (418) | 99 (0.237) | -1122.6 | 8 (199.4) |
 | ger40fut | R-NEXIT-SENT | backtest | 95 | 509 (418) | 7 (0.017) | -422.8 | 0 (0.0) |
-| ger40fut | R-NEXIT-SENT | forward | 80 | 5303 (4368) | 1531 (0.351) | -1672.7 | 131 (-6384.0) |
-| ger40fut | R-NEXIT-SENT | forward | 95 | 5303 (4368) | 710 (0.163) | -887.0 | 33 (-2128.1) |
+| ger40fut | R-NEXIT-SENT | forward | 80 | 5536 (4582) | 1565 (0.342) | -1180.7 | 139 (-7047.4) |
+| ger40fut | R-NEXIT-SENT | forward | 95 | 5536 (4582) | 710 (0.155) | -903.0 | 33 (-2128.1) |
 | ger40fut | R-NOTRAIL | backtest | 80 | 159 (145) | 27 (0.186) | +210.1 | 12 (-1586.5) |
 | ger40fut | R-NOTRAIL | backtest | 95 | 159 (145) | 1 (0.007) | -87.6 | 0 (0.0) |
-| ger40fut | R-NOTRAIL | forward | 80 | 1579 (1437) | 483 (0.336) | -10369.0 | 167 (-20477.7) |
-| ger40fut | R-NOTRAIL | forward | 95 | 1579 (1437) | 206 (0.143) | -7554.2 | 61 (-8386.7) |
+| ger40fut | R-NOTRAIL | forward | 80 | 1669 (1522) | 497 (0.327) | -13037.7 | 172 (-21166.3) |
+| ger40fut | R-NOTRAIL | forward | 95 | 1669 (1522) | 206 (0.135) | -10287.8 | 62 (-8543.3) |
 | ger40fut | R-OP2 | backtest | 80 | 812 (692) | 132 (0.191) | +126.4 | 130 (-221.3) |
 | ger40fut | R-OP2 | backtest | 95 | 812 (692) | 9 (0.013) | -79.8 | 8 (-7.9) |
-| ger40fut | R-OP2 | forward | 80 | 8169 (6969) | 2079 (0.298) | +3140.6 | 2052 (-3330.8) |
-| ger40fut | R-OP2 | forward | 95 | 8169 (6969) | 901 (0.129) | +1788.6 | 885 (-1957.6) |
+| ger40fut | R-OP2 | forward | 80 | 8740 (7507) | 2162 (0.288) | +3729.9 | 2134 (-3930.9) |
+| ger40fut | R-OP2 | forward | 95 | 8740 (7507) | 901 (0.12) | +1788.6 | 885 (-1957.6) |
 | nas100fut | R-ARM15 | backtest | 80 | 290 (259) | 95 (0.367) | +405.1 | 67 (-3038.3) |
 | nas100fut | R-ARM15 | backtest | 95 | 290 (259) | 42 (0.162) | +149.5 | 23 (-2052.6) |
-| nas100fut | R-ARM15 | forward | 80 | 2867 (2543) | 678 (0.267) | +1508.6 | 425 (-7537.3) |
-| nas100fut | R-ARM15 | forward | 95 | 2867 (2543) | 218 (0.086) | -682.7 | 107 (-2108.7) |
+| nas100fut | R-ARM15 | forward | 80 | 3041 (2706) | 707 (0.261) | +2403.0 | 443 (-8879.3) |
+| nas100fut | R-ARM15 | forward | 95 | 3041 (2706) | 221 (0.082) | -381.5 | 107 (-2108.7) |
 | nas100fut | R-BE | backtest | 80 | 205 (180) | 68 (0.378) | -2988.2 | 41 (-5091.2) |
 | nas100fut | R-BE | backtest | 95 | 205 (180) | 29 (0.161) | -592.4 | 15 (-3377.5) |
-| nas100fut | R-BE | forward | 80 | 2205 (1973) | 529 (0.268) | -6741.8 | 234 (-22265.6) |
-| nas100fut | R-BE | forward | 95 | 2205 (1973) | 153 (0.078) | -7075.2 | 46 (-6063.4) |
+| nas100fut | R-BE | forward | 80 | 2338 (2092) | 551 (0.263) | -5287.5 | 246 (-24428.5) |
+| nas100fut | R-BE | forward | 95 | 2338 (2092) | 155 (0.074) | -6673.5 | 46 (-6063.4) |
 | nas100fut | R-H1-CONFIRM | forward | 80 | 20 (20) | 2 (0.1) | +273.8 | 2 (-273.8) |
 | nas100fut | R-H1-DELAY10 | backtest | 80 | 15 (15) | 7 (0.467) | +432.0 | 6 (-608.7) |
 | nas100fut | R-H1-DELAY10 | backtest | 95 | 15 (15) | 4 (0.267) | +274.5 | 3 (-451.2) |
-| nas100fut | R-H1-DELAY10 | forward | 80 | 191 (191) | 64 (0.335) | +492.0 | 39 (-1478.3) |
-| nas100fut | R-H1-DELAY10 | forward | 95 | 191 (191) | 28 (0.147) | -11.9 | 13 (-360.6) |
+| nas100fut | R-H1-DELAY10 | forward | 80 | 196 (196) | 64 (0.327) | +492.0 | 39 (-1478.3) |
+| nas100fut | R-H1-DELAY10 | forward | 95 | 196 (196) | 28 (0.143) | -11.9 | 13 (-360.6) |
 | nas100fut | R-H1-DELAY3 | backtest | 80 | 13 (13) | 6 (0.462) | +1297.4 | 6 (-1297.4) |
 | nas100fut | R-H1-DELAY3 | backtest | 95 | 13 (13) | 4 (0.308) | +1091.4 | 4 (-1091.4) |
-| nas100fut | R-H1-DELAY3 | forward | 80 | 192 (192) | 62 (0.323) | -501.6 | 37 (-733.8) |
-| nas100fut | R-H1-DELAY3 | forward | 95 | 192 (192) | 26 (0.135) | -62.9 | 11 (-660.6) |
+| nas100fut | R-H1-DELAY3 | forward | 80 | 197 (197) | 62 (0.315) | -501.6 | 37 (-733.8) |
+| nas100fut | R-H1-DELAY3 | forward | 95 | 197 (197) | 26 (0.132) | -62.9 | 11 (-660.6) |
 | nas100fut | R-H1-KNIFE | backtest | 80 | 21 (21) | 8 (0.381) | +525.2 | 4 (-357.4) |
 | nas100fut | R-H1-KNIFE | backtest | 95 | 21 (21) | 5 (0.238) | +495.5 | 2 (-321.1) |
-| nas100fut | R-H1-KNIFE | forward | 80 | 282 (282) | 91 (0.323) | -732.2 | 21 (775.5) |
-| nas100fut | R-H1-KNIFE | forward | 95 | 282 (282) | 41 (0.145) | -951.5 | 6 (958.4) |
+| nas100fut | R-H1-KNIFE | forward | 80 | 290 (290) | 92 (0.317) | -768.5 | 21 (775.5) |
+| nas100fut | R-H1-KNIFE | forward | 95 | 290 (290) | 41 (0.141) | -951.5 | 6 (958.4) |
 | nas100fut | R-H1-OWNCURVE | backtest | 80 | 7 (7) | 3 (0.429) | +9.5 | 1 (-536.0) |
 | nas100fut | R-H1-OWNCURVE | backtest | 95 | 7 (7) | 2 (0.286) | +536.6 | 1 (-536.0) |
-| nas100fut | R-H1-OWNCURVE | forward | 80 | 103 (103) | 26 (0.252) | -1859.8 | 7 (-1440.3) |
-| nas100fut | R-H1-OWNCURVE | forward | 95 | 103 (103) | 12 (0.117) | -1268.4 | 2 (-548.6) |
+| nas100fut | R-H1-OWNCURVE | forward | 80 | 107 (107) | 26 (0.243) | -1859.8 | 7 (-1440.3) |
+| nas100fut | R-H1-OWNCURVE | forward | 95 | 107 (107) | 12 (0.112) | -1268.4 | 2 (-548.6) |
 | nas100fut | R-NEXIT-EARLY | backtest | 80 | 1055 (851) | 374 (0.439) | +522.2 | 2 (-124.2) |
 | nas100fut | R-NEXIT-EARLY | backtest | 95 | 1055 (851) | 171 (0.201) | -186.5 | 0 (0.0) |
-| nas100fut | R-NEXIT-EARLY | forward | 80 | 9152 (7468) | 2614 (0.35) | +3575.4 | 67 (3383.8) |
-| nas100fut | R-NEXIT-EARLY | forward | 95 | 9152 (7468) | 1096 (0.147) | +301.2 | 8 (1525.8) |
+| nas100fut | R-NEXIT-EARLY | forward | 80 | 9608 (7866) | 2710 (0.345) | +4091.6 | 71 (3614.1) |
+| nas100fut | R-NEXIT-EARLY | forward | 95 | 9608 (7866) | 1102 (0.14) | +551.3 | 8 (1525.8) |
 | nas100fut | R-NEXIT-FULL | backtest | 80 | 1125 (912) | 386 (0.423) | +673.9 | 0 (0.0) |
 | nas100fut | R-NEXIT-FULL | backtest | 95 | 1125 (912) | 171 (0.188) | -186.5 | 0 (0.0) |
-| nas100fut | R-NEXIT-FULL | forward | 80 | 9876 (8121) | 2802 (0.345) | +2843.0 | 8 (-408.2) |
-| nas100fut | R-NEXIT-FULL | forward | 95 | 9876 (8121) | 1138 (0.14) | +519.0 | 0 (0.0) |
+| nas100fut | R-NEXIT-FULL | forward | 80 | 10390 (8574) | 2917 (0.34) | +4143.3 | 8 (-408.2) |
+| nas100fut | R-NEXIT-FULL | forward | 95 | 10390 (8574) | 1145 (0.134) | +1003.9 | 0 (0.0) |
 | nas100fut | R-NEXIT-SENT | backtest | 80 | 658 (534) | 238 (0.446) | -988.5 | 13 (-1558.2) |
 | nas100fut | R-NEXIT-SENT | backtest | 95 | 658 (534) | 112 (0.21) | -1014.5 | 1 (-317.7) |
-| nas100fut | R-NEXIT-SENT | forward | 80 | 5813 (4697) | 1704 (0.363) | -2297.5 | 133 (-10801.6) |
-| nas100fut | R-NEXIT-SENT | forward | 95 | 5813 (4697) | 719 (0.153) | -2773.9 | 20 (-4841.0) |
+| nas100fut | R-NEXIT-SENT | forward | 80 | 6043 (4896) | 1755 (0.358) | -1474.7 | 140 (-11909.4) |
+| nas100fut | R-NEXIT-SENT | forward | 95 | 6043 (4896) | 723 (0.148) | -2953.6 | 20 (-4841.0) |
 | nas100fut | R-NOTRAIL | backtest | 80 | 153 (135) | 52 (0.385) | -4122.2 | 21 (-5757.6) |
 | nas100fut | R-NOTRAIL | backtest | 95 | 153 (135) | 18 (0.133) | -1239.7 | 7 (-2683.3) |
-| nas100fut | R-NOTRAIL | forward | 80 | 1668 (1504) | 396 (0.263) | -6225.9 | 126 (-24420.3) |
-| nas100fut | R-NOTRAIL | forward | 95 | 1668 (1504) | 130 (0.086) | -6593.9 | 25 (-7225.7) |
+| nas100fut | R-NOTRAIL | forward | 80 | 1769 (1594) | 411 (0.258) | -5877.6 | 133 (-26197.8) |
+| nas100fut | R-NOTRAIL | forward | 95 | 1769 (1594) | 130 (0.082) | -6593.9 | 25 (-7225.7) |
 | nas100fut | R-OP2 | backtest | 80 | 950 (810) | 306 (0.378) | +784.2 | 303 (-961.1) |
 | nas100fut | R-OP2 | backtest | 95 | 950 (810) | 127 (0.157) | -184.1 | 124 (7.2) |
-| nas100fut | R-OP2 | forward | 80 | 8777 (7534) | 2198 (0.292) | +1144.3 | 2189 (-1382.3) |
-| nas100fut | R-OP2 | forward | 95 | 8777 (7534) | 777 (0.103) | -1333.8 | 771 (1104.7) |
+| nas100fut | R-OP2 | forward | 80 | 9326 (8033) | 2296 (0.286) | +2318.5 | 2287 (-2556.5) |
+| nas100fut | R-OP2 | forward | 95 | 9326 (8033) | 783 (0.097) | -1184.6 | 777 (955.5) |
 | uk100fut | R-ARM15 | backtest | 80 | 479 (428) | 148 (0.346) | +799.4 | 100 (-1054.5) |
 | uk100fut | R-ARM15 | backtest | 95 | 479 (428) | 47 (0.11) | -227.3 | 24 (-157.6) |
-| uk100fut | R-ARM15 | forward | 80 | 2483 (2202) | 650 (0.295) | -365.6 | 450 (-1430.0) |
-| uk100fut | R-ARM15 | forward | 95 | 2483 (2202) | 241 (0.109) | -747.5 | 156 (600.1) |
+| uk100fut | R-ARM15 | forward | 80 | 2635 (2348) | 668 (0.284) | -544.0 | 468 (-1351.7) |
+| uk100fut | R-ARM15 | forward | 95 | 2635 (2348) | 241 (0.103) | -1132.4 | 161 (863.9) |
 | uk100fut | R-BE | backtest | 80 | 397 (357) | 132 (0.37) | +402.8 | 83 (-1797.1) |
 | uk100fut | R-BE | backtest | 95 | 397 (357) | 33 (0.092) | -256.6 | 15 (-299.9) |
-| uk100fut | R-BE | forward | 80 | 2017 (1799) | 530 (0.295) | +472.5 | 292 (-6833.6) |
-| uk100fut | R-BE | forward | 95 | 2017 (1799) | 195 (0.108) | -897.6 | 93 (-2499.4) |
+| uk100fut | R-BE | forward | 80 | 2133 (1909) | 545 (0.285) | +67.4 | 301 (-7022.2) |
+| uk100fut | R-BE | forward | 95 | 2133 (1909) | 195 (0.102) | -1470.6 | 94 (-2500.7) |
 | uk100fut | R-H1-CONFIRM | backtest | 80 | 8 (8) | 2 (0.25) | +50.3 | 2 (-50.3) |
-| uk100fut | R-H1-CONFIRM | forward | 80 | 43 (43) | 5 (0.116) | +139.2 | 4 (-137.4) |
-| uk100fut | R-H1-CONFIRM | forward | 95 | 43 (43) | 3 (0.07) | +99.2 | 2 (-97.4) |
+| uk100fut | R-H1-CONFIRM | forward | 80 | 44 (44) | 5 (0.114) | +139.2 | 4 (-137.4) |
+| uk100fut | R-H1-CONFIRM | forward | 95 | 44 (44) | 3 (0.068) | +99.2 | 2 (-97.4) |
 | uk100fut | R-H1-DELAY10 | backtest | 80 | 28 (28) | 12 (0.429) | -201.9 | 8 (68.1) |
 | uk100fut | R-H1-DELAY10 | backtest | 95 | 28 (28) | 5 (0.179) | -121.0 | 4 (83.8) |
-| uk100fut | R-H1-DELAY10 | forward | 80 | 175 (175) | 59 (0.337) | -156.4 | 45 (20.0) |
-| uk100fut | R-H1-DELAY10 | forward | 95 | 175 (175) | 30 (0.171) | -501.6 | 22 (455.4) |
+| uk100fut | R-H1-DELAY10 | forward | 80 | 179 (179) | 59 (0.33) | -250.6 | 46 (89.7) |
+| uk100fut | R-H1-DELAY10 | forward | 95 | 179 (179) | 30 (0.168) | -595.8 | 23 (525.1) |
 | uk100fut | R-H1-DELAY3 | backtest | 80 | 29 (29) | 13 (0.448) | -253.1 | 8 (129.4) |
 | uk100fut | R-H1-DELAY3 | backtest | 95 | 29 (29) | 5 (0.172) | -134.6 | 3 (113.2) |
-| uk100fut | R-H1-DELAY3 | forward | 80 | 173 (173) | 57 (0.329) | -470.1 | 40 (228.9) |
-| uk100fut | R-H1-DELAY3 | forward | 95 | 173 (173) | 27 (0.156) | -640.0 | 20 (571.9) |
+| uk100fut | R-H1-DELAY3 | forward | 80 | 177 (177) | 57 (0.322) | -563.8 | 41 (294.8) |
+| uk100fut | R-H1-DELAY3 | forward | 95 | 177 (177) | 27 (0.153) | -733.7 | 21 (637.8) |
 | uk100fut | R-H1-KNIFE | backtest | 80 | 44 (44) | 14 (0.318) | -53.9 | 2 (56.7) |
 | uk100fut | R-H1-KNIFE | backtest | 95 | 44 (44) | 7 (0.159) | -43.1 | 2 (56.7) |
-| uk100fut | R-H1-KNIFE | forward | 80 | 307 (307) | 90 (0.293) | -224.5 | 22 (338.2) |
-| uk100fut | R-H1-KNIFE | forward | 95 | 307 (307) | 37 (0.121) | -360.4 | 9 (479.0) |
+| uk100fut | R-H1-KNIFE | forward | 80 | 313 (313) | 91 (0.291) | -231.0 | 23 (344.7) |
+| uk100fut | R-H1-KNIFE | forward | 95 | 313 (313) | 37 (0.118) | -360.4 | 9 (479.0) |
 | uk100fut | R-H1-OWNCURVE | backtest | 80 | 19 (19) | 9 (0.474) | -205.9 | 3 (-124.3) |
 | uk100fut | R-H1-OWNCURVE | backtest | 95 | 19 (19) | 3 (0.158) | -184.6 | 0 (0.0) |
-| uk100fut | R-H1-OWNCURVE | forward | 80 | 122 (122) | 40 (0.328) | +49.1 | 18 (-703.0) |
-| uk100fut | R-H1-OWNCURVE | forward | 95 | 122 (122) | 18 (0.148) | -58.5 | 7 (-298.5) |
+| uk100fut | R-H1-OWNCURVE | forward | 80 | 126 (126) | 40 (0.317) | -91.6 | 18 (-703.0) |
+| uk100fut | R-H1-OWNCURVE | forward | 95 | 126 (126) | 18 (0.143) | -199.2 | 7 (-298.5) |
 | uk100fut | R-NEXIT-EARLY | backtest | 80 | 1399 (1171) | 381 (0.325) | +380.0 | 13 (262.6) |
 | uk100fut | R-NEXIT-EARLY | backtest | 95 | 1399 (1171) | 146 (0.125) | +116.2 | 2 (-11.5) |
-| uk100fut | R-NEXIT-EARLY | forward | 80 | 8124 (6583) | 1956 (0.297) | +3024.4 | 27 (276.8) |
-| uk100fut | R-NEXIT-EARLY | forward | 95 | 8124 (6583) | 931 (0.141) | +1292.2 | 7 (14.1) |
+| uk100fut | R-NEXIT-EARLY | forward | 80 | 8484 (6909) | 1992 (0.288) | +3078.4 | 30 (272.8) |
+| uk100fut | R-NEXIT-EARLY | forward | 95 | 8484 (6909) | 931 (0.135) | +1292.2 | 7 (14.1) |
 | uk100fut | R-NEXIT-FULL | backtest | 80 | 1500 (1262) | 408 (0.323) | +415.6 | 0 (0.0) |
 | uk100fut | R-NEXIT-FULL | backtest | 95 | 1500 (1262) | 158 (0.125) | +50.7 | 0 (0.0) |
-| uk100fut | R-NEXIT-FULL | forward | 80 | 8553 (6966) | 2036 (0.292) | +3222.1 | 3 (-115.8) |
-| uk100fut | R-NEXIT-FULL | forward | 95 | 8553 (6966) | 941 (0.135) | +1334.5 | 2 (-93.4) |
+| uk100fut | R-NEXIT-FULL | forward | 80 | 8966 (7343) | 2076 (0.283) | +3338.2 | 4 (-162.2) |
+| uk100fut | R-NEXIT-FULL | forward | 95 | 8966 (7343) | 941 (0.128) | +1334.5 | 2 (-93.4) |
 | uk100fut | R-NEXIT-SENT | backtest | 80 | 878 (735) | 254 (0.346) | -246.4 | 34 (-452.7) |
 | uk100fut | R-NEXIT-SENT | backtest | 95 | 878 (735) | 84 (0.114) | -330.0 | 2 (-15.4) |
-| uk100fut | R-NEXIT-SENT | forward | 80 | 5007 (4074) | 1329 (0.326) | +1891.5 | 145 (-2992.0) |
-| uk100fut | R-NEXIT-SENT | forward | 95 | 5007 (4074) | 616 (0.151) | +319.9 | 28 (-272.2) |
+| uk100fut | R-NEXIT-SENT | forward | 80 | 5207 (4255) | 1350 (0.317) | +2027.5 | 156 (-3155.8) |
+| uk100fut | R-NEXIT-SENT | forward | 95 | 5207 (4255) | 616 (0.145) | +351.8 | 29 (-264.1) |
 | uk100fut | R-NOTRAIL | backtest | 80 | 302 (274) | 116 (0.423) | +548.6 | 48 (-2456.3) |
 | uk100fut | R-NOTRAIL | backtest | 95 | 302 (274) | 24 (0.088) | -327.1 | 3 (-201.1) |
-| uk100fut | R-NOTRAIL | forward | 80 | 1524 (1369) | 414 (0.302) | -446.6 | 152 (-7081.5) |
-| uk100fut | R-NOTRAIL | forward | 95 | 1524 (1369) | 159 (0.116) | -851.8 | 53 (-2793.5) |
+| uk100fut | R-NOTRAIL | forward | 80 | 1611 (1450) | 425 (0.293) | -987.1 | 156 (-7262.6) |
+| uk100fut | R-NOTRAIL | forward | 95 | 1611 (1450) | 159 (0.11) | -1555.3 | 53 (-2793.5) |
 | uk100fut | R-OP2 | backtest | 80 | 1396 (1205) | 362 (0.3) | +344.7 | 352 (-502.0) |
 | uk100fut | R-OP2 | backtest | 95 | 1396 (1205) | 124 (0.103) | +82.3 | 122 (-82.5) |
-| uk100fut | R-OP2 | forward | 80 | 7648 (6432) | 1692 (0.263) | +2528.4 | 1663 (-2636.7) |
-| uk100fut | R-OP2 | forward | 95 | 7648 (6432) | 717 (0.111) | +897.4 | 694 (-988.1) |
+| uk100fut | R-OP2 | forward | 80 | 8146 (6896) | 1738 (0.252) | +2663.1 | 1707 (-2789.6) |
+| uk100fut | R-OP2 | forward | 95 | 8146 (6896) | 717 (0.104) | +897.4 | 694 (-988.1) |
 | us30fut | R-ARM15 | backtest | 80 | 291 (258) | 68 (0.264) | -494.7 | 36 (-3361.6) |
 | us30fut | R-ARM15 | backtest | 95 | 291 (258) | 29 (0.112) | -267.7 | 15 (-2358.3) |
-| us30fut | R-ARM15 | forward | 80 | 3076 (2771) | 760 (0.274) | -18101.3 | 424 (-5663.5) |
-| us30fut | R-ARM15 | forward | 95 | 3076 (2771) | 218 (0.079) | -5312.3 | 77 (-2391.2) |
+| us30fut | R-ARM15 | forward | 80 | 3277 (2957) | 790 (0.267) | -16616.7 | 441 (-6860.8) |
+| us30fut | R-ARM15 | forward | 95 | 3277 (2957) | 230 (0.078) | -2331.5 | 83 (-4237.4) |
 | us30fut | R-BE | backtest | 80 | 223 (201) | 48 (0.239) | +718.2 | 18 (-3428.8) |
 | us30fut | R-BE | backtest | 95 | 223 (201) | 19 (0.095) | +101.3 | 7 (-1936.2) |
-| us30fut | R-BE | forward | 80 | 2482 (2255) | 606 (0.269) | -9355.1 | 253 (-29776.7) |
-| us30fut | R-BE | forward | 95 | 2482 (2255) | 180 (0.08) | -3499.3 | 48 (-9628.8) |
+| us30fut | R-BE | forward | 80 | 2646 (2406) | 633 (0.263) | -7965.4 | 265 (-31789.9) |
+| us30fut | R-BE | forward | 95 | 2646 (2406) | 189 (0.079) | -947.7 | 53 (-11388.0) |
 | us30fut | R-H1-CONFIRM | forward | 80 | 59 (59) | 11 (0.186) | +802.6 | 9 (-805.9) |
 | us30fut | R-H1-CONFIRM | forward | 95 | 59 (59) | 3 (0.051) | +199.5 | 2 (-136.9) |
 | us30fut | R-H1-DELAY10 | backtest | 80 | 15 (15) | 6 (0.4) | +176.0 | 3 (-572.2) |
 | us30fut | R-H1-DELAY10 | backtest | 95 | 15 (15) | 3 (0.2) | +55.8 | 1 (-411.1) |
-| us30fut | R-H1-DELAY10 | forward | 80 | 246 (246) | 67 (0.272) | +625.4 | 34 (-3271.7) |
-| us30fut | R-H1-DELAY10 | forward | 95 | 246 (246) | 19 (0.077) | +734.3 | 7 (-930.1) |
+| us30fut | R-H1-DELAY10 | forward | 80 | 258 (258) | 68 (0.264) | +855.3 | 35 (-3501.6) |
+| us30fut | R-H1-DELAY10 | forward | 95 | 258 (258) | 19 (0.074) | +734.3 | 7 (-930.1) |
 | us30fut | R-H1-DELAY3 | backtest | 80 | 15 (15) | 6 (0.4) | +64.4 | 3 (-508.6) |
 | us30fut | R-H1-DELAY3 | backtest | 95 | 15 (15) | 3 (0.2) | +53.4 | 2 (-499.8) |
-| us30fut | R-H1-DELAY3 | forward | 80 | 248 (248) | 71 (0.286) | -1060.1 | 41 (-2520.3) |
-| us30fut | R-H1-DELAY3 | forward | 95 | 248 (248) | 20 (0.081) | +400.5 | 8 (-1241.3) |
+| us30fut | R-H1-DELAY3 | forward | 80 | 256 (256) | 72 (0.281) | -1147.6 | 42 (-2432.9) |
+| us30fut | R-H1-DELAY3 | forward | 95 | 256 (256) | 20 (0.078) | +400.5 | 8 (-1241.3) |
 | us30fut | R-H1-KNIFE | backtest | 80 | 28 (28) | 7 (0.25) | -288.2 | 3 (-141.5) |
 | us30fut | R-H1-KNIFE | backtest | 95 | 28 (28) | 3 (0.107) | -183.4 | 2 (-256.5) |
-| us30fut | R-H1-KNIFE | forward | 80 | 411 (411) | 108 (0.263) | +1051.5 | 27 (-732.3) |
-| us30fut | R-H1-KNIFE | forward | 95 | 411 (411) | 40 (0.097) | +741.4 | 9 (-901.3) |
+| us30fut | R-H1-KNIFE | forward | 80 | 423 (423) | 108 (0.255) | +1051.5 | 27 (-732.3) |
+| us30fut | R-H1-KNIFE | forward | 95 | 423 (423) | 40 (0.095) | +741.4 | 9 (-901.3) |
 | us30fut | R-H1-OWNCURVE | backtest | 80 | 10 (10) | 2 (0.2) | +238.4 | 1 (-370.3) |
 | us30fut | R-H1-OWNCURVE | backtest | 95 | 10 (10) | 2 (0.2) | +238.4 | 1 (-370.3) |
-| us30fut | R-H1-OWNCURVE | forward | 80 | 158 (158) | 40 (0.253) | +1397.1 | 11 (-2840.0) |
-| us30fut | R-H1-OWNCURVE | forward | 95 | 158 (158) | 17 (0.108) | +1169.2 | 6 (-1873.6) |
+| us30fut | R-H1-OWNCURVE | forward | 80 | 164 (164) | 40 (0.244) | +1397.1 | 11 (-2840.0) |
+| us30fut | R-H1-OWNCURVE | forward | 95 | 164 (164) | 17 (0.104) | +1169.2 | 6 (-1873.6) |
 | us30fut | R-NEXIT-EARLY | backtest | 80 | 1139 (922) | 223 (0.242) | +334.5 | 2 (76.0) |
 | us30fut | R-NEXIT-EARLY | backtest | 95 | 1139 (922) | 116 (0.126) | +32.4 | 0 (0.0) |
-| us30fut | R-NEXIT-EARLY | forward | 80 | 10648 (8755) | 2536 (0.29) | +2730.8 | 57 (3722.7) |
-| us30fut | R-NEXIT-EARLY | forward | 95 | 10648 (8755) | 997 (0.114) | -1518.3 | 7 (1552.5) |
+| us30fut | R-NEXIT-EARLY | forward | 80 | 11160 (9211) | 2607 (0.283) | +1146.3 | 63 (4498.4) |
+| us30fut | R-NEXIT-EARLY | forward | 95 | 11160 (9211) | 1011 (0.11) | -1664.9 | 7 (1552.5) |
 | us30fut | R-NEXIT-FULL | backtest | 80 | 1198 (980) | 234 (0.239) | +433.8 | 0 (0.0) |
 | us30fut | R-NEXIT-FULL | backtest | 95 | 1198 (980) | 118 (0.12) | +113.6 | 0 (0.0) |
-| us30fut | R-NEXIT-FULL | forward | 80 | 11337 (9381) | 2676 (0.285) | +6374.8 | 8 (-1080.0) |
-| us30fut | R-NEXIT-FULL | forward | 95 | 11337 (9381) | 1037 (0.111) | +999.0 | 0 (0.0) |
+| us30fut | R-NEXIT-FULL | forward | 80 | 11919 (9904) | 2753 (0.278) | +5216.4 | 9 (-1119.8) |
+| us30fut | R-NEXIT-FULL | forward | 95 | 11919 (9904) | 1052 (0.106) | +891.5 | 0 (0.0) |
 | us30fut | R-NEXIT-SENT | backtest | 80 | 681 (547) | 149 (0.272) | -970.3 | 7 (40.7) |
 | us30fut | R-NEXIT-SENT | backtest | 95 | 681 (547) | 75 (0.137) | -1221.4 | 0 (0.0) |
-| us30fut | R-NEXIT-SENT | forward | 80 | 6638 (5404) | 1680 (0.311) | +5427.1 | 142 (-10823.9) |
-| us30fut | R-NEXIT-SENT | forward | 95 | 6638 (5404) | 670 (0.124) | +837.1 | 17 (-2503.8) |
+| us30fut | R-NEXIT-SENT | forward | 80 | 6914 (5649) | 1721 (0.305) | +6142.3 | 150 (-11433.4) |
+| us30fut | R-NEXIT-SENT | forward | 95 | 6914 (5649) | 683 (0.121) | +2292.2 | 18 (-2590.7) |
 | us30fut | R-NOTRAIL | backtest | 80 | 185 (164) | 40 (0.244) | -301.4 | 11 (-3443.9) |
 | us30fut | R-NOTRAIL | backtest | 95 | 185 (164) | 18 (0.11) | -182.3 | 5 (-1931.0) |
-| us30fut | R-NOTRAIL | forward | 80 | 1895 (1729) | 446 (0.258) | -11230.2 | 123 (-28192.1) |
-| us30fut | R-NOTRAIL | forward | 95 | 1895 (1729) | 137 (0.079) | -3570.9 | 28 (-9191.2) |
+| us30fut | R-NOTRAIL | forward | 80 | 2013 (1836) | 467 (0.254) | -9337.5 | 130 (-30441.5) |
+| us30fut | R-NOTRAIL | forward | 95 | 2013 (1836) | 146 (0.08) | -1019.3 | 33 (-10950.4) |
 | us30fut | R-OP2 | backtest | 80 | 1028 (862) | 183 (0.212) | -1360.1 | 176 (-287.2) |
 | us30fut | R-OP2 | backtest | 95 | 1028 (862) | 73 (0.085) | -1294.4 | 66 (-352.9) |
-| us30fut | R-OP2 | forward | 80 | 9760 (8411) | 2214 (0.263) | -18.2 | 2203 (-608.7) |
-| us30fut | R-OP2 | forward | 95 | 9760 (8411) | 747 (0.089) | -4899.4 | 743 (4579.2) |
+| us30fut | R-OP2 | forward | 80 | 10435 (9038) | 2289 (0.253) | -447.8 | 2278 (-179.1) |
+| us30fut | R-OP2 | forward | 95 | 10435 (9038) | 763 (0.084) | -4838.5 | 759 (4518.4) |
 
 ## The worst-27 forensic rows (scalp-REF, all zones; lockbox rows DISPLAYED with their zone, never aggregated) — skip-set membership
 
@@ -244,22 +244,22 @@ Engine `ca9b6632a` — OBSERVATIONAL, pre-registered (prereg_vol_pause, register
 | 2026-10-20 14:11:00+00:00 | us30fut | -261.3 | forward | 93.4 | Y | n |
 | 2026-11-04 14:32:00+00:00 | us30fut | -241.8 | forward | 88.6 | Y | n |
 | 2026-10-30 16:45:00+00:00 | nas100fut | -240.1 | forward | 95.3 | Y | Y |
+| 2026-11-09 14:55:00+00:00 | us30fut | -238.3 | forward | 84.7 | Y | n |
 | 2026-10-30 14:50:00+00:00 | us30fut | -235.2 | forward | 88.9 | Y | n |
 | 2026-09-03 14:18:00+00:00 | us30fut | -230.9 | forward | 97.4 | Y | Y |
+| 2026-11-09 15:14:00+00:00 | nas100fut | -222.1 | forward | 82.5 | Y | n |
 | 2026-07-28 13:57:00+00:00 | us30fut | -220.3 | backtest | 85.2 | Y | n |
 | 2026-11-04 14:36:00+00:00 | nas100fut | -213.6 | forward | 86.9 | Y | n |
 | 2026-09-23 14:44:00+00:00 | us30fut | -212.5 | forward | 90.4 | Y | n |
+| 2026-11-13 15:07:00+00:00 | nas100fut | -212.1 | forward | 77.3 | n | n |
 | 2026-10-30 14:52:00+00:00 | nas100fut | -208.6 | forward | 90.6 | Y | n |
 | 2026-11-04 10:19:00+00:00 | us30fut | -206.2 | forward | 79.5 | n | n |
 | 2026-10-16 15:14:00+00:00 | nas100fut | -204.8 | forward | 94.2 | Y | n |
+| 2026-11-10 13:45:00+00:00 | us30fut | -196.9 | forward | 71.1 | n | n |
 | 2026-11-03 13:42:00+00:00 | us30fut | -181.8 | forward | 75.5 | n | n |
 | 2026-11-06 09:17:00+00:00 | ger40fut | -180.4 | forward | 99.1 | Y | Y |
 | 2026-07-31 13:58:00+00:00 | us30fut | -178.9 | backtest | 75.5 | n | n |
 | 2026-08-03 13:46:00+00:00 | us30fut | -177.5 | backtest | 73.9 | n | n |
 | 2026-07-30 13:54:00+00:00 | nas100fut | -177.0 | backtest | 70.1 | n | n |
-| 2026-10-30 13:58:00+00:00 | us30fut | -176.7 | forward | 76.2 | n | n |
-| 2026-07-31 13:53:00+00:00 | nas100fut | -174.3 | backtest | 70.4 | n | n |
-| 2026-08-04 14:47:00+00:00 | nas100fut | -174.0 | lockbox | 68.8 | n | n |
-| 2026-10-26 13:59:00+00:00 | us30fut | -173.7 | forward | 78.5 | n | n |
 
-Skip-set coverage of the forensic: 18/27 at X=80, 10/27 at X=95.
+Skip-set coverage of the forensic: 20/27 at X=80, 10/27 at X=95.
