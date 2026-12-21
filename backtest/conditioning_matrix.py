@@ -130,6 +130,26 @@ class _VATracker:
         return "outside"
 
 
+ROWS_FILE = "conditioning_matrix_rows.csv"
+ROW_COLS = ["instrument", "window", "name", "ts", "dir", "hit_either",
+            "hit_directional"]
+
+
+def cells_from_rows(rows, dims):
+    """Rebuild every cell's n / hits / hits_dir from the row file — the
+    rows-confirm pin (register 152): the matrix and its rows are one
+    count. rows: dicts as written; dims: the dimension column names."""
+    out = {}
+    for r in rows:
+        for dim in dims:
+            k = "|".join((r["name"], r["window"], dim, r[dim]))
+            c = out.setdefault((r["instrument"], k), [0, 0, 0])
+            c[0] += 1
+            c[1] += int(r["hit_either"])
+            c[2] += int(r["hit_directional"])
+    return out
+
+
 def run_instrument(instr):
     cfg = make_cfg({"session_model.extended_hours": True,
                     "session_model.ladder": True,
@@ -155,6 +175,16 @@ def run_instrument(instr):
         return bool(j < len(ep_starts)
                     and ep_starts[j] <= t_ns + 3_600_000_000_000)
     hits_all = np.array([ep_hit(t) for t in ts])
+    # register 152 (sitting 2026-12-21, ruling 1a): the DIRECTIONAL hit
+    # beside the registered either-direction one — an episode in the
+    # fire's own direction begins within the same forward hour
+    ep_dir = {d: np.array(sorted(e["start"].value for e in eps
+                                 if e["dir"] == d)) for d in (1, -1)}
+
+    def ep_hit_dir(t_ns, d):
+        st = ep_dir.get(int(d), np.zeros(0))
+        j = np.searchsorted(st, t_ns, side="left")
+        return bool(j < len(st) and st[j] <= t_ns + 3_600_000_000_000)
     # state arrays per bar
     prof, vat = _Profile(), _VATracker()
     h11 = np.array([prof.feed(x) or "unclassified" for x in b1m],
@@ -254,7 +284,7 @@ def run_instrument(instr):
            "field": {"dims": len(DIMS),
                      "dim_values": {d: sorted(set(map(str, a)))
                                     for d, a in DIMS.items()}},
-           "cells": {}}
+           "cells": {}, "rows": []}
     for w_lo, w_hi, w in ((pd.Timestamp.min.tz_localize("UTC"), boundary,
                            "backtest"),
                           (gl, pd.Timestamp.max.tz_localize("UTC"),
@@ -300,6 +330,10 @@ def run_instrument(instr):
             if i < 0:
                 continue
             h = ep_hit(ts[i])
+            hd = ep_hit_dir(ts[i], f["dir"])
+            row = {"instrument": instr, "window": w, "name": f["name"],
+                   "ts": str(f["ts"]), "dir": int(f["dir"]),
+                   "hit_either": int(h), "hit_directional": int(hd)}
             for dim, arr in DIMS.items():
                 val = arr[i]
                 if dim == "mtf":
@@ -307,11 +341,14 @@ def run_instrument(instr):
                                  int(t15_arr[i]))
                 key = (f["name"], w, dim, str(val))
                 c = out["cells"].setdefault("|".join(key), {
-                    "n": 0, "hits": 0, "fires": [],
+                    "n": 0, "hits": 0, "hits_dir": 0, "fires": [],
                     "state_base_pct": bases.get((dim, val))})
                 c["n"] += 1
                 c["hits"] += int(h)
+                c["hits_dir"] += int(hd)
                 c["fires"].append(f)
+                row[dim] = str(val)
+            out["rows"].append(row)
     # finalize: precision, lift, payoff
     final = {}
     for key, c in out["cells"].items():
@@ -319,6 +356,10 @@ def run_instrument(instr):
         pct = round(100 * c["hits"] / c["n"], 1) if c["n"] else None
         final[key] = {
             "n": c["n"], "hits": c["hits"], "pct": pct,
+            # descriptive: no directional base is computed (register 152)
+            "hits_dir": c["hits_dir"],
+            "pct_dir": (round(100 * c["hits_dir"] / c["n"], 1)
+                        if c["n"] else None),
             "state_base_pct": c["state_base_pct"],
             "lift_pp": (round(pct - c["state_base_pct"], 1)
                         if pct is not None
@@ -382,9 +423,14 @@ def _emit(results, head):
                          f"| {c['fwd_drift_60m_mean_pts']} "
                          f"| {c['n_bars']} |")
         L.append("")
-        L += ["", "| signal | window | dim | state | n | precision "
-              "| state base | lift | payoff net/med |",
-              "|---|---|---|---|---|---|---|---|---|"]
+        L += ["", "Precision and lift are the registered EITHER-direction "
+              "hit against the state's own base. The directional column "
+              "(an episode in the fire's own direction) is descriptive "
+              "— it has no matched base (register 152). Every cell "
+              f"reproduces from `{ROWS_FILE}`.", "",
+              "| signal | window | dim | state | n | precision "
+              "| state base | lift | directional hit | payoff net/med |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
         rows = [(k.split("|"), v) for k, v in res["cells"].items()
                 if not v["unmeasurable"] and v["lift_pp"] is not None]
         rows.sort(key=lambda r: -abs(r[1]["lift_pp"]))
@@ -392,10 +438,11 @@ def _emit(results, head):
             L.append(f"| {name} | {w} | {dim} | {val} | {v['n']} "
                      f"| {v['pct']}% | {v['state_base_pct']}% "
                      f"| {v['lift_pp']:+.1f}pp "
+                     f"| {v['pct_dir']}% "
                      f"| {v['payoff_net']}/{v['payoff_median']} |")
         if len(rows) > 60:
             L.append(f"| … | | | | | | | ({len(rows) - 60} more "
-                     f"measurable cells in the JSON) | |")
+                     f"measurable cells in the JSON) | | |")
         L.append("")
     with open(os.path.join(OUT, "conditioning_matrix.md"), "w") as f:
         f.write("\n".join(L))
@@ -409,13 +456,23 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
                           capture_output=True, text=True).stdout.strip()
-    results = []
+    results, rows = [], []
     for instr in a.instr:
         print(f"# conditioning_matrix: {instr} ...", file=sys.stderr)
         res = run_instrument(instr)
         for c in res["cells"].values():
             c.pop("fires", None)
+        rows += res.pop("rows")
         results.append(res)
+    # register 152: the row file every cell is reproducible from — one
+    # row per graded fire, both hit flags, its value on every dimension
+    import csv
+    cols = ROW_COLS + list(results[0]["field"]["dim_values"]) \
+        if results else ROW_COLS
+    with open(os.path.join(OUT, ROWS_FILE), "w", newline="") as f:
+        wr = csv.DictWriter(f, fieldnames=cols)
+        wr.writeheader()
+        wr.writerows(rows)
     art = {"STAMP": ("OBSERVATIONAL conditioning matrix — pre-registered; "
                      "state-conditioned; never validation"),
            "engine_commit": head, "results": results}

@@ -38,6 +38,7 @@ import subprocess
 import sys
 
 import numpy as np
+from engine.store_loader import sealed_mask
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -106,7 +107,10 @@ def run_instrument(instr, boundary_ns, golive_ns):
                        df["volume"].to_numpy(), ts)
     sess = np.array(sessions_of_index(
         pd.DatetimeIndex(df["time"])), dtype=object)
-    wmask = {"backtest": ts < boundary_ns, "forward": ts >= golive_ns}
+    # register 151 (full scope, ruling 2026-12-21 item 3): sealed bars leave the base
+    _live = ~sealed_mask(ts)
+    wmask = {"backtest": (ts < boundary_ns) & _live,
+             "forward": (ts >= golive_ns) & _live}
     out = {"instrument": instr, "n_bars": int(len(ts)), "cells": {}}
     for w, m in wmask.items():
         for s in sorted(set(sess.tolist())):

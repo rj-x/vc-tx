@@ -16,7 +16,8 @@ import pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
-from engine.store_loader import lockbox_boundary, zones
+from engine.store_loader import (is_sealed, lockbox_boundary,
+                                 sealed_mask, zones)
 from backtest.sessions import sessions_of_index
 from backtest.scoreboard import PROVISIONAL_INSTRS, PROVISIONAL_STAMP
 
@@ -53,11 +54,12 @@ def run_instrument(instr):
     for i, d in enumerate(days):
         w = ("backtest" if sess[d]["open_ts"] < boundary else
              "forward" if sess[d]["open_ts"] >= gl else None)
-        if w is None:
+        # register 151 (full scope, ruling 2026-12-21 item 3): sealed bars leave the base
+        if w is None or is_sealed(sess[d]["open_ts"]):
             continue
         rows[w]["intraday"].append(
             sess[d]["close"] / sess[d]["open"] - 1)
-        if i > 0:
+        if i > 0 and not is_sealed(sess[days[i - 1]]["open_ts"]):
             rows[w]["overnight"].append(
                 sess[d]["open"] / sess[days[i - 1]]["close"] - 1)
 
@@ -69,7 +71,7 @@ def run_instrument(instr):
     for w, lo, hi in (("backtest", pd.Timestamp.min.tz_localize("UTC"),
                        boundary),
                       ("forward", gl, pd.Timestamp.max.tz_localize("UTC"))):
-        m = (idx >= lo) & (idx < hi)
+        m = (idx >= lo) & (idx < hi) & ~sealed_mask(idx)
         per_sess[w] = {s: _dist(ret[m & (ses == s)])
                        for s in ("london", "overlap", "ny_only", "dead",
                                  "asia")}

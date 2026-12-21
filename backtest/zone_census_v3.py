@@ -58,7 +58,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from engine.signal_watch import AGNOSTIC_ROWS, SignalWatch
-from engine.store_loader import (in_lockbox_span, is_sealed,
+from engine.store_loader import (in_lockbox_span, is_sealed, sealed_mask,
                                  lockbox_boundary, zones)
 from backtest.recipes import build_env
 from backtest.scoreboard import (QUALIFYING_ATR_MULT, _replay, build_init,
@@ -274,7 +274,10 @@ def run_instrument(instr, journal):
     boundary, gl = lockbox_boundary(), zones()["go_live"]
     win_of = (lambda t: "backtest" if t < boundary else
               "forward" if t >= gl else None)
-    wmask = {"backtest": ts < boundary.value, "forward": ts >= gl.value}
+    # register 151 (full scope, ruling 2026-12-21 item 3): sealed bars leave the base
+    _live = ~sealed_mask(ts)
+    wmask = {"backtest": (ts < boundary.value) & _live,
+             "forward": (ts >= gl.value) & _live}
     fires = watch.fires + event_derived_fires(engine.narrative.events,
                                               cfg, bars, instr=instr)
     fires = [f for f in fires if f["name"] not in AGNOSTIC_ROWS

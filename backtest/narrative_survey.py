@@ -69,7 +69,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from engine.signal_watch import AGNOSTIC_ROWS, SignalWatch
-from engine.store_loader import is_sealed, lockbox_boundary, zones
+from engine.store_loader import (is_sealed, lockbox_boundary,
+                                 sealed_mask, zones)
 from backtest.conditioning_matrix import quadrant_of
 from backtest.location_census import _Profile
 from backtest.scoreboard import (PROVISIONAL_INSTRS, PROVISIONAL_STAMP,
@@ -297,7 +298,9 @@ def run_instrument(instr):
                 (pd.Timestamp.min.tz_localize("UTC"), boundary,
                  "backtest"),
                 (gl, pd.Timestamp.max.tz_localize("UTC"), "forward")):
-            wmask = (ts >= w_lo.value) & (ts < w_hi.value)
+            # register 151 (full scope, ruling 2026-12-21 item 3): sealed bars leave the base
+            wmask = ((ts >= w_lo.value) & (ts < w_hi.value)
+                     & ~sealed_mask(ts))
             for cls in CLASSES:
                 m = wmask & (bar_class == cls)
                 b = (round(100 * float(hits_all[m].mean()), 1)

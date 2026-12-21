@@ -28,7 +28,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from engine.signal_watch import AGNOSTIC_ROWS, SignalWatch
-from engine.store_loader import is_sealed, lockbox_boundary, zones
+from engine.store_loader import (is_sealed, lockbox_boundary,
+                                 sealed_mask, zones)
 from backtest.scoreboard import (PROVISIONAL_INSTRS, PROVISIONAL_STAMP,
                                  _payoff, _replay, build_moves,
                                  event_derived_fires, make_cfg)
@@ -163,7 +164,8 @@ def run_instrument(instr):
                            "backtest"),
                           (gl, pd.Timestamp.max.tz_localize("UTC"),
                            "forward")):
-        msk = (ts >= w_lo.value) & (ts < w_hi.value)
+        # register 151 (full scope, ruling 2026-12-21 item 3): sealed bars leave the base
+        msk = (ts >= w_lo.value) & (ts < w_hi.value) & ~sealed_mask(ts)
         base = (round(100 * float(np.mean(qual[1][msk] | qual[-1][msk])), 1)
                 if msk.any() else None)
         ev = {"touch_2s": [], "touch_vwap_trending": [],

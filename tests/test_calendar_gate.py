@@ -94,3 +94,32 @@ def test_adp_row_does_not_trip_the_nfp_anchor(tmp_path):
         "2026-10-02T12:15:00Z,USD,High,Non-Farm Employment Change"])
     with pytest.raises(MacroCalendarError):
         load_and_validate(bad, warn_fn=lambda *_a: None)
+
+
+def test_dedup_key_is_date_currency_name_within_five_minutes_register_152():
+    """Operator ruling 2026-12-21 2c: a release re-timed by a minute is
+    one row (the later one kept); a different currency at the same
+    minute and name is a different row; six minutes apart is two rows."""
+    import pandas as pd
+    import macro_fetch as mf
+    rows = [("2026-10-06T12:14:00Z", "USD", "Low", "ADP Weekly", "", "20.0K"),
+            ("2026-10-06T12:15:00Z", "USD", "Low", "ADP Weekly", "", "22.5K"),
+            ("2026-12-04T13:30:00Z", "USD", "High", "Unemployment Rate", "", ""),
+            ("2026-12-04T13:30:00Z", "CAD", "High", "Unemployment Rate", "", ""),
+            ("2026-12-07T09:00:00Z", "EUR", "Low", "Speaks", "", ""),
+            ("2026-12-07T09:06:00Z", "EUR", "Low", "Speaks", "", "")]
+    df = pd.DataFrame(rows, columns=["utc_time", "currency", "impact",
+                                     "name", "forecast", "previous"])
+    out = mf.dedup_rows(df)
+    assert len(out) == 5
+    adp = out[out["name"] == "ADP Weekly"]
+    assert list(adp["utc_time"]) == ["2026-10-06T12:15:00Z"]
+    assert list(adp["previous"]) == ["22.5K"]
+    assert set(out[out["name"] == "Unemployment Rate"]["currency"]) \
+        == {"USD", "CAD"}
+    # a fresh fetch that re-times a row EARLIER still wins (arrival order)
+    fresh = pd.DataFrame([("2026-10-06T12:13:00Z", "USD", "Low",
+                           "ADP Weekly", "", "21.0K")], columns=df.columns)
+    out2 = mf.dedup_rows(pd.concat([out, fresh], ignore_index=True))
+    assert list(out2[out2["name"] == "ADP Weekly"]["utc_time"]) \
+        == ["2026-10-06T12:13:00Z"]

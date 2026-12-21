@@ -6,3 +6,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 *.tmp
+logs/calendar/.last_run.txt
+logs/calendar/launchd.out
+logs/calendar/launchd.err

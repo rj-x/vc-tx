@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL drift census \u2014 descriptive; grading-fairness first; never validation",
-  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
+  "engine_commit": "50a061f2b8253f19830389431edf382150ffdaab",
   "results": [
     {
       "instrument": "uk100fut",
@@ -20,14 +20,14 @@
         },
         "forward": {
           "overnight": {
-            "n": 89,
-            "mean_bps": 3.69,
-            "median_bps": 6.04
+            "n": 78,
+            "mean_bps": 4.96,
+            "median_bps": 9.29
           },
           "intraday": {
-            "n": 89,
-            "mean_bps": -3.96,
-            "median_bps": -3.89
+            "n": 79,
+            "mean_bps": -5.84,
+            "median_bps": -5.57
           }
         }
       },
@@ -61,27 +61,27 @@
         },
         "forward": {
           "london": {
-            "n": 34406,
+            "n": 30506,
             "mean_bps": 0.0,
             "median_bps": 0.0
           },
           "overlap": {
-            "n": 11005,
+            "n": 9805,
             "mean_bps": -0.05,
             "median_bps": 0.0
           },
           "ny_only": {
-            "n": 23872,
-            "mean_bps": 0.0,
+            "n": 21172,
+            "mean_bps": 0.01,
             "median_bps": 0.0
           },
           "dead": {
-            "n": 11012,
+            "n": 10102,
             "mean_bps": 0.04,
             "median_bps": 0.0
           },
           "asia": {
-            "n": 39673,
+            "n": 34877,
             "mean_bps": -0.0,
             "median_bps": 0.0
           }
@@ -106,14 +106,14 @@
         },
         "forward": {
           "overnight": {
-            "n": 90,
-            "mean_bps": 2.35,
-            "median_bps": 4.25
+            "n": 79,
+            "mean_bps": 3.42,
+            "median_bps": 6.17
           },
           "intraday": {
-            "n": 90,
-            "mean_bps": -5.31,
-            "median_bps": -7.33
+            "n": 80,
+            "mean_bps": -6.53,
+            "median_bps": -10.78
           }
         }
       },
@@ -147,27 +147,27 @@
         },
         "forward": {
           "london": {
-            "n": 34800,
+            "n": 30900,
             "mean_bps": 0.01,
             "median_bps": 0.0
           },
           "overlap": {
-            "n": 11125,
-            "mean_bps": -0.07,
+            "n": 9925,
+            "mean_bps": -0.08,
             "median_bps": -0.08
           },
           "ny_only": {
-            "n": 24231,
+            "n": 21531,
             "mean_bps": 0.0,
             "median_bps": 0.0
           },
           "dead": {
-            "n": 10760,
+            "n": 9883,
             "mean_bps": 0.05,
             "median_bps": 0.0
           },
           "asia": {
-            "n": 38803,
+            "n": 34153,
             "mean_bps": -0.01,
             "median_bps": 0.0
           }
@@ -192,14 +192,14 @@
         },
         "forward": {
           "overnight": {
-            "n": 90,
-            "mean_bps": 2.58,
-            "median_bps": 14.47
+            "n": 79,
+            "mean_bps": 7.5,
+            "median_bps": 15.32
           },
           "intraday": {
-            "n": 90,
-            "mean_bps": -8.69,
-            "median_bps": -4.52
+            "n": 80,
+            "mean_bps": -10.2,
+            "median_bps": -6.06
           }
         }
       },
@@ -233,28 +233,28 @@
         },
         "forward": {
           "london": {
-            "n": 34786,
-            "mean_bps": -0.0,
+            "n": 30886,
+            "mean_bps": -0.01,
             "median_bps": 0.0
           },
           "overlap": {
-            "n": 11125,
-            "mean_bps": 0.0,
+            "n": 9925,
+            "mean_bps": -0.03,
             "median_bps": 0.0
           },
           "ny_only": {
-            "n": 23745,
-            "mean_bps": -0.03,
+            "n": 21045,
+            "mean_bps": -0.02,
             "median_bps": -0.03
           },
           "dead": {
-            "n": 13421,
-            "mean_bps": 0.04,
+            "n": 12283,
+            "mean_bps": 0.05,
             "median_bps": 0.0
           },
           "asia": {
-            "n": 40200,
-            "mean_bps": -0.0,
+            "n": 35400,
+            "mean_bps": 0.01,
             "median_bps": 0.0
           }
         }
@@ -278,13 +278,13 @@
         },
         "forward": {
           "overnight": {
-            "n": 90,
-            "mean_bps": 6.34,
-            "median_bps": 1.84
+            "n": 79,
+            "mean_bps": 8.63,
+            "median_bps": -0.97
           },
           "intraday": {
-            "n": 90,
-            "mean_bps": -13.87,
+            "n": 80,
+            "mean_bps": -11.63,
             "median_bps": -4.5
           }
         }
@@ -319,28 +319,28 @@
         },
         "forward": {
           "london": {
-            "n": 34798,
+            "n": 30898,
             "mean_bps": -0.01,
             "median_bps": 0.0
           },
           "overlap": {
-            "n": 11125,
-            "mean_bps": -0.06,
+            "n": 9925,
+            "mean_bps": -0.07,
             "median_bps": 0.0
           },
           "ny_only": {
-            "n": 23745,
-            "mean_bps": -0.02,
+            "n": 21045,
+            "mean_bps": -0.01,
             "median_bps": 0.0
           },
           "dead": {
-            "n": 13380,
-            "mean_bps": 0.04,
+            "n": 12242,
+            "mean_bps": 0.05,
             "median_bps": 0.0
           },
           "asia": {
-            "n": 40198,
-            "mean_bps": 0.0,
+            "n": 35398,
+            "mean_bps": 0.01,
             "median_bps": 0.0
           }
         }

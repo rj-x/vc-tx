@@ -72,14 +72,55 @@ AUTO_MERGE_CCY = ("USD", "GBP", "EUR")
 AUTO_MERGE_LABEL = "/".join(AUTO_MERGE_CCY)
 
 
+DEDUP_TOLERANCE_MIN = 5     # register 152 (operator ruling 2026-12-21 2c)
+
+
+def dedup_rows(df):
+    """Register 152: one row per (UTC date, currency, name) within a
+    5-minute tolerance, keeping the LATER row. The feed re-times some
+    releases by a minute between fetches (ADP Weekly 12:14 -> 12:15), and
+    the old exact-minute key kept both. "Later" is arrival order: rows
+    are read in the order given (the staging file, time-sorted, then the
+    fresh fetch), and a row replaces any kept row of the same date,
+    currency and name within the tolerance. Rows are returned
+    time-sorted."""
+    tol = pd.Timedelta(minutes=DEDUP_TOLERANCE_MIN)
+    t = pd.to_datetime(df["utc_time"], utc=True)
+    kept = {}                   # (date, ccy, name) -> [(ts, position)]
+    for pos, (ts, ccy, name) in enumerate(zip(t, df["currency"],
+                                               df["name"])):
+        slot = kept.setdefault((ts.date(), ccy, name), [])
+        slot[:] = [(k, p) for k, p in slot if abs(ts - k) > tol]
+        slot.append((ts, pos))
+    keep = sorted(p for slot in kept.values() for _k, p in slot)
+    return (df.iloc[keep]
+              .sort_values(["utc_time", "currency", "name"], kind="stable")
+              .reset_index(drop=True))
+
+
 def _pending(live, st):
     """Staged rows the automatic gate owns (High x AUTO_MERGE_CCY) that the
-    live file does not hold, keyed on (utc_time, name)."""
+    live file does not hold. Held = same (utc_time, name), or (register
+    152) the same date, currency and name within the dedup tolerance — a
+    re-timed release is not merged twice."""
     have = set(zip(live["utc_time"], live["name"]))
+    tol = pd.Timedelta(minutes=DEDUP_TOLERANCE_MIN)
+    lt = pd.to_datetime(live["utc_time"], utc=True)
+    near = {}
+    for ts, ccy, name in zip(lt, live["currency"], live["name"]):
+        near.setdefault((ts.date(), ccy, name), []).append(ts)
+
+    def held(u, ccy, n):
+        if (u, n) in have:
+            return True
+        ts = pd.Timestamp(u)
+        return any(abs(ts - k) <= tol
+                   for k in near.get((ts.date(), ccy, n), ()))
     m = ((st["impact"] == AUTO_MERGE_IMPACT)
          & st["currency"].isin(AUTO_MERGE_CCY)
-         & ~pd.Series([(u, n) in have for u, n in
-                       zip(st["utc_time"], st["name"])], index=st.index))
+         & ~pd.Series([held(u, c, n) for u, c, n in
+                       zip(st["utc_time"], st["currency"], st["name"])],
+                      index=st.index))
     return st[m]
 
 
@@ -204,6 +245,13 @@ def main():
         for m in msgs:
             print(m)
         sys.exit(rc)
+    if "--dedup" in sys.argv:           # re-key staging in place, no fetch
+        old = pd.read_csv(STAGING)
+        new = dedup_rows(old)
+        new.to_csv(STAGING, index=False)
+        load_and_validate(STAGING)
+        print(f"dedup: {len(old)} -> {len(new)} staged rows")
+        sys.exit(0)
     if "--merge" in sys.argv:           # merge what is staged, no fetch
         rows = auto_merge()
         print(f"auto-merge: {len(rows)} High {AUTO_MERGE_LABEL} row(s) "
@@ -235,15 +283,14 @@ def main():
                                       "name", "forecast", "previous"])
     print(f"captured {len(new)} (all currencies/impacts)")
 
-    # upsert into staging on (utc_time, name): fresh rows win, prior weeks kept
+    # upsert into staging on (date, currency, name) within 5 minutes
+    # (register 152): fresh rows win, prior weeks kept
     if os.path.exists(STAGING):
         old = pd.read_csv(STAGING)
         merged = pd.concat([old, new], ignore_index=True)
     else:
         merged = new
-    merged = (merged.drop_duplicates(subset=["utc_time", "name"], keep="last")
-                    .sort_values(["utc_time", "currency", "name"], kind="stable")
-                    .reset_index(drop=True))
+    merged = dedup_rows(merged)
     merged.to_csv(STAGING, index=False)
 
     load_and_validate(STAGING)              # same bar as the live calendar

@@ -547,6 +547,9 @@ def main(slugs=(SLUG, "uk100")):
                 "backtest.drift_census", "backtest.excursion_geometry",
                 "backtest.trade_forensics",     # register 84 (after the
                                                 # journal survey)
+                "backtest.fund_stop_census",    # register 153 (Q-FUND
+                                                # Stage 1; reads the
+                                                # enriched journal)
                 "backtest.underwater_census",   # register 87
                 "backtest.capture_study",       # register 88 item 4
                 "backtest.zone_census",         # register 95 item 2

@@ -87,9 +87,11 @@ VERIFIED_EMPTY = (("2026-08-20", "2026-08-22"),)   # calendar log, dated
 # from news cells (the register-104 coverage rule: unverified gaps
 # exclude), until a dated entry in data/macro_releases_log.md moves the
 # span to VERIFIED_EMPTY or supplies its rows
-UNVERIFIED_GAPS = (("2026-11-08", "2026-11-14"),   # feed weeks, unfetched
-                   ("2026-11-29", "2026-12-05"))   # (second hole, found
-#                                                    2026-12-20)
+# register 152 (operator ruling 2026-12-21 2b): the feed weeks 2026-11-08
+# -> 11-14 and 2026-11-29 -> 12-05 are VERIFIED by the operator (staging
+# reviewed; 2026-11-10 US CPI was the m/m pair only) and their rows are
+# live — both exclusions lifted. Empty until the next unverified hole.
+UNVERIFIED_GAPS = ()
 SCALP_ARMS = ("R-SCALP-H" + str(6), "R-SCALP-H" + str(6) + "-REF")
 REACH_REASONS = ("target", "target_gap")
 STOP_REASONS = ("stop", "stop_gap")

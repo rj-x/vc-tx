@@ -112,7 +112,11 @@ def sealed_mask(ts_ns):
     bar-count denominator (a base rate) must drop the same bars its
     numerator drops — filtering fires and episodes alone leaves the
     sealed bars diluting, or leaking into, the base."""
-    ix = pd.DatetimeIndex(pd.to_datetime(np.asarray(ts_ns), utc=True))
+    if isinstance(ts_ns, pd.DatetimeIndex):         # any unit, any zone
+        ix = (ts_ns.tz_localize("UTC") if ts_ns.tz is None
+              else ts_ns.tz_convert("UTC"))
+    else:
+        ix = pd.DatetimeIndex(pd.to_datetime(np.asarray(ts_ns), utc=True))
     m = ((ix >= SEALED_SCHEDULE_START) & ix.month.isin(SEALED_MONTHS)
          & (ix.day <= SEALED_DAYS))
     spent = pd.Index(ix.strftime("%Y-%m")).isin(SPENT_SEALED)

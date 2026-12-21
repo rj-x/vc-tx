@@ -1,0 +1,6 @@
+=== calendar fetch start 2026-12-21T11:40:32Z ===
+fetched https://nfs.faireconomy.media/ff_calendar_thisweek.json: 50 events
+captured 50 (all currencies/impacts)
+Staging: 1737 rows (50 upserted) -> /Users/r.john/git/vc-tx2/data/macro_releases_staging.csv (validated).
+AUTO-MERGE (register 141): 0 High USD/GBP/EUR row(s) -> data/macro_releases.csv (logged in data/macro_releases_log.md); other currencies and tiers stay staged.
+=== calendar fetch done 2026-12-21T11:40:35Z rc=0 ===

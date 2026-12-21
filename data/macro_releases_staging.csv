@@ -606,7 +606,6 @@ utc_time,currency,impact,name,forecast,previous
 2026-10-06T08:30:00Z,GBP,Low,Housing Equity Withdrawal q/q,-11.9B,-12.6B
 2026-10-06T08:30:00Z,GBP,Low,MPC Member Mann Speaks,,
 2026-10-06T09:00:00Z,EUR,Low,Retail Sales m/m,0.2%,-0.6%
-2026-10-06T12:14:00Z,USD,Low,ADP Weekly Employment Change,,20.0K
 2026-10-06T12:15:00Z,USD,Low,ADP Weekly Employment Change,,22.5K
 2026-10-06T12:30:00Z,USD,Low,Trade Balance,-100.8B,-88.6B
 2026-10-06T14:00:00Z,CAD,Medium,Ivey PMI,65.2,64.3
@@ -1457,7 +1456,6 @@ utc_time,currency,impact,name,forecast,previous
 2026-12-04T15:00:00Z,CAD,Low,Ivey PMI,57.5,58.3
 2026-12-04T15:00:00Z,USD,Medium,Prelim UoM Consumer Sentiment,53.4,51.5
 2026-12-04T15:00:00Z,USD,Medium,Prelim UoM Inflation Expectations,,3.7%
-2026-12-07T00:29:00Z,AUD,Low,ANZ Job Advertisements m/m,,2.2%
 2026-12-07T00:30:00Z,AUD,Low,ANZ Job Advertisements m/m,,4.1%
 2026-12-07T05:00:00Z,JPY,Low,Leading Indicators,117.0%,116.4%
 2026-12-07T07:00:00Z,EUR,Low,German Factory Orders m/m,0.9%,4.4%
@@ -1493,7 +1491,6 @@ utc_time,currency,impact,name,forecast,previous
 2026-12-08T07:45:00Z,EUR,Low,French Trade Balance,-6.4B,-7.3B
 2026-12-08T10:02:00Z,GBP,Low,10-y Bond Auction,,5.27|3.4
 2026-12-08T11:00:00Z,USD,Low,NFIB Small Business Index,98.0,97.8
-2026-12-08T13:14:00Z,USD,Low,ADP Weekly Employment Change,,21.0K
 2026-12-08T13:15:00Z,USD,Low,ADP Weekly Employment Change,,16.5K
 2026-12-08T13:30:00Z,USD,Low,Revised Nonfarm Productivity q/q,4.5%,3.6%
 2026-12-08T13:30:00Z,USD,Low,Revised Unit Labor Costs q/q,-1.4%,-0.7%
@@ -1697,10 +1694,12 @@ utc_time,currency,impact,name,forecast,previous
 2026-12-21T11:00:00Z,GBP,Low,CBI Realized Sales,8,9
 2026-12-21T15:00:00Z,EUR,Low,Consumer Confidence,-17,-17
 2026-12-22T00:30:00Z,AUD,Low,Monetary Policy Meeting Minutes,,
+2026-12-22T05:00:00Z,JPY,Low,BOJ Core CPI y/y,,2.3%
 2026-12-22T07:00:00Z,GBP,Low,Current Account,-20.1B,-19.9B
 2026-12-22T07:00:00Z,GBP,Low,Final GDP q/q,0.7%,0.7%
 2026-12-22T07:00:00Z,GBP,Low,Public Sector Net Borrowing,10.9B,17.0B
 2026-12-22T07:00:00Z,GBP,Low,Revised Business Investment q/q,0.4%,0.4%
+2026-12-22T07:02:00Z,CNY,Low,Foreign Direct Investment ytd/y,,-2.4%
 2026-12-22T13:15:00Z,USD,Low,ADP Weekly Employment Change,,1.3K
 2026-12-22T13:30:00Z,CAD,Low,NHPI m/m,-0.1%,-0.2%
 2026-12-22T14:00:00Z,CNY,Low,CB Leading Index m/m,,-0.3%
@@ -1735,4 +1734,5 @@ utc_time,currency,impact,name,forecast,previous
 2026-12-25T07:02:00Z,EUR,Holiday,German Bank Holiday,,
 2026-12-25T07:03:00Z,EUR,Holiday,Italian Bank Holiday,,
 2026-12-25T08:00:00Z,GBP,Holiday,Bank Holiday,,
+2026-12-25T13:00:00Z,CAD,Holiday,Bank Holiday,,
 2026-12-25T13:00:00Z,USD,Holiday,Bank Holiday,,
