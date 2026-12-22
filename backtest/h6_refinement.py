@@ -36,6 +36,7 @@ import argparse
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -70,7 +71,7 @@ def load_rows():
              if r["signal"] != SIGNAL and "(either-dir)" not in r["signal"]]
     enr = {}
     if os.path.exists(ENRICHED):
-        for r in csv.DictReader(open(ENRICHED)):
+        for r in csv.DictReader(open_journal(ENRICHED, __file__)):
             if r["sentence_id"] == SIGNAL and r["variant"] == "R-NOTRAIL":
                 t = pd.Timestamp(r["open_ts"]) - pd.Timedelta(minutes=1)
                 enr[(r["instrument"], t.value)] = r
@@ -332,7 +333,7 @@ def load_scalp_rows():
     out = []
     if not os.path.exists(ENRICHED):
         return out
-    for r in csv.DictReader(open(ENRICHED)):
+    for r in csv.DictReader(open_journal(ENRICHED, __file__)):
         if r["variant"] != SCALP_ARM or in_lockbox_span(r["open_ts"]):
             continue
         t = pd.Timestamp(r["open_ts"])

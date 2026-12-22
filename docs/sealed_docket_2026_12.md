@@ -17,6 +17,13 @@ ledger. Items 1 and 7 were ruled at the sitting of 2026-12-21
 docket's own text says the operator should strike or reword them at
 sign-off. This note changes no item.
 
+**Added 2026-12-22 (register 154), before signature:** item 4's
+yardstick is now built in the generator — each H1 arm's slice cell
+against the 20 B-RANDOM member books (seeds 60–79) under the arm's
+identical management on the slice rows; clearance = the cell's median
+per trade in ATR units minus the member maximum, with a positive
+median. H17–H19 were tagged EXPIRED on 2026-12-22; item 1 reads them.
+
 **Status: DRAFT — not signed, nothing spent.** The window is born sealed
 (register 30) and stays sealed until a registered ruling spends it. A
 window is spent by exactly ONE evaluation; after it the fortnight is

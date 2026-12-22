@@ -72,6 +72,7 @@ import argparse
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -132,7 +133,7 @@ def journal_rows():
     boundary, gl = lockbox_boundary(), zones()["go_live"]
     rel, span = load_calendar()
     out = []
-    for r in csv.DictReader(l for l in open(TRADES_CSV) if not l.startswith("#")):
+    for r in csv.DictReader(l for l in open_journal(TRADES_CSV, __file__) if not l.startswith("#")):
         if in_lockbox_span(r["open_ts"]):
             continue
         t = pd.Timestamp(r["open_ts"])

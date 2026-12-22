@@ -66,6 +66,7 @@ import argparse
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -362,7 +363,7 @@ def run_campaign(camp, fires, A, rung, reentry=True, backoff=None):
 # ---------------------------------------------------------------- main
 
 def load_journal():
-    rows = list(csv.DictReader(l for l in open(TRADES_CSV) if not l.startswith("#")))
+    rows = list(csv.DictReader(l for l in open_journal(TRADES_CSV, __file__) if not l.startswith("#")))
     keep = [r for r in rows if not in_lockbox_span(r["open_ts"])
             and not is_sealed(pd.Timestamp(r["open_ts"]))]
     return rows, keep

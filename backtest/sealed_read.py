@@ -45,6 +45,10 @@ Definitions, each from the September page's own section header:
        store's last day at the read).
   (b4) minimum-volatility gate: the five-point grid's net delta against
        the member band under the identical gate, on the slice.
+  (h1) the H1 harvest arms (December docket item 4): each arm's slice
+       cell against its B-RANDOM member range under identical
+       management — median per trade in ATR units beyond the member
+       maximum, with a positive median (registers 62, 128).
   (b5) R-OP2: top-bucket (atr_pctl >= 95) median degradation against the
        within-stratum label-permutation null, one-sided; candidate at
        >= 3 of 4 legs clearing.
@@ -54,6 +58,7 @@ Nothing here grades, routes or enacts (rows-confirm).
 import argparse
 import csv
 import os
+from backtest.journal_io import open_journal
 import re
 import subprocess
 import sys
@@ -176,7 +181,8 @@ def slice_rows(lo, hi):
 
 def composite_rows(lo, hi, path=TRADES_CSV):
     out = {}
-    for r in csv.DictReader(l for l in open(path) if not l.startswith("#")):
+    for r in csv.DictReader(l for l in open_journal(path, __file__)
+                            if not l.startswith("#")):
         if r["sentence_id"] not in COMPOSITES \
                 or in_lockbox_span(r["open_ts"]) \
                 or not in_slice(r["open_ts"], lo, hi):
@@ -231,6 +237,92 @@ def member_slices(instr, lo, hi):
                 deltas[g].append(round(agg[g], 1))
         out[arm] = {"nets": nets, "deltas": deltas}
     return out
+
+
+def h1_arm_names():
+    from backtest.recipes import RECIPE_SET_VERSION, RECIPE_SETS
+    return tuple(sorted(v for v in RECIPE_SETS[RECIPE_SET_VERSION]
+                        if v.startswith(H1_PREFIX)))
+
+
+def h1_member_slices(instr, lo, hi):
+    """Docket item 4's yardstick (register 154, ruling 5): the B-RANDOM
+    member range for each H1 harvest arm, in the registered band shape
+    (register 62, as the trade layer builds its floors) — the 20 member
+    books (seeds 60-79) replayed under the arm's IDENTICAL management,
+    kept to the slice; per member, its slice net and its median per
+    trade in ATR(15M)-at-entry units. One replay per leg."""
+    from backtest.recipes import (RECIPE_SET_VERSION, RECIPE_SETS,
+                                  simulate, specialize)
+    from backtest.signal_points import baseline_fires
+    from backtest.underwater_census import build_instrument
+    A = build_instrument(instr)
+    env = A["env"]
+    # R-H1-KNIFE's early-exit stage reads the 1M trend-flip stream; the
+    # trade layer's own convention, mirrored (register 128)
+    flips, prev = [], 0
+    for e in A["engine_events"]:
+        if e["type"] == "PHASE_EVAL" and e.get("tf") == "1min":
+            t = e.get("trend", 0)
+            if t != prev and t != 0:
+                flips.append((pd.Timestamp(e["ts"]).value, t))
+            prev = t
+    narr = dict(getattr(env, "narr", None) or {})
+    narr["trend_flip"] = sorted(flips)
+    env.narr = narr
+    members = baseline_fires(env, A["engine_events"])["B-RANDOM"]
+    out = {}
+    for arm in h1_arm_names():
+        recipe = specialize(RECIPE_SETS[RECIPE_SET_VERSION][arm], instr)
+        nets, meds, ns = [], [], []
+        for mf in members:
+            pts, units = [], []
+            for t in simulate(mf, env, recipe, A["spread"]):
+                if in_lockbox_span(t["entry_ts"]) \
+                        or not in_slice(t["entry_ts"], lo, hi):
+                    continue
+                pts.append(float(t["pts"]))
+                a = env.atr_at("15min", pd.Timestamp(t["entry_ts"]).value)
+                if a:
+                    units.append(float(t["pts"]) / a)
+            ns.append(len(pts))
+            nets.append(round(sum(pts), 1))
+            if units:
+                meds.append(round(float(np.median(units)), 3))
+        out[arm] = {"n": ns, "nets": nets, "med_atr": meds}
+    return out
+
+
+def h1_cells(lo, hi, path=TRADES_CSV):
+    """The H1 arms' slice rows with ATR at entry (distinct paths)."""
+    by, seen = {}, set()
+    for r in csv.DictReader(l for l in open_journal(path, __file__)
+                            if not l.startswith("#")):
+        if not r["variant"].startswith(H1_PREFIX) \
+                or r["instrument"] not in LEGS \
+                or in_lockbox_span(r["open_ts"]) \
+                or not in_slice(r["open_ts"], lo, hi):
+            continue
+        key = (r["variant"], r["instrument"])
+        c = by.setdefault(key, {"n": 0, "pts": [], "units": []})
+        c["n"] += 1
+        path_key = (key, r["open_ts"], r["direction"], r["points"])
+        if path_key in seen:
+            continue
+        seen.add(path_key)
+        c["pts"].append(float(r["points"]))
+        if r["atr_entry"] not in ("", "None") and float(r["atr_entry"]):
+            c["units"].append(float(r["points"]) / float(r["atr_entry"]))
+    return by
+
+
+def _rng(v, fmt):
+    if not v:
+        return "—"
+    med = float(np.median(v))
+    if fmt == "d":
+        return f"{min(v)} / {med:g} / {max(v)}"
+    return f"{format(min(v), fmt)} / {format(med, fmt)} / {format(max(v), fmt)}"
 
 
 # ---- sections: each returns markdown lines -------------------------------
@@ -411,21 +503,50 @@ def sec_track(ctx):
 
 
 def sec_h1_arms(ctx):
-    L = ["Slice rows only. The doctrine-axis grade (register 62: "
-         "initiation lift, positive median per trade, clearance beyond "
-         "the matched baseline's full member range) is read at the "
-         "sitting from the trade layer's floors — this section does not "
-         "compute a slice-specific member range.", "",
-         "| variant | leg | n (distinct) | net | median | win |",
-         "|---|---|---|---|---|---|"]
-    by = {}
-    for r in ctx["rows"]:
-        if r["variant"].startswith(H1_PREFIX):
-            by.setdefault((r["variant"], r["instrument"]), []).append(r)
-    for (var, leg) in sorted(by):
-        c = vr.cell(by[(var, leg)])
-        L.append(f"| {var} | {leg} | {c['n']} ({c['n_distinct']}) "
-                 f"| {c['net']:+.1f} | {c['median']} | {c['win_rate']} |")
+    L = ["Yardstick (register 128, on register 62's doctrine axis): "
+         "positive median per trade, and clearance beyond the matched "
+         "baseline's FULL member range. The band is the registered "
+         "shape: the 20 B-RANDOM member books (seeds 60-79) replayed "
+         "under the arm's identical management on the slice; clearance "
+         "= the cell's median per trade in ATR units minus the member "
+         "MAXIMUM. Initiation lift, the axis's third leg, is a signal "
+         "statistic read from the scoreboard at the sitting — not a "
+         "slice quantity, not computed here.", "",
+         "| arm | leg | n (distinct) | net | median | median (xATR) "
+         "| member n [min/med/max] | member net [min/med/max] "
+         "| member median xATR [min/med/max] | clearance (xATR) "
+         "| clears |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+    cells = h1_cells(ctx["lo"], ctx["hi"])
+    cleared = total = 0
+    for arm in h1_arm_names():
+        for leg in LEGS:
+            c = cells.get((arm, leg))
+            m = ctx["h1_members"](leg)[arm]
+            if not c or not c["pts"]:
+                L.append(f"| {arm} | {leg} | 0 (0) | — | — | — "
+                         f"| {_rng(m['n'], 'd')} | {_rng(m['nets'], '+.1f')} "
+                         f"| {_rng(m['med_atr'], '+.3f')} | — | no rows |")
+                continue
+            med = float(np.median(c["pts"]))
+            mu = float(np.median(c["units"])) if c["units"] else None
+            total += 1
+            if mu is None or not m["med_atr"]:
+                clr, ok = "—", "not measurable"
+            else:
+                d = mu - max(m["med_atr"])
+                clr = f"{d:+.3f}"
+                good = d > 0 and med > 0
+                cleared += good
+                ok = "YES" if good else "no"
+            L.append(
+                f"| {arm} | {leg} | {c['n']} ({len(c['pts'])}) "
+                f"| {sum(c['pts']):+.1f} | {med:.2f} "
+                f"| {'—' if mu is None else format(mu, '+.3f')} "
+                f"| {_rng(m['n'], 'd')} | {_rng(m['nets'], '+.1f')} "
+                f"| {_rng(m['med_atr'], '+.3f')} | {clr} | {ok} |")
+    L += ["", f"Cells with a positive median AND clearance beyond the "
+          f"member maximum: {cleared} of {total}. A count for the "
+          "sitting, not a grade."]
     return L
 
 
@@ -466,7 +587,8 @@ SECTIONS = {"clause3": ("Narrative doctrine — clause 3", sec_clause3),
             "q_bevol": ("Q-BEVOL", sec_q_bevol)}
 
 
-def build(window, docket_path, members_fn=None, through=None):
+def build(window, docket_path, members_fn=None, through=None,
+          h1_members_fn=None):
     lo, hi = window_span(window)
     refuse_unless_spent(lo, hi)
     # the WATCH section's forward clock runs to `through` (default: the
@@ -485,8 +607,15 @@ def build(window, docket_path, members_fn=None, through=None):
             print(f"# sealed_read members: {leg} ...", file=sys.stderr)
             cache[leg] = (members_fn or member_slices)(leg, lo, hi)
         return cache[leg]
+    h1_cache = {}
+
+    def h1_members(leg):
+        if leg not in h1_cache:
+            print(f"# sealed_read H1 members: {leg} ...", file=sys.stderr)
+            h1_cache[leg] = (h1_members_fn or h1_member_slices)(leg, lo, hi)
+        return h1_cache[leg]
     ctx = {"lo": lo, "hi": hi, "rows": rows, "members": members,
-           "through": through}
+           "h1_members": h1_members, "through": through}
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
                           capture_output=True, text=True).stdout.strip()
     last = (hi - pd.Timedelta(days=1)).date()

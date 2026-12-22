@@ -117,3 +117,38 @@ def test_the_page_header_states_every_seed_it_draws_on():
     assert "0..99 (100 seeds)" in line
     assert line.count("NULL_SEEDS") == 2 and "BASELINE_SEEDS" in line
     assert sr._span([3, 5, 8]) == "3, 5, 8"
+
+
+def test_h1_arms_grade_against_the_member_maximum_register_154(tmp_path):
+    """Docket item 4: clearance = cell median (xATR) minus the member
+    MAXIMUM, and a cell clears only with a positive median too."""
+    arm = sr.h1_arm_names()[0]
+    assert all(a.startswith("R-H1-") for a in sr.h1_arm_names())
+    assert len(sr.h1_arm_names()) == 5
+    j = tmp_path / "trades.csv"
+    hdr = ("instrument,variant,open_ts,direction,points,atr_entry\n")
+    rows = "".join(f"uk100fut,{arm},2026-09-0{d} 08:00:00+00:00,1,{p},10\n"
+                   for d, p in ((2, 6.0), (3, 4.0), (4, -1.0)))
+    rows += f"uk100fut,{arm},2026-09-02 08:00:00+00:00,1,6.0,10\n"   # dup
+    rows += f"uk100fut,{arm},2026-09-20 08:00:00+00:00,1,99,10\n"    # out
+    j.write_text("# header\n" + hdr + rows)
+    lo, hi = sr.window_span("2026-09")
+    cells = sr.h1_cells(lo, hi, str(j))
+    c = cells[(arm, "uk100fut")]
+    assert c["n"] == 4 and c["pts"] == [6.0, 4.0, -1.0]      # distinct
+    orig = sr.h1_cells
+    sr.h1_cells = lambda lo_, hi_: cells
+    try:
+        def mem(mx):
+            return lambda leg: {a: {"n": [3, 4], "nets": [-5.0, 2.0],
+                                    "med_atr": [-0.2, mx]}
+                                for a in sr.h1_arm_names()}
+        L = sr.sec_h1_arms({"lo": lo, "hi": hi, "h1_members": mem(0.1)})
+        row = [x for x in L if x.startswith(f"| {arm} | uk100fut")][0]
+        assert "| +9.0 | 4.00 | +0.400 |" in row          # median 4 pts
+        assert row.endswith("| +0.300 | YES |")           # 0.4 - 0.1
+        L = sr.sec_h1_arms({"lo": lo, "hi": hi, "h1_members": mem(0.5)})
+        row = [x for x in L if x.startswith(f"| {arm} | uk100fut")][0]
+        assert row.endswith("| -0.100 | no |")
+    finally:
+        sr.h1_cells = orig

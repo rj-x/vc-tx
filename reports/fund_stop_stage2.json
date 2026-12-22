@@ -1,0 +1,328 @@
+{
+ "STAMP": "DESCRIPTIVE ONLY \u2014 Q-FUND Stage 2, one cell (register 154); 12 trades, below the 45-row floor; no grade; nothing proposes",
+ "cell": "us30fut|R-NOTRAIL|forward",
+ "size_atr_pct": 10,
+ "rung": 50,
+ "fund_stop_atr": 5.0,
+ "fund_notional": 100000,
+ "rows": [
+  {
+   "key": [
+    "S0-H10",
+    "2026-10-14 08:37:00+00:00",
+    1
+   ],
+   "registered": {
+    "sentence": "S0-H10",
+    "entry_ts": "2026-10-14 08:38:00+00:00",
+    "exit_ts": "2026-10-14 12:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -93.94,
+    "atr": 36.535714285714285,
+    "mae_atr": 5.72,
+    "pts_atr": -2.571,
+    "fund_pct": -25.7
+   },
+   "fund": null
+  },
+  {
+   "key": [
+    "S0-H10",
+    "2026-11-10 04:46:00+00:00",
+    1
+   ],
+   "registered": {
+    "sentence": "S0-H10",
+    "entry_ts": "2026-11-10 04:47:00+00:00",
+    "exit_ts": "2026-11-10 13:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -101.35,
+    "atr": 39.5,
+    "mae_atr": 5.673,
+    "pts_atr": -2.566,
+    "fund_pct": -25.7
+   },
+   "fund": null
+  },
+  {
+   "key": [
+    "S0-H11",
+    "2026-09-03 11:08:00+00:00",
+    -1
+   ],
+   "registered": {
+    "sentence": "S0-H11",
+    "entry_ts": "2026-09-03 11:09:00+00:00",
+    "exit_ts": "2026-09-03 12:31:00+00:00",
+    "dir": -1,
+    "reason": "stop",
+    "pts": -106.35,
+    "atr": 41.5,
+    "mae_atr": 5.419,
+    "pts_atr": -2.563,
+    "fund_pct": -25.6
+   },
+   "fund": null
+  },
+  {
+   "key": [
+    "S0-H14",
+    "2026-10-02 12:03:00+00:00",
+    -1
+   ],
+   "registered": {
+    "sentence": "S0-H14",
+    "entry_ts": "2026-10-02 12:04:00+00:00",
+    "exit_ts": "2026-10-02 12:31:00+00:00",
+    "dir": -1,
+    "reason": "stop",
+    "pts": -125.37,
+    "atr": 49.107142857142854,
+    "mae_atr": 6.209,
+    "pts_atr": -2.553,
+    "fund_pct": -25.5
+   },
+   "fund": {
+    "sentence": "S0-H14",
+    "entry_ts": "2026-10-02 12:04:00+00:00",
+    "exit_ts": "2026-10-02 12:31:00+00:00",
+    "dir": -1,
+    "reason": "stop",
+    "pts": -248.14,
+    "atr": 49.107142857142854,
+    "mae_atr": 6.209,
+    "pts_atr": -5.053,
+    "fund_pct": -50.5
+   }
+  },
+  {
+   "key": [
+    "S0-H14",
+    "2026-10-14 08:34:00+00:00",
+    1
+   ],
+   "registered": {
+    "sentence": "S0-H14",
+    "entry_ts": "2026-10-14 08:35:00+00:00",
+    "exit_ts": "2026-10-14 12:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -93.94,
+    "atr": 36.535714285714285,
+    "mae_atr": 5.816,
+    "pts_atr": -2.571,
+    "fund_pct": -25.7
+   },
+   "fund": null
+  },
+  {
+   "key": [
+    "S0-H18",
+    "2026-11-10 03:55:00+00:00",
+    1
+   ],
+   "registered": {
+    "sentence": "S0-H18",
+    "entry_ts": "2026-11-10 03:56:00+00:00",
+    "exit_ts": "2026-11-10 13:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -105.14,
+    "atr": 41.014285714285506,
+    "mae_atr": 5.208,
+    "pts_atr": -2.563,
+    "fund_pct": -25.6
+   },
+   "fund": {
+    "sentence": "S0-H18",
+    "entry_ts": "2026-11-10 03:56:00+00:00",
+    "exit_ts": "2026-11-10 13:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -207.67,
+    "atr": 41.014285714285506,
+    "mae_atr": 5.208,
+    "pts_atr": -5.063,
+    "fund_pct": -50.6
+   }
+  },
+  {
+   "key": [
+    "S0-H19",
+    "2026-10-02 08:04:00+00:00",
+    -1
+   ],
+   "registered": {
+    "sentence": "S0-H19",
+    "entry_ts": "2026-10-02 08:05:00+00:00",
+    "exit_ts": "2026-10-02 12:31:00+00:00",
+    "dir": -1,
+    "reason": "stop",
+    "pts": -125.72,
+    "atr": 49.25,
+    "mae_atr": 6.435,
+    "pts_atr": -2.553,
+    "fund_pct": -25.5
+   },
+   "fund": null
+  },
+  {
+   "key": [
+    "S0-H20",
+    "2026-11-10 04:23:00+00:00",
+    1
+   ],
+   "registered": {
+    "sentence": "S0-H20",
+    "entry_ts": "2026-11-10 04:24:00+00:00",
+    "exit_ts": "2026-11-10 13:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -105.47,
+    "atr": 41.1499999999999,
+    "mae_atr": 6.114,
+    "pts_atr": -2.563,
+    "fund_pct": -25.6
+   },
+   "fund": {
+    "sentence": "S0-H20",
+    "entry_ts": "2026-11-10 04:24:00+00:00",
+    "exit_ts": "2026-11-10 13:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -208.35,
+    "atr": 41.1499999999999,
+    "mae_atr": 6.114,
+    "pts_atr": -5.063,
+    "fund_pct": -50.6
+   }
+  },
+  {
+   "key": [
+    "S0-H6",
+    "2026-09-03 08:03:00+00:00",
+    -1
+   ],
+   "registered": {
+    "sentence": "S0-H6",
+    "entry_ts": "2026-09-03 08:04:00+00:00",
+    "exit_ts": "2026-09-03 12:31:00+00:00",
+    "dir": -1,
+    "reason": "stop",
+    "pts": -95.55,
+    "atr": 37.17857142857143,
+    "mae_atr": 5.215,
+    "pts_atr": -2.57,
+    "fund_pct": -25.7
+   },
+   "fund": {
+    "sentence": "S0-H6",
+    "entry_ts": "2026-09-03 08:04:00+00:00",
+    "exit_ts": "2026-09-03 12:31:00+00:00",
+    "dir": -1,
+    "reason": "stop",
+    "pts": -188.49,
+    "atr": 37.17857142857143,
+    "mae_atr": 5.215,
+    "pts_atr": -5.07,
+    "fund_pct": -50.7
+   }
+  },
+  {
+   "key": [
+    "S0-H6",
+    "2026-10-02 08:13:00+00:00",
+    -1
+   ],
+   "registered": {
+    "sentence": "S0-H6",
+    "entry_ts": "2026-10-02 08:14:00+00:00",
+    "exit_ts": "2026-10-02 12:31:00+00:00",
+    "dir": -1,
+    "reason": "stop",
+    "pts": -125.72,
+    "atr": 49.25,
+    "mae_atr": 5.561,
+    "pts_atr": -2.553,
+    "fund_pct": -25.5
+   },
+   "fund": null
+  },
+  {
+   "key": [
+    "S0-H7",
+    "2026-09-04 12:02:00+00:00",
+    1
+   ],
+   "registered": {
+    "sentence": "S0-H7",
+    "entry_ts": "2026-09-04 12:03:00+00:00",
+    "exit_ts": "2026-09-04 12:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -71.6,
+    "atr": 27.600000000000104,
+    "mae_atr": 5.489,
+    "pts_atr": -2.594,
+    "fund_pct": -25.9
+   },
+   "fund": {
+    "sentence": "S0-H7",
+    "entry_ts": "2026-09-04 12:03:00+00:00",
+    "exit_ts": "2026-09-04 12:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -140.6,
+    "atr": 27.600000000000104,
+    "mae_atr": 5.489,
+    "pts_atr": -5.094,
+    "fund_pct": -50.9
+   }
+  },
+  {
+   "key": [
+    "S0-H9",
+    "2026-09-04 08:30:00+00:00",
+    1
+   ],
+   "registered": {
+    "sentence": "S0-H9",
+    "entry_ts": "2026-09-04 08:31:00+00:00",
+    "exit_ts": "2026-09-04 12:31:00+00:00",
+    "dir": 1,
+    "reason": "stop",
+    "pts": -66.62,
+    "atr": 25.607142857142858,
+    "mae_atr": 6.893,
+    "pts_atr": -2.602,
+    "fund_pct": -26.0
+   },
+   "fund": null
+  }
+ ],
+ "arm": {
+  "registered": {
+   "n": 2400,
+   "n_distinct": 2194,
+   "net_pts": 11704.5,
+   "net_fund_pct": -1133.9,
+   "median_pts": -82.44,
+   "win_rate": 0.304,
+   "worst_fund_pct": -49.4,
+   "stops": 1426
+  },
+  "fund": {
+   "n": 1769,
+   "n_distinct": 1622,
+   "net_pts": 34598.4,
+   "net_fund_pct": 4855.7,
+   "median_pts": -61.1,
+   "win_rate": 0.419,
+   "worst_fund_pct": -51.8,
+   "stops": 687
+  }
+ },
+ "engine_commit": "311a5d41434d077bf08b9ce2137109cfd1412f38"
+}

@@ -19,6 +19,7 @@ campaign: run by hand before a sitting
 """
 
 import csv
+from backtest.journal_io import JOURNAL_FILES, record
 import json
 import os
 import re
@@ -38,6 +39,8 @@ VALIDATED = {"uk100fut": "2026-08-17", "nas100fut": "2026-08-25",
 
 
 def _rows(name):
+    if name in JOURNAL_FILES:
+        record(os.path.join(ROOT, "reports", name), __file__)
     with open(os.path.join(ROOT, "reports", name)) as f:
         return list(csv.DictReader(l for l in f if not l.startswith("#")))
 

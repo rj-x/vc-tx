@@ -47,6 +47,7 @@ import argparse
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -906,7 +907,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
                           capture_output=True, text=True).stdout.strip()
-    journal = list(csv.DictReader(l for l in open(TRADES_CSV) if not l.startswith("#")))
+    journal = list(csv.DictReader(l for l in open_journal(TRADES_CSV, __file__) if not l.startswith("#")))
     boundary, gl = lockbox_boundary(), zones()["go_live"]
     from backtest.event_clock import load_calendar
     calendar = load_calendar()          # register 124: spans_high_event

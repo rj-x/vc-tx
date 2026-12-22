@@ -672,6 +672,16 @@ for walk-forward.
     anchor, first qualifying sequel consumes it.
 - **Status:** **signal-live** (statistic shape at mint: cross-window
   consistency, field-priced).
+- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154) — the
+  kill-discipline tag set's terminal tag (docs/EXPLORATION_PROGRAM.md
+  §0.6): built and measured; failed its own floors. The composite read
+  deeply negative at scale on the doctrine's named arbiter window
+  (register 138 b1), and clause 3 fired on it (register 152). It
+  re-opens only by re-registration on new evidence. MECHANICS,
+  UNCHANGED AND FLAGGED: the Status line above stays `signal-live`
+  because the row still emits — the journal's sentence arms, R-NEXIT-SENT
+  among them, consume the composite's fires, and retiring the row
+  would change the journal. Whether the row is retired is not ruled.
 - **Latest review:** rows begin at the next run.
 
 ## H18
@@ -688,6 +698,16 @@ for walk-forward.
     traversal direction.
 - **Status:** **signal-live** (statistic shape at mint: cross-window
   consistency, field-priced).
+- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154) — the
+  kill-discipline tag set's terminal tag (docs/EXPLORATION_PROGRAM.md
+  §0.6): built and measured; failed its own floors. The composite read
+  deeply negative at scale on the doctrine's named arbiter window
+  (register 138 b1), and clause 3 fired on it (register 152). It
+  re-opens only by re-registration on new evidence. MECHANICS,
+  UNCHANGED AND FLAGGED: the Status line above stays `signal-live`
+  because the row still emits — the journal's sentence arms, R-NEXIT-SENT
+  among them, consume the composite's fires, and retiring the row
+  would change the journal. Whether the row is retired is not ruled.
 - **Latest review:** rows begin at the next run.
 
 ## H19
@@ -742,6 +762,16 @@ for walk-forward.
 - **Status:** **signal-live** (statistic shape at mint: cross-window
   consistency of a NEGATIVE, field-priced; suppression grading reads
   negative anchor-claim lift as the sentence winning).
+- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154) — the
+  kill-discipline tag set's terminal tag (docs/EXPLORATION_PROGRAM.md
+  §0.6): built and measured; failed its own floors. The composite read
+  deeply negative at scale on the doctrine's named arbiter window
+  (register 138 b1), and clause 3 fired on it (register 152). It
+  re-opens only by re-registration on new evidence. MECHANICS,
+  UNCHANGED AND FLAGGED: the Status line above stays `signal-live`
+  because the row still emits — the journal's sentence arms, R-NEXIT-SENT
+  among them, consume the composite's fires, and retiring the row
+  would change the journal. Whether the row is retired is not ruled.
 - **Latest review:** rows begin at the next run.
 
 ## H20

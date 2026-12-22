@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](docs/GLOSSARY.md).
 
-Engine `5d7597d83` — emission 2026-12-22; previous 2026-12-20. AN INDEX, NEVER EVIDENCE (register 109): nothing gains evidential status by appearing here — every line points at a stamped artifact and carries that artifact's own statistic, n and null. Statistic shapes are the sources' (74-B). Ages are weeks since first appearance in this ledger (founding emission = 0). Ex-lockbox throughout (the sources are). Nothing advances from this page.
+Engine `311a5d414` — emission 2026-12-22; previous 2026-12-20. AN INDEX, NEVER EVIDENCE (register 109): nothing gains evidential status by appearing here — every line points at a stamped artifact and carries that artifact's own statistic, n and null. Statistic shapes are the sources' (74-B). Ages are weeks since first appearance in this ledger (founding emission = 0). Ex-lockbox throughout (the sources are). Nothing advances from this page.
 
 ## A. Cells clearing a null on this emission (323)
 
@@ -573,7 +573,18 @@ Forensics WATCH list (reports/forensics/; thin cells tracked to measurability):
 
 ## E. DELTA since 2026-12-20
 
-- RE-BASED at register 140 (operator ruling 2026-11-28, register 148): the 2026-11-17 emission was the first on native-zone slots, and it also carried a longer tape and calendar. Against 2026-11-09 it reads **re-based** — 81 keys entered, 34 left, 234 carried — never crossed/died. Every slot-keyed cell (event-clock auction cells; per-market WATCH and pool cells) restarted its emission clock there: 3 of 6 emissions on the native clock; 146 slot-keyed keys clear today.
+- RE-BASED at register 140 (operator ruling 2026-11-28, register 148): the 2026-11-17 emission was the first on native-zone slots, and it also carried a longer tape and calendar. Against 2026-11-09 it reads **re-based** — 81 keys entered, 34 left, 234 carried — never crossed/died. Every slot-keyed cell (event-clock auction cells; per-market WATCH and pool cells) restarted its emission clock there; 146 slot-keyed keys clear today.
+- THE NATIVE EMISSION CLOCK (register 154, rule 1): an emission counts only when its inputs hold tape absent from the last counted emission; a same-tape re-run does not count. The house rule is 6.
+
+| family | counted | emission | tape through | counts? | why |
+|---|---|---|---|---|---|
+| read the campaign's own journal | 2 of 6 | 2026-11-17 | 2026-11-13 | yes | new tape |
+| read the campaign's own journal | 2 of 6 | 2026-12-20 | 2026-12-18 | yes | new tape |
+| read the campaign's own journal | 2 of 6 | 2026-12-22 | 2026-12-18 | NO | same tape as the last counted emission |
+| vol regime, vol pause, open pause, vol floor, stress organ | 2 of 6 | 2026-11-17 | — | NO | stale journal or no tape stamp |
+| vol regime, vol pause, open pause, vol floor, stress organ | 2 of 6 | 2026-12-20 | 2026-11-13 | yes | new tape |
+| vol regime, vol pause, open pause, vol floor, stress organ | 2 of 6 | 2026-12-22 | 2026-12-18 | yes | new tape |
+
 - CROSSED (clearing now, not last emission): 3 — event:R-H1-DELAY3|close30|nas100fut; event:R-NOTRAIL|open15|us30fut; vol:R-H1-KNIFE|vol>=95|us30fut
 - AGED (clearing both emissions): 320 — anatomy:4h|D|forward|loud_rate; anatomy:4h|D|forward|narrow_loud_share; anatomy:4h|D|forward|nd_rate; anatomy:4h|D|forward|ns_rate; anatomy:4h|D|forward|rel_volume_median; anatomy:4h|D|forward|svol15_median; anatomy:4h|D|forward|svol_sess_median; anatomy:4h|S|forward|loud_rate; anatomy:4h|S|forward|narrow_loud_share; anatomy:4h|S|forward|nd_rate; anatomy:4h|S|forward|rel_volume_median; anatomy:4h|S|forward|spread_pctile_median; anatomy:4h|S|forward|svol15_median; anatomy:4h|S|forward|svol_sess_median; census:ger40fut|backtest|S0-H11; census:ger40fut|backtest|S0-H20; census:ger40fut|backtest|S0-H6; census:ger40fut|forward|S0-H6; census:nas100fut|backtest|S0-H20; census:nas100fut|backtest|S0-H6; census:nas100fut|forward|S0-H20; census:nas100fut|forward|S0-H6; census:uk100fut|backtest|S0-H20; census:uk100fut|backtest|S0-H6; census:uk100fut|forward|S0-H20; … (+295 more, in insights.json)
 - DIED (cleared last emission, not now): 10 — event:R-NEXIT-EARLY|news30:cross|nas100fut; event:R-SCALP-H6|held:high|us30fut; survey:us30fut|S0-H20|15|backtest|effortless-same; survey:us30fut|S0-H20|15|forward|effortless-same; survey:us30fut|S0-H20|5|backtest|effortless-same; survey:us30fut|S0-H20|5|forward|effortless-same; survey:us30fut|S0-H2|15|backtest|opposing; survey:us30fut|S0-H2|15|forward|opposing; survey:us30fut|S0-H2|5|backtest|opposing; survey:us30fut|S0-H2|5|forward|opposing

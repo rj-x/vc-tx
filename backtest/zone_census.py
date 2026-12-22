@@ -45,6 +45,7 @@ import argparse
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -547,7 +548,7 @@ def main():
         _emit(art["results"], art["engine_commit"])
         print(f"zone census md re-emitted from JSON -> {OUT}")
         return
-    journal = list(csv.DictReader(l for l in open(TRADES_CSV) if not l.startswith("#")))
+    journal = list(csv.DictReader(l for l in open_journal(TRADES_CSV, __file__) if not l.startswith("#")))
     results = []
     for instr in a.instr:
         print(f"# zone_census: {instr} ...", file=sys.stderr)

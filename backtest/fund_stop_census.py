@@ -29,6 +29,7 @@ never needed".
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 
 import numpy as np
@@ -82,7 +83,7 @@ def journal():
     window); distinct paths (register 113). Returns (cells, excluded)."""
     boundary, gl = lockbox_boundary(), zones()["go_live"]
     cells, raw, excluded, seen = {}, {}, {}, set()
-    for r in csv.DictReader(l for l in open(ENRICHED)
+    for r in csv.DictReader(l for l in open_journal(ENRICHED, __file__)
                             if not l.startswith("#")):
         if r["instrument"] not in LEGS or r["in_lockbox_span"] == "True":
             continue

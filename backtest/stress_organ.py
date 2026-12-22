@@ -47,6 +47,7 @@ import csv
 import functools
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -219,7 +220,7 @@ def scalp_split(rows, states):
 
 def journal_scalp_rows():
     out = []
-    for r in csv.DictReader(l for l in open(TRADES_CSV)
+    for r in csv.DictReader(l for l in open_journal(TRADES_CSV, __file__)
                             if not l.startswith("#")):
         if r["variant"] not in SCALP_ARMS:
             continue

@@ -41,6 +41,7 @@ import argparse
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -118,7 +119,7 @@ def journal_rows():
     boundary, gl = lockbox_boundary(), zones()["go_live"]
     pctls = {i: day_open_pctl(i) for i in INSTRUMENTS}
     out = []
-    for r in csv.DictReader(l for l in open(TRADES_CSV)
+    for r in csv.DictReader(l for l in open_journal(TRADES_CSV, __file__)
                             if not l.startswith("#")):
         if r["instrument"] not in INSTRUMENTS \
                 or in_lockbox_span(r["open_ts"]):

@@ -1,6 +1,6 @@
 {
   "STAMP": "INSIGHTS ledger \u2014 an index of what clears, what is watched, what is benched, what is parked, and what changed; never evidence",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "311a5d41434d077bf08b9ce2137109cfd1412f38",
   "date": "2026-12-22",
   "clearing": [
     {
@@ -7633,8 +7633,8 @@
       "h6-glint:cofire:S0-H18": "2026-12-20",
       "survey:nas100fut|S0-H18|5|forward|absorption": "2026-12-20",
       "jsurvey:candidate:True|B-RANDOM|1.8|-4.1|2.42|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 7, 'median': -1.89}, 'uk100fut': {'n': 11, 'median': -7.42}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT": "2026-12-20",
-      "event:R-H1-DELAY3|close30|nas100fut": "2026-12-22",
       "event-glint:R-H1-DELAY3|close30": "2026-12-22",
+      "event:R-H1-DELAY3|close30|nas100fut": "2026-12-22",
       "vol:R-H1-KNIFE|vol>=95|us30fut": "2026-12-22"
     },
     "rebased": false,
@@ -7647,6 +7647,52 @@
       "left": 34,
       "carried": 234,
       "emissions_since": 3
+    },
+    "tape": {
+      "current": "2026-12-18",
+      "lagged": "2026-12-18"
+    },
+    "clock": {
+      "current": [
+        {
+          "date": "2026-11-17",
+          "tape": "2026-11-13",
+          "counted": true,
+          "why": "new tape"
+        },
+        {
+          "date": "2026-12-20",
+          "tape": "2026-12-18",
+          "counted": true,
+          "why": "new tape"
+        },
+        {
+          "date": "2026-12-22",
+          "tape": "2026-12-18",
+          "counted": false,
+          "why": "same tape as the last counted emission"
+        }
+      ],
+      "lagged": [
+        {
+          "date": "2026-11-17",
+          "tape": null,
+          "counted": false,
+          "why": "stale journal or no tape stamp"
+        },
+        {
+          "date": "2026-12-20",
+          "tape": "2026-11-13",
+          "counted": true,
+          "why": "new tape"
+        },
+        {
+          "date": "2026-12-22",
+          "tape": "2026-12-18",
+          "counted": true,
+          "why": "new tape"
+        }
+      ]
     },
     "slot_keyed_clearing": 146
   }

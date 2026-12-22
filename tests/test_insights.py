@@ -120,3 +120,36 @@ def test_slot_keyed_clocks_restart_at_register_140():
     assert (rb["entered"], rb["left"], rb["carried"]) == (2, 1, 1)
     assert rb["emissions_since"] == 2 and rb["previous_date"] == "2026-11-09"
     assert rebase_record([{"date": "2026-11-01", "clearing": []}]) is None
+
+
+def test_same_tape_reruns_do_not_count_register_154():
+    """Rule 1 (operator ruling 2026-12-22): an emission counts toward a
+    >= 6 clock only when its inputs hold tape absent from the last
+    counted emission. Both families read 2 of 6 on 2026-12-22."""
+    from backtest.insights import counted, emission_clock
+    led = [{"date": d} for d in ("2026-11-09", "2026-11-17", "2026-12-20",
+                                 "2026-12-22")]
+    cur = emission_clock(led, "current")
+    assert [(e["date"], e["counted"]) for e in cur] == [
+        ("2026-11-17", True), ("2026-12-20", True), ("2026-12-22", False)]
+    assert cur[-1]["why"].startswith("same tape")
+    lag = emission_clock(led, "lagged")
+    assert [(e["date"], e["counted"]) for e in lag] == [
+        ("2026-11-17", False), ("2026-12-20", True), ("2026-12-22", True)]
+    assert lag[0]["why"].startswith("stale journal")
+    assert counted(led, "current") == 2 and counted(led, "lagged") == 2
+    # a stamped later emission: a re-run does not count, new tape does
+    rerun = led + [{"date": "2026-12-23",
+                    "tape": {"current": "2026-12-18", "lagged": "2026-12-18"}}]
+    assert counted(rerun, "current") == 2 and counted(rerun, "lagged") == 2
+    fresh = rerun + [{"date": "2026-12-29",
+                      "tape": {"current": "2026-12-24",
+                               "lagged": "2026-12-24"}}]
+    assert counted(fresh, "current") == 3 and counted(fresh, "lagged") == 3
+
+
+def test_clock_family_of_a_key():
+    from backtest.insights import clock_family
+    assert clock_family("vol:R-OP2|vol>=95|us30fut") == "lagged"
+    assert clock_family("stress:x") == "lagged"
+    assert clock_family("event:R-BE|open15|ger40fut") == "current"

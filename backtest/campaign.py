@@ -519,6 +519,8 @@ def main(slugs=(SLUG, "uk100")):
     import subprocess as _c_sp
     import time as _c_time
     _partc_start = _c_time.time()
+    from backtest import journal_io as _jio
+    _jio.reset()                # register 154: reads recorded from here
     for mod in ("backtest.scoreboard", "backtest.recipes",
                 "backtest.signal_points", "backtest.bar_persistence",
                 "backtest.forward_migration", "backtest.cofire",
@@ -527,9 +529,13 @@ def main(slugs=(SLUG, "uk100")):
                 "backtest.dwell_census",        # register 120 (organ #5)
                 "backtest.efficiency",          # register 122 (organ #2
                                                 # regime/efficiency half)
-                "backtest.stress_organ",        # register 123 (before the
-                                                # matrix: the stress dim)
                 "backtest.aggregation_decay",   # register 121 (census)
+                "backtest.narrative_survey", "backtest.trade_layer",
+                # register 154 (operator ruling 2026-12-22): the five
+                # journal readers below ran BEFORE the trade layer and
+                # so read the previous campaign's journal. They run
+                # after it now; journal_io asserts it at the end.
+                "backtest.stress_organ",        # register 123
                 "backtest.vol_regime",          # register 130 (before the
                                                 # WATCH page: clears graft)
                 "backtest.vol_pause",           # register 132 (the pause
@@ -541,7 +547,6 @@ def main(slugs=(SLUG, "uk100")):
                 "backtest.vol_floor",           # register 137 (minimum-
                                                 # volatility gate; pivot-
                                                 # cut origin recorded)
-                "backtest.narrative_survey", "backtest.trade_layer",
                 "backtest.intra_trade_census", "backtest.journal_survey",
                 "backtest.vwap_census",
                 "backtest.drift_census", "backtest.excursion_geometry",
@@ -620,6 +625,10 @@ def main(slugs=(SLUG, "uk100")):
     # contains no number that isn't in a stamped artifact
     from backtest.dashboard import main as _dash
     _dash()
+    # register 154: every journal reader saw the journal's final content
+    _n_reads, _final = _jio.assert_all_current()
+    print(f"JOURNAL READERS (register 154): {_n_reads} reads, all at the "
+          f"final content — {_final}")
     # canonical parameter registry regenerates with the weekly run
     # (register 32); tests/test_param_registry.py pins it clean vs HEAD
     import subprocess as _sp

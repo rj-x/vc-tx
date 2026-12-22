@@ -44,6 +44,7 @@ import argparse
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -156,7 +157,7 @@ def worst_forensic_rows(pctls):
     boundary, gl = lockbox_boundary(), zones()["go_live"]
     ref = "R-SCALP-H" + str(6) + "-REF"
     rows = []
-    for r in csv.DictReader(l for l in open(TRADES_CSV)
+    for r in csv.DictReader(l for l in open_journal(TRADES_CSV, __file__)
                             if not l.startswith("#")):
         if r["variant"] != ref:
             continue

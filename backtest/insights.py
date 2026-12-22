@@ -537,6 +537,82 @@ EMISSION_CLOCK = 6            # the house >= 6-emissions rule
 _SLOT_TAGS = ("open15", "open30", "close15", "close30")
 
 
+# register 154 (operator ruling 2026-12-22, rule 1): an emission counts
+# toward a >= 6 clock only when the artifact's inputs contain tape
+# absent from its last COUNTED emission; same-tape re-runs do not count.
+# The tape stamp is the last day the journal an artifact read holds.
+# Two families, because five artifacts read the PREVIOUS campaign's
+# journal until the campaign was reordered (register 154, rule 2):
+#   current — everything that read the campaign's own journal;
+#   lagged  — vol regime, vol pause, open pause, vol floor, stress organ.
+# From the reorder on the two stamps are the same by construction
+# (journal_io asserts every reader saw the final journal).
+# Emissions before stamps were recorded, from the committed artifacts
+# (journal last open day; each lagged copy's journal row count):
+TAPE_BACKFILL = {
+    # lagged copies read the 2026-11-09 journal: STALE-JOURNAL, uncounted
+    "2026-11-17": {"current": "2026-11-13", "lagged": None},
+    # lagged copies read the 2026-11-17 journal (tape through 11-13)
+    "2026-12-20": {"current": "2026-12-18", "lagged": "2026-11-13"},
+    # a same-tape re-run for the current family; the lagged copies' first
+    # read of the December tape
+    "2026-12-22": {"current": "2026-12-18", "lagged": "2026-12-18"},
+}
+LAGGED_SOURCES = ("vol", "stress")     # INSIGHTS key sources in the
+#                                        lagged family
+
+
+def clock_family(key):
+    return ("lagged" if key.split(":", 1)[0] in LAGGED_SOURCES
+            else "current")
+
+
+def tape_of(line, family):
+    """An emission's tape stamp for a family (None = not countable)."""
+    t = line.get("tape") or TAPE_BACKFILL.get(line.get("date"))
+    return (t or {}).get(family)
+
+
+def emission_clock(ledger, family, since=None):
+    """Rule 1. Walk the emissions from `since` (default: the register-140
+    re-basing) in date order; one counts when its tape stamp is later
+    than the last counted emission's. -> [{date, tape, counted, why}]"""
+    since = since or REBASE[0]
+    out, last = [], None
+    for l in sorted(ledger, key=lambda x: x["date"]):
+        if l["date"] < since:
+            continue
+        t = tape_of(l, family)
+        if t is None:
+            out.append({"date": l["date"], "tape": None, "counted": False,
+                        "why": "stale journal or no tape stamp"})
+        elif last is not None and t <= last:
+            out.append({"date": l["date"], "tape": t, "counted": False,
+                        "why": "same tape as the last counted emission"})
+        else:
+            out.append({"date": l["date"], "tape": t, "counted": True,
+                        "why": "new tape"})
+            last = t
+    return out
+
+
+def counted(ledger, family, since=None):
+    return sum(e["counted"] for e in emission_clock(ledger, family, since))
+
+
+def journal_tape():
+    """Last open day in the journal on disk (the emission's tape)."""
+    import csv
+    from backtest.journal_io import open_journal
+    p = os.path.join(ROOT, "reports", "trades.csv")
+    last = ""
+    for r in csv.DictReader(l for l in open_journal(p, __file__)
+                            if not l.startswith("#")):
+        if r["open_ts"][:10] > last:
+            last = r["open_ts"][:10]
+    return last or None
+
+
 def slot_keyed(key):
     """A page key whose cell is defined by an auction or time-of-day
     slot: event-clock auction cells, and every per-market WATCH / pool
@@ -626,8 +702,16 @@ def build(today, prev=None):
     for w in watch:
         w["age_weeks"] = age_weeks(d["first_seen"], w["key"], today)
     led = [l for l in load_ledger() if l.get("date") != today]
-    d["rebase"] = rebase_record(led + [{"date": today, "clearing":
-                                        [c["key"] for c in clearing]}])
+    tape = TAPE_BACKFILL.get(today)
+    if tape is None:
+        jt = journal_tape()
+        tape = {"current": jt, "lagged": jt}
+    now = {"date": today, "tape": tape,
+           "clearing": [c["key"] for c in clearing]}
+    d["rebase"] = rebase_record(led + [now])
+    d["tape"] = tape
+    d["clock"] = {fam: emission_clock(led + [now], fam)
+                  for fam in ("current", "lagged")}
     d["slot_keyed_clearing"] = sum(1 for c in clearing
                                    if slot_keyed(c["key"]))
     return {"date": today, "clearing": clearing, "watch": watch,
@@ -709,11 +793,27 @@ def _emit(art, head):
               f"{rb['entered']} keys entered, {rb['left']} left, "
               f"{rb['carried']} carried — never crossed/died. Every "
               "slot-keyed cell (event-clock auction cells; per-market "
-              "WATCH and pool cells) restarted its emission clock there: "
-              f"{min(rb['emissions_since'], EMISSION_CLOCK)} of "
-              f"{EMISSION_CLOCK} emissions on the native clock; "
+              "WATCH and pool cells) restarted its emission clock there; "
               f"{d.get('slot_keyed_clearing', 0)} slot-keyed keys clear "
               "today."]
+        L += ["- THE NATIVE EMISSION CLOCK (register 154, rule 1): an "
+              "emission counts only when its inputs hold tape absent "
+              "from the last counted emission; a same-tape re-run does "
+              f"not count. The house rule is {EMISSION_CLOCK}.", "",
+              "| family | counted | emission | tape through | counts? "
+              "| why |", "|---|---|---|---|---|---|"]
+        names = {"current": "read the campaign's own journal",
+                 "lagged": "vol regime, vol pause, open pause, vol floor, "
+                           "stress organ"}
+        for fam in ("current", "lagged"):
+            ck = d.get("clock", {}).get(fam, [])
+            n = sum(e["counted"] for e in ck)
+            for e in ck:
+                L.append(f"| {names[fam]} | {n} of {EMISSION_CLOCK} "
+                         f"| {e['date']} | {e['tape'] or '—'} "
+                         f"| {'yes' if e['counted'] else 'NO'} "
+                         f"| {e['why']} |")
+        L.append("")
     if d.get("rebased"):
         L += ["- THIS emission is the re-basing: the three counts below "
               "read ENTERED / CARRIED / LEFT, not crossed / aged / died."]
@@ -765,7 +865,8 @@ def write_ledger(art, head, path=LEDGER):
     lines.append({"date": art["date"], "engine_commit": head,
                   "clearing": [c["key"] for c in art["clearing"]],
                   "watch": [w["key"] for w in art["watch"]],
-                  "first_seen": art["delta"]["first_seen"]})
+                  "first_seen": art["delta"]["first_seen"],
+                  "tape": art["delta"].get("tape")})
     with open(path, "w") as f:
         for l in lines:
             f.write(json.dumps(l, default=str) + "\n")

@@ -19,6 +19,7 @@ import contextlib
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 
 import numpy as np
@@ -222,7 +223,7 @@ def watch_section(through):
 
 def tod_section():
     first, n_early, n_all = {}, 0, 0
-    for r in csv.DictReader(open(ENRICHED)):
+    for r in csv.DictReader(open_journal(ENRICHED, __file__)):
         if "tod" not in (r.get("slot_relabelled") or ""):
             continue
         d = r["open_ts"][:10]

@@ -8,6 +8,7 @@ cites the artifact it was lifted from.
 
 import json
 import os
+from backtest.journal_io import open_journal
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -217,7 +218,7 @@ def generate():
         mint = _pd.Timestamp("2026-08-28T00:00:00Z")   # Q2-H11 mint
         n_ = 0
         # register 116: the journal carries a '#' header line
-        for r in _csv.DictReader(l for l in open(p_)
+        for r in _csv.DictReader(l for l in open_journal(p_, __file__)
                                  if not l.startswith("#")):
             if (r["instrument"] == "ger40fut"
                     and r["sentence_id"] == "S0-H11"

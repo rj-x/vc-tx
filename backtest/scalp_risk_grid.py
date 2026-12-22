@@ -33,6 +33,7 @@ import copy
 import csv
 import json
 import os
+from backtest.journal_io import open_journal
 import subprocess
 import sys
 
@@ -75,7 +76,7 @@ def with_stop(recipe, rung):
 def journal_rows():
     boundary, gl = lockbox_boundary(), zones()["go_live"]
     out = {}
-    for r in csv.DictReader(l for l in open(TRADES_CSV) if not l.startswith("#")):
+    for r in csv.DictReader(l for l in open_journal(TRADES_CSV, __file__) if not l.startswith("#")):
         if r["variant"] not in ARMS or in_lockbox_span(r["open_ts"]):
             continue
         t = pd.Timestamp(r["open_ts"])
@@ -89,7 +90,7 @@ def journal_rows():
              "mae_atr": None})
     if os.path.exists(ENRICHED):
         idx = {}
-        for r in csv.DictReader(open(ENRICHED)):
+        for r in csv.DictReader(open_journal(ENRICHED, __file__)):
             if r["variant"] in ARMS and r["mae_atr"] not in ("", "None"):
                 idx[(r["instrument"], r["variant"],
                      pd.Timestamp(r["open_ts"]).value)] = float(r["mae_atr"])
