@@ -1,4 +1,4 @@
-# December sealed window (2026-12-01 → 14) — spend docket, DRAFT for operator sign-off
+# December sealed window (2026-12-01 → 14) — spend docket, SIGNED 2026-12-22 (drafted for operator sign-off)
 
 Terms: [GLOSSARY.md](GLOSSARY.md). Policy: [lockbox_policy.md](lockbox_policy.md).
 Drafted 2026-11-15 under register 145 (re-entry order item 7).
@@ -24,7 +24,16 @@ identical management on the slice rows; clearance = the cell's median
 per trade in ATR units minus the member maximum, with a positive
 median. H17–H19 were tagged EXPIRED on 2026-12-22; item 1 reads them.
 
-**Status: DRAFT — not signed, nothing spent.** The window is born sealed
+**SIGNED by the operator on 2026-12-22 (register 155).** Items 1 and 7
+struck; the luck budget accepted as printed, as texture. The signature
+POST-DATES the window's start: the enumeration below was fixed on
+2026-11-15 (register 145), item 8 was added by operator order on
+2026-11-27 (register 146), and the window was unread throughout — no
+artifact read a Dec 1–14 row before the spend. The sign-off line at the
+foot is left as written. The spend is its own ruling of the same day
+(register 155): 2026-12 entered `SPENT_SEALED` citing this docket.
+
+**Status at drafting: DRAFT — not signed, nothing spent.** The window is born sealed
 (register 30) and stays sealed until a registered ruling spends it. A
 window is spent by exactly ONE evaluation; after it the fortnight is
 ordinary record and no second sealed-grade read exists (register 138).
@@ -53,7 +62,7 @@ are unchanged but their pre-fix history is not comparable.
 Each item: what is read, the yardstick as its own register entry wrote
 it (quoted), and what the item can and cannot do.
 
-### 1. The narrative doctrine — clause 3 (registers 69, 110, 138)
+### ~~1. The narrative doctrine — clause 3 (registers 69, 110, 138)~~
 
 - **Reads:** the H17 / H18 / H19 composite sentences on the sealed slice
   (journal grades, distinct paths), as in the September package (b1).
@@ -127,7 +136,7 @@ it (quoted), and what the item can and cannot do.
   the package's worst fortnight net — and the mechanism slots are
   EMPTY, so the track graduates nothing whatever December shows.
 
-### 7. Q1-H11 and Q2-H11 — only if ungraded on 2026-12-01 (registers 58, 88)
+### ~~7. Q1-H11 and Q2-H11 — only if ungraded on 2026-12-01 (registers 58, 88)~~
 
 - **Q1-H11 yardstick:** "S0-H11's Overlap-session lift (+39.3pp
   conditioned, n=40 backtest, conditioning matrix) PERSISTS in forward
@@ -188,8 +197,8 @@ cell counts, and carry no budget.
 
 ## Sign-off
 
-- [ ] Items struck / reworded: ____
-- [ ] Luck budget: accepted / struck
-- [ ] Signed (operator), date: ____ — recorded as a register entry
+- [x] Items struck / reworded: 1 and 7 struck; none reworded
+- [x] Luck budget: accepted as printed, as texture
+- [x] Signed (operator), date: 2026-12-22 — recorded as a register entry
   before 2026-12-01; the spend itself is a second, later ruling after
   2026-12-14 (the `SPENT_SEALED` ledger changes only then).

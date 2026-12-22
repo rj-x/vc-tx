@@ -57,7 +57,8 @@ from engine.signal_watch import (AGNOSTIC_ROWS, CONDITIONED_ROWS,
                                  EVENT_DERIVED_ROWS, FIRING_CONDITIONS,
                                  H9_CHAIN_DEPTH_MIN, SignalWatch)
 from backtest.sessions import SESSIONS, session_of, sessions_of_index
-from engine.store_loader import (in_lockbox_span, is_sealed, sealed_mask,
+from engine.store_loader import (SEALED_DAYS, SPENT_SEALED,
+                                 in_lockbox_span, is_sealed, sealed_mask,
                                  lockbox_boundary, zones)
 from backtest.forward_migration import _replay
 from backtest.campaign import make_cfg
@@ -806,6 +807,17 @@ def run(instr="uk100fut", provisional=False, ledger=None):
                 sf, qual, se, series, lo, hi, f"{lbl}/{sess}",
                 names=all_names, bar_mask=(bar_sessions == sess),
                 cls_masks=cmasks, init=init)
+    # register 155 (spend ruling 2026-12-22, item 4): a SLICE-RESTRICTED
+    # emission for every spent sealed window — the same score() on the
+    # window's own fourteen days, so a sealed read can quote initiation
+    # lift on the slice from a stamped artifact. Reporting slice only.
+    out["signals_sealed_slice"] = {}
+    for sw in SPENT_SEALED:
+        s_lo = pd.Timestamp(sw + "-01", tz="UTC")
+        out["signals_sealed_slice"][sw] = score(
+            signal_fires, qual, episodes, series, s_lo,
+            s_lo + pd.Timedelta(days=SEALED_DAYS), f"sealed_slice/{sw}",
+            names=all_names, cls_masks=cmasks, init=init)
     return out
 
 

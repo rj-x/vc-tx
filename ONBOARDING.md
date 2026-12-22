@@ -7,7 +7,7 @@ prose can carry, each citing its register entry. **On any conflict
 between this file and a repo doc or artifact, the repo wins — and the
 divergence is itself a finding: flag it and propose the edit.**
 
-**Register-current-through: 154** — the marker §7 maintains. The weekly
+**Register-current-through: 155** — the marker §7 maintains. The weekly
 campaign warns (`!! ONBOARDING STALENESS`) when this lags the register
 by more than 3 entries.
 
@@ -180,7 +180,8 @@ that moves):**
    the thesis stands falsified as tested, through the H17–H19
    composites on its named arbiter window. The narrative instruments
    keep running as measurement. H17–H19 are tagged EXPIRED (register
-   154). No successor principle is named; the Regime Program is the
+   154) — measurement only: the rows keep emitting (register 155). No
+   successor principle is named; the Regime Program is the
    pending proposal.
 4. **frozen_v1 is the unchanged null — its paper run is RETIRED.** The
    paper baseline, grandfathered by chronology (specified before any
@@ -294,11 +295,14 @@ that moves):**
     inside their random-book bands); the H17–H19 composites read deeply
     negative at scale — the register-69 clause-3 falsification material,
     on which the sitting of 2026-12-21 ruled clause 3 FIRED (register
-    152). The December window (2026-12-01→14) is still sealed and
-    unread; its docket is a DRAFT awaiting a strike-only sign-off
-    (`docs/sealed_docket_2026_12.md`), and its read package comes from
-    the committed generator `backtest/sealed_read.py` (register 152 —
-    the September script was never committed).
+    152). The December window (2026-12-01→14) was SPENT on 2026-12-22
+    (register 155): the docket (`docs/sealed_docket_2026_12.md`) was
+    signed with items 1 and 7 struck, and the one read is
+    `reports/sealed/sealed_read_2026_12.md`, from the committed
+    generator `backtest/sealed_read.py` (register 152 — the September
+    script was never committed). Nothing enacts from it before the row
+    review (rows in `reports/sitting/`). The next sealed window is
+    2027-03-01→14.
 15. **The 51-day freeze and the re-entry (registers 139–146,
     2026-11-15 → 11-27).** No commit landed 2026-09-20 → 2026-11-15; syncs
     and campaigns ran uncommitted. The re-entry order repaired and

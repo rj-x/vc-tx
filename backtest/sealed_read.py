@@ -57,8 +57,9 @@ Nothing here grades, routes or enacts (rows-confirm).
 
 import argparse
 import csv
+import json
 import os
-from backtest.journal_io import open_journal
+from backtest.journal_io import open_journal, sha256_of
 import re
 import subprocess
 import sys
@@ -82,6 +83,17 @@ COMPOSITES = tuple("S0-H" + str(n) for n in (17, 18, 19))
 H1_PREFIX = "R-H1-"
 OP2 = "R-OP2"
 CANDIDATE_LEGS = 3              # register 130: >= 3 of 4 legs clearing
+H1_SIGNAL = "S0-H" + str(1)      # register 128: the H1 arms' one sentence
+PERF_JSON = os.path.join(ROOT, "reports", "scoreboard",
+                         "hypothesis_performance.json")
+# register 155 (spend ruling 2026-12-22, item 5): a NEAR-MISS, fixed
+# before the December slice was read. Band cells: not clearing, but
+# beating at least NEAR_BEATS of the 20 member books. Null cells: the
+# gap above the null's NEAR_NULL_PCTL-th percentile but not its 95th.
+NEAR_BEATS = 18
+NEAR_NULL_PCTL = 90
+BUDGET_KEYS = ("scalp_band", "rop2", "h1_arms", "min_vol_gate")
+LUCK_OK = re.compile(r"^- \[[xX]\] Luck budget: accepted", re.M)
 SIGNED = re.compile(r"^- \[[xX]\] Signed", re.M)
 ITEM = re.compile(r"^### (~~)?\s*(\d+)\.\s*(.+?)\s*(~~)?\s*$", re.M)
 
@@ -166,6 +178,70 @@ def parse_docket(text):
     if not items:
         raise Refused("DOCKET HAS NO UNSTRUCK ITEMS.")
     return items, struck
+
+
+def luck_budget(text):
+    """-> (accepted, table lines) from the docket's luck-budget section."""
+    m = re.search(r"^## Window-level luck budget.*?$(.*?)(?=^## )", text,
+                  re.M | re.S)
+    table = [l for l in (m.group(1) if m else "").splitlines()
+             if l.startswith("|")]
+    return bool(LUCK_OK.search(text)), table
+
+
+def near_band(value, band):
+    return sum(value > b for b in band) >= NEAR_BEATS
+
+
+def note(ctx, **v):
+    """Record one cell's verdict for the closing table and the row
+    export. verdict: CLEAR / near-miss / below band min / no / ..."""
+    v.setdefault("item", ctx.get("item"))
+    ctx.setdefault("verdicts", []).append(v)
+
+
+def h1_initiation(window, path=PERF_JSON):
+    """The H1 sentence's initiation lift ON THE SLICE, per leg, from the
+    scoreboard's slice-restricted emission (register 155). None when the
+    stamped artifact holds no such slice — the item then reads on two
+    components and the page says so."""
+    try:
+        doc = json.load(open(path))
+    except (OSError, ValueError):
+        return None
+    out = {}
+    for leg in LEGS:
+        blk = (((doc.get("instruments") or {}).get(leg) or {})
+               .get("signals_sealed_slice") or {}).get(window)
+        if not blk:
+            return None
+        r, mv = blk.get(H1_SIGNAL) or {}, blk.get("_moves") or {}
+        ini = r.get("initiation") or {}
+        base = r.get("conditioned_chance_init_pct")
+        if base is None:
+            base = mv.get("initiation_base_either_pct"
+                          if r.get("grading") == "either-direction"
+                          else "initiation_base_per_direction_pct")
+        pct = ini.get("pct")
+        out[leg] = {"hits": ini.get("hits"), "of": ini.get("of"),
+                    "pct": pct, "base": base,
+                    "lift": (round(pct - base, 1)
+                             if pct is not None and base is not None
+                             else None)}
+    return {"legs": out, "engine": str(doc.get("engine_commit", ""))[:9]}
+
+
+def raw_slice(lo, hi, path=TRADES_CSV):
+    """The journal's own rows in the slice, ex-lockbox, by (variant,
+    leg) — what the row review reads."""
+    by = {}
+    for r in csv.DictReader(l for l in open_journal(path, __file__)
+                            if not l.startswith("#")):
+        if in_lockbox_span(r["open_ts"]) \
+                or not in_slice(r["open_ts"], lo, hi):
+            continue
+        by.setdefault((r["variant"], r["instrument"]), []).append(r)
+    return by
 
 
 def in_slice(open_ts, lo, hi):
@@ -383,7 +459,19 @@ def sec_scalp_band(ctx):
             nets = ctx["members"](leg)[arm]["nets"]
             if not c["n"]:
                 L.append(f"| {arm} | {leg} | 0 (0) | — | — | no rows |")
+                note(ctx, key="scalp_band", variant=arm, leg=leg,
+                     cell=f"{arm} x {leg}", stat="no rows", yard="—",
+                     verdict="no rows", twin=("scalp", leg),
+                     legs=("scalp", arm))
                 continue
+            bv = band_verdict(c["net"], min(nets), max(nets))
+            note(ctx, key="scalp_band", variant=arm, leg=leg,
+                 cell=f"{arm} x {leg}", stat=f"net {c['net']:+.1f}",
+                 yard=f"member band [{min(nets)}..{max(nets)}]",
+                 verdict=("CLEAR" if bv == "ABOVE band max" else
+                          "below band min" if bv == "below band min" else
+                          "near-miss" if near_band(c["net"], nets) else "no"),
+                 twin=("scalp", leg), legs=("scalp", arm))
             L.append(
                 f"| {arm} | {leg} | {c['n']} ({c['n_distinct']}) "
                 f"| {c['net']:+.1f} | {np.median(nets):.1f} "
@@ -409,6 +497,15 @@ def sec_min_vol_gate(ctx):
                 total += 1
                 ok = c["net_delta"] > max(band)
                 beat += ok
+                note(ctx, key="min_vol_gate", variant=arm, leg=leg,
+                     cell=f"{arm} x {leg} x {form} {x}",
+                     stat=f"net delta {c['net_delta']:+.1f} "
+                          f"({c['skipped']} skipped)",
+                     yard=f"member band max {max(band)}",
+                     verdict=("CLEAR" if ok else "near-miss"
+                              if c["skipped"] and near_band(c["net_delta"],
+                                                            band) else "no"),
+                     twin=("gate", leg, form, x), legs=("gate", arm, form, x))
                 L.append(
                     f"| {arm} | {leg} | {form} | {x} "
                     f"| {c['skipped']}/{c['n_distinct']} "
@@ -437,11 +534,20 @@ def sec_rop2(ctx):
                      f"| {cr['median']} ({cr['n_distinct']}) "
                      f"| {ct['median']} ({ct['n_distinct']}) "
                      "| — | — | not measurable |")
+            note(ctx, key="rop2", variant=OP2, leg=leg, cell=f"{OP2} x {leg}",
+                 stat="top bucket not measurable", yard="—",
+                 verdict="not measurable", twin=None, legs=("rop2",))
             continue
         null = vr.stratum_null(rr)
         valid = null[~np.isnan(null)]
         p95 = float(np.percentile(valid, 95)) if len(valid) else np.inf
+        pnear = (float(np.percentile(valid, NEAR_NULL_PCTL))
+                 if len(valid) else np.inf)
         ok = gap > p95
+        note(ctx, key="rop2", variant=OP2, leg=leg, cell=f"{OP2} x {leg}",
+             stat=f"gap {gap:+.2f}", yard=f"null p95 {p95:.2f}",
+             verdict="CLEAR" if ok else "near-miss" if gap > pnear else "no",
+             twin=None, legs=("rop2",))
         meas += 1
         clear += ok
         L.append(f"| {leg} | {c['n']} ({c['n_distinct']}) "
@@ -488,6 +594,23 @@ def sec_track(ctx):
                 continue
             ok = s["n_distinct"] >= pmw.TRACK_MIN_N
             crossed += ok
+            if ok:
+                note(ctx, key="track", variant=arm, leg=leg,
+                     cell=f"{arm} x {leg} x {sess} x {slot}",
+                     stat=f"n {s['n_distinct']} distinct, median "
+                          f"{s['median']}, win {s['win_rate']}, sel-pct "
+                          f"{pmw.percentile_vs(nb_wr, s['win_rate'])}/"
+                          f"{pmw.percentile_vs(nb_md, s['median'])}",
+                     yard=f"{pmw.TRACK_MIN_N}-row floor; field null p95 win "
+                          f"{pmw.null_p95(nb_wr)}",
+                     verdict=("at floor, beats field null"
+                              if s["win_rate"] > pmw.null_p95(nb_wr)
+                              else "at floor, inside field null"),
+                     twin=None, legs=None,
+                     rows=[dict(r, session=sess, slot=slot,
+                                in_slice=in_slice(r["path"].split("|")[0],
+                                                  ctx["lo"], ctx["hi"]))
+                           for r in cells[(arm, sess, slot)]])
             L.append(
                 f"| {leg} | {arm} | {sess} | {slot} "
                 f"| {s['n']} ({s['n_distinct']}) | {s['median']} "
@@ -503,50 +626,102 @@ def sec_track(ctx):
 
 
 def sec_h1_arms(ctx):
+    ini = ctx.get("h1_init")
     L = ["Yardstick (register 128, on register 62's doctrine axis): "
-         "positive median per trade, and clearance beyond the matched "
-         "baseline's FULL member range. The band is the registered "
-         "shape: the 20 B-RANDOM member books (seeds 60-79) replayed "
-         "under the arm's identical management on the slice; clearance "
-         "= the cell's median per trade in ATR units minus the member "
-         "MAXIMUM. Initiation lift, the axis's third leg, is a signal "
-         "statistic read from the scoreboard at the sitting — not a "
-         "slice quantity, not computed here.", "",
-         "| arm | leg | n (distinct) | net | median | median (xATR) "
-         "| member n [min/med/max] | member net [min/med/max] "
-         "| member median xATR [min/med/max] | clearance (xATR) "
-         "| clears |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+         "initiation lift, positive median per trade, and clearance "
+         "beyond the matched baseline's FULL member range. The band is "
+         "the registered shape: the 20 B-RANDOM member books (seeds "
+         "60-79) replayed under the arm's identical management on the "
+         "slice; clearance = the cell's median per trade in ATR units "
+         "minus the member MAXIMUM.", ""]
+    if ini:
+        L += [f"READING PATH — THREE COMPONENTS. Initiation lift is read "
+              f"ON THE SLICE from the scoreboard's slice-restricted "
+              f"emission (reports/scoreboard/hypothesis_performance.json, "
+              f"`signals_sealed_slice`, engine `{ini['engine']}`; register "
+              f"155): the {H1_SIGNAL} sentence's initiation hits among its "
+              "slice fires, minus the initiation base rate over the "
+              "slice's own bars. It is a SIGNAL statistic — one value per "
+              "leg, shared by the five arms, which differ in management "
+              "and entry timing only.", "",
+              "| leg | slice fires | initiation hits | hit rate | slice "
+              "base | lift |", "|---|---|---|---|---|---|"]
+        for leg in LEGS:
+            v = ini["legs"][leg]
+            L.append(f"| {leg} | {v['of']} | {v['hits']} "
+                     f"| {'—' if v['pct'] is None else str(v['pct']) + '%'} "
+                     f"| {'—' if v['base'] is None else str(v['base']) + '%'} "
+                     f"| {'—' if v['lift'] is None else format(v['lift'], '+.1f') + 'pp'} |")
+        L.append("")
+    else:
+        L += ["READING PATH — TWO COMPONENTS. No slice-restricted "
+              "scoreboard emission for this window exists in the stamped "
+              "artifacts, so initiation lift is NOT read here; the item "
+              "reads on median and clearance only.", ""]
+    L += ["| arm | leg | n (distinct) | net | median | median (xATR) "
+          "| member n [min/med/max] | member net [min/med/max] "
+          "| member median xATR [min/med/max] | clearance (xATR) "
+          "| clears (median + clearance) | initiation lift "
+          "| all three |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     cells = h1_cells(ctx["lo"], ctx["hi"])
-    cleared = total = 0
+    cleared = total = all3 = 0
     for arm in h1_arm_names():
         for leg in LEGS:
             c = cells.get((arm, leg))
             m = ctx["h1_members"](leg)[arm]
+            lift = ini["legs"][leg]["lift"] if ini else None
+            lift_s = ("not read" if not ini else "—" if lift is None
+                      else f"{lift:+.1f}pp")
             if not c or not c["pts"]:
                 L.append(f"| {arm} | {leg} | 0 (0) | — | — | — "
                          f"| {_rng(m['n'], 'd')} | {_rng(m['nets'], '+.1f')} "
-                         f"| {_rng(m['med_atr'], '+.3f')} | — | no rows |")
+                         f"| {_rng(m['med_atr'], '+.3f')} | — | no rows "
+                         f"| {lift_s} | — |")
+                note(ctx, key="h1_arms", variant=arm, leg=leg,
+                     cell=f"{arm} x {leg}", stat="no rows", yard="—",
+                     verdict="no rows", twin=None, legs=("h1", arm))
                 continue
             med = float(np.median(c["pts"]))
             mu = float(np.median(c["units"])) if c["units"] else None
             total += 1
             if mu is None or not m["med_atr"]:
-                clr, ok = "—", "not measurable"
+                clr, ok, three, verdict = "—", "not measurable", "—", \
+                    "not measurable"
             else:
                 d = mu - max(m["med_atr"])
                 clr = f"{d:+.3f}"
                 good = d > 0 and med > 0
                 cleared += good
                 ok = "YES" if good else "no"
+                g3 = bool(good and lift is not None and lift > 0)
+                all3 += g3
+                three = ("not read" if not ini else "YES" if g3 else "no")
+                near = (d > 0) != (med > 0) or (
+                    med > 0 and near_band(mu, m["med_atr"]))
+                verdict = ("CLEAR" if good else
+                           "near-miss" if near else "no")
+            note(ctx, key="h1_arms", variant=arm, leg=leg,
+                 cell=f"{arm} x {leg}",
+                 stat=(f"median {med:.2f} pts"
+                       + ("" if mu is None else f" ({mu:+.3f} ATR)")
+                       + f"; initiation lift {lift_s}"),
+                 yard=("member max "
+                       + (format(max(m['med_atr']), '+.3f')
+                          if m["med_atr"] else "—") + " ATR"),
+                 verdict=verdict, twin=None, legs=("h1", arm))
             L.append(
                 f"| {arm} | {leg} | {c['n']} ({len(c['pts'])}) "
                 f"| {sum(c['pts']):+.1f} | {med:.2f} "
                 f"| {'—' if mu is None else format(mu, '+.3f')} "
                 f"| {_rng(m['n'], 'd')} | {_rng(m['nets'], '+.1f')} "
-                f"| {_rng(m['med_atr'], '+.3f')} | {clr} | {ok} |")
+                f"| {_rng(m['med_atr'], '+.3f')} | {clr} | {ok} "
+                f"| {lift_s} | {three} |")
     L += ["", f"Cells with a positive median AND clearance beyond the "
-          f"member maximum: {cleared} of {total}. A count for the "
-          "sitting, not a grade."]
+          f"member maximum: {cleared} of {total}"
+          + (f"; of those, with a positive slice initiation lift as "
+             f"well: {all3}" if ini else "")
+          + ". A count for the sitting, not a grade."]
     return L
 
 
@@ -558,10 +733,18 @@ def sec_q_h11(_ctx):
 
 def sec_q_bevol(ctx):
     L = ["The slice's qualifying R-BE rows are the first instalment of "
-         "the Q-BEVOL clock (register 146; bar amended at register 147) "
-         "— a count, never a grade.", "",
-         "| leg | qualifying rows (distinct) | median | win rate |",
-         "|---|---|---|---|"]
+         "the Q-BEVOL clock (register 146). THE BAR IS REGISTER 147's: "
+         f"the {vf.BEVOL_BAR_PCTL}th percentile of win rate over "
+         f"{vf.BEVOL_BAR_DRAWS} seeded draws (seed {vf.BEVOL_BAR_SEED}) of "
+         "the instalment's own size from the pooled random book under "
+         "the identical filter and management — the pool is the whole "
+         f"graded tape from {vf.BEVOL_FROM}, not the slice alone. "
+         f"A CLOCK INSTALMENT ONLY: the cell grades at {vf.BEVOL_MIN_N} "
+         "qualifying trades per leg, never here.", "",
+         "| leg | qualifying rows (distinct) | of the "
+         f"{vf.BEVOL_MIN_N} the grade needs | median | win rate "
+         "| register-147 bar at this n | pooled random win rate (pool n) "
+         "| status |", "|---|---|---|---|---|---|---|---|"]
     for leg in vf.BEVOL_LEGS:
         rr = [r for r in ctx["rows"]
               if r["variant"] == vf.BEVOL_VARIANT and r["instrument"] == leg
@@ -569,9 +752,23 @@ def sec_q_bevol(ctx):
                                      r["atr_pctl_tod"])]
         ded = pmw.distinct_paths(rr)
         st = vf.bevol_stats(ded)
+        band = (ctx["bevol_bands"](leg) or {}).get("graded") or {}
+        bar = vf.bevol_pooled_bar(band.get("pool_pts"), st["n"])
         L.append(f"| {leg} | {len(rr)} ({len(ded)}) "
+                 f"| {st['n']} of {vf.BEVOL_MIN_N} "
                  f"| {st['median'] if st['n'] else '—'} "
-                 f"| {st['win_rate'] if st['n'] else '—'} |")
+                 f"| {st['win_rate'] if st['n'] else '—'} "
+                 f"| {'—' if bar is None else bar} "
+                 f"| {band.get('pool_win_rate', '—')} "
+                 f"({band.get('pool_n', 0)}) | INSTALMENT — no grade |")
+        note(ctx, key="q_bevol", variant=vf.BEVOL_VARIANT, leg=leg,
+             cell=f"{vf.BEVOL_VARIANT} x {leg} (joint > {vf.BEVOL_X})",
+             stat=(f"{st['n']} of {vf.BEVOL_MIN_N} qualifying; median "
+                   f"{st['median'] if st['n'] else '—'}; win "
+                   f"{st['win_rate'] if st['n'] else '—'}"),
+             yard=f"register-147 bar {'—' if bar is None else bar}",
+             verdict="instalment, no grade", twin=None, legs=None,
+             rows=[dict(r, in_slice=True) for r in rr])
     return L
 
 
@@ -587,8 +784,109 @@ SECTIONS = {"clause3": ("Narrative doctrine — clause 3", sec_clause3),
             "q_bevol": ("Q-BEVOL", sec_q_bevol)}
 
 
+ROW_COLS = ("docket_item", "cell", "verdicts", "in_slice", "instrument",
+            "variant", "sentence_id", "open_ts", "close_ts", "direction",
+            "session", "slot", "points", "exit_reason", "atr_entry",
+            "atr_pctl", "atr_pctl_tod")
+EXPORTED = ("CLEAR", "near-miss", "below band min")
+
+
+def export_rows(ctx, path):
+    """Rows for every clear, every near-miss and every below-band cell,
+    plus the track cells at the floor and the Q-BEVOL instalment — the
+    row review reads these (rows-confirm). -> number of rows written."""
+    raw, groups, order = None, {}, []
+    for v in ctx["verdicts"]:
+        if "rows" not in v and v["verdict"] not in EXPORTED:
+            continue
+        k = (v["item"], v["variant"], v["leg"],
+             v["cell"] if "rows" in v else None)
+        if k not in groups:
+            groups[k] = {"v": v, "notes": []}
+            order.append(k)
+        groups[k]["notes"].append(f"{v['cell']}: {v['verdict']}")
+    out = []
+    for k in order:
+        g, v = groups[k], groups[k]["v"]
+        base = {"docket_item": v["item"], "verdicts": "; ".join(g["notes"]),
+                "cell": (v["cell"] if "rows" in v
+                         else f"{v['variant']} x {v['leg']}")}
+        if "rows" in v:
+            for r in v["rows"]:
+                ots, d, pts = (r["path"].split("|") + ["", ""])[:3]
+                out.append(dict(
+                    base, in_slice=r.get("in_slice"),
+                    instrument=r["instrument"], variant=r["variant"],
+                    open_ts=ots, direction=d, points=pts,
+                    session=r.get("session"), slot=r.get("slot"),
+                    atr_pctl=r.get("atr_pctl"),
+                    atr_pctl_tod=r.get("atr_pctl_tod")))
+            continue
+        if raw is None:
+            raw = raw_slice(ctx["lo"], ctx["hi"])
+        for r in raw.get((v["variant"], v["leg"]), []):
+            out.append(dict(base, in_slice=True,
+                            **{c: r.get(c) for c in ROW_COLS
+                               if c in r}))
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=ROW_COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(out)
+    return len(out)
+
+
+def sec_verdicts(ctx, accepted):
+    """The closing table: every cell's verdict, and the band/null clears
+    counted against the docket's luck budget — concordant (both twins
+    on a leg, or >= 3 of 4 legs of one arm) or isolated."""
+    V = ctx["verdicts"]
+    budget = [v for v in V if v["key"] in BUDGET_KEYS]
+    clears = [v for v in budget if v["verdict"] == "CLEAR"]
+
+    def concordant(v):
+        tw = sum(1 for u in clears if v.get("twin") is not None
+                 and u.get("twin") == v["twin"])
+        lg = sum(1 for u in clears if v.get("legs") is not None
+                 and u.get("legs") == v["legs"])
+        return tw >= 2 or lg >= CANDIDATE_LEGS
+    L = ["| docket item | cell | statistic | yardstick | verdict "
+         "| concordance |", "|---|---|---|---|---|---|"]
+    shown = [v for v in V if v["key"] != "min_vol_gate"
+             or v["verdict"] != "no"]
+    for v in shown:
+        conc = ("—" if v["verdict"] != "CLEAR" or v["key"] not in BUDGET_KEYS
+                else "concordant" if concordant(v) else "isolated")
+        L.append(f"| {v['item']} | {v['cell']} | {v['stat']} | {v['yard']} "
+                 f"| {v['verdict']} | {conc} |")
+    hidden = len(V) - len(shown)
+    n_conc = sum(concordant(v) for v in clears)
+    near = [v for v in budget if v["verdict"] == "near-miss"]
+    L += [""]
+    if hidden:
+        L += [f"Not listed: {hidden} minimum-volatility gate cells that "
+              "neither clear nor come near (every one is in the item's own "
+              "table above).", ""]
+    L += [f"BAND AND NULL CELLS READ: {len(budget)}. CLEARS: {len(clears)} "
+          f"— {n_conc} concordant, {len(clears) - n_conc} isolated. "
+          f"NEAR-MISSES: {len(near)} (a band cell beating at least "
+          f"{NEAR_BEATS} of its 20 members without clearing, or an H1 cell "
+          "holding one of its two components; a null cell above its "
+          f"null's {NEAR_NULL_PCTL}th percentile but not its 95th — fixed "
+          "before the slice was read, register 155). "
+          + ("AGAINST THE BUDGET (accepted at sign-off as texture): luck "
+             "alone pays about 3.5 isolated clears across the docket's 72 "
+             "cells; a result is a finding only where the clears are "
+             "concordant." if accepted else
+             "The docket's luck budget was struck at sign-off."),
+          "", "Nothing here grades. Rows for every clear, near-miss and "
+          "below-band cell go to the row review."]
+    return L
+
+
 def build(window, docket_path, members_fn=None, through=None,
-          h1_members_fn=None):
+          h1_members_fn=None, rows_out=None, h1_init=None,
+          bevol_bands_fn=None):
     lo, hi = window_span(window)
     refuse_unless_spent(lo, hi)
     # the WATCH section's forward clock runs to `through` (default: the
@@ -598,7 +896,9 @@ def build(window, docket_path, members_fn=None, through=None,
     if through < last_day:
         raise Refused(f"--through {through} ends before the slice "
                       f"({last_day}).")
-    items, struck = parse_docket(open(docket_path).read())
+    docket_text = open(docket_path).read()
+    items, struck = parse_docket(docket_text)
+    accepted, budget_table = luck_budget(docket_text)
     rows = slice_rows(lo, hi)
     cache = {}
 
@@ -614,8 +914,20 @@ def build(window, docket_path, members_fn=None, through=None,
             print(f"# sealed_read H1 members: {leg} ...", file=sys.stderr)
             h1_cache[leg] = (h1_members_fn or h1_member_slices)(leg, lo, hi)
         return h1_cache[leg]
+    bevol_cache = {}
+
+    def bevol_bands(leg):
+        if leg not in bevol_cache:
+            print(f"# sealed_read Q-BEVOL members: {leg} ...",
+                  file=sys.stderr)
+            bevol_cache[leg] = (bevol_bands_fn
+                                or vf.bevol_member_bands)(leg)
+        return bevol_cache[leg]
     ctx = {"lo": lo, "hi": hi, "rows": rows, "members": members,
-           "h1_members": h1_members, "through": through}
+           "h1_members": h1_members, "through": through,
+           "verdicts": [], "bevol_bands": bevol_bands,
+           "h1_init": (h1_init if h1_init is not None
+                       else h1_initiation(window))}
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
                           capture_output=True, text=True).stdout.strip()
     last = (hi - pd.Timedelta(days=1)).date()
@@ -630,7 +942,15 @@ def build(window, docket_path, members_fn=None, through=None,
          "nothing here enacts before the operator + reviewer sitting "
          "reviews rows. BASES-CONFIRM: current-emission bases; every "
          "number computed from stamped artifacts.", "",
-         seeds_line(), ""]
+         seeds_line(), "",
+         f"JOURNAL READ: reports/trades.csv at content hash "
+         f"`{sha256_of(TRADES_CSV)[:12]}` (recorded through the reader "
+         "door, reports/lab/journal_reads.json; register 154).", ""]
+    if budget_table:
+        L += [("LUCK BUDGET (the docket's, accepted at sign-off as "
+               "printed, as texture):" if accepted else
+               "LUCK BUDGET — STRUCK at sign-off (printed for the record "
+               "only):"), ""] + budget_table + [""]
     if struck:
         L += ["Struck at sign-off, not read: "
               + "; ".join(f"item {n} ({t})" for n, t in struck) + ".", ""]
@@ -642,8 +962,15 @@ def build(window, docket_path, members_fn=None, through=None,
           "distinct paths)", ""] + sec_rows(rows) + [""]
     for num, title, key in items:
         name, fn = SECTIONS[key]
+        ctx["item"] = num
         L += [f"## Docket item {num} — {name}", "",
               f"Docket heading: \"{title}\".", ""] + fn(ctx) + [""]
+    L += ["## Verdict table — every cell, and the clears against the "
+          "luck budget", ""] + sec_verdicts(ctx, accepted) + [""]
+    if rows_out:
+        n = export_rows(ctx, rows_out)
+        L += [f"Row export: {n} rows -> "
+              f"`{os.path.relpath(os.path.abspath(rows_out), ROOT)}`.", ""]
     L += ["Rows-confirm: every grade above goes to the operator + "
           "reviewer sitting; nothing enacts from this page."]
     return "\n".join(L) + "\n"
@@ -657,8 +984,12 @@ def main():
     ap.add_argument("--through", default=None,
                     help="YYYY-MM-DD: last forward day the WATCH "
                          "section counts (default: the slice's last day)")
+    ap.add_argument("--rows-out", default=None,
+                    help="CSV for the row review: rows of every clear, "
+                         "near-miss and below-band cell")
     a = ap.parse_args()
-    page = build(a.window, os.path.abspath(a.docket), through=a.through)
+    page = build(a.window, os.path.abspath(a.docket), through=a.through,
+                 rows_out=a.rows_out)
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out, "w") as f:
         f.write(page)

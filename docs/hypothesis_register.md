@@ -672,7 +672,8 @@ for walk-forward.
     anchor, first qualifying sequel consumes it.
 - **Status:** **signal-live** (statistic shape at mint: cross-window
   consistency, field-priced).
-- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154) — the
+- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154;
+  MEASUREMENT ONLY — the row keeps emitting, register 155) — the
   kill-discipline tag set's terminal tag (docs/EXPLORATION_PROGRAM.md
   §0.6): built and measured; failed its own floors. The composite read
   deeply negative at scale on the doctrine's named arbiter window
@@ -698,7 +699,8 @@ for walk-forward.
     traversal direction.
 - **Status:** **signal-live** (statistic shape at mint: cross-window
   consistency, field-priced).
-- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154) — the
+- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154;
+  MEASUREMENT ONLY — the row keeps emitting, register 155) — the
   kill-discipline tag set's terminal tag (docs/EXPLORATION_PROGRAM.md
   §0.6): built and measured; failed its own floors. The composite read
   deeply negative at scale on the doctrine's named arbiter window
@@ -762,7 +764,8 @@ for walk-forward.
 - **Status:** **signal-live** (statistic shape at mint: cross-window
   consistency of a NEGATIVE, field-priced; suppression grading reads
   negative anchor-claim lift as the sentence winning).
-- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154) — the
+- **Tag:** **EXPIRED** (operator ruling 2026-12-22; register 154;
+  MEASUREMENT ONLY — the row keeps emitting, register 155) — the
   kill-discipline tag set's terminal tag (docs/EXPLORATION_PROGRAM.md
   §0.6): built and measured; failed its own floors. The composite read
   deeply negative at scale on the doctrine's named arbiter window

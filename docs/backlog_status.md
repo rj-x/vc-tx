@@ -1,7 +1,7 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 154 (freshness-checked by the weekly
+table.** Register-current-through: 155 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
@@ -20,15 +20,16 @@ CHECK (an operator-side verification).
 | kind | item | what is owed | raised |
 |---|---|---|---|
 | SENTENCE | Per-market candidate pool (three slots) | Mechanism sentences for R-NEXIT-EARLY × open-window (ger40, nas100), us30fut × open-window, ger40fut S0-H19 reach; the us30 London scalp twins crossed the 45-row track floor with slots still empty. Note: on native slots (register 140) the pool's R-NEXIT-EARLY × open-window row has LOST its founding open15 glint — decide whether the row stays in the pool before writing its sentence. | register 105 item 4; register 138 (b3) |
-| SIGN-OFF | December sealed-window docket | docs/sealed_docket_2026_12.md is a DRAFT. Dec 1–14 stays sealed and unread until the operator signs it — strike-only, no additions (strike a heading with ~~…~~). Items 1 and 7 were ruled on 2026-12-21 and are candidates to strike. Every other gate is done: the sealed-bar sweep (register 151), the committed generator (register 152) and item 4's member-range yardstick (register 154). The spend itself is a second, later ruling. | register 145; register 154 |
+| DECISION | December sealed read — row review | The docket was signed and the window spent on 2026-12-22 (register 155). The read package is reports/sealed/sealed_read_2026_12.md; rows for every clear, near-miss and below-band cell are in reports/sitting/sealed_2026_12_rows.csv. NOTHING ENACTS before the operator + reviewer row review. | register 155 |
 | RULING | s9 scenario | The one-line ruling owed since 2026-08-31. | register 27; register 127 |
 | DECISION | H11 node-stall grading mode | The register-46 sub-question, open since 2026-08-20. | register 46 |
 | CHECK | Thin-tape probe | One evening (~50 min); the post-close regime is unmeasured. Runbook ready. | register 40 amendments |
 | CHECK | Broker verifications | Leverage, maintenance, minis — the account lens runs on unverified defaults. | register 83 |
 | CHECK | Next UK outright contract id | uk100sep26 expired clean (scenario A). The December outright's id comes from the platform's chart URL; without it the next roll goes unmeasured too. | register 144 |
-| DECISION | After clause 3 | H17–H19 are tagged EXPIRED (register 154) and no successor principle is named; the Regime Program (docs/REGIME_PROGRAM_R0.md, to follow) is the pending proposal. Still open: whether the three composite ROWS are retired — they keep emitting because the journal's sentence arms (R-NEXIT-SENT) consume their fires, and retiring them changes the journal. | register 152; register 154 |
-| DECISION | Stop fills on release minutes | The journal fills a stop at its level inside a one-minute bar that travelled 5–7 ATR (found by the Q-FUND Stage 2 replay: all 12 exceedance trades are release-minute bars). Accept the fill model, or order a release-minute slippage rule. | register 154 |
-| CHECK | "First clean emission" for the five lagged artifacts | Read as: a reading of a native-slot journal, so their clocks stand at 2 of 6 (which gives R-OP2 the ruled 2 of 6). If it meant the first emission after the reorder, they stand at 0. | register 154 |
+| DECISION | After clause 3 | H17–H19 are tagged EXPIRED, measurement only: the rows keep emitting and the journal does not change (register 155, flag b). No successor principle is named; the Regime Program (docs/REGIME_PROGRAM_R0.md, to follow) is the pending proposal. | register 152; register 154; register 155 |
+| DECISION | Stop fills on release minutes | The journal fills a stop at its level inside a one-minute bar that travelled 5–7 ATR. The side column `stop_fill_pessimistic` (the stop bar's close on a High-release minute) now rides beside the registered fill; reports/scoreboard/stop_fill.md prints trades affected and the P&L delta per arm × leg. The registered fill is unchanged — the next sitting rules on the fill model. | register 154; register 155 |
+| DECISION | R-NOSTOP | Named in the register-154 note as the pre-registered arm the Q-FUND whole-arm table motivates (that table is post hoc, unregistered, not citable). To follow by operator registration; nothing is built. | register 154 note |
+| CHECK | Does the spend count as new tape under rule 1? | The emission clock keys on the journal's last open day (2026-12-18, unchanged), so the first emission after the spend prints as a same-tape re-run. Its inputs do hold tape absent from the last counted emission — the unsealed fortnight. Rule 1's words would count it; the clock as built does not. Not changed without a ruling. | register 154; register 155 |
 
 ## Hypotheses
 

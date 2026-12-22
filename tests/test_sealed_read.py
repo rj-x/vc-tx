@@ -26,16 +26,41 @@ def test_slice_is_the_first_fourteen_days_utc():
 def test_an_unspent_window_is_refused_and_a_spent_one_is_not():
     sr.refuse_unless_spent(*sr.window_span("2026-09"))      # spent: fine
     with pytest.raises(SystemExit) as e:
-        sr.refuse_unless_spent(*sr.window_span("2026-12"))
+        sr.refuse_unless_spent(*sr.window_span("2027-03"))
     assert "SEALED WINDOW" in str(e.value)
     with pytest.raises(SystemExit):                         # full build too
-        sr.build("2026-12", SEP_DOCKET)
+        sr.build("2027-03", SEP_DOCKET)
+    # register 155: December was spent by ruling on 2026-12-22
+    sr.refuse_unless_spent(*sr.window_span("2026-12"))
 
 
-def test_the_unsigned_december_draft_is_refused():
+def _dec_unsigned():
+    """The December docket as it stood before the signature."""
+    s = open(DEC_DOCKET).read().replace("- [x] Signed", "- [ ] Signed")
+    return s.replace("### ~~", "### ").replace("~~\n", "\n")
+
+
+def test_an_unsigned_docket_is_refused():
     with pytest.raises(SystemExit) as e:
-        sr.parse_docket(open(DEC_DOCKET).read())
+        sr.parse_docket(_dec_unsigned())
     assert "NOT SIGNED" in str(e.value)
+
+
+def test_the_signed_december_docket_reads_six_items_register_155():
+    """Operator signature 2026-12-22: items 1 and 7 struck, the luck
+    budget accepted as printed."""
+    text = open(DEC_DOCKET).read()
+    items, struck = sr.parse_docket(text)
+    assert [n for n, _t, _k in items] == [2, 3, 4, 5, 6, 8]
+    assert [k for _n, _t, k in items] == [
+        "scalp_band", "rop2", "h1_arms", "min_vol_gate", "track",
+        "q_bevol"]
+    assert [n for n, _t in struck] == [1, 7]
+    accepted, table = sr.luck_budget(text)
+    assert accepted and len(table) == 9          # header, rule, 7 rows
+    assert "**72**" in table[-1] and "~3.5" in table[-1]
+    assert sr.luck_budget(_dec_unsigned().replace(
+        "- [x] Luck budget", "- [ ] Luck budget"))[0] is False
 
 
 def test_docket_items_map_struck_items_skip_unknown_items_stop():
@@ -44,7 +69,7 @@ def test_docket_items_map_struck_items_skip_unknown_items_stop():
         "clause3", "scalp_band", "track", "min_vol_gate", "rop2"]
     assert struck == []
     # every December heading maps to a section the generator builds
-    dec = open(DEC_DOCKET).read() + "\n- [x] Signed (operator)\n"
+    dec = _dec_unsigned() + "\n- [x] Signed (operator)\n"
     items, _ = sr.parse_docket(dec)
     assert [k for _n, _t, k in items] == [
         "clause3", "scalp_band", "rop2", "h1_arms", "min_vol_gate",
@@ -146,9 +171,75 @@ def test_h1_arms_grade_against_the_member_maximum_register_154(tmp_path):
         L = sr.sec_h1_arms({"lo": lo, "hi": hi, "h1_members": mem(0.1)})
         row = [x for x in L if x.startswith(f"| {arm} | uk100fut")][0]
         assert "| +9.0 | 4.00 | +0.400 |" in row          # median 4 pts
-        assert row.endswith("| +0.300 | YES |")           # 0.4 - 0.1
+        # 0.4 - 0.1; no slice emission given -> the two-component path
+        assert row.endswith("| +0.300 | YES | not read | not read |")
+        assert any(x.startswith("READING PATH — TWO COMPONENTS") for x in L)
         L = sr.sec_h1_arms({"lo": lo, "hi": hi, "h1_members": mem(0.5)})
         row = [x for x in L if x.startswith(f"| {arm} | uk100fut")][0]
-        assert row.endswith("| -0.100 | no |")
+        assert row.endswith("| -0.100 | no | not read | not read |")
+        # register 155: with the slice emission, three components
+        ini = {"engine": "abc", "legs": {
+            leg: {"hits": 6, "of": 20, "pct": 30.0, "base": 21.5,
+                  "lift": 8.5 if leg == "uk100fut" else -1.0}
+            for leg in sr.LEGS}}
+        ctx = {"lo": lo, "hi": hi, "h1_members": mem(0.1), "h1_init": ini}
+        L = sr.sec_h1_arms(ctx)
+        assert any(x.startswith("READING PATH — THREE COMPONENTS") for x in L)
+        row = [x for x in L if x.startswith(f"| {arm} | uk100fut")][0]
+        assert row.endswith("| +0.300 | YES | +8.5pp | YES |")
+        v = [x for x in ctx["verdicts"] if x["leg"] == "uk100fut"
+             and x["variant"] == arm][0]
+        assert v["verdict"] == "CLEAR" and v["legs"] == ("h1", arm)
     finally:
         sr.h1_cells = orig
+
+
+def test_near_miss_is_eighteen_of_twenty_and_the_ninetieth_percentile():
+    """Register 155: fixed before the December slice was read."""
+    assert (sr.NEAR_BEATS, sr.NEAR_NULL_PCTL) == (18, 90)
+    band = list(range(20))                       # 0..19
+    assert sr.near_band(17.5, band)              # beats 18 of 20
+    assert not sr.near_band(17.0, band)          # beats 17: ties do not count
+    assert sr.near_band(25, band)                # a clear is also "near"
+
+
+def test_verdict_table_counts_concordant_and_isolated_clears():
+    def v(key, verdict, twin=None, legs=None, cell="c"):
+        return {"item": 2, "key": key, "cell": cell, "variant": "A",
+                "leg": "L", "stat": "s", "yard": "y", "verdict": verdict,
+                "twin": twin, "legs": legs}
+    ctx = {"verdicts": [
+        v("scalp_band", "CLEAR", twin=("scalp", "uk"), legs=("scalp", "a")),
+        v("scalp_band", "CLEAR", twin=("scalp", "uk"), legs=("scalp", "b")),
+        v("h1_arms", "CLEAR", legs=("h1", "x")),            # 1 of 4: isolated
+        v("min_vol_gate", "no"), v("min_vol_gate", "near-miss"),
+        v("track", "at floor, beats field null"),           # not budgeted
+        v("rop2", "no", legs=("rop2",))]}
+    L = sr.sec_verdicts(ctx, accepted=True)
+    tally = [x for x in L if x.startswith("BAND AND NULL CELLS READ")][0]
+    assert "CELLS READ: 6. CLEARS: 3 — 2 concordant, 1 isolated" in tally
+    assert "NEAR-MISSES: 1" in tally and "3.5" in tally
+    assert sum("| concordant |" in x for x in L) == 2
+    assert sum("| isolated |" in x for x in L) == 1
+    assert any(x.startswith("Not listed: 1 minimum-volatility") for x in L)
+    assert "struck" in " ".join(sr.sec_verdicts(ctx, accepted=False))
+
+
+def test_h1_initiation_reads_the_slice_emission_or_says_it_cannot(tmp_path):
+    import json
+    assert sr.h1_initiation("2026-12", str(tmp_path / "none.json")) is None
+    blk = {sr.H1_SIGNAL: {"grading": "directional",
+                          "initiation": {"hits": 6, "of": 20, "pct": 30.0},
+                          "conditioned_chance_init_pct": None},
+           "_moves": {"initiation_base_per_direction_pct": 21.5,
+                      "initiation_base_either_pct": 40.0}}
+    doc = {"engine_commit": "abcdef0123456",
+           "instruments": {leg: {"signals_sealed_slice": {"2026-12": blk}}
+                           for leg in sr.LEGS}}
+    p = tmp_path / "perf.json"
+    p.write_text(json.dumps(doc))
+    got = sr.h1_initiation("2026-12", str(p))
+    assert got["engine"] == "abcdef012"
+    assert got["legs"]["us30fut"] == {"hits": 6, "of": 20, "pct": 30.0,
+                                      "base": 21.5, "lift": 8.5}
+    assert sr.h1_initiation("2026-09", str(p)) is None      # no such slice

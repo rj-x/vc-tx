@@ -92,7 +92,7 @@ SEALED_DAYS = 14
 # walk-forward evaluation. Spent is spent — the read is done, the data
 # joins the ordinary record, and no second sealed-grade verdict can be
 # bought from it. Entries are the window's "YYYY-MM".
-SPENT_SEALED = ("2026-09",)
+SPENT_SEALED = ("2026-09", "2026-12")
 
 
 def is_sealed(ts):

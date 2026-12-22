@@ -12,9 +12,9 @@ from backtest.forward_migration import zone_fence
 def test_schedule_truth_table():
     assert not is_sealed("2026-09-15 00:00+00:00")   # past window end
     assert not is_sealed("2026-08-20 12:00+00:00")   # pre-schedule
-    assert is_sealed("2026-12-01 00:00+00:00")       # Dec window opens
-    assert is_sealed("2026-12-14 23:59+00:00")       # last sealed Dec day
-    assert not is_sealed("2026-12-15 00:00+00:00")   # Dec window closed
+    assert is_sealed("2027-03-01 00:00+00:00")       # Mar window opens
+    assert is_sealed("2027-03-14 23:59+00:00")       # last sealed Mar day
+    assert not is_sealed("2027-03-15 00:00+00:00")   # Mar window closed
     assert is_sealed("2027-03-10 12:00+00:00")       # Mar window
     assert is_sealed("2027-06-01 12:00+00:00")       # Jun window
     assert not is_sealed("2026-06-05 12:00+00:00")   # before schedule start
@@ -26,7 +26,11 @@ def test_spent_window_is_readable():
     # spent by its one walk-forward evaluation — spent windows read as
     # ordinary record, and the spend is an explicit ledger entry
     from engine.store_loader import SPENT_SEALED
-    assert SPENT_SEALED == ("2026-09",)
+    # register 155 (operator ruling 2026-12-22): the 2026-12 window was
+    # spent the same way, citing the signed docket
+    assert SPENT_SEALED == ("2026-09", "2026-12")
+    for d in ("2026-12-01 00:00", "2026-12-03 10:00", "2026-12-14 23:59"):
+        assert not is_sealed(d + "+00:00")
     assert not is_sealed("2026-09-01 00:00+00:00")
     assert not is_sealed("2026-09-03 10:00+00:00")
     assert not is_sealed("2026-09-14 23:59+00:00")
@@ -35,13 +39,13 @@ def test_spent_window_is_readable():
 
 def test_refusal_on_explicit_sealed_target():
     with pytest.raises(SystemExit, match="SEALED WINDOW"):
-        refuse_if_sealed("2026-12-03 10:00+00:00")
+        refuse_if_sealed("2027-03-03 10:00+00:00")
     refuse_if_sealed("2026-09-20 10:00+00:00")       # open span passes
 
 
 def test_forward_readout_fence_refuses_sealed_start():
     with pytest.raises(SystemExit, match="SEALED WINDOW"):
-        zone_fence("2026-12-02 08:00+00:00")
+        zone_fence("2027-03-02 08:00+00:00")
 
 
 def test_legacy_lockbox_untouched():
@@ -61,8 +65,8 @@ def test_sealed_mask_matches_is_sealed_register_151():
               "2026-12-15 00:00", "2027-03-10 12:00", "2027-04-02 09:00"]
     ts = np.array([pd.Timestamp(s, tz="UTC").value for s in stamps])
     assert list(sealed_mask(ts)) == [is_sealed(s + "+00:00") for s in stamps]
-    assert list(sealed_mask(ts)) == [False, False, False, False, True, True,
-                                     False, True, False]
+    assert list(sealed_mask(ts)) == [False, False, False, False, False,
+                                     False, False, True, False]
 
 
 # register 151, full scope (operator ruling 2026-12-21 item 3): every
@@ -106,6 +110,6 @@ def test_every_per_bar_window_drops_sealed_bars_register_151():
 def test_sealed_mask_accepts_a_datetime_index():
     import pandas as pd
     from engine.store_loader import sealed_mask
-    ix = pd.DatetimeIndex(["2026-12-01 10:00", "2026-12-15 10:00"], tz="UTC")
+    ix = pd.DatetimeIndex(["2027-03-01 10:00", "2027-03-15 10:00"], tz="UTC")
     assert list(sealed_mask(ix)) == [True, False]
     assert list(sealed_mask(ix.as_unit("us"))) == [True, False]
