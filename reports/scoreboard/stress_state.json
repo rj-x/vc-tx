@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL cross-asset stress organ \u2014 a conditioning dimension, never sizing; prices only; mint-on-lift; never validation",
-  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
+  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
   "feeds": [
     "gold",
     "eurusd",
@@ -4495,24 +4495,24 @@
     "ger40fut|R-SCALP-H6|forward": {
       "states": {
         "calm": {
-          "n": 168,
-          "n_distinct": 168,
-          "median": 10.95,
-          "win_rate": 0.827,
-          "weeks_pos": 8,
-          "weeks_meas": 13,
-          "net_pts": 127.4,
-          "max_win_share": 0.025,
+          "n": 222,
+          "n_distinct": 222,
+          "median": 12.0,
+          "win_rate": 0.806,
+          "weeks_pos": 9,
+          "weeks_meas": 16,
+          "net_pts": -373.6,
+          "max_win_share": 0.018,
           "tail_carried": false
         },
         "mixed": {
-          "n": 135,
-          "n_distinct": 135,
+          "n": 163,
+          "n_distinct": 163,
           "median": 11.16,
-          "win_rate": 0.807,
-          "weeks_pos": 6,
-          "weeks_meas": 12,
-          "net_pts": -607.8,
+          "win_rate": 0.785,
+          "weeks_pos": 7,
+          "weeks_meas": 15,
+          "net_pts": -1324.5,
           "max_win_share": 0.022,
           "tail_carried": false
         },
@@ -4529,8 +4529,8 @@
         }
       },
       "best_state": "stressed",
-      "gap": 3.05,
-      "null_p95": 5.71,
+      "gap": 2.84,
+      "null_p95": 7.27,
       "null_valid_seeds": 100,
       "clears": false
     },
@@ -4579,25 +4579,25 @@
     "ger40fut|R-SCALP-H6-REF|forward": {
       "states": {
         "calm": {
-          "n": 168,
-          "n_distinct": 168,
-          "median": 10.95,
-          "win_rate": 0.833,
-          "weeks_pos": 8,
-          "weeks_meas": 13,
-          "net_pts": 156.9,
-          "max_win_share": 0.025,
+          "n": 222,
+          "n_distinct": 222,
+          "median": 11.35,
+          "win_rate": 0.797,
+          "weeks_pos": 9,
+          "weeks_meas": 16,
+          "net_pts": -617.1,
+          "max_win_share": 0.019,
           "tail_carried": false
         },
         "mixed": {
-          "n": 129,
-          "n_distinct": 129,
-          "median": 11.04,
-          "win_rate": 0.791,
-          "weeks_pos": 3,
-          "weeks_meas": 12,
-          "net_pts": -774.8,
-          "max_win_share": 0.024,
+          "n": 158,
+          "n_distinct": 158,
+          "median": 11.11,
+          "win_rate": 0.785,
+          "weeks_pos": 4,
+          "weeks_meas": 15,
+          "net_pts": -1358.0,
+          "max_win_share": 0.022,
           "tail_carried": false
         },
         "stressed": {
@@ -4613,8 +4613,8 @@
         }
       },
       "best_state": "stressed",
-      "gap": 2.66,
-      "null_p95": 6.27,
+      "gap": 2.5,
+      "null_p95": 6.76,
       "null_valid_seeds": 100,
       "clears": false
     },
@@ -4663,25 +4663,25 @@
     "nas100fut|R-SCALP-H6|forward": {
       "states": {
         "calm": {
-          "n": 168,
-          "n_distinct": 168,
-          "median": 17.8,
-          "win_rate": 0.774,
-          "weeks_pos": 4,
-          "weeks_meas": 13,
-          "net_pts": -1628.3,
+          "n": 199,
+          "n_distinct": 199,
+          "median": 18.75,
+          "win_rate": 0.784,
+          "weeks_pos": 6,
+          "weeks_meas": 16,
+          "net_pts": -1268.4,
           "max_win_share": 0.022,
           "tail_carried": false
         },
         "mixed": {
-          "n": 103,
-          "n_distinct": 103,
-          "median": 16.97,
-          "win_rate": 0.796,
+          "n": 135,
+          "n_distinct": 135,
+          "median": 18.87,
+          "win_rate": 0.778,
           "weeks_pos": 6,
-          "weeks_meas": 11,
-          "net_pts": -1546.1,
-          "max_win_share": 0.038,
+          "weeks_meas": 14,
+          "net_pts": -2258.1,
+          "max_win_share": 0.12,
           "tail_carried": false
         },
         "stressed": {
@@ -4696,9 +4696,9 @@
           "tail_carried": false
         }
       },
-      "best_state": "calm",
-      "gap": 1.29,
-      "null_p95": 26.44,
+      "best_state": "mixed",
+      "gap": 2.36,
+      "null_p95": 19.47,
       "null_valid_seeds": 100,
       "clears": false
     },
@@ -4747,25 +4747,25 @@
     "nas100fut|R-SCALP-H6-REF|forward": {
       "states": {
         "calm": {
-          "n": 164,
-          "n_distinct": 164,
-          "median": 18.23,
-          "win_rate": 0.793,
+          "n": 196,
+          "n_distinct": 196,
+          "median": 18.97,
+          "win_rate": 0.776,
           "weeks_pos": 5,
-          "weeks_meas": 13,
-          "net_pts": -1407.4,
-          "max_win_share": 0.019,
+          "weeks_meas": 16,
+          "net_pts": -2274.4,
+          "max_win_share": 0.025,
           "tail_carried": false
         },
         "mixed": {
-          "n": 104,
-          "n_distinct": 104,
-          "median": 17.43,
-          "win_rate": 0.788,
+          "n": 135,
+          "n_distinct": 135,
+          "median": 18.87,
+          "win_rate": 0.763,
           "weeks_pos": 6,
-          "weeks_meas": 11,
-          "net_pts": -1398.8,
-          "max_win_share": 0.036,
+          "weeks_meas": 14,
+          "net_pts": -2747.5,
+          "max_win_share": 0.105,
           "tail_carried": false
         },
         "stressed": {
@@ -4781,8 +4781,8 @@
         }
       },
       "best_state": "calm",
-      "gap": 2.16,
-      "null_p95": 12.19,
+      "gap": 2.9,
+      "null_p95": 15.5,
       "null_valid_seeds": 100,
       "clears": false
     },
@@ -4831,25 +4831,25 @@
     "uk100fut|R-SCALP-H6|forward": {
       "states": {
         "calm": {
-          "n": 160,
-          "n_distinct": 160,
-          "median": 3.83,
-          "win_rate": 0.838,
-          "weeks_pos": 7,
-          "weeks_meas": 13,
-          "net_pts": -75.9,
-          "max_win_share": 0.016,
+          "n": 205,
+          "n_distinct": 205,
+          "median": 3.84,
+          "win_rate": 0.834,
+          "weeks_pos": 8,
+          "weeks_meas": 16,
+          "net_pts": -212.8,
+          "max_win_share": 0.013,
           "tail_carried": false
         },
         "mixed": {
-          "n": 135,
-          "n_distinct": 135,
-          "median": 3.44,
-          "win_rate": 0.867,
-          "weeks_pos": 7,
-          "weeks_meas": 13,
-          "net_pts": -34.9,
-          "max_win_share": 0.023,
+          "n": 156,
+          "n_distinct": 156,
+          "median": 3.5,
+          "win_rate": 0.865,
+          "weeks_pos": 10,
+          "weeks_meas": 16,
+          "net_pts": 42.3,
+          "max_win_share": 0.095,
           "tail_carried": false
         },
         "stressed": {
@@ -4865,8 +4865,8 @@
         }
       },
       "best_state": "calm",
-      "gap": 0.54,
-      "null_p95": 1.86,
+      "gap": 0.55,
+      "null_p95": 2.04,
       "null_valid_seeds": 100,
       "clears": false
     },
@@ -4915,24 +4915,24 @@
     "uk100fut|R-SCALP-H6-REF|forward": {
       "states": {
         "calm": {
-          "n": 157,
-          "n_distinct": 157,
+          "n": 201,
+          "n_distinct": 201,
           "median": 3.61,
-          "win_rate": 0.771,
+          "win_rate": 0.761,
           "weeks_pos": 5,
-          "weeks_meas": 13,
-          "net_pts": -440.5,
-          "max_win_share": 0.018,
+          "weeks_meas": 16,
+          "net_pts": -705.7,
+          "max_win_share": 0.016,
           "tail_carried": false
         },
         "mixed": {
-          "n": 134,
-          "n_distinct": 134,
-          "median": 3.59,
-          "win_rate": 0.866,
-          "weeks_pos": 8,
-          "weeks_meas": 13,
-          "net_pts": 29.6,
+          "n": 153,
+          "n_distinct": 153,
+          "median": 3.65,
+          "win_rate": 0.876,
+          "weeks_pos": 10,
+          "weeks_meas": 15,
+          "net_pts": 96.2,
           "max_win_share": 0.02,
           "tail_carried": false
         },
@@ -4949,8 +4949,8 @@
         }
       },
       "best_state": "stressed",
-      "gap": 0.18,
-      "null_p95": 1.72,
+      "gap": 0.16,
+      "null_p95": 2.35,
       "null_valid_seeds": 100,
       "clears": false
     },
@@ -4999,25 +4999,25 @@
     "us30fut|R-SCALP-H6|forward": {
       "states": {
         "calm": {
-          "n": 182,
-          "n_distinct": 182,
-          "median": 18.85,
-          "win_rate": 0.764,
+          "n": 230,
+          "n_distinct": 230,
+          "median": 20.7,
+          "win_rate": 0.748,
           "weeks_pos": 4,
-          "weeks_meas": 13,
-          "net_pts": -2033.1,
+          "weeks_meas": 16,
+          "net_pts": -3382.4,
           "max_win_share": 0.019,
           "tail_carried": false
         },
         "mixed": {
-          "n": 147,
-          "n_distinct": 147,
-          "median": 23.95,
-          "win_rate": 0.878,
-          "weeks_pos": 7,
-          "weeks_meas": 11,
-          "net_pts": 1300.0,
-          "max_win_share": 0.022,
+          "n": 170,
+          "n_distinct": 170,
+          "median": 24.79,
+          "win_rate": 0.871,
+          "weeks_pos": 9,
+          "weeks_meas": 14,
+          "net_pts": 1636.0,
+          "max_win_share": 0.067,
           "tail_carried": false
         },
         "stressed": {
@@ -5033,8 +5033,8 @@
         }
       },
       "best_state": "mixed",
-      "gap": 5.1,
-      "null_p95": 12.78,
+      "gap": 4.09,
+      "null_p95": 15.04,
       "null_valid_seeds": 100,
       "clears": false
     },
@@ -5083,25 +5083,25 @@
     "us30fut|R-SCALP-H6-REF|forward": {
       "states": {
         "calm": {
-          "n": 183,
-          "n_distinct": 183,
-          "median": 19.33,
-          "win_rate": 0.803,
-          "weeks_pos": 4,
-          "weeks_meas": 13,
-          "net_pts": -1283.0,
+          "n": 228,
+          "n_distinct": 228,
+          "median": 20.77,
+          "win_rate": 0.794,
+          "weeks_pos": 5,
+          "weeks_meas": 16,
+          "net_pts": -2480.6,
           "max_win_share": 0.018,
           "tail_carried": false
         },
         "mixed": {
-          "n": 143,
-          "n_distinct": 143,
-          "median": 23.95,
-          "win_rate": 0.846,
-          "weeks_pos": 6,
-          "weeks_meas": 11,
-          "net_pts": 306.4,
-          "max_win_share": 0.024,
+          "n": 164,
+          "n_distinct": 164,
+          "median": 24.56,
+          "win_rate": 0.848,
+          "weeks_pos": 9,
+          "weeks_meas": 14,
+          "net_pts": 495.5,
+          "max_win_share": 0.061,
           "tail_carried": false
         },
         "stressed": {
@@ -5117,8 +5117,8 @@
         }
       },
       "best_state": "mixed",
-      "gap": 4.62,
-      "null_p95": 10.75,
+      "gap": 3.79,
+      "null_p95": 13.52,
       "null_valid_seeds": 100,
       "clears": false
     }

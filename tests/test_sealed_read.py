@@ -107,3 +107,13 @@ def test_rop2_needs_a_measurable_top_bucket_and_three_of_four_legs():
     L = sr.sec_rop2({"rows": rows})
     assert "not measurable" in [x for x in L if x.startswith("| uk100fut")][0]
     assert "0 clear / 0 measurable of 4 legs" in L[-1]
+
+
+def test_the_page_header_states_every_seed_it_draws_on():
+    """Addendum (c): the September script's seeds were lost with it."""
+    from backtest.signal_points import BASELINE_SEEDS
+    line = sr.seeds_line()
+    assert f"{BASELINE_SEEDS[0]}..{BASELINE_SEEDS[-1]} (20 seeds)" in line
+    assert "0..99 (100 seeds)" in line
+    assert line.count("NULL_SEEDS") == 2 and "BASELINE_SEEDS" in line
+    assert sr._span([3, 5, 8]) == "3, 5, 8"

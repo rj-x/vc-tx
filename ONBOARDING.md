@@ -7,7 +7,7 @@ prose can carry, each citing its register entry. **On any conflict
 between this file and a repo doc or artifact, the repo wins — and the
 divergence is itself a finding: flag it and propose the edit.**
 
-**Register-current-through: 151** — the marker §7 maintains. The weekly
+**Register-current-through: 153** — the marker §7 maintains. The weekly
 campaign warns (`!! ONBOARDING STALENESS`) when this lags the register
 by more than 3 entries.
 
@@ -174,9 +174,13 @@ that moves):**
    lift + positive median-per-trade ≤3×ATR + clearance beyond the
    matched baseline's FULL member range; tail-carried cells are
    non-evidence at any n (register 62). Narrative doctrine: sequences +
-   context are the edge thesis, atoms are vocabulary, entries and exits
-   are both sentences; falsifiable both ways — clause 3 (registers 69,
-   82).
+   context were the edge thesis, atoms the vocabulary, entries and exits
+   both sentences; falsifiable both ways — clause 3 (registers 69,
+   82). **Clause 3 FIRED at the sitting of 2026-12-21 (register 152):**
+   the thesis stands falsified as tested, through the H17–H19
+   composites on its named arbiter window. The narrative instruments
+   keep running as measurement; no successor principle has been
+   stated — that is the operator's.
 4. **frozen_v1 is the unchanged null — its paper run is RETIRED.** The
    paper baseline, grandfathered by chronology (specified before any
    data), never validated; zero trades ever. The paper loop ended at
@@ -288,9 +292,12 @@ that moves):**
     the scalp's out-of-sample confirmation did NOT arrive (7 of 8 cells
     inside their random-book bands); the H17–H19 composites read deeply
     negative at scale — the register-69 clause-3 falsification material,
-    laid before a sitting that has not yet been held. The next arbiter
-    is the December window (2026-12-01→14), whose docket is a DRAFT
-    awaiting sign-off (`docs/sealed_docket_2026_12.md`, register 145).
+    on which the sitting of 2026-12-21 ruled clause 3 FIRED (register
+    152). The December window (2026-12-01→14) is still sealed and
+    unread; its docket is a DRAFT awaiting a strike-only sign-off
+    (`docs/sealed_docket_2026_12.md`), and its read package comes from
+    the committed generator `backtest/sealed_read.py` (register 152 —
+    the September script was never committed).
 15. **The 51-day freeze and the re-entry (registers 139–146,
     2026-11-15 → 11-27).** No commit landed 2026-09-20 → 2026-11-15; syncs
     and campaigns ran uncommitted. The re-entry order repaired and
@@ -312,10 +319,13 @@ that moves):**
 restarted; the paper ledger and the narration record are holes from
 that minute on, never backfilled. frozen_v1 paper is RETIRED, end =
 the 2026-08-27 stop (register 150); nothing is to be restarted. The operator's
-manual sync is the only live process — the ~30-day 1M retention floor
-is the one hard deadline (`README_standing_operations.md`, `DATA.md`);
-the sync now also fetches and auto-merges the macro calendar
-(register 141).
+manual sync is the only process that needs a person — the ~30-day 1M
+retention floor is the one hard deadline
+(`README_standing_operations.md`, `DATA.md`). ONE UNATTENDED JOB RUNS:
+the daily macro-calendar fetch and automatic merge (register 152;
+launchd agent `local.vc-tx.calendar-daily`, 07:05 local, log in
+`logs/calendar/`). The feed keeps one week, so this is what prevents
+another unfetched week; the calendar gate itself stays in the sync.
 
 ## 5. Transfer mechanics (stable — learned the hard way)
 

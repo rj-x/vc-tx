@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, register 105). A MAP of where per-market specialization would go — NEVER a settings page: cells graduate only by walking the per-market track (register 105 item 2): (a) a written mechanism sentence, operator's pen; (b) a selection-aware luck budget against the market's whole config field; (c) its own forward clock at >= 45 forward rows (1.5x the pooled minimum 30, proposed at mint). CONSISTENCY RULING: ranked and printed on consistency statistics only — median-per-trade, win rate, weekly-consistency count (positive ISO weeks / weeks with >= 3 rows); TAIL-CARRY CAP (amended, register 105 follow-through): one winning trade > 25% of gross winning points = tail-carried, non-candidate at any n (register 62 extended); net points context only. STATISTIC SHAPES (74-B): every cell wears its SELECTION-NULL percentile — the share of 100 label-permutation best-of-field values (pinned seeds) it beats, on the same statistic it is ranked by — and a YES only above the field's null p95 (the most consistent fake the field manufactures). FIELD: variant x session x slot (stop axis: the variant's registered stop; not re-simulated); measurable = n >= 10. Fill model: the journal's PESSIMISTIC rows (the scalp arms' optimistic target fill declared, register 94). Ex-lockbox. Nothing registers from this page.
+Engine `5d7597d83` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, register 105). A MAP of where per-market specialization would go — NEVER a settings page: cells graduate only by walking the per-market track (register 105 item 2): (a) a written mechanism sentence, operator's pen; (b) a selection-aware luck budget against the market's whole config field; (c) its own forward clock at >= 45 forward rows (1.5x the pooled minimum 30, proposed at mint). CONSISTENCY RULING: ranked and printed on consistency statistics only — median-per-trade, win rate, weekly-consistency count (positive ISO weeks / weeks with >= 3 rows); TAIL-CARRY CAP (amended, register 105 follow-through): one winning trade > 25% of gross winning points = tail-carried, non-candidate at any n (register 62 extended); net points context only. STATISTIC SHAPES (74-B): every cell wears its SELECTION-NULL percentile — the share of 100 label-permutation best-of-field values (pinned seeds) it beats, on the same statistic it is ranked by — and a YES only above the field's null p95 (the most consistent fake the field manufactures). FIELD: variant x session x slot (stop axis: the variant's registered stop; not re-simulated); measurable = n >= 10. Fill model: the journal's PESSIMISTIC rows (the scalp arms' optimistic target fill declared, register 94). Ex-lockbox. Nothing registers from this page.
 
 ## Candidate pool (register 105 item 4) — mechanism slots await the operator's pen; nothing advances without it
 
@@ -52,16 +52,16 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | session | london | london | none | 10 (10) | 90% | +18.21 | 100.0 | YES |
 | slot | none | london | none | 10 (10) | 90% | +18.21 | 100.0 | YES |
 
-## ger40fut — forward (49472 rows; 160 field cells, 110 measurable, 25 tail-carried; field null p95 over 100 valid seeds: best win 62%, best median +5.61)
+## ger40fut — forward (49472 rows; 160 field cells, 110 measurable, 24 tail-carried; field null p95 over 100 valid seeds: best win 62%, best median +5.46)
 
 ### Top by win rate
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | R-SCALP-H6 | ny_only | none | 20 (20) | +20.21 | 90% | 2/3 | 100.0 / 100.0 | YES / YES | 0.11 | 71.0 |
-| R-SCALP-H6-REF | asia | none | 114 (114) | +7.78 | 85% | 9/16 | 100.0 / 99.0 | YES / YES | 0.03 | 126.4 |
+| R-SCALP-H6-REF | asia | none | 114 (114) | +7.78 | 85% | 9/16 | 100.0 / 100.0 | YES / YES | 0.03 | 126.4 |
 | R-SCALP-H6 | london | none | 144 (144) | +15.55 | 83% | 9/17 | 100.0 / 100.0 | YES / YES | 0.01 | -433.5 |
-| R-SCALP-H6 | asia | none | 112 (112) | +7.50 | 82% | 8/16 | 100.0 / 99.0 | YES / YES | 0.03 | -55.6 |
+| R-SCALP-H6 | asia | none | 112 (112) | +7.50 | 82% | 8/16 | 100.0 / 100.0 | YES / YES | 0.03 | -55.6 |
 | R-SCALP-H6 | london | open15 | 43 (43) | +11.04 | 81% | 4/8 | 100.0 / 100.0 | YES / YES | 0.05 | -78.3 |
 
 ### Top by median-per-trade
@@ -71,7 +71,7 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | R-SCALP-H6-REF | ny_only | close15 | 10 (10) | +21.59 | 80% | 0/0 | 100.0 / 100.0 | YES / YES | 0.19 | 74.0 |
 | R-SCALP-H6 | ny_only | none | 20 (20) | +20.21 | 90% | 2/3 | 100.0 / 100.0 | YES / YES | 0.11 | 71.0 |
 | R-SCALP-H6-REF | ny_only | none | 20 (20) | +18.51 | 75% | 2/3 | 100.0 / 100.0 | YES / YES | 0.12 | -317.5 |
-| R-SCALP-H6 | ny_only | close15 | 10 (10) | +16.41 | 60% | 0/0 | 88.0 / 100.0 | no / YES | 0.24 | -228.5 |
+| R-SCALP-H6 | ny_only | close15 | 10 (10) | +16.41 | 60% | 0/0 | 87.0 / 100.0 | no / YES | 0.24 | -228.5 |
 | R-H1-DELAY3 | overlap | none | 13 (13) | +15.70 | 54% | 1/1 | 59.0 / 100.0 | no / YES | 0.24 | -4.7 |
 
 ### Top by weekly consistency
@@ -81,8 +81,8 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | R-NOTRAIL | dead | none | 171 (156) | -43.14 | 33% | 13/16 | 0.0 / 0.0 | no / no | 0.05 | 6788.0 |
 | R-NOTRAIL | ny_only | none | 519 (451) | -70.75 | 37% | 12/18 | 0.0 / 0.0 | no / no | 0.02 | 7934.2 |
 | R-BE | ny_only | close15 | 144 (131) | -1.50 | 31% | 12/16 | 0.0 / 0.0 | no / no | 0.05 | 5332.9 |
-| R-ARM15 | ny_only | close15 | 144 (131) | +9.24 | 54% | 11/16 | 63.0 / 100.0 | no / YES | 0.08 | 2951.5 |
-| R-NOTRAIL | ny_only | close15 | 144 (131) | -68.30 | 45% | 11/16 | 1.0 / 0.0 | no / no | 0.04 | 6138.6 |
+| R-ARM15 | ny_only | close15 | 144 (131) | +9.24 | 54% | 11/16 | 64.0 / 100.0 | no / YES | 0.08 | 2951.5 |
+| R-NOTRAIL | ny_only | close15 | 144 (131) | -68.30 | 45% | 11/16 | 0.0 / 0.0 | no / no | 0.04 | 6138.6 |
 
 ### Best level per axis (by win rate, then median)
 
@@ -132,7 +132,7 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | session | overlap | overlap | none | 12 (12) | 92% | +32.97 | 100.0 | YES |
 | slot | none | overlap | none | 12 (12) | 92% | +32.97 | 100.0 | YES |
 
-## nas100fut — forward (52788 rows; 160 field cells, 114 measurable, 28 tail-carried; field null p95 over 100 valid seeds: best win 64%, best median +11.98)
+## nas100fut — forward (52788 rows; 160 field cells, 114 measurable, 28 tail-carried; field null p95 over 100 valid seeds: best win 64%, best median +11.60)
 
 ### Top by win rate
 
@@ -158,7 +158,7 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-ARM15 | dead | none | 489 (427) | +0.74 | 50% | 11/17 | 28.0 / 34.0 | no / no | 0.03 | 7188.7 |
+| R-ARM15 | dead | none | 489 (427) | +0.74 | 50% | 11/17 | 27.0 / 33.0 | no / no | 0.03 | 7188.7 |
 | R-NEXIT-SENT | dead | none | 823 (670) | -1.60 | 47% | 11/17 | 2.0 / 1.0 | no / no | 0.03 | 3376.3 |
 | R-OP2 | dead | none | 1071 (920) | -6.99 | 32% | 11/18 | 0.0 / 0.0 | no / no | 0.04 | 3306.4 |
 | R-NOTRAIL | dead | none | 472 (412) | -80.31 | 30% | 11/17 | 0.0 / 0.0 | no / no | 0.04 | 10788.0 |
@@ -292,17 +292,17 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 | session | dead | dead | none | 41 (36) | 64% | +10.82 | 97.0 | YES |
 | slot | none | dead | none | 41 (36) | 64% | +10.82 | 97.0 | YES |
 
-## us30fut — forward (60952 rows; 173 field cells, 120 measurable, 32 tail-carried; field null p95 over 100 valid seeds: best win 61%, best median +10.33)
+## us30fut — forward (60952 rows; 173 field cells, 121 measurable, 32 tail-carried; field null p95 over 100 valid seeds: best win 61%, best median +10.49)
 
 ### Top by win rate
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-SCALP-H6-REF | london | news15 | 11 (11) | +24.58 | 91% | 1/2 | 100.0 / 99.0 | YES / YES | 0.19 | 189.0 |
 | R-SCALP-H6 | dead | none | 10 (10) | +23.93 | 90% | 1/1 | 100.0 / 99.0 | YES / YES | 0.24 | 205.6 |
-| R-SCALP-H6-REF | asia | none | 55 (55) | +12.29 | 89% | 5/8 | 100.0 / 97.0 | YES / YES | 0.06 | 213.6 |
+| R-SCALP-H6-REF | asia | none | 55 (55) | +12.29 | 89% | 5/8 | 100.0 / 96.0 | YES / YES | 0.06 | 213.6 |
 | R-SCALP-H6-REF | overlap | open15 | 47 (47) | +27.72 | 85% | 5/9 | 100.0 / 100.0 | YES / YES | 0.05 | -44.5 |
-| R-SCALP-H6-REF | london | none | 155 (155) | +19.05 | 83% | 6/15 | 100.0 / 99.0 | YES / YES | 0.02 | -475.3 |
+| R-SCALP-H6-REF | london | news15 | 12 (12) | +24.49 | 83% | 1/2 | 100.0 / 99.0 | YES / YES | 0.19 | -8.0 |
+| R-SCALP-H6-REF | london | none | 154 (154) | +19.24 | 83% | 7/15 | 100.0 / 99.0 | YES / YES | 0.02 | -278.4 |
 
 ### Top by median-per-trade
 
@@ -318,19 +318,19 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 
 | variant | session | slot | n (distinct) | median | win | +weeks/meas | sel-pct win / median | beats field null win / median | max-win share of gross | net (context) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-NEXIT-SENT | ny_only | none | 1403 (1151) | -1.10 | 49% | 9/18 | 35.0 / 15.0 | no / no | 0.01 | -801.8 |
-| R-NEXIT-FULL | ny_only | none | 2412 (2021) | -1.60 | 47% | 9/18 | 16.0 / 12.0 | no / no | 0.01 | -53.0 |
+| R-NEXIT-SENT | ny_only | none | 1403 (1151) | -1.10 | 49% | 9/18 | 34.0 / 15.0 | no / no | 0.01 | -801.8 |
+| R-NEXIT-FULL | ny_only | none | 2412 (2021) | -1.60 | 47% | 9/18 | 15.0 / 11.0 | no / no | 0.01 | -53.0 |
 | R-NOTRAIL | overlap | none | 222 (210) | -79.65 | 42% | 9/16 | 0.0 / 0.0 | no / no | 0.06 | 5572.5 |
-| R-ARM15 | london | none | 1208 (1093) | -23.54 | 40% | 9/17 | 0.0 / 0.0 | no / no | 0.02 | 8677.5 |
+| R-ARM15 | london | none | 1204 (1089) | -23.78 | 40% | 9/17 | 0.0 / 0.0 | no / no | 0.02 | 8088.3 |
 | R-OP2 | london | open15 | 142 (128) | -11.91 | 32% | 9/17 | 0.0 / 0.0 | no / no | 0.12 | 237.5 |
 
 ### Best level per axis (by win rate, then median)
 
 | axis | level | session | slot | n | win | median | sel-pct win | beats field null |
 |---|---|---|---|---|---|---|---|---|
-| variant | R-SCALP-H6-REF | london | news15 | 11 (11) | 91% | +24.58 | 100.0 | YES |
-| session | london | london | news15 | 11 (11) | 91% | +24.58 | 100.0 | YES |
-| slot | news15 | london | news15 | 11 (11) | 91% | +24.58 | 100.0 | YES |
+| variant | R-SCALP-H6 | dead | none | 10 (10) | 90% | +23.93 | 100.0 | YES |
+| session | dead | dead | none | 10 (10) | 90% | +23.93 | 100.0 | YES |
+| slot | none | dead | none | 10 (10) | 90% | +23.93 | 100.0 | YES |
 
 ## Ladder hand-offs (register 106) — single-leg forward optima from scalp_tp_ladder.md PER STATISTIC (no composite); win rate / weekly count vs the members' best-over-rungs, median vs members at the same rung; listed, never rules
 
@@ -499,11 +499,12 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_per_market_watch, r
 
 | instrument | variant | median gap (rest − top) | stop-rate gap | top n (distinct) | pct vs null |
 |---|---|---|---|---|---|
-| ger40fut | R-H1-DELAY10 | +29.09 | -0.195 | 35 | 96.0 |
-| ger40fut | R-OP2 | +2.51 | -0.014 | 908 | 100.0 |
-| nas100fut | R-OP2 | +7.01 | -0.005 | 795 | 100.0 |
-| uk100fut | R-OP2 | +0.88 | -0.028 | 729 | 100.0 |
-| us30fut | R-OP2 | +7.52 | -0.001 | 785 | 100.0 |
+| ger40fut | R-H1-DELAY10 | +22.11 | -0.190 | 40 | 98.0 |
+| us30fut | R-H1-KNIFE | +6.84 | -0.165 | 56 | 97.0 |
+| ger40fut | R-OP2 | +2.45 | -0.015 | 1077 | 100.0 |
+| nas100fut | R-OP2 | +7.67 | -0.003 | 984 | 100.0 |
+| uk100fut | R-OP2 | +0.97 | -0.023 | 905 | 100.0 |
+| us30fut | R-OP2 | +8.36 | -0.003 | 1016 | 100.0 |
 
 ## Standing per-instrument facts — spread burden at the scalp incumbent (register 106 follow-through (3); from scalp_tp_ladder.md)
 

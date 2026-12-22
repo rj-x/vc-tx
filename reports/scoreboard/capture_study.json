@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL capture study \u2014 scoped policies expected, none adopted; front-door-only outcomes; never validation",
-  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
+  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
   "policies": [
     "BE@0.25",
     "BE@0.5",

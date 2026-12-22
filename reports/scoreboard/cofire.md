@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_cofire_census). QUESTION: does cross-family agreement buy precision worth its coverage cost? Confirming fire = same-direction, within [t-w, t]. Joint n<20 dimmed (°); n<10 UNMEASURABLE (reported, never read). Any pair with real lift becomes a registered composite (H13+) BEFORE any row exists.
+Engine `5d7597d83` — OBSERVATIONAL, pre-registered (prereg_cofire_census). QUESTION: does cross-family agreement buy precision worth its coverage cost? Confirming fire = same-direction, within [t-w, t]. Joint n<20 dimmed (°); n<10 UNMEASURABLE (reported, never read). Any pair with real lift becomes a registered composite (H13+) BEFORE any row exists.
 
 ## uk100fut (CANONICAL)
 

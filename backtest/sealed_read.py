@@ -6,7 +6,12 @@ evaluation script") was never committed. This module is a REWRITE from
 that page's own stated definitions and register 138's pre-stated
 evaluation, made on 2026-12-21 by operator order (sitting ruling item
 4) as a gate on the December spend. It is not the lost script; the
-September page stays as emitted.
+September page stays as emitted. CANONICAL from that order's addendum:
+this script is the generator of record for every later window; its
+member bands, null p95 and WATCH counts do NOT reproduce the September
+page's (a known, unreconciled difference — register 152), and no
+further reconstruction of the lost script is attempted. Every page
+prints its seeds in the header.
 
     venv/bin/python -m backtest.sealed_read \
         --window 2026-09 --docket docs/sealed_docket_2026_09_reconstructed.md \
@@ -87,6 +92,26 @@ SECTION_OF = (
     (r"Q1-H11|Q2-H11", "q_h11"),
     (r"Q-BEVOL", "q_bevol"),
 )
+
+
+def _span(seeds):
+    seeds = list(seeds)
+    if seeds == list(range(seeds[0], seeds[-1] + 1)):
+        return f"{seeds[0]}..{seeds[-1]} ({len(seeds)} seeds)"
+    return ", ".join(map(str, seeds))
+
+
+def seeds_line():
+    """Register 152 addendum (c): the page states every random draw it
+    depends on, so a page can always be regenerated draw for draw — the
+    September script's seeds were lost with the script."""
+    from backtest.signal_points import BASELINE_SEEDS
+    return ("SEEDS (pinned; numpy RandomState): B-RANDOM member books "
+            f"{_span(BASELINE_SEEDS)} (signal_points.BASELINE_SEEDS); "
+            "R-OP2 within-stratum label-permutation null "
+            f"{_span(vr.NULL_SEEDS)} (vol_regime.NULL_SEEDS); WATCH "
+            "best-of-field selection null "
+            f"{_span(pmw.NULL_SEEDS)} (per_market_watch.NULL_SEEDS).")
 
 
 class Refused(SystemExit):
@@ -475,7 +500,8 @@ def build(window, docket_path, members_fn=None, through=None):
          "forward accrual and not part of the graded slice. ROWS-CONFIRM: "
          "nothing here enacts before the operator + reviewer sitting "
          "reviews rows. BASES-CONFIRM: current-emission bases; every "
-         "number computed from stamped artifacts.", ""]
+         "number computed from stamped artifacts.", "",
+         seeds_line(), ""]
     if struck:
         L += ["Struck at sign-off, not read: "
               + "; ".join(f"item {n} ({t})" for n, t in struck) + ".", ""]

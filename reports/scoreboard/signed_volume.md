@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `50a061f2b` — OBSERVATIONAL ORGAN (register 119; prereg_organ_signed_volume; register-16 family). VOCABULARY, not a signal: per-bar close-direction signed volume — sv15 (trailing 15 x 1M bars, the signal-TF window) and sv_sess (session-to-date, UTC-day reset — FLAGGED vs the native ldate session). Customers: H12's clauses (future operator proposal), the conditioning matrix (sv_sess sign dimension — field size restated there), arrival-anatomy (a)/(b). No luck budget here: consumers price their own fields. Distributions below are the vocabulary's range, not findings.
+Engine `5d7597d83` — OBSERVATIONAL ORGAN (register 119; prereg_organ_signed_volume; register-16 family). VOCABULARY, not a signal: per-bar close-direction signed volume — sv15 (trailing 15 x 1M bars, the signal-TF window) and sv_sess (session-to-date, UTC-day reset — FLAGGED vs the native ldate session). Customers: H12's clauses (future operator proposal), the conditioning matrix (sv_sess sign dimension — field size restated there), arrival-anatomy (a)/(b). No luck budget here: consumers price their own fields. Distributions below are the vocabulary's range, not findings.
 
 ## uk100fut (153358 1M bars)
 

@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL - forward-zone exhibit/evidence, NEVER validation; small-n forward observation. The walk-forward and the lockbox remain the only verdict machinery.",
-  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
+  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
   "zone_statement": "warm = full-store live-equivalent visibility (narrative_scope load, logged); every emitted row/aggregate strictly >= go_live",
   "readout_span": [
     "2026-08-14 15:04:09.240421+00:00",

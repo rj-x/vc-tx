@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `cee0cfee8` · recipe set **recipe_set_v0.8** (grammar v1, register 42). Per-recipe PROVENANCE printed in every table; illustrative values remain unratified; R-OP1 is operator-ratified (ATR TF assumed 15M, flagged).
+Engine `5d7597d83` · recipe set **recipe_set_v0.8** (grammar v1, register 42). Per-recipe PROVENANCE printed in every table; illustrative values remain unratified; R-OP1 is operator-ratified (ATR TF assumed 15M, flagged).
 
 **OBSERVATIONAL ONLY** — touches nothing: not paper, not the ledger, not frozen_v1, not labels, not criteria. Directional fires only; same fires as the signal scoreboard. Sealed windows and the lockbox span excluded. Points are mid-price minus each instrument's measured median cash spread per trade — idealized.
 

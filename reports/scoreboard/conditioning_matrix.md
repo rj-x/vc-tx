@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `50a061f2b` — OBSERVATIONAL, pre-registered (prereg_conditioning_matrix). STATE-conditioned confirmation testing: hits are EPISODE-BEGINS-AFTER-FIRE; every cell's lift reads against its OWN state-conditioned base. Coil dimension is a proxy RATIFIED as flagged (register 88). Cells n<10 UNMEASURABLE (omitted here; full grid in the JSON). Surviving lift -> composite proposal via front door only. FIELD SIZE STATED (registers 119/123): the sv (organ #4 signed-volume sign) and stress (cross-asset state) dimensions joined 2026-08-31; the matrix field carries NO permutation null yet — the printed dim/value counts are the reader's price tag; any surviving lift is best-of-a-stated-field.
+Engine `5d7597d83` — OBSERVATIONAL, pre-registered (prereg_conditioning_matrix). STATE-conditioned confirmation testing: hits are EPISODE-BEGINS-AFTER-FIRE; every cell's lift reads against its OWN state-conditioned base. Coil dimension is a proxy RATIFIED as flagged (register 88). Cells n<10 UNMEASURABLE (omitted here; full grid in the JSON). Surviving lift -> composite proposal via front door only. FIELD SIZE STATED (registers 119/123): the sv (organ #4 signed-volume sign) and stress (cross-asset state) dimensions joined 2026-08-31; the matrix field carries NO permutation null yet — the printed dim/value counts are the reader's price tag; any surviving lift is best-of-a-stated-field.
 
 ## uk100fut (CANONICAL; field 9 dims / 36 state values / 1019 cells emitted)
 

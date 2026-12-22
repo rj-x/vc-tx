@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, register 111). A NEW DEFINITION AND SOURCE — not a rerun of the parked v2 (register 97 stands; extreme-based ≠ departure-based). Zones = DEPARTURE BASES: a consolidation of >= swing_k source-TF bars (range <= 1xATR — the unit multiple, FLAGGED) that breaks impulsively (close >= {1.5, 3}xATR beyond the edge within swing_k bars); the zone IS the base's range; active from the next bar's open; dead on a close through the far edge. Source TF: D1 primary / H4 secondary. EXPECTED SCARCITY (stated at registration): D1 ~5-15 active zones per leg; hundreds = the definition FAILED, and this page says so. STATISTIC SHAPES (74-B): pooled in-zone initiation vs the zone-conditioned directional base (conditioned lift); journal in-zone cells on the register-105 CONSISTENCY statistics with a SELECTION-NULL (in/out labels permuted, best-of-variants per seed, 100 pinned seeds). Cells n<10 unmeasurable; journal measurable at n>=10. MINT-ON-LIFT ONLY, front door; no pooling across instruments; ex-lockbox.
+Engine `5d7597d83` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, register 111). A NEW DEFINITION AND SOURCE — not a rerun of the parked v2 (register 97 stands; extreme-based ≠ departure-based). Zones = DEPARTURE BASES: a consolidation of >= swing_k source-TF bars (range <= 1xATR — the unit multiple, FLAGGED) that breaks impulsively (close >= {1.5, 3}xATR beyond the edge within swing_k bars); the zone IS the base's range; active from the next bar's open; dead on a close through the far edge. Source TF: D1 primary / H4 secondary. EXPECTED SCARCITY (stated at registration): D1 ~5-15 active zones per leg; hundreds = the definition FAILED, and this page says so. STATISTIC SHAPES (74-B): pooled in-zone initiation vs the zone-conditioned directional base (conditioned lift); journal in-zone cells on the register-105 CONSISTENCY statistics with a SELECTION-NULL (in/out labels permuted, best-of-variants per seed, 100 pinned seeds). Cells n<10 unmeasurable; journal measurable at n>=10. MINT-ON-LIFT ONLY, front door; no pooling across instruments; ex-lockbox.
 
 ## uk100fut — D1 1379 bars, H4 3692 bars
 
@@ -20,15 +20,15 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 | rung | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
 | 1d/x1.5 | backtest | out | 2365 | 20.4 | 23.7 | -3.3pp |
-| 1d/x1.5 | forward | out | 17623 | 18.6 | 19.3 | -0.7pp |
+| 1d/x1.5 | forward | out | 17623 | 18.6 | 21.2 | -2.6pp |
 | 1d/x3 | backtest | out | 2365 | 20.4 | 23.7 | -3.3pp |
-| 1d/x3 | forward | out | 17623 | 18.6 | 18.8 | -0.2pp |
+| 1d/x3 | forward | out | 17623 | 18.6 | 21.2 | -2.6pp |
 | 4h/x1.5 | backtest | in | 97 | 23.7 | 20.4 | +3.3pp |
 | 4h/x1.5 | backtest | out | 2268 | 20.3 | 23.9 | -3.6pp |
-| 4h/x1.5 | forward | in | 275 | 14.5 | 8.0 | +6.5pp |
-| 4h/x1.5 | forward | out | 17348 | 18.7 | 19.0 | -0.3pp |
+| 4h/x1.5 | forward | in | 275 | 14.5 | 14.1 | +0.4pp |
+| 4h/x1.5 | forward | out | 17348 | 18.7 | 21.2 | -2.5pp |
 | 4h/x3 | backtest | out | 2365 | 20.4 | 23.7 | -3.3pp |
-| 4h/x3 | forward | out | 17623 | 18.6 | 18.8 | -0.2pp |
+| 4h/x3 | forward | out | 17623 | 18.6 | 21.2 | -2.6pp |
 
 ### Journal in-zone cells (register-105 consistency statistics; selection-null in-zone only; measurable n>=10)
 
@@ -62,14 +62,14 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 | rung | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
 | 1d/x1.5 | backtest | out | 1530 | 17.4 | 21.0 | -3.6pp |
-| 1d/x1.5 | forward | out | 19239 | 18.1 | 18.1 | +0.0pp |
+| 1d/x1.5 | forward | out | 19239 | 18.1 | 20.3 | -2.2pp |
 | 1d/x3 | backtest | out | 1530 | 17.4 | 21.0 | -3.6pp |
-| 1d/x3 | forward | out | 19239 | 18.1 | 18.1 | +0.0pp |
+| 1d/x3 | forward | out | 19239 | 18.1 | 20.3 | -2.2pp |
 | 4h/x1.5 | backtest | out | 1530 | 17.4 | 21.0 | -3.6pp |
 | 4h/x1.5 | forward | in | 900 | 15.9 | 20.4 | -4.5pp |
-| 4h/x1.5 | forward | out | 18339 | 18.2 | 18.0 | +0.2pp |
+| 4h/x1.5 | forward | out | 18339 | 18.2 | 20.3 | -2.1pp |
 | 4h/x3 | backtest | out | 1530 | 17.4 | 21.0 | -3.6pp |
-| 4h/x3 | forward | out | 19239 | 18.1 | 18.1 | +0.0pp |
+| 4h/x3 | forward | out | 19239 | 18.1 | 20.3 | -2.2pp |
 
 ### Journal in-zone cells (register-105 consistency statistics; selection-null in-zone only; measurable n>=10)
 
@@ -105,16 +105,16 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 | rung | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
 | 1d/x1.5 | backtest | out | 1885 | 18.6 | 21.7 | -3.1pp |
-| 1d/x1.5 | forward | out | 22132 | 18.4 | 19.2 | -0.8pp |
+| 1d/x1.5 | forward | out | 22132 | 18.4 | 21.6 | -3.2pp |
 | 1d/x3 | backtest | out | 1885 | 18.6 | 21.7 | -3.1pp |
-| 1d/x3 | forward | out | 22132 | 18.4 | 19.2 | -0.8pp |
+| 1d/x3 | forward | out | 22132 | 18.4 | 21.6 | -3.2pp |
 | 4h/x1.5 | backtest | in | 254 | 32.7 | 26.0 | +6.7pp |
 | 4h/x1.5 | backtest | out | 1631 | 16.4 | 21.4 | -5.0pp |
-| 4h/x1.5 | forward | in | 391 | 16.9 | 20.7 | -3.8pp |
-| 4h/x1.5 | forward | out | 21741 | 18.4 | 19.2 | -0.8pp |
+| 4h/x1.5 | forward | in | 391 | 16.9 | 21.3 | -4.4pp |
+| 4h/x1.5 | forward | out | 21741 | 18.4 | 21.7 | -3.3pp |
 | 4h/x3 | backtest | out | 1885 | 18.6 | 21.7 | -3.1pp |
 | 4h/x3 | forward | in | 86 | 25.6 | 28.3 | -2.7pp |
-| 4h/x3 | forward | out | 22046 | 18.3 | 19.2 | -0.9pp |
+| 4h/x3 | forward | out | 22046 | 18.3 | 21.6 | -3.3pp |
 
 ### Journal in-zone cells (register-105 consistency statistics; selection-null in-zone only; measurable n>=10)
 
@@ -154,16 +154,16 @@ Engine `cee0cfee8` — OBSERVATIONAL, pre-registered (prereg_zone_census_v3, reg
 | rung | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
 | 1d/x1.5 | backtest | out | 1950 | 18.0 | 20.4 | -2.4pp |
-| 1d/x1.5 | forward | out | 24576 | 18.0 | 18.7 | -0.7pp |
+| 1d/x1.5 | forward | out | 24576 | 18.0 | 21.0 | -3.0pp |
 | 1d/x3 | backtest | out | 1950 | 18.0 | 20.4 | -2.4pp |
-| 1d/x3 | forward | out | 24576 | 18.0 | 18.7 | -0.7pp |
+| 1d/x3 | forward | out | 24576 | 18.0 | 21.0 | -3.0pp |
 | 4h/x1.5 | backtest | in | 132 | 23.5 | 14.7 | +8.8pp |
 | 4h/x1.5 | backtest | out | 1818 | 17.6 | 20.6 | -3.0pp |
 | 4h/x1.5 | forward | in | 1082 | 12.7 | 18.9 | -6.2pp |
-| 4h/x1.5 | forward | out | 23494 | 18.3 | 18.6 | -0.3pp |
+| 4h/x1.5 | forward | out | 23494 | 18.3 | 21.1 | -2.8pp |
 | 4h/x3 | backtest | out | 1950 | 18.0 | 20.4 | -2.4pp |
 | 4h/x3 | forward | in | 617 | 13.3 | 19.7 | -6.4pp |
-| 4h/x3 | forward | out | 23959 | 18.2 | 18.6 | -0.4pp |
+| 4h/x3 | forward | out | 23959 | 18.2 | 21.0 | -2.8pp |
 
 ### Journal in-zone cells (register-105 consistency statistics; selection-null in-zone only; measurable n>=10)
 

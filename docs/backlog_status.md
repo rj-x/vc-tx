@@ -1,7 +1,7 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 151 (freshness-checked by the weekly
+table.** Register-current-through: 153 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
@@ -19,20 +19,18 @@ CHECK (an operator-side verification).
 
 | kind | item | what is owed | raised |
 |---|---|---|---|
-| RULING | Narrative doctrine, clause 3 | The falsification verdict on the September sealed read: H17–H19 composites deeply negative at scale on the named arbiter window (reports/sealed_read_2026_09.md, b1). Raised 2026-09-20, no sitting since. | register 138 follow-through |
-| SENTENCE | R-OP2 × vol ≥95 mechanism | The mechanism sentence for a candidate that has now cleared twice (3 of 4 legs, including sealed tape); nothing proposes without it. | register 130; register 138 (b5) |
 | SENTENCE | Per-market candidate pool (three slots) | Mechanism sentences for R-NEXIT-EARLY × open-window (ger40, nas100), us30fut × open-window, ger40fut S0-H19 reach; the us30 London scalp twins crossed the 45-row track floor with slots still empty. Note: on native slots (register 140) the pool's R-NEXIT-EARLY × open-window row has LOST its founding open15 glint — decide whether the row stays in the pool before writing its sentence. | register 105 item 4; register 138 (b3) |
-| RULING | Q1-H11 grade | Package rewritten on the 2026-11-28 ruling (register 149): the hit definition is non-directional, so the matrix grades — proposed NOT CONFIRMED. The sitting enacts; also decide whether to order the matrix's per-fire hit flag (instrument defect, register 149). reports/sitting/q1_h11_package.md. | register 58; register 149 |
-| RULING | Q2-H11 grade | London-only B-RANDOM floor band built (20 members, identical filter; register 149). Proposed at the registered 30th trade: NOT CONFIRMED (net positive, floor not cleared). The sitting enacts. reports/sitting/q2_h11_package.md. | register 88; register 149 |
-| RULING | H8 expiry re-read | The one-line finding is now on the page (register 149); re-affirm, amend or withdraw the negative verdict, and set its next expiry. reports/sitting/h8_expiry_reread.md. | register 126; register 149 |
-| SIGN-OFF | December sealed-window docket | docs/sealed_docket_2026_12.md is still a DRAFT, unchanged until the operator returns it signed (ruling 2026-11-28). The window (Dec 1–14) has passed UNSPENT and stays sealed: readers skip it; it is spent only by a registered ruling (register 138). | register 145; register 150 |
-| CHECK | Calendar: two unfetched feed weeks | Hand-verify the feed weeks 2026-11-08 → 11-14 and 2026-11-29 → 12-05 (backfilled from screenshots on 2026-12-20, possible seams logged in data/macro_releases_log.md). Both stay excluded from the event clock until verified. The feed serves the current week only, so a sync gap longer than a week makes another hole. | register 141; register 150 |
+| SIGN-OFF | December sealed-window docket | docs/sealed_docket_2026_12.md is a DRAFT. Dec 1–14 stays sealed and unread until the operator signs it — strike-only, no additions (strike a heading with ~~…~~). Items 1 and 7 were ruled on 2026-12-21 and are candidates to strike. The other two gates are done: the sealed-bar sweep (register 151) and the committed generator (register 152). The spend itself is a second, later ruling. | register 145; register 152 |
 | RULING | s9 scenario | The one-line ruling owed since 2026-08-31. | register 27; register 127 |
 | DECISION | H11 node-stall grading mode | The register-46 sub-question, open since 2026-08-20. | register 46 |
 | CHECK | Thin-tape probe | One evening (~50 min); the post-close regime is unmeasured. Runbook ready. | register 40 amendments |
 | CHECK | Broker verifications | Leverage, maintenance, minis — the account lens runs on unverified defaults. | register 83 |
 | CHECK | Next UK outright contract id | uk100sep26 expired clean (scenario A). The December outright's id comes from the platform's chart URL; without it the next roll goes unmeasured too. | register 144 |
-| DECISION | Sealed bars in bar-count bases (other instruments) | Register 151 fixed the scoreboard and the conditioning matrix. Other artifacts that set fires against a per-bar base (co-fire, location census, narrative survey, aggregation decay) were not checked; order the sweep, or accept until the December window is spent. | register 151 |
+| DECISION | Q-FUND Stage 2 | Stage 1 is emitted (reports/fund_stop_census.md; register 153). The 75% rung is unmeasurable everywhere; the 50% rung has events only at 10% sizing, and one cell reaches 10 exceedances (us30fut × R-NOTRAIL × forward). Decide which rung × leg cells, if any, open as harvest arms, and fix the one sizing value. Nothing opens without the ruling. | register 153 |
+| DECISION | Campaign order: five modules read the previous journal | vol regime, vol pause, open pause, vol floor and the stress organ read reports/trades.csv but run before the trade layer rewrites it, so each campaign they lag the journal by one emission (found 2026-12-22). Move them after the trade layer (still before the WATCH page), or accept the lag. Today's artifacts are current. | register 151 follow-through |
+| DECISION | Does a same-tape re-run count as an emission? | The native clock reads 3 of 6, but the third emission (2026-12-22) is a re-run on the same stores as the second. If the ≥ 6-emission rule means weeks of fresh tape, R-OP2's WATCH clock is at 2. | register 148 follow-through |
+| DECISION | After clause 3 | The narrative doctrine's falsification clause fired (register 152). Not ruled: whether S0-H17 / H18 / H19 are retired or keep accruing, and what the project's organizing principle now is. | register 152 |
+| DECISION | H1 arms in the December read | The sealed-read generator prints the H1 arms' slice rows but computes no slice-specific member range, which docket item 4's yardstick names. Build it before the spend, or strike/reword the item at sign-off. | register 152 |
 
 ## Hypotheses
 
@@ -102,7 +100,7 @@ CHECK (an operator-side verification).
 | repo-wide lookahead audit (truncation test + rotating behavioral pin) | PRE-REGISTERED 2026-09-01 (register 136: anchors and sample sizes fixed seed 136 before computing; standing pin tests/test_lookahead_truncation.py rotates weekly; findings land as the follow-through note) |
 | minimum-volatility gate counterfactual (pooled/tod/joint, inverted predicate) | PRE-REGISTERED + BUILT 2026-09-07 (register 137: operator pivot discovery 2026-09-05; motivating-not-evidential fence; B-RANDOM floors decisive; vol_gate(min=X) composes per the register-132 ruling; weekly under Part C) |
 | September window spend (unseal-by-ruling; sitting read package) | RULED + MECHANIZED 2026-09-19 (register 138: policy-not-defect stated, notice language corrected, SPENT_SEALED ledger live, docket pre-stated; package lands as follow-through under rows-confirm) |
-| R-OP2 × vol>=95 mechanism sentence | awaiting-decision-mechanism-sentence (register 130: the candidate stands as measured; median-only degradation, stop-rate flat — a trail variant's violence sentence is the operator's pen before any rule proposes) |
+| R-OP2 × vol>=95 mechanism sentence | WATCH — the sitting of 2026-12-21 (register 152) left the mechanism slot EMPTY and minted no sentence; the candidate stays on the ≥ 6-emission native clock (2 of 6, register 148). History: register 130 (the candidate as measured); register 138 b5 (3 of 4 legs on sealed tape). The register-135 line "uk100fut R-OP2 backtest clears" is withdrawn |
 | distinct-path counting (WATCH / INSIGHTS / v3 journal cells) | ACCEPTED + BUILT 2026-08-30; interpretation RATIFIED AS IMPLEMENTED 2026-08-30 (register 116 item 1: dedup governs all statistics, raw-row alternative declined) (register 113, resolving the register-108 proposal: co-fired identical paths count once for every consistency statistic; n prints as rows (distinct); selection-nulls recomputed — beats-null cells 39→35 win / 47→40 median; the nas100 founding case n 16 (14), median +136.25, still clears) |
 | arrival anatomy (v3-zone addendum) | PRE-REGISTERED + BUILT 2026-08-30 (register 114: in-zone vs session-standardized base — volume/loud, spread/quadrant mix, leg velocity, TEST/ND/NS/climax rates, phase flips; two-sided permutation nulls; ≥3-of-4-leg claims; first emission ZERO claims, 16 single-leg findings resting on 1–2 zones per leg — episodes, not zone law; zones/days honesty columns; weekly with v3) |
 | zone census v3 (departure bases, D1/H4) | PRE-REGISTERED + BUILT 2026-08-30 (register 111: NEW definition + source, not a v2 rerun — base = ≥swing_k bars inside 1×ATR, impulsive departure {1.5,3}×ATR, zone = the base's range, full trade-through invalidation; scarcity check stated: D1 ~5–15 active/leg, hundreds = definition FAILED and the census says so; register-105 consistency statistics + selection-null on journal cells; mint-on-lift only; weekly Part C) |
@@ -127,6 +125,7 @@ CHECK (an operator-side verification).
 | idea | status |
 |---|---|
 | live loops (narrate, paper) | STOPPED 2026-08-27 ~12:34Z (register 142). frozen_v1 paper is RETIRED, end = the 2026-08-27 stop (operator ruling 2026-11-28, register 150); the journal carries its baseline function. Narrate is not restarted; no decision is pending on it |
+| daily calendar fetch | LIVE since 2026-12-21 (register 152): launchd agent `local.vc-tx.calendar-daily`, 07:05 local, runs scripts/calendar_daily.sh (fetch + automatic merge; no gate). Log: logs/calendar/. Remove with scripts/install_calendar_schedule.sh --remove |
 | uk100sep26 dated contract | ARCHIVED 2026-11-15 (register 144: scenario A — the id went quiet at expiry, last bar 2026-09-17 20:00Z; collector tripwire drops any later bar; no December outright registered — id needed from the platform) |
 | item 22 session-JSONL | parked-until-operator-restart-window (register 126/127: plain awaiting-build reworded — the behind-the-organ-start framing was stale; a live-loop restart is operator-supervised) |
 | scoreboard live attachment + calendar/suspension fixes | DEPLOYED 2026-08-19 12:38Z restart (attachment itself rides item 22's restart) |
@@ -158,7 +157,7 @@ CHECK (an operator-side verification).
 | regime overlay (hold-to-EOD on trending days) | DOCKETED future pre-registration (register 77; not built) |
 | portfolio heat / sizing | OPEN DESIGN ITEM (register 77; no ad-hoc sizing) |
 | instrument exclusion (spread burden) | OPEN RECOMMENDATION to operator (register 77; home 0.111xATR flagged; never auto-applied) |
-| narrative doctrine | REGISTERED 2026-08-23 (register 69; cuts both ways — sentences at-floor would falsify the thesis itself); CLAUSE-3 STRESS NOTE dated 2026-08-30 (register 110: consistency not field-significant on any leg, home 13/20-at-100 → 9/31-at-89 dated from artifact history; composites at-floor; RECORDED NOT RULED — the September sealed window arbitrates; H17–H19 accrue unchanged) |
+| narrative doctrine | CLAUSE 3 FIRED at the sitting of 2026-12-21 (register 152): the thesis stands falsified as tested, through the H17–H19 composites on the named arbiter window (register 138 b1; untouched by the slot defect, register 148). The narrative instruments keep running as measurement; the front door stays open with no presumption. History: registered 2026-08-23 (register 69); stress note 2026-08-30 (register 110). Open: the Operator queue row "After clause 3" |
 | held-through-event enrichment | BUILT 2026-08-31 (register 124: spans_high_event in trades_enriched + the event clock's held:high cut; span coverage rule; luck-priced) |
 | COT positioning source | PARKED 2026-08-31 (register 125: weekly CFTC as a future fetcher on the calendar-fetcher precedent; weekly cadence + 3-day lag + index proxies limit relevance; revisit post-window) |
 | dealer gamma / prime-broker data | DROPPED 2026-08-31 (register 125: unobtainable; stated so nobody rediscovers it) |
@@ -176,7 +175,7 @@ proceed; nothing in Wave 1 builds until a sitting lifts the hold.**
 | idea | status |
 |---|---|
 | §12 verifications · thin-tape probe · NY fix · roll/contract audit · backlog + DATA.md refresh · SCREEN enforcement | BACKLOGGED → Wave 0 |
-| Sitting rulings (clause-3; R-OP2; H15 params) | BACKLOGGED → Wave 0 (gates §1.5 mints, §6) |
+| Sitting rulings (clause-3; R-OP2; H15 params) | BACKLOGGED → Wave 0 (gates §1.5 mints, §6) — clause 3 and R-OP2 ruled 2026-12-21 (register 152); H15 params still owed |
 | Day-matched joint permutation for ≥ 3-of-4 (register proposal) | BACKLOGGED → Wave 0 |
 | Organ #7 clock unit + ORGAN SCREEN | BACKLOGGED → Wave 1 (after Wave 0) — HELD |
 | 4a round numbers · 4b prior-day levels · 5c CLV-split | BACKLOGGED → Wave 1 (after audit; 4a after pins) — HELD |
@@ -201,7 +200,7 @@ proceed; nothing in Wave 1 builds until a sitting lifts the hold.**
 | verdict | registered | expiry condition |
 |---|---|---|
 | VWAP: nothing survives the re-cut (−0.9pp) | register 51 | re-read when forward fires double from the verdict date, or at the first monthly review |
-| H8: at/below base rate (collapse) | register 36; re-verified under initiation (register 74) | **EXPIRY CROSSED 2026-08-31** (register 126: forward n=339 vs the ≥30 condition — crossed long ago and silently; re-read queued at the next sitting; the INSIGHTS expiry sweep now prints this class weekly); RE-READ EMITTED 2026-11-16 (register 143: reports/sitting/h8_expiry_reread.md — prepared, not enacted) |
+| H8: at/below base rate (collapse) | register 36; re-verified under initiation (register 74) | **STANDS — re-read ruled and closed at the sitting of 2026-12-21 (register 152):** forward initiation lift negative on 4 of 4 legs, 18 of 20 session cells below base. The 4-of-4 negative is NAMED (not minted) as "H8-inverse" — front door only, with an operator sentence |
 | quadrant persistence: class doesn't predict next close | register 68; survives consistency lens (74-A4) | re-read when forward quadrant n doubles (~1400 bars/quadrant) |
 | quadrant base rates: "flat" — AMENDED (74-A3: sign-consistent structure found) | register 66/74 | watched weekly under the consistency lens; sitting item queued |
 | co-fire: starved/UNMEASURABLE — STALE (74-A5) | register 45/74 | RE-READ ORDERED: next weekly sitting |

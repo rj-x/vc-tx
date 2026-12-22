@@ -1,7 +1,7 @@
 {
   "STAMP": "INSIGHTS ledger \u2014 an index of what clears, what is watched, what is benched, what is parked, and what changed; never evidence",
-  "engine_commit": "cee0cfee8527a2295758cc142b040b9c3be999a3",
-  "date": "2026-12-20",
+  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "date": "2026-12-22",
   "clearing": [
     {
       "key": "anatomy:4h|D|forward|loud_rate",
@@ -66,7 +66,7 @@
       "n": 4,
       "percentile": null,
       "null": "two-sided in/out permutation p95, per leg",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy:4h|D|forward|svol15_median",
@@ -92,7 +92,7 @@
       "n": 4,
       "percentile": null,
       "null": "two-sided in/out permutation p95, per leg",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy:4h|S|forward|loud_rate",
@@ -118,7 +118,7 @@
       "n": 3,
       "percentile": null,
       "null": "two-sided in/out permutation p95, per leg",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "anatomy:4h|S|forward|nd_rate",
@@ -170,7 +170,7 @@
       "n": 3,
       "percentile": null,
       "null": "two-sided in/out permutation p95, per leg",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "anatomy:4h|S|forward|svol_sess_median",
@@ -197,7 +197,7 @@
       "n_distinct": 10,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|backtest|R-SCALP-H6-REF|london|none:median",
@@ -211,7 +211,7 @@
       "n_distinct": 10,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-ARM15|ny_only|close15:median",
@@ -225,7 +225,7 @@
       "n_distinct": 131,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-H1-DELAY10|overlap|none:median",
@@ -237,7 +237,7 @@
       "value": 6.0,
       "n": 15,
       "n_distinct": 15,
-      "percentile": 95.0,
+      "percentile": 96.0,
       "null": "field best-of selection null p95",
       "age_weeks": 0
     },
@@ -251,7 +251,7 @@
       "value": 0.636,
       "n": 22,
       "n_distinct": 22,
-      "percentile": 97.0,
+      "percentile": 98.0,
       "null": "field best-of selection null p95",
       "age_weeks": 0
     },
@@ -267,7 +267,7 @@
       "n_distinct": 13,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-NEXIT-SENT|ny_only|news15:win_rate",
@@ -279,9 +279,9 @@
       "value": 0.63,
       "n": 34,
       "n_distinct": 27,
-      "percentile": 97.0,
+      "percentile": 98.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|asia|none:win_rate",
@@ -295,7 +295,7 @@
       "n_distinct": 112,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|asia|none:median",
@@ -307,9 +307,9 @@
       "value": 7.5,
       "n": 112,
       "n_distinct": 112,
-      "percentile": 99.0,
+      "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|london|open15:win_rate",
@@ -323,7 +323,7 @@
       "n_distinct": 43,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|london|open15:median",
@@ -337,7 +337,7 @@
       "n_distinct": 43,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|london|none:win_rate",
@@ -351,7 +351,7 @@
       "n_distinct": 144,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|london|none:median",
@@ -365,7 +365,7 @@
       "n_distinct": 144,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|overlap|none:win_rate",
@@ -377,9 +377,9 @@
       "value": 0.634,
       "n": 41,
       "n_distinct": 41,
-      "percentile": 97.0,
+      "percentile": 98.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|overlap|none:median",
@@ -393,7 +393,7 @@
       "n_distinct": 41,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|ny_only|none:win_rate",
@@ -407,7 +407,7 @@
       "n_distinct": 20,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|ny_only|none:median",
@@ -421,7 +421,7 @@
       "n_distinct": 20,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6|ny_only|close15:median",
@@ -449,7 +449,7 @@
       "n_distinct": 114,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|asia|none:median",
@@ -461,9 +461,9 @@
       "value": 7.78,
       "n": 114,
       "n_distinct": 114,
-      "percentile": 99.0,
+      "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|london|open15:win_rate",
@@ -477,7 +477,7 @@
       "n_distinct": 41,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|london|open15:median",
@@ -491,7 +491,7 @@
       "n_distinct": 41,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|london|none:win_rate",
@@ -505,7 +505,7 @@
       "n_distinct": 142,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|london|none:median",
@@ -519,7 +519,7 @@
       "n_distinct": 142,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|overlap|none:median",
@@ -533,7 +533,7 @@
       "n_distinct": 39,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|none:win_rate",
@@ -547,7 +547,7 @@
       "n_distinct": 20,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|none:median",
@@ -561,7 +561,7 @@
       "n_distinct": 20,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|close15:win_rate",
@@ -603,7 +603,7 @@
       "n_distinct": 52,
       "percentile": 99.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|backtest|R-NEXIT-FULL|overlap|open15:median",
@@ -617,7 +617,7 @@
       "n_distinct": 15,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|backtest|R-NEXIT-SENT|overlap|none:median",
@@ -631,7 +631,7 @@
       "n_distinct": 54,
       "percentile": 99.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|backtest|R-NOTRAIL|overlap|none:median",
@@ -645,7 +645,7 @@
       "n_distinct": 16,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|backtest|R-SCALP-H6|overlap|none:win_rate",
@@ -659,7 +659,7 @@
       "n_distinct": 12,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|backtest|R-SCALP-H6|overlap|none:median",
@@ -673,7 +673,7 @@
       "n_distinct": 12,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|london|none:win_rate",
@@ -687,7 +687,7 @@
       "n_distinct": 101,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|london|none:median",
@@ -701,7 +701,7 @@
       "n_distinct": 101,
       "percentile": 97.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|overlap|open15:win_rate",
@@ -715,7 +715,7 @@
       "n_distinct": 42,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|overlap|open15:median",
@@ -729,7 +729,7 @@
       "n_distinct": 42,
       "percentile": 98.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|overlap|none:win_rate",
@@ -743,7 +743,7 @@
       "n_distinct": 94,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|overlap|none:median",
@@ -757,7 +757,7 @@
       "n_distinct": 94,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|ny_only|none:win_rate",
@@ -785,7 +785,7 @@
       "n_distinct": 19,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|dead|none:win_rate",
@@ -799,7 +799,7 @@
       "n_distinct": 11,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|dead|none:median",
@@ -813,7 +813,7 @@
       "n_distinct": 11,
       "percentile": 98.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|asia|none:win_rate",
@@ -827,7 +827,7 @@
       "n_distinct": 63,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6|asia|none:median",
@@ -841,7 +841,7 @@
       "n_distinct": 63,
       "percentile": 95.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|london|none:win_rate",
@@ -855,7 +855,7 @@
       "n_distinct": 95,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|london|none:median",
@@ -869,7 +869,7 @@
       "n_distinct": 95,
       "percentile": 98.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|overlap|open15:win_rate",
@@ -883,7 +883,7 @@
       "n_distinct": 33,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|overlap|open15:median",
@@ -897,7 +897,7 @@
       "n_distinct": 33,
       "percentile": 98.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|overlap|none:win_rate",
@@ -911,7 +911,7 @@
       "n_distinct": 101,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|overlap|none:median",
@@ -925,7 +925,7 @@
       "n_distinct": 101,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|ny_only|none:win_rate",
@@ -939,7 +939,7 @@
       "n_distinct": 22,
       "percentile": 98.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|ny_only|none:median",
@@ -953,7 +953,7 @@
       "n_distinct": 22,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|dead|none:win_rate",
@@ -967,7 +967,7 @@
       "n_distinct": 12,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|dead|none:median",
@@ -981,7 +981,7 @@
       "n_distinct": 12,
       "percentile": 95.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|asia|none:win_rate",
@@ -995,7 +995,7 @@
       "n_distinct": 61,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:nas100fut|forward|R-SCALP-H6-REF|asia|none:median",
@@ -1009,7 +1009,7 @@
       "n_distinct": 61,
       "percentile": 95.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|backtest|R-ARM15|ny_only|close15:median",
@@ -1023,7 +1023,7 @@
       "n_distinct": 17,
       "percentile": 97.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|backtest|R-NEXIT-SENT|ny_only|close15:median",
@@ -1037,7 +1037,7 @@
       "n_distinct": 17,
       "percentile": 99.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|backtest|R-SCALP-H6|london|none:win_rate",
@@ -1051,7 +1051,7 @@
       "n_distinct": 14,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|backtest|R-SCALP-H6|london|none:median",
@@ -1065,7 +1065,7 @@
       "n_distinct": 14,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|backtest|R-SCALP-H6|asia|none:win_rate",
@@ -1079,7 +1079,7 @@
       "n_distinct": 11,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|backtest|R-SCALP-H6|asia|none:median",
@@ -1093,7 +1093,7 @@
       "n_distinct": 11,
       "percentile": 97.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|backtest|R-SCALP-H6-REF|london|none:win_rate",
@@ -1107,7 +1107,7 @@
       "n_distinct": 14,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|backtest|R-SCALP-H6-REF|london|none:median",
@@ -1121,7 +1121,7 @@
       "n_distinct": 14,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-NEXIT-FULL|london|open15:win_rate",
@@ -1149,7 +1149,7 @@
       "n_distinct": 153,
       "percentile": 97.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-NOTRAIL|london|news15:median",
@@ -1205,7 +1205,7 @@
       "n_distinct": 51,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|london|open15:median",
@@ -1219,7 +1219,7 @@
       "n_distinct": 51,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|london|none:win_rate",
@@ -1233,7 +1233,7 @@
       "n_distinct": 120,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|london|none:median",
@@ -1247,7 +1247,7 @@
       "n_distinct": 120,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|asia|none:win_rate",
@@ -1261,7 +1261,7 @@
       "n_distinct": 94,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|asia|none:median",
@@ -1275,7 +1275,7 @@
       "n_distinct": 94,
       "percentile": 95.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|asia|open15:win_rate",
@@ -1289,7 +1289,7 @@
       "n_distinct": 15,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|asia|open15:median",
@@ -1303,7 +1303,7 @@
       "n_distinct": 15,
       "percentile": 97.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|overlap|none:win_rate",
@@ -1317,7 +1317,7 @@
       "n_distinct": 62,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6|overlap|none:median",
@@ -1331,7 +1331,7 @@
       "n_distinct": 62,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|close15:win_rate",
@@ -1373,7 +1373,7 @@
       "n_distinct": 49,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|london|open15:median",
@@ -1387,7 +1387,7 @@
       "n_distinct": 49,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|london|none:win_rate",
@@ -1401,7 +1401,7 @@
       "n_distinct": 129,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|london|none:median",
@@ -1415,7 +1415,7 @@
       "n_distinct": 129,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|asia|none:win_rate",
@@ -1429,7 +1429,7 @@
       "n_distinct": 85,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|asia|none:median",
@@ -1443,7 +1443,7 @@
       "n_distinct": 85,
       "percentile": 95.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|asia|open15:win_rate",
@@ -1457,7 +1457,7 @@
       "n_distinct": 17,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|asia|open15:median",
@@ -1471,7 +1471,7 @@
       "n_distinct": 17,
       "percentile": 97.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|overlap|none:win_rate",
@@ -1485,7 +1485,7 @@
       "n_distinct": 57,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|overlap|none:median",
@@ -1499,7 +1499,7 @@
       "n_distinct": 57,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|none:win_rate",
@@ -1569,7 +1569,7 @@
       "n_distinct": 36,
       "percentile": 97.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|backtest|R-ARM15|dead|none:median",
@@ -1583,7 +1583,7 @@
       "n_distinct": 36,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|backtest|R-NEXIT-EARLY|ny_only|news15:median",
@@ -1597,7 +1597,7 @@
       "n_distinct": 20,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|backtest|R-NEXIT-FULL|ny_only|news15:median",
@@ -1611,7 +1611,7 @@
       "n_distinct": 20,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|backtest|R-NEXIT-SENT|ny_only|news15:median",
@@ -1625,7 +1625,7 @@
       "n_distinct": 15,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|backtest|R-SCALP-H6|london|none:median",
@@ -1639,7 +1639,7 @@
       "n_distinct": 12,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|backtest|R-SCALP-H6-REF|london|none:median",
@@ -1653,7 +1653,7 @@
       "n_distinct": 15,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-NEXIT-SENT|ny_only|news15:median",
@@ -1667,7 +1667,7 @@
       "n_distinct": 30,
       "percentile": 99.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|london|none:win_rate",
@@ -1676,12 +1676,12 @@
       "window": "forward",
       "cell": "R-SCALP-H6 x london x none",
       "statistic": "win_rate",
-      "value": 0.812,
-      "n": 160,
-      "n_distinct": 160,
+      "value": 0.811,
+      "n": 159,
+      "n_distinct": 159,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|london|none:median",
@@ -1690,12 +1690,12 @@
       "window": "forward",
       "cell": "R-SCALP-H6 x london x none",
       "statistic": "median",
-      "value": 19.54,
-      "n": 160,
-      "n_distinct": 160,
+      "value": 19.52,
+      "n": 159,
+      "n_distinct": 159,
       "percentile": 99.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|overlap|none:win_rate",
@@ -1709,7 +1709,7 @@
       "n_distinct": 89,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|overlap|none:median",
@@ -1723,7 +1723,7 @@
       "n_distinct": 89,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|asia|none:win_rate",
@@ -1737,7 +1737,7 @@
       "n_distinct": 54,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|asia|none:median",
@@ -1749,9 +1749,9 @@
       "value": 11.8,
       "n": 54,
       "n_distinct": 54,
-      "percentile": 97.0,
+      "percentile": 96.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|overlap|open15:win_rate",
@@ -1765,7 +1765,7 @@
       "n_distinct": 56,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|overlap|open15:median",
@@ -1779,7 +1779,7 @@
       "n_distinct": 56,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|ny_only|none:win_rate",
@@ -1793,7 +1793,7 @@
       "n_distinct": 15,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|ny_only|none:median",
@@ -1807,7 +1807,7 @@
       "n_distinct": 15,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6|london|news15:win_rate",
@@ -1816,9 +1816,9 @@
       "window": "forward",
       "cell": "R-SCALP-H6 x london x news15",
       "statistic": "win_rate",
-      "value": 0.8,
-      "n": 10,
-      "n_distinct": 10,
+      "value": 0.818,
+      "n": 11,
+      "n_distinct": 11,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
       "age_weeks": 0
@@ -1830,10 +1830,10 @@
       "window": "forward",
       "cell": "R-SCALP-H6 x london x news15",
       "statistic": "median",
-      "value": 26.31,
-      "n": 10,
-      "n_distinct": 10,
-      "percentile": 100.0,
+      "value": 24.58,
+      "n": 11,
+      "n_distinct": 11,
+      "percentile": 99.0,
       "null": "field best-of selection null p95",
       "age_weeks": 0
     },
@@ -1872,12 +1872,12 @@
       "window": "forward",
       "cell": "R-SCALP-H6-REF x london x none",
       "statistic": "win_rate",
-      "value": 0.826,
-      "n": 155,
-      "n_distinct": 155,
+      "value": 0.831,
+      "n": 154,
+      "n_distinct": 154,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|london|none:median",
@@ -1886,12 +1886,12 @@
       "window": "forward",
       "cell": "R-SCALP-H6-REF x london x none",
       "statistic": "median",
-      "value": 19.05,
-      "n": 155,
-      "n_distinct": 155,
+      "value": 19.24,
+      "n": 154,
+      "n_distinct": 154,
       "percentile": 99.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|overlap|none:win_rate",
@@ -1905,7 +1905,7 @@
       "n_distinct": 95,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|overlap|none:median",
@@ -1919,7 +1919,7 @@
       "n_distinct": 95,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|asia|none:win_rate",
@@ -1933,7 +1933,7 @@
       "n_distinct": 55,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|asia|none:median",
@@ -1945,9 +1945,9 @@
       "value": 12.29,
       "n": 55,
       "n_distinct": 55,
-      "percentile": 97.0,
+      "percentile": 96.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|overlap|open15:win_rate",
@@ -1961,7 +1961,7 @@
       "n_distinct": 47,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|overlap|open15:median",
@@ -1975,7 +1975,7 @@
       "n_distinct": 47,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|ny_only|none:median",
@@ -1989,7 +1989,7 @@
       "n_distinct": 15,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pmw:us30fut|forward|R-SCALP-H6-REF|london|news15:win_rate",
@@ -1998,9 +1998,9 @@
       "window": "forward",
       "cell": "R-SCALP-H6-REF x london x news15",
       "statistic": "win_rate",
-      "value": 0.909,
-      "n": 11,
-      "n_distinct": 11,
+      "value": 0.833,
+      "n": 12,
+      "n_distinct": 12,
       "percentile": 100.0,
       "null": "field best-of selection null p95",
       "age_weeks": 0
@@ -2012,9 +2012,9 @@
       "window": "forward",
       "cell": "R-SCALP-H6-REF x london x news15",
       "statistic": "median",
-      "value": 24.58,
-      "n": 11,
-      "n_distinct": 11,
+      "value": 24.49,
+      "n": 12,
+      "n_distinct": 12,
       "percentile": 99.0,
       "null": "field best-of selection null p95",
       "age_weeks": 0
@@ -2082,7 +2082,7 @@
       "n": 50,
       "percentile": 100.0,
       "null": "census signal-label selection null p95",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:uk100fut|forward|S0-H20",
@@ -2095,7 +2095,7 @@
       "n": 444,
       "percentile": 100.0,
       "null": "census signal-label selection null p95",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:uk100fut|backtest|S0-H6",
@@ -2147,7 +2147,7 @@
       "n": 35,
       "percentile": 97.0,
       "null": "census signal-label selection null p95",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:ger40fut|backtest|S0-H6",
@@ -2186,7 +2186,7 @@
       "n": 46,
       "percentile": 100.0,
       "null": "census signal-label selection null p95",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:nas100fut|forward|S0-H20",
@@ -2199,7 +2199,7 @@
       "n": 556,
       "percentile": 98.0,
       "null": "census signal-label selection null p95",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:nas100fut|backtest|S0-H6",
@@ -2264,7 +2264,7 @@
       "n": 612,
       "percentile": 96.0,
       "null": "census signal-label selection null p95",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:us30fut|forward|S0-H6",
@@ -2288,9 +2288,9 @@
       "statistic": "qualifying pairs",
       "value": 8,
       "n": 35,
-      "percentile": 98.0,
+      "percentile": 97.0,
       "null": "pair-count permutation null p95",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H14|5|backtest|map-arrival",
@@ -2303,7 +2303,7 @@
       "n": 13,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H14|5|forward|map-arrival",
@@ -2312,11 +2312,11 @@
       "window": "forward",
       "cell": "S0-H14|5|forward|map-arrival",
       "statistic": "lift_pp (CONS)",
-      "value": 3.7,
+      "value": 3.8,
       "n": 336,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H14|15|backtest|trend-flip",
@@ -2342,7 +2342,7 @@
       "n": 24,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H14|15|forward|map-arrival",
@@ -2351,11 +2351,11 @@
       "window": "forward",
       "cell": "S0-H14|15|forward|map-arrival",
       "statistic": "lift_pp (CONS)",
-      "value": 6.0,
+      "value": 5.9,
       "n": 493,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H18|5|backtest|absorption",
@@ -2381,7 +2381,7 @@
       "n": 11,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H18|5|forward|effortless-same",
@@ -2394,7 +2394,7 @@
       "n": 110,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H18|5|forward|absorption",
@@ -2403,7 +2403,7 @@
       "window": "forward",
       "cell": "S0-H18|5|forward|absorption",
       "statistic": "lift_pp (CONS)",
-      "value": 3.3,
+      "value": 3.2,
       "n": 61,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2433,7 +2433,7 @@
       "n": 15,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H18|15|forward|effortless-same",
@@ -2442,11 +2442,11 @@
       "window": "forward",
       "cell": "S0-H18|15|forward|effortless-same",
       "statistic": "lift_pp (CONS)",
-      "value": -4.5,
+      "value": -4.2,
       "n": 160,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H18|15|forward|absorption",
@@ -2455,7 +2455,7 @@
       "window": "forward",
       "cell": "S0-H18|15|forward|absorption",
       "statistic": "lift_pp (CONS)",
-      "value": 6.9,
+      "value": 6.8,
       "n": 72,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2472,7 +2472,7 @@
       "n": 97,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H19|5|forward|opposing",
@@ -2481,11 +2481,11 @@
       "window": "forward",
       "cell": "S0-H19|5|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -6.2,
+      "value": -6.5,
       "n": 982,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H19|15|backtest|opposing",
@@ -2498,7 +2498,7 @@
       "n": 102,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H19|15|forward|opposing",
@@ -2507,11 +2507,11 @@
       "window": "forward",
       "cell": "S0-H19|15|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -7.2,
+      "value": -7.4,
       "n": 1001,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H2|5|backtest|opposing",
@@ -2524,7 +2524,7 @@
       "n": 134,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H2|5|forward|opposing",
@@ -2533,11 +2533,11 @@
       "window": "forward",
       "cell": "S0-H2|5|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -6.2,
+      "value": -6.5,
       "n": 1257,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H2|15|backtest|opposing",
@@ -2550,7 +2550,7 @@
       "n": 140,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H2|15|forward|opposing",
@@ -2559,11 +2559,11 @@
       "window": "forward",
       "cell": "S0-H2|15|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -7.3,
+      "value": -7.5,
       "n": 1288,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S0-H7|5|backtest|none",
@@ -2576,7 +2576,7 @@
       "n": 16,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H7|5|forward|none",
@@ -2585,11 +2585,11 @@
       "window": "forward",
       "cell": "S0-H7|5|forward|none",
       "statistic": "lift_pp (CONS)",
-      "value": -3.3,
+      "value": -3.5,
       "n": 172,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H7|15|backtest|none",
@@ -2602,7 +2602,7 @@
       "n": 1,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H7|15|forward|none",
@@ -2611,11 +2611,11 @@
       "window": "forward",
       "cell": "S0-H7|15|forward|none",
       "statistic": "lift_pp (CONS)",
-      "value": -8.1,
+      "value": -8.0,
       "n": 33,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H9|5|backtest|trend-flip",
@@ -2628,7 +2628,7 @@
       "n": 16,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H9|5|forward|trend-flip",
@@ -2637,11 +2637,11 @@
       "window": "forward",
       "cell": "S0-H9|5|forward|trend-flip",
       "statistic": "lift_pp (CONS)",
-      "value": 6.4,
+      "value": 6.2,
       "n": 119,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H9|15|backtest|trend-flip",
@@ -2654,7 +2654,7 @@
       "n": 27,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S0-H9|15|forward|trend-flip",
@@ -2663,11 +2663,11 @@
       "window": "forward",
       "cell": "S0-H9|15|forward|trend-flip",
       "statistic": "lift_pp (CONS)",
-      "value": 4.9,
+      "value": 4.4,
       "n": 326,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "survey:nas100fut|S1-H2|5|backtest|opposing",
@@ -2680,7 +2680,7 @@
       "n": 86,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S1-H2|5|forward|opposing",
@@ -2689,11 +2689,11 @@
       "window": "forward",
       "cell": "S1-H2|5|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -7.1,
+      "value": -7.4,
       "n": 878,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S1-H2|15|backtest|opposing",
@@ -2706,7 +2706,7 @@
       "n": 89,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey:nas100fut|S1-H2|15|forward|opposing",
@@ -2715,11 +2715,11 @@
       "window": "forward",
       "cell": "S1-H2|15|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -8.4,
+      "value": -8.6,
       "n": 900,
       "percentile": null,
       "null": "survey extremity / consistency null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "survey-field:us30fut:consistency",
@@ -2728,9 +2728,9 @@
       "window": "both",
       "cell": "consistency field count",
       "statistic": "qualifying pairs",
-      "value": 14,
+      "value": 12,
       "n": 39,
-      "percentile": 99.0,
+      "percentile": 96.0,
       "null": "pair-count permutation null p95",
       "age_weeks": 15
     },
@@ -2754,7 +2754,7 @@
       "window": "forward",
       "cell": "S0-H10|5|forward|effortless-same",
       "statistic": "lift_pp (CONS)",
-      "value": 10.1,
+      "value": 10.7,
       "n": 236,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2780,7 +2780,7 @@
       "window": "forward",
       "cell": "S0-H10|15|forward|effortless-same",
       "statistic": "lift_pp (CONS)",
-      "value": 9.8,
+      "value": 10.6,
       "n": 488,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2806,7 +2806,7 @@
       "window": "forward",
       "cell": "S0-H14|5|forward|trend-flip",
       "statistic": "lift_pp (CONS)",
-      "value": 4.3,
+      "value": 4.5,
       "n": 73,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2832,7 +2832,7 @@
       "window": "forward",
       "cell": "S0-H14|15|forward|trend-flip",
       "statistic": "lift_pp (CONS)",
-      "value": 4.3,
+      "value": 4.5,
       "n": 506,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2871,7 +2871,7 @@
       "window": "forward",
       "cell": "S0-H19|5|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -3.6,
+      "value": -3.1,
       "n": 1077,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2884,7 +2884,7 @@
       "window": "forward",
       "cell": "S0-H19|5|forward|absorption",
       "statistic": "lift_pp (CONS)",
-      "value": -5.7,
+      "value": -5.2,
       "n": 878,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2923,7 +2923,7 @@
       "window": "forward",
       "cell": "S0-H19|15|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -3.8,
+      "value": -3.3,
       "n": 1089,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -2936,21 +2936,8 @@
       "window": "forward",
       "cell": "S0-H19|15|forward|absorption",
       "statistic": "lift_pp (CONS)",
-      "value": -5.8,
+      "value": -5.4,
       "n": 895,
-      "percentile": null,
-      "null": "survey extremity / consistency null",
-      "age_weeks": 15
-    },
-    {
-      "key": "survey:us30fut|S0-H2|5|backtest|opposing",
-      "source": "narrative_survey.md",
-      "instrument": "us30fut",
-      "window": "backtest",
-      "cell": "S0-H2|5|backtest|opposing",
-      "statistic": "lift_pp (CONS)",
-      "value": -13.2,
-      "n": 108,
       "percentile": null,
       "null": "survey extremity / consistency null",
       "age_weeks": 15
@@ -2988,7 +2975,7 @@
       "window": "forward",
       "cell": "S0-H2|5|forward|absorption",
       "statistic": "lift_pp (CONS)",
-      "value": -4.6,
+      "value": -4.1,
       "n": 1394,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3001,34 +2988,8 @@
       "window": "forward",
       "cell": "S0-H2|5|forward|map-arrival",
       "statistic": "lift_pp (CONS)",
-      "value": -5.8,
+      "value": -5.9,
       "n": 153,
-      "percentile": null,
-      "null": "survey extremity / consistency null",
-      "age_weeks": 15
-    },
-    {
-      "key": "survey:us30fut|S0-H2|5|forward|opposing",
-      "source": "narrative_survey.md",
-      "instrument": "us30fut",
-      "window": "forward",
-      "cell": "S0-H2|5|forward|opposing",
-      "statistic": "lift_pp (CONS)",
-      "value": -3.1,
-      "n": 1392,
-      "percentile": null,
-      "null": "survey extremity / consistency null",
-      "age_weeks": 15
-    },
-    {
-      "key": "survey:us30fut|S0-H2|15|backtest|opposing",
-      "source": "narrative_survey.md",
-      "instrument": "us30fut",
-      "window": "backtest",
-      "cell": "S0-H2|15|backtest|opposing",
-      "statistic": "lift_pp (CONS)",
-      "value": -14.9,
-      "n": 110,
       "percentile": null,
       "null": "survey extremity / consistency null",
       "age_weeks": 15
@@ -3066,7 +3027,7 @@
       "window": "forward",
       "cell": "S0-H2|15|forward|absorption",
       "statistic": "lift_pp (CONS)",
-      "value": -4.9,
+      "value": -4.5,
       "n": 1430,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3079,21 +3040,8 @@
       "window": "forward",
       "cell": "S0-H2|15|forward|map-arrival",
       "statistic": "lift_pp (CONS)",
-      "value": -7.2,
+      "value": -7.4,
       "n": 163,
-      "percentile": null,
-      "null": "survey extremity / consistency null",
-      "age_weeks": 15
-    },
-    {
-      "key": "survey:us30fut|S0-H2|15|forward|opposing",
-      "source": "narrative_survey.md",
-      "instrument": "us30fut",
-      "window": "forward",
-      "cell": "S0-H2|15|forward|opposing",
-      "statistic": "lift_pp (CONS)",
-      "value": -3.4,
-      "n": 1406,
       "percentile": null,
       "null": "survey extremity / consistency null",
       "age_weeks": 15
@@ -3112,56 +3060,17 @@
       "age_weeks": 8
     },
     {
-      "key": "survey:us30fut|S0-H20|5|backtest|effortless-same",
-      "source": "narrative_survey.md",
-      "instrument": "us30fut",
-      "window": "backtest",
-      "cell": "S0-H20|5|backtest|effortless-same",
-      "statistic": "lift_pp (CONS)",
-      "value": -13.4,
-      "n": 8,
-      "percentile": null,
-      "null": "survey extremity / consistency null",
-      "age_weeks": 0
-    },
-    {
-      "key": "survey:us30fut|S0-H20|5|forward|effortless-same",
-      "source": "narrative_survey.md",
-      "instrument": "us30fut",
-      "window": "forward",
-      "cell": "S0-H20|5|forward|effortless-same",
-      "statistic": "lift_pp (CONS)",
-      "value": -3.2,
-      "n": 78,
-      "percentile": null,
-      "null": "survey extremity / consistency null",
-      "age_weeks": 0
-    },
-    {
       "key": "survey:us30fut|S0-H20|5|forward|none",
       "source": "narrative_survey.md",
       "instrument": "us30fut",
       "window": "forward",
       "cell": "S0-H20|5|forward|none",
       "statistic": "lift_pp (CONS)",
-      "value": -12.7,
+      "value": -12.6,
       "n": 158,
       "percentile": null,
       "null": "survey extremity / consistency null",
       "age_weeks": 8
-    },
-    {
-      "key": "survey:us30fut|S0-H20|15|backtest|effortless-same",
-      "source": "narrative_survey.md",
-      "instrument": "us30fut",
-      "window": "backtest",
-      "cell": "S0-H20|15|backtest|effortless-same",
-      "statistic": "lift_pp (CONS)",
-      "value": -16.3,
-      "n": 19,
-      "percentile": null,
-      "null": "survey extremity / consistency null",
-      "age_weeks": 0
     },
     {
       "key": "survey:us30fut|S0-H20|15|backtest|none",
@@ -3177,26 +3086,13 @@
       "age_weeks": 8
     },
     {
-      "key": "survey:us30fut|S0-H20|15|forward|effortless-same",
-      "source": "narrative_survey.md",
-      "instrument": "us30fut",
-      "window": "forward",
-      "cell": "S0-H20|15|forward|effortless-same",
-      "statistic": "lift_pp (CONS)",
-      "value": -4.3,
-      "n": 113,
-      "percentile": null,
-      "null": "survey extremity / consistency null",
-      "age_weeks": 0
-    },
-    {
       "key": "survey:us30fut|S0-H20|15|forward|none",
       "source": "narrative_survey.md",
       "instrument": "us30fut",
       "window": "forward",
       "cell": "S0-H20|15|forward|none",
       "statistic": "lift_pp (CONS)",
-      "value": -19.4,
+      "value": -19.9,
       "n": 62,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3222,7 +3118,7 @@
       "window": "forward",
       "cell": "S0-H6|5|forward|none",
       "statistic": "lift_pp (CONS)",
-      "value": -21.1,
+      "value": -21.0,
       "n": 164,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3248,7 +3144,7 @@
       "window": "forward",
       "cell": "S0-H6|15|forward|none",
       "statistic": "lift_pp (CONS)",
-      "value": -22.3,
+      "value": -22.8,
       "n": 35,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3274,7 +3170,7 @@
       "window": "forward",
       "cell": "S0-H7|5|forward|none",
       "statistic": "lift_pp (CONS)",
-      "value": -9.6,
+      "value": -9.5,
       "n": 137,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3300,7 +3196,7 @@
       "window": "forward",
       "cell": "S0-H7|15|forward|none",
       "statistic": "lift_pp (CONS)",
-      "value": -21.4,
+      "value": -21.9,
       "n": 21,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3326,7 +3222,7 @@
       "window": "forward",
       "cell": "S1-H11|5|forward|map-arrival",
       "statistic": "lift_pp (CONS)",
-      "value": -15.3,
+      "value": -15.4,
       "n": 21,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3352,7 +3248,7 @@
       "window": "forward",
       "cell": "S1-H11|15|forward|map-arrival",
       "statistic": "lift_pp (CONS)",
-      "value": -8.5,
+      "value": -8.7,
       "n": 36,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3391,7 +3287,7 @@
       "window": "forward",
       "cell": "S1-H2|5|forward|map-arrival",
       "statistic": "lift_pp (CONS)",
-      "value": -6.3,
+      "value": -6.4,
       "n": 119,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3404,7 +3300,7 @@
       "window": "forward",
       "cell": "S1-H2|5|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -3.7,
+      "value": -3.2,
       "n": 993,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3443,7 +3339,7 @@
       "window": "forward",
       "cell": "S1-H2|15|forward|map-arrival",
       "statistic": "lift_pp (CONS)",
-      "value": -7.6,
+      "value": -7.8,
       "n": 127,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3456,7 +3352,7 @@
       "window": "forward",
       "cell": "S1-H2|15|forward|opposing",
       "statistic": "lift_pp (CONS)",
-      "value": -4.0,
+      "value": -3.5,
       "n": 1004,
       "percentile": null,
       "null": "survey extremity / consistency null",
@@ -3603,7 +3499,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-ARM15|held:high|ger40fut",
@@ -3612,7 +3508,7 @@
       "window": "forward",
       "cell": "R-ARM15|held:high",
       "statistic": "candidate",
-      "value": 11.7,
+      "value": 11.8,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3625,7 +3521,7 @@
       "window": "forward",
       "cell": "R-ARM15|held:high",
       "statistic": "candidate",
-      "value": 12.9,
+      "value": 12.5,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3638,7 +3534,7 @@
       "window": "forward",
       "cell": "R-ARM15|held:high",
       "statistic": "candidate",
-      "value": 10.0,
+      "value": 10.7,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3651,7 +3547,7 @@
       "window": "forward",
       "cell": "R-ARM15|news15:cross",
       "statistic": "glint",
-      "value": 15.7,
+      "value": 15.9,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3664,7 +3560,7 @@
       "window": "forward",
       "cell": "R-ARM15|news30:cross",
       "statistic": "glint",
-      "value": 13.9,
+      "value": 14.1,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3681,7 +3577,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-BE|close30|us30fut",
@@ -3694,7 +3590,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-BE|held:high|ger40fut",
@@ -3703,11 +3599,11 @@
       "window": "forward",
       "cell": "R-BE|held:high",
       "statistic": "candidate",
-      "value": 15.6,
+      "value": 14.9,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "event:R-BE|held:high|nas100fut",
@@ -3716,11 +3612,11 @@
       "window": "forward",
       "cell": "R-BE|held:high",
       "statistic": "candidate",
-      "value": 12.7,
+      "value": 11.1,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "event:R-BE|held:high|uk100fut",
@@ -3729,7 +3625,7 @@
       "window": "forward",
       "cell": "R-BE|held:high",
       "statistic": "candidate",
-      "value": 11.7,
+      "value": 12.0,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3742,7 +3638,7 @@
       "window": "forward",
       "cell": "R-BE|news15:cross",
       "statistic": "glint",
-      "value": -12.3,
+      "value": -12.6,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3759,7 +3655,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "event:R-BE|open15|ger40fut",
@@ -3772,7 +3668,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-BE|open30|ger40fut",
@@ -3785,7 +3681,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-H1-DELAY10|held:high|us30fut",
@@ -3798,7 +3694,20 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 5
+      "age_weeks": 6
+    },
+    {
+      "key": "event:R-H1-DELAY3|close30|nas100fut",
+      "source": "event_clock.md",
+      "instrument": "nas100fut",
+      "window": "forward",
+      "cell": "R-H1-DELAY3|close30",
+      "statistic": "glint",
+      "value": 29.8,
+      "n": null,
+      "percentile": null,
+      "null": "per-leg null p95 / member band",
+      "age_weeks": 0
     },
     {
       "key": "event:R-H1-DELAY3|held:high|nas100fut",
@@ -3807,7 +3716,7 @@
       "window": "forward",
       "cell": "R-H1-DELAY3|held:high",
       "statistic": "glint",
-      "value": 32.3,
+      "value": 31.2,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3820,7 +3729,7 @@
       "window": "forward",
       "cell": "R-H1-DELAY3|held:high",
       "statistic": "glint",
-      "value": 24.8,
+      "value": 25.2,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3833,11 +3742,11 @@
       "window": "forward",
       "cell": "R-H1-OWNCURVE|held:high",
       "statistic": "glint",
-      "value": 30.8,
+      "value": 31.3,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "event:R-NEXIT-EARLY|close15|uk100fut",
@@ -3850,7 +3759,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-NEXIT-EARLY|held:high|ger40fut",
@@ -3859,7 +3768,7 @@
       "window": "forward",
       "cell": "R-NEXIT-EARLY|held:high",
       "statistic": "candidate",
-      "value": 12.3,
+      "value": 11.0,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3872,7 +3781,7 @@
       "window": "forward",
       "cell": "R-NEXIT-EARLY|held:high",
       "statistic": "candidate",
-      "value": 14.8,
+      "value": 14.9,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3885,7 +3794,7 @@
       "window": "forward",
       "cell": "R-NEXIT-EARLY|held:high",
       "statistic": "candidate",
-      "value": 17.9,
+      "value": 17.1,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3898,11 +3807,11 @@
       "window": "forward",
       "cell": "R-NEXIT-EARLY|held:high",
       "statistic": "candidate",
-      "value": 13.4,
+      "value": 13.3,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "event:R-NEXIT-EARLY|news15:cross|nas100fut",
@@ -3911,11 +3820,11 @@
       "window": "forward",
       "cell": "R-NEXIT-EARLY|news15:cross",
       "statistic": "glint",
-      "value": -15.5,
+      "value": -16.1,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "event:R-NEXIT-EARLY|news15:cross|us30fut",
@@ -3924,11 +3833,11 @@
       "window": "forward",
       "cell": "R-NEXIT-EARLY|news15:cross",
       "statistic": "glint",
-      "value": -15.4,
+      "value": -14.5,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "event:R-NEXIT-EARLY|news15:native|uk100fut",
@@ -3937,24 +3846,11 @@
       "window": "forward",
       "cell": "R-NEXIT-EARLY|news15:native",
       "statistic": "glint",
-      "value": 14.4,
+      "value": 14.3,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
       "age_weeks": 11
-    },
-    {
-      "key": "event:R-NEXIT-EARLY|news30:cross|nas100fut",
-      "source": "event_clock.md",
-      "instrument": "nas100fut",
-      "window": "forward",
-      "cell": "R-NEXIT-EARLY|news30:cross",
-      "statistic": "glint",
-      "value": -10.1,
-      "n": null,
-      "percentile": null,
-      "null": "per-leg null p95 / member band",
-      "age_weeks": 0
     },
     {
       "key": "event:R-NEXIT-EARLY|news30:cross|us30fut",
@@ -3963,7 +3859,7 @@
       "window": "forward",
       "cell": "R-NEXIT-EARLY|news30:cross",
       "statistic": "glint",
-      "value": -13.6,
+      "value": -13.1,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -3989,11 +3885,11 @@
       "window": "forward",
       "cell": "R-NEXIT-FULL|news15:cross",
       "statistic": "glint",
-      "value": -14.8,
+      "value": -15.2,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-NEXIT-FULL|news15:cross|us30fut",
@@ -4002,7 +3898,7 @@
       "window": "forward",
       "cell": "R-NEXIT-FULL|news15:cross",
       "statistic": "glint",
-      "value": -15.2,
+      "value": -13.9,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4015,7 +3911,7 @@
       "window": "forward",
       "cell": "R-NEXIT-FULL|news15:native",
       "statistic": "glint",
-      "value": 14.0,
+      "value": 13.8,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4028,7 +3924,7 @@
       "window": "forward",
       "cell": "R-NEXIT-FULL|news30:cross",
       "statistic": "glint",
-      "value": -11.7,
+      "value": -11.5,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4041,7 +3937,7 @@
       "window": "forward",
       "cell": "R-NEXIT-FULL|news30:cross",
       "statistic": "glint",
-      "value": -14.2,
+      "value": -13.4,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4058,7 +3954,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-NEXIT-FULL|open30|uk100fut",
@@ -4071,7 +3967,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-NEXIT-SENT|open15|ger40fut",
@@ -4084,7 +3980,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-NOTRAIL|held:high|ger40fut",
@@ -4093,7 +3989,7 @@
       "window": "forward",
       "cell": "R-NOTRAIL|held:high",
       "statistic": "candidate",
-      "value": 17.8,
+      "value": 18.6,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4106,7 +4002,7 @@
       "window": "forward",
       "cell": "R-NOTRAIL|held:high",
       "statistic": "candidate",
-      "value": 19.0,
+      "value": 17.4,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4119,11 +4015,11 @@
       "window": "forward",
       "cell": "R-NOTRAIL|held:high",
       "statistic": "candidate",
-      "value": 18.5,
+      "value": 19.1,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "event:R-NOTRAIL|open15|nas100fut",
@@ -4136,7 +4032,20 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
+    },
+    {
+      "key": "event:R-NOTRAIL|open15|us30fut",
+      "source": "event_clock.md",
+      "instrument": "us30fut",
+      "window": "forward",
+      "cell": "R-NOTRAIL|open15",
+      "statistic": "glint",
+      "value": 11.1,
+      "n": null,
+      "percentile": null,
+      "null": "per-leg null p95 / member band",
+      "age_weeks": 5
     },
     {
       "key": "event:R-NOTRAIL|open30|nas100fut",
@@ -4149,7 +4058,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-NOTRAIL|open30|us30fut",
@@ -4162,7 +4071,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event:R-OP2|held:high|ger40fut",
@@ -4171,7 +4080,7 @@
       "window": "forward",
       "cell": "R-OP2|held:high",
       "statistic": "candidate",
-      "value": 23.1,
+      "value": 23.7,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4197,7 +4106,7 @@
       "window": "forward",
       "cell": "R-OP2|held:high",
       "statistic": "candidate",
-      "value": 35.4,
+      "value": 35.5,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4210,7 +4119,7 @@
       "window": "forward",
       "cell": "R-OP2|held:high",
       "statistic": "candidate",
-      "value": 31.1,
+      "value": 30.6,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4223,24 +4132,11 @@
       "window": "forward",
       "cell": "R-SCALP-H6|held:high",
       "statistic": "glint",
-      "value": -23.6,
+      "value": -24.1,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 5
-    },
-    {
-      "key": "event:R-SCALP-H6|held:high|us30fut",
-      "source": "event_clock.md",
-      "instrument": "us30fut",
-      "window": "forward",
-      "cell": "R-SCALP-H6|held:high",
-      "statistic": "glint",
-      "value": -21.9,
-      "n": null,
-      "percentile": null,
-      "null": "per-leg null p95 / member band",
-      "age_weeks": 0
+      "age_weeks": 6
     },
     {
       "key": "event:R-SCALP-H6-REF|held:high|uk100fut",
@@ -4249,7 +4145,7 @@
       "window": "forward",
       "cell": "R-SCALP-H6-REF|held:high",
       "statistic": "glint",
-      "value": -32.3,
+      "value": -32.7,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
@@ -4305,7 +4201,7 @@
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "srg:cooldown|R-SCALP-H6|forward|240|uk100fut",
@@ -4340,11 +4236,24 @@
       "window": "forward",
       "cell": "R-H1-DELAY10|vol>=95",
       "statistic": "glint",
-      "value": 29.09,
+      "value": 22.11,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
       "age_weeks": 11
+    },
+    {
+      "key": "vol:R-H1-KNIFE|vol>=95|us30fut",
+      "source": "vol_regime.md",
+      "instrument": "us30fut",
+      "window": "forward",
+      "cell": "R-H1-KNIFE|vol>=95",
+      "statistic": "glint",
+      "value": 6.84,
+      "n": null,
+      "percentile": null,
+      "null": "per-leg null p95 / member band",
+      "age_weeks": 0
     },
     {
       "key": "vol:R-OP2|vol>=95|ger40fut",
@@ -4353,11 +4262,11 @@
       "window": "forward",
       "cell": "R-OP2|vol>=95",
       "statistic": "candidate",
-      "value": 2.51,
+      "value": 2.45,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "vol:R-OP2|vol>=95|nas100fut",
@@ -4366,11 +4275,11 @@
       "window": "forward",
       "cell": "R-OP2|vol>=95",
       "statistic": "candidate",
-      "value": 7.01,
+      "value": 7.67,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "vol:R-OP2|vol>=95|uk100fut",
@@ -4379,11 +4288,11 @@
       "window": "forward",
       "cell": "R-OP2|vol>=95",
       "statistic": "candidate",
-      "value": 0.88,
+      "value": 0.97,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "vol:R-OP2|vol>=95|us30fut",
@@ -4392,11 +4301,11 @@
       "window": "forward",
       "cell": "R-OP2|vol>=95",
       "statistic": "candidate",
-      "value": 7.52,
+      "value": 8.36,
       "n": null,
       "percentile": null,
       "null": "per-leg null p95 / member band",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "h6:luck_budget",
@@ -4418,7 +4327,7 @@
       "window": "both",
       "cell": "field count of qualifying window splits",
       "statistic": "field count",
-      "value": 168,
+      "value": 167,
       "n": 495,
       "percentile": 100.0,
       "null": "label permutation p95",
@@ -4433,7 +4342,7 @@
       "entry": "uk100fut rel_volume_median in-zone (4h/D, backtest)",
       "legs": "uk100fut",
       "status": "shift +0.228 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:uk100fut|4h|D|backtest|loud_rate",
@@ -4451,7 +4360,7 @@
       "entry": "uk100fut narrow_loud_share in-zone (4h/D, backtest)",
       "legs": "uk100fut",
       "status": "shift +4.5 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:uk100fut|4h|D|backtest|nd_rate",
@@ -4460,7 +4369,7 @@
       "entry": "uk100fut nd_rate in-zone (4h/D, backtest)",
       "legs": "uk100fut",
       "status": "shift -7.351 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:uk100fut|4h|D|backtest|ns_rate",
@@ -4469,7 +4378,7 @@
       "entry": "uk100fut ns_rate in-zone (4h/D, backtest)",
       "legs": "uk100fut",
       "status": "shift -6.435 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:uk100fut|4h|D|backtest|svol15_median",
@@ -4478,7 +4387,7 @@
       "entry": "uk100fut svol15_median in-zone (4h/D, backtest)",
       "legs": "uk100fut",
       "status": "shift -15.869 (pct 98.0); sel-pct 70.0 \u2014 inside the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:uk100fut|4h|D|backtest|svol_sess_median",
@@ -4487,7 +4396,7 @@
       "entry": "uk100fut svol_sess_median in-zone (4h/D, backtest)",
       "legs": "uk100fut",
       "status": "shift -284.74 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:uk100fut|4h|D|forward|spread_pctile_median",
@@ -4505,7 +4414,7 @@
       "entry": "uk100fut test_rate in-zone (4h/D, forward)",
       "legs": "uk100fut",
       "status": "shift +0.475 (pct 98.0); sel-pct 54.0 \u2014 inside the field's best fake",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "anatomy-watch:ger40fut|4h|S|forward|test_rate",
@@ -4514,7 +4423,7 @@
       "entry": "ger40fut test_rate in-zone (4h/S, forward)",
       "legs": "ger40fut",
       "status": "shift +0.327 (pct 99.0); sel-pct 94.0 \u2014 inside the field's best fake",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "anatomy-watch:ger40fut|4h|S|forward|climax_rate",
@@ -4532,7 +4441,7 @@
       "entry": "nas100fut rel_volume_median in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift -0.425 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|backtest|loud_rate",
@@ -4541,7 +4450,7 @@
       "entry": "nas100fut loud_rate in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift -21.766 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|backtest|spread_pctile_median",
@@ -4550,7 +4459,7 @@
       "entry": "nas100fut spread_pctile_median in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift -18.654 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|backtest|narrow_loud_share",
@@ -4559,7 +4468,7 @@
       "entry": "nas100fut narrow_loud_share in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift -7.579 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|backtest|test_rate",
@@ -4568,7 +4477,7 @@
       "entry": "nas100fut test_rate in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift +0.391 (pct 100.0); sel-pct 96.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|backtest|nd_rate",
@@ -4577,7 +4486,7 @@
       "entry": "nas100fut nd_rate in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift +9.777 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|backtest|ns_rate",
@@ -4586,7 +4495,7 @@
       "entry": "nas100fut ns_rate in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift +10.853 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|backtest|climax_rate",
@@ -4595,7 +4504,7 @@
       "entry": "nas100fut climax_rate in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift -0.428 (pct 96.0); sel-pct 30.0 \u2014 inside the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|backtest|svol_sess_median",
@@ -4604,7 +4513,7 @@
       "entry": "nas100fut svol_sess_median in-zone (4h/S, backtest)",
       "legs": "nas100fut",
       "status": "shift +11279.8 (pct 100.0); sel-pct 100.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:nas100fut|4h|S|forward|ns_rate",
@@ -4622,7 +4531,7 @@
       "entry": "us30fut test_rate in-zone (4h/D, forward)",
       "legs": "us30fut",
       "status": "shift +0.783 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|D|forward|climax_rate",
@@ -4631,7 +4540,7 @@
       "entry": "us30fut climax_rate in-zone (4h/D, forward)",
       "legs": "us30fut",
       "status": "shift +1.132 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|rel_volume_median",
@@ -4640,7 +4549,7 @@
       "entry": "us30fut rel_volume_median in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift -0.715 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|loud_rate",
@@ -4649,7 +4558,7 @@
       "entry": "us30fut loud_rate in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift -29.106 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|spread_pctile_median",
@@ -4658,7 +4567,7 @@
       "entry": "us30fut spread_pctile_median in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift -25.59 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|narrow_loud_share",
@@ -4667,7 +4576,7 @@
       "entry": "us30fut narrow_loud_share in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift -12.419 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|test_rate",
@@ -4676,7 +4585,7 @@
       "entry": "us30fut test_rate in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift -0.591 (pct 95.0); sel-pct 28.0 \u2014 inside the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|nd_rate",
@@ -4685,7 +4594,7 @@
       "entry": "us30fut nd_rate in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift +19.939 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|ns_rate",
@@ -4694,7 +4603,7 @@
       "entry": "us30fut ns_rate in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift +16.079 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|climax_rate",
@@ -4703,7 +4612,7 @@
       "entry": "us30fut climax_rate in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift -0.62 (pct 95.0); sel-pct 62.0 \u2014 inside the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|svol15_median",
@@ -4712,7 +4621,7 @@
       "entry": "us30fut svol15_median in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift +44.873 (pct 100.0); sel-pct 94.0 \u2014 inside the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|backtest|svol_sess_median",
@@ -4721,7 +4630,7 @@
       "entry": "us30fut svol_sess_median in-zone (4h/S, backtest)",
       "legs": "us30fut",
       "status": "shift +2102.03 (pct 100.0); sel-pct 95.0 \u2014 beats the field's best fake",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "anatomy-watch:us30fut|4h|S|forward|ns_rate",
@@ -4748,7 +4657,7 @@
       "entry": "R-NEXIT-EARLY x open-window",
       "legs": "ger40fut, nas100fut",
       "status": "mechanism EMPTY",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pool:us30fut x open-window strength",
@@ -4757,7 +4666,7 @@
       "entry": "us30fut x open-window strength",
       "legs": "us30fut",
       "status": "mechanism EMPTY",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "pool:ger40fut S0-H19 reach",
@@ -4766,7 +4675,7 @@
       "entry": "ger40fut S0-H19 reach",
       "legs": "ger40fut",
       "status": "mechanism EMPTY",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "held:nas100fut|forward|R-NEXIT-FULL|overlap|none",
@@ -5018,7 +4927,7 @@
       "entry": "uk100fut S0-H1 forward net reach 0.5xATR@5",
       "legs": "uk100fut",
       "status": "n=635 sel-pct 67.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:uk100fut|backtest|S0-H11",
@@ -5072,7 +4981,7 @@
       "entry": "uk100fut S0-H17 forward net reach 0.5xATR@5",
       "legs": "uk100fut",
       "status": "n=331 sel-pct 3.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:uk100fut|backtest|S0-H18",
@@ -5108,7 +5017,7 @@
       "entry": "uk100fut S0-H2 forward net reach 0.5xATR@5",
       "legs": "uk100fut",
       "status": "n=2896 sel-pct 0.0 inside null",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "census:uk100fut|backtest|S0-H20",
@@ -5117,7 +5026,7 @@
       "entry": "uk100fut S0-H20 backtest net reach 0.5xATR@5",
       "legs": "uk100fut",
       "status": "n=50 sel-pct 100.0 beats null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:uk100fut|forward|S0-H20",
@@ -5126,7 +5035,7 @@
       "entry": "uk100fut S0-H20 forward net reach 0.5xATR@5",
       "legs": "uk100fut",
       "status": "n=444 sel-pct 100.0 beats null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:uk100fut|forward|S0-H4",
@@ -5180,7 +5089,7 @@
       "entry": "uk100fut S0-H7 forward net reach 0.5xATR@5",
       "legs": "uk100fut",
       "status": "n=540 sel-pct 0.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:uk100fut|backtest|S0-H9",
@@ -5225,7 +5134,7 @@
       "entry": "uk100fut S1-H2 forward net reach 0.5xATR@5",
       "legs": "uk100fut",
       "status": "n=2119 sel-pct 0.0 inside null",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "census:uk100fut|backtest|S1-H9",
@@ -5297,7 +5206,7 @@
       "entry": "ger40fut S0-H17 forward net reach 0.5xATR@5",
       "legs": "ger40fut",
       "status": "n=310 sel-pct 4.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:ger40fut|forward|S0-H18",
@@ -5324,7 +5233,7 @@
       "entry": "ger40fut S0-H20 backtest net reach 0.5xATR@5",
       "legs": "ger40fut",
       "status": "n=35 sel-pct 97.0 beats null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:ger40fut|forward|S0-H20",
@@ -5333,7 +5242,7 @@
       "entry": "ger40fut S0-H20 forward net reach 0.5xATR@5",
       "legs": "ger40fut",
       "status": "n=532 sel-pct 93.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:ger40fut|backtest|S0-H6",
@@ -5504,7 +5413,7 @@
       "entry": "nas100fut S0-H20 backtest net reach 0.5xATR@5",
       "legs": "nas100fut",
       "status": "n=46 sel-pct 100.0 beats null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:nas100fut|forward|S0-H20",
@@ -5513,7 +5422,7 @@
       "entry": "nas100fut S0-H20 forward net reach 0.5xATR@5",
       "legs": "nas100fut",
       "status": "n=556 sel-pct 98.0 beats null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:nas100fut|forward|S0-H5",
@@ -5612,7 +5521,7 @@
       "entry": "us30fut S0-H1 forward net reach 0.5xATR@5",
       "legs": "us30fut",
       "status": "n=894 sel-pct 75.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:us30fut|forward|S0-H13",
@@ -5639,7 +5548,7 @@
       "entry": "us30fut S0-H17 forward net reach 0.5xATR@5",
       "legs": "us30fut",
       "status": "n=458 sel-pct 24.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:us30fut|forward|S0-H18",
@@ -5648,7 +5557,7 @@
       "entry": "us30fut S0-H18 forward net reach 0.5xATR@5",
       "legs": "us30fut",
       "status": "n=517 sel-pct 0.0 inside null",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "census:us30fut|backtest|S0-H19",
@@ -5684,7 +5593,7 @@
       "entry": "us30fut S0-H20 forward net reach 0.5xATR@5",
       "legs": "us30fut",
       "status": "n=612 sel-pct 96.0 beats null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:us30fut|forward|S0-H3",
@@ -5693,7 +5602,7 @@
       "entry": "us30fut S0-H3 forward net reach 0.5xATR@5",
       "legs": "us30fut",
       "status": "n=58 sel-pct 34.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:us30fut|backtest|S0-H4",
@@ -5747,7 +5656,7 @@
       "entry": "us30fut S0-H7 forward net reach 0.5xATR@5",
       "legs": "us30fut",
       "status": "n=466 sel-pct 0.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:us30fut|backtest|S1-H1",
@@ -5783,7 +5692,7 @@
       "entry": "us30fut S1-H11 forward net reach 0.5xATR@5",
       "legs": "us30fut",
       "status": "n=3780 sel-pct 0.0 inside null",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "census:us30fut|forward|S1-H2",
@@ -5792,7 +5701,7 @@
       "entry": "us30fut S1-H2 forward net reach 0.5xATR@5",
       "legs": "us30fut",
       "status": "n=2429 sel-pct 0.0 inside null",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "census:us30fut|forward|S1-H9",
@@ -5810,7 +5719,7 @@
       "entry": "R-ARM15|close15",
       "legs": "ger40fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-ARM15|news15:cross",
@@ -5837,7 +5746,7 @@
       "entry": "R-BE|close15",
       "legs": "ger40fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-BE|close30",
@@ -5846,7 +5755,7 @@
       "entry": "R-BE|close30",
       "legs": "us30fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-BE|news15:cross",
@@ -5864,7 +5773,7 @@
       "entry": "R-BE|news15:native",
       "legs": "nas100fut",
       "status": "glint (1 of 3 legs)",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "event-glint:R-BE|open15",
@@ -5873,7 +5782,7 @@
       "entry": "R-BE|open15",
       "legs": "ger40fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-BE|open30",
@@ -5882,7 +5791,7 @@
       "entry": "R-BE|open30",
       "legs": "ger40fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-H1-DELAY10|held:high",
@@ -5892,6 +5801,15 @@
       "legs": "us30fut",
       "status": "glint (1 of 4 legs)",
       "age_weeks": 8
+    },
+    {
+      "key": "event-glint:R-H1-DELAY3|close30",
+      "kind": "glint",
+      "source": "event_clock.md",
+      "entry": "R-H1-DELAY3|close30",
+      "legs": "nas100fut",
+      "status": "glint (1 of 3 legs)",
+      "age_weeks": 0
     },
     {
       "key": "event-glint:R-H1-DELAY3|held:high",
@@ -5909,7 +5827,7 @@
       "entry": "R-H1-OWNCURVE|held:high",
       "legs": "uk100fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "event-glint:R-NEXIT-EARLY|close15",
@@ -5918,7 +5836,7 @@
       "entry": "R-NEXIT-EARLY|close15",
       "legs": "uk100fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-NEXIT-EARLY|news15:cross",
@@ -5927,7 +5845,7 @@
       "entry": "R-NEXIT-EARLY|news15:cross",
       "legs": "nas100fut, us30fut",
       "status": "glint (2 of 4 legs)",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "event-glint:R-NEXIT-EARLY|news15:native",
@@ -5943,8 +5861,8 @@
       "kind": "glint",
       "source": "event_clock.md",
       "entry": "R-NEXIT-EARLY|news30:cross",
-      "legs": "nas100fut, us30fut",
-      "status": "glint (2 of 4 legs)",
+      "legs": "us30fut",
+      "status": "glint (1 of 4 legs)",
       "age_weeks": 11
     },
     {
@@ -5990,7 +5908,7 @@
       "entry": "R-NEXIT-FULL|open15",
       "legs": "uk100fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-NEXIT-FULL|open30",
@@ -5999,7 +5917,7 @@
       "entry": "R-NEXIT-FULL|open30",
       "legs": "uk100fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-NEXIT-SENT|open15",
@@ -6008,16 +5926,16 @@
       "entry": "R-NEXIT-SENT|open15",
       "legs": "ger40fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-NOTRAIL|open15",
       "kind": "glint",
       "source": "event_clock.md",
       "entry": "R-NOTRAIL|open15",
-      "legs": "nas100fut",
-      "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "legs": "nas100fut, us30fut",
+      "status": "glint (2 of 4 legs)",
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-NOTRAIL|open30",
@@ -6026,16 +5944,16 @@
       "entry": "R-NOTRAIL|open30",
       "legs": "nas100fut, us30fut",
       "status": "glint (2 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "event-glint:R-SCALP-H6|held:high",
       "kind": "glint",
       "source": "event_clock.md",
       "entry": "R-SCALP-H6|held:high",
-      "legs": "ger40fut, us30fut",
-      "status": "glint (2 of 4 legs)",
-      "age_weeks": 5
+      "legs": "ger40fut",
+      "status": "glint (1 of 4 legs)",
+      "age_weeks": 6
     },
     {
       "key": "event-glint:R-SCALP-H6-REF|held:high",
@@ -6080,7 +5998,7 @@
       "entry": "cooldown|R-SCALP-H6|forward|180",
       "legs": "uk100fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 5
+      "age_weeks": 6
     },
     {
       "key": "srg-glint:cooldown|R-SCALP-H6|forward|240",
@@ -6098,7 +6016,7 @@
       "entry": "cooldown|R-SCALP-H6|forward|60",
       "legs": "uk100fut",
       "status": "glint (1 of 4 legs)",
-      "age_weeks": 4
+      "age_weeks": 5
     },
     {
       "key": "h6-glint:cofire:S0-H1",
@@ -6143,7 +6061,7 @@
       "entry": "cofire:S0-H20",
       "legs": "scalp",
       "status": "glint",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "h6-glint:cofire:S0-H7",
@@ -6206,7 +6124,7 @@
       "entry": "session:london",
       "legs": "scalp",
       "status": "glint",
-      "age_weeks": 15
+      "age_weeks": 16
     },
     {
       "key": "h6-glint:session:overlap",
@@ -6306,25 +6224,25 @@
     {
       "thread": "H4 key-zone census v2 \u2014 uk100fut",
       "register": "97",
-      "standing_null": "backtest in-zone -4.5pp (n424); forward in-zone +1.8pp (n3184)",
+      "standing_null": "backtest in-zone -4.5pp (n424); forward in-zone -2.0pp (n3184)",
       "expiry": "revisitable only by re-registration on new evidence (v3 is a new definition, register 111)"
     },
     {
       "thread": "H4 key-zone census v2 \u2014 ger40fut",
       "register": "97",
-      "standing_null": "backtest in-zone -7.0pp (n104); forward in-zone +0.1pp (n2470)",
+      "standing_null": "backtest in-zone -7.0pp (n104); forward in-zone -1.3pp (n2470)",
       "expiry": "revisitable only by re-registration on new evidence (v3 is a new definition, register 111)"
     },
     {
       "thread": "H4 key-zone census v2 \u2014 nas100fut",
       "register": "97",
-      "standing_null": "backtest in-zone +7.2pp (n150); forward in-zone -2.9pp (n3119)",
+      "standing_null": "backtest in-zone +7.2pp (n150); forward in-zone -4.1pp (n3119)",
       "expiry": "revisitable only by re-registration on new evidence (v3 is a new definition, register 111)"
     },
     {
       "thread": "H4 key-zone census v2 \u2014 us30fut",
       "register": "97",
-      "standing_null": "backtest in-zone -7.7pp (n339); forward in-zone +0.6pp (n3962)",
+      "standing_null": "backtest in-zone -7.7pp (n339); forward in-zone -1.8pp (n3962)",
       "expiry": "revisitable only by re-registration on new evidence (v3 is a new definition, register 111)"
     },
     {
@@ -6364,8 +6282,8 @@
       "register": 22,
       "prereg_date": "2026-08-17",
       "tag": "parked-until-operator-restart-window (a live-loop restart is operator-supervised; tagged 2026-08-31, register 127)",
-      "age_registers": 124,
-      "age_days": 126,
+      "age_registers": 131,
+      "age_days": 127,
       "loud": false
     },
     {
@@ -6373,8 +6291,8 @@
       "register": 27,
       "prereg_date": "2026-08-17",
       "tag": "parked-until-operator-ruling (one-line ruling owed; tagged 2026-08-31)",
-      "age_registers": 119,
-      "age_days": 126,
+      "age_registers": 126,
+      "age_days": 127,
       "loud": false
     },
     {
@@ -6382,8 +6300,8 @@
       "register": 64,
       "prereg_date": "2026-08-23",
       "tag": "parked-until-next-sitting-prioritization (tagged 2026-08-31)",
-      "age_registers": 82,
-      "age_days": 120,
+      "age_registers": 89,
+      "age_days": 121,
       "loud": false
     },
     {
@@ -6391,8 +6309,8 @@
       "register": 78,
       "prereg_date": "2026-08-24",
       "tag": "parked-until-in-trade-census-flip-legs-read-at-a-sitting (register 78's own gate; tagged 2026-08-31)",
-      "age_registers": 68,
-      "age_days": 119,
+      "age_registers": 75,
+      "age_days": 120,
       "loud": false
     },
     {
@@ -6400,8 +6318,8 @@
       "register": 79,
       "prereg_date": "2026-08-24",
       "tag": "parked-until-next-sitting-prioritization (its stated gate \u2014 in-trade census reads \u2014 is MET; the park is a priority choice, dated 2026-08-31)",
-      "age_registers": 67,
-      "age_days": 119,
+      "age_registers": 74,
+      "age_days": 120,
       "loud": false
     },
     {
@@ -6409,8 +6327,8 @@
       "register": 92,
       "prereg_date": "2026-08-27",
       "tag": "parked-until-gate (the register-107 readout, re-read weekly \u2014 NOT PASSED on any leg)",
-      "age_registers": 54,
-      "age_days": 116,
+      "age_registers": 61,
+      "age_days": 117,
       "loud": false
     },
     {
@@ -6418,8 +6336,8 @@
       "register": 134,
       "prereg_date": "2026-09-01",
       "tag": "parked-until-the-first-native-slot-emission-is-read-at-a-sitting (re-parked 2026-11-15, register 143: four emissions overdue on its 'next emission' tag; the field was defective across clock changes until register 140)",
-      "age_registers": 12,
-      "age_days": 111,
+      "age_registers": 19,
+      "age_days": 112,
       "loud": false
     }
   ],
@@ -6448,68 +6366,9 @@
   ],
   "delta": {
     "crossed": [
-      "anatomy:4h|S|forward|nd_rate",
-      "anatomy:4h|S|forward|rel_volume_median",
-      "anatomy:4h|S|forward|spread_pctile_median",
-      "census:us30fut|forward|S0-H13",
-      "event:R-ARM15|held:high|ger40fut",
-      "event:R-ARM15|news15:cross|uk100fut",
-      "event:R-ARM15|news30:cross|uk100fut",
-      "event:R-BE|news15:cross|ger40fut",
-      "event:R-BE|open15|ger40fut",
-      "event:R-NEXIT-EARLY|news15:cross|nas100fut",
-      "event:R-NEXIT-EARLY|news30:cross|nas100fut",
-      "event:R-NEXIT-FULL|close15|uk100fut",
-      "event:R-NEXIT-FULL|news30:cross|nas100fut",
-      "event:R-SCALP-H6-REF|held:high|uk100fut",
-      "event:R-SCALP-H6|held:high|us30fut",
-      "jsurvey:candidate:True|B-RANDOM|-0.1|-1.8|1.5|{'ger40fut': {'n': 9, 'median': 1.2}, 'nas100fut': {'n': 5, 'median': 1.7}, 'uk100fut': {'n': 5, 'median': -0.3}, 'us30fut': {'n': 10, 'median': 16.15}}|S1-H1|ny_only|R-NEXIT-FULL",
-      "jsurvey:candidate:True|B-RANDOM|-0.4|-2.2|1.0|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 13, 'median': -1.8}, 'us30fut': {'n': 27, 'median': 2.4}}|S1-H1|london|R-NEXIT-FULL",
-      "jsurvey:candidate:True|B-RANDOM|-0.55|-2.0|1.5|{'ger40fut': {'n': 9, 'median': 1.2}, 'nas100fut': {'n': 5, 'median': 1.7}, 'uk100fut': {'n': 5, 'median': -0.3}, 'us30fut': {'n': 10, 'median': 16.15}}|S1-H1|ny_only|R-NEXIT-EARLY",
-      "jsurvey:candidate:True|B-RANDOM|-0.77|-15.06|7.45|{'ger40fut': {'n': 11, 'median': 14.76}, 'nas100fut': {'n': 3, 'median': -73.23}, 'uk100fut': {'n': 16, 'median': 7.99}, 'us30fut': {'n': 13, 'median': -4.84}}|S0-H13|london|R-ARM15",
-      "jsurvey:candidate:True|B-RANDOM|-1.65|-3.88|1.0|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 13, 'median': -1.8}, 'us30fut': {'n': 27, 'median': 2.4}}|S1-H1|london|R-NEXIT-EARLY",
-      "jsurvey:candidate:True|B-RANDOM|0.15|-5.58|4.32|{'ger40fut': {'n': 12, 'median': 1.9}, 'nas100fut': {'n': 3, 'median': -6.5}, 'uk100fut': {'n': 16, 'median': 7.99}, 'us30fut': {'n': 13, 'median': 10.4}}|S0-H13|london|R-NEXIT-SENT",
-      "jsurvey:candidate:True|B-RANDOM|0.9|-3.58|0.95|{'ger40fut': {'n': 90, 'median': 0.7}, 'uk100fut': {'n': 94, 'median': 1.1}}|S0-H16|overlap|R-NEXIT-EARLY",
-      "jsurvey:candidate:True|B-RANDOM|0.9|-3.58|5.7|{'ger40fut': {'n': 6, 'median': 8.75}, 'nas100fut': {'n': 12, 'median': 8.6}, 'uk100fut': {'n': 9, 'median': -0.8}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-EARLY",
-      "jsurvey:candidate:True|B-RANDOM|1.8|-4.1|2.42|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 7, 'median': -1.89}, 'uk100fut': {'n': 11, 'median': -7.42}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT",
-      "pmw:ger40fut|forward|R-H1-DELAY10|dead|none:win_rate",
-      "pmw:ger40fut|forward|R-H1-DELAY10|overlap|none:median",
-      "pmw:ger40fut|forward|R-NEXIT-SENT|ny_only|news15:win_rate",
-      "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|close15:median",
-      "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|close15:win_rate",
-      "pmw:ger40fut|forward|R-SCALP-H6|ny_only|close15:median",
-      "pmw:nas100fut|forward|R-SCALP-H6|ny_only|none:win_rate",
-      "pmw:uk100fut|forward|R-NEXIT-FULL|london|open15:win_rate",
-      "pmw:uk100fut|forward|R-NOTRAIL|london|news15:median",
-      "pmw:uk100fut|forward|R-SCALP-H6-REF|dead|none:median",
-      "pmw:uk100fut|forward|R-SCALP-H6-REF|dead|none:win_rate",
-      "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|close15:median",
-      "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|close15:win_rate",
-      "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|none:median",
-      "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|none:win_rate",
-      "pmw:uk100fut|forward|R-SCALP-H6|ny_only|close15:median",
-      "pmw:uk100fut|forward|R-SCALP-H6|ny_only|close15:win_rate",
-      "pmw:us30fut|forward|R-SCALP-H6-REF|london|news15:median",
-      "pmw:us30fut|forward|R-SCALP-H6-REF|london|news15:win_rate",
-      "pmw:us30fut|forward|R-SCALP-H6|dead|none:median",
-      "pmw:us30fut|forward|R-SCALP-H6|dead|none:win_rate",
-      "pmw:us30fut|forward|R-SCALP-H6|london|news15:median",
-      "pmw:us30fut|forward|R-SCALP-H6|london|news15:win_rate",
-      "srg:cooldown|R-SCALP-H6-REF|forward|60|uk100fut",
-      "srg:cooldown|R-SCALP-H6|forward|60|uk100fut",
-      "srg:stop_ladder|R-SCALP-H6-REF|forward|1.5|us30fut",
-      "survey:nas100fut|S0-H18|15|backtest|absorption",
-      "survey:nas100fut|S0-H18|15|forward|absorption",
-      "survey:nas100fut|S0-H18|5|backtest|absorption",
-      "survey:nas100fut|S0-H18|5|forward|absorption",
-      "survey:us30fut|S0-H20|15|backtest|effortless-same",
-      "survey:us30fut|S0-H20|15|forward|effortless-same",
-      "survey:us30fut|S0-H20|5|backtest|effortless-same",
-      "survey:us30fut|S0-H20|5|forward|effortless-same",
-      "survey:us30fut|S0-H2|15|backtest|opposing",
-      "survey:us30fut|S0-H2|15|forward|opposing",
-      "survey:us30fut|S0-H2|5|backtest|opposing",
-      "survey:us30fut|S0-H2|5|forward|opposing"
+      "event:R-H1-DELAY3|close30|nas100fut",
+      "event:R-NOTRAIL|open15|us30fut",
+      "vol:R-H1-KNIFE|vol>=95|us30fut"
     ],
     "aged": [
       "anatomy:4h|D|forward|loud_rate",
@@ -6521,6 +6380,9 @@
       "anatomy:4h|D|forward|svol_sess_median",
       "anatomy:4h|S|forward|loud_rate",
       "anatomy:4h|S|forward|narrow_loud_share",
+      "anatomy:4h|S|forward|nd_rate",
+      "anatomy:4h|S|forward|rel_volume_median",
+      "anatomy:4h|S|forward|spread_pctile_median",
       "anatomy:4h|S|forward|svol15_median",
       "anatomy:4h|S|forward|svol_sess_median",
       "census:ger40fut|backtest|S0-H11",
@@ -6536,17 +6398,23 @@
       "census:uk100fut|forward|S0-H20",
       "census:uk100fut|forward|S0-H6",
       "census:us30fut|backtest|S0-H1",
+      "census:us30fut|forward|S0-H13",
       "census:us30fut|forward|S0-H20",
       "census:us30fut|forward|S0-H6",
       "event:R-ARM15|close15|ger40fut",
+      "event:R-ARM15|held:high|ger40fut",
       "event:R-ARM15|held:high|nas100fut",
       "event:R-ARM15|held:high|us30fut",
+      "event:R-ARM15|news15:cross|uk100fut",
+      "event:R-ARM15|news30:cross|uk100fut",
       "event:R-BE|close15|ger40fut",
       "event:R-BE|close30|us30fut",
       "event:R-BE|held:high|ger40fut",
       "event:R-BE|held:high|nas100fut",
       "event:R-BE|held:high|uk100fut",
+      "event:R-BE|news15:cross|ger40fut",
       "event:R-BE|news15:native|nas100fut",
+      "event:R-BE|open15|ger40fut",
       "event:R-BE|open30|ger40fut",
       "event:R-H1-DELAY10|held:high|us30fut",
       "event:R-H1-DELAY3|held:high|nas100fut",
@@ -6557,12 +6425,15 @@
       "event:R-NEXIT-EARLY|held:high|nas100fut",
       "event:R-NEXIT-EARLY|held:high|uk100fut",
       "event:R-NEXIT-EARLY|held:high|us30fut",
+      "event:R-NEXIT-EARLY|news15:cross|nas100fut",
       "event:R-NEXIT-EARLY|news15:cross|us30fut",
       "event:R-NEXIT-EARLY|news15:native|uk100fut",
       "event:R-NEXIT-EARLY|news30:cross|us30fut",
+      "event:R-NEXIT-FULL|close15|uk100fut",
       "event:R-NEXIT-FULL|news15:cross|nas100fut",
       "event:R-NEXIT-FULL|news15:cross|us30fut",
       "event:R-NEXIT-FULL|news15:native|uk100fut",
+      "event:R-NEXIT-FULL|news30:cross|nas100fut",
       "event:R-NEXIT-FULL|news30:cross|us30fut",
       "event:R-NEXIT-FULL|open15|uk100fut",
       "event:R-NEXIT-FULL|open30|uk100fut",
@@ -6577,6 +6448,7 @@
       "event:R-OP2|held:high|nas100fut",
       "event:R-OP2|held:high|uk100fut",
       "event:R-OP2|held:high|us30fut",
+      "event:R-SCALP-H6-REF|held:high|uk100fut",
       "event:R-SCALP-H6|held:high|ger40fut",
       "event:luck_budget",
       "h6:luck_budget",
@@ -6584,17 +6456,31 @@
       "handoff:uk100fut|R-SCALP-H6|win_rate",
       "handoff:us30fut|R-SCALP-H6-REF|median",
       "handoff:us30fut|R-SCALP-H6|median",
+      "jsurvey:candidate:True|B-RANDOM|-0.1|-1.8|1.5|{'ger40fut': {'n': 9, 'median': 1.2}, 'nas100fut': {'n': 5, 'median': 1.7}, 'uk100fut': {'n': 5, 'median': -0.3}, 'us30fut': {'n': 10, 'median': 16.15}}|S1-H1|ny_only|R-NEXIT-FULL",
+      "jsurvey:candidate:True|B-RANDOM|-0.4|-2.2|1.0|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 13, 'median': -1.8}, 'us30fut': {'n': 27, 'median': 2.4}}|S1-H1|london|R-NEXIT-FULL",
+      "jsurvey:candidate:True|B-RANDOM|-0.55|-2.0|1.5|{'ger40fut': {'n': 9, 'median': 1.2}, 'nas100fut': {'n': 5, 'median': 1.7}, 'uk100fut': {'n': 5, 'median': -0.3}, 'us30fut': {'n': 10, 'median': 16.15}}|S1-H1|ny_only|R-NEXIT-EARLY",
+      "jsurvey:candidate:True|B-RANDOM|-0.77|-15.06|7.45|{'ger40fut': {'n': 11, 'median': 14.76}, 'nas100fut': {'n': 3, 'median': -73.23}, 'uk100fut': {'n': 16, 'median': 7.99}, 'us30fut': {'n': 13, 'median': -4.84}}|S0-H13|london|R-ARM15",
+      "jsurvey:candidate:True|B-RANDOM|-1.65|-3.88|1.0|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 13, 'median': -1.8}, 'us30fut': {'n': 27, 'median': 2.4}}|S1-H1|london|R-NEXIT-EARLY",
+      "jsurvey:candidate:True|B-RANDOM|0.15|-5.58|4.32|{'ger40fut': {'n': 12, 'median': 1.9}, 'nas100fut': {'n': 3, 'median': -6.5}, 'uk100fut': {'n': 16, 'median': 7.99}, 'us30fut': {'n': 13, 'median': 10.4}}|S0-H13|london|R-NEXIT-SENT",
+      "jsurvey:candidate:True|B-RANDOM|0.9|-3.58|0.95|{'ger40fut': {'n': 90, 'median': 0.7}, 'uk100fut': {'n': 94, 'median': 1.1}}|S0-H16|overlap|R-NEXIT-EARLY",
+      "jsurvey:candidate:True|B-RANDOM|0.9|-3.58|5.7|{'ger40fut': {'n': 6, 'median': 8.75}, 'nas100fut': {'n': 12, 'median': 8.6}, 'uk100fut': {'n': 9, 'median': -0.8}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-EARLY",
+      "jsurvey:candidate:True|B-RANDOM|1.8|-4.1|2.42|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 7, 'median': -1.89}, 'uk100fut': {'n': 11, 'median': -7.42}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT",
       "jsurvey:concentration",
       "pmw:ger40fut|backtest|R-SCALP-H6-REF|london|none:median",
       "pmw:ger40fut|backtest|R-SCALP-H6-REF|london|none:win_rate",
       "pmw:ger40fut|forward|R-ARM15|ny_only|close15:median",
+      "pmw:ger40fut|forward|R-H1-DELAY10|dead|none:win_rate",
+      "pmw:ger40fut|forward|R-H1-DELAY10|overlap|none:median",
       "pmw:ger40fut|forward|R-H1-DELAY3|overlap|none:median",
+      "pmw:ger40fut|forward|R-NEXIT-SENT|ny_only|news15:win_rate",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|asia|none:median",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|asia|none:win_rate",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|london|none:median",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|london|none:win_rate",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|london|open15:median",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|london|open15:win_rate",
+      "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|close15:median",
+      "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|close15:win_rate",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|none:median",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|ny_only|none:win_rate",
       "pmw:ger40fut|forward|R-SCALP-H6-REF|overlap|none:median",
@@ -6604,6 +6490,7 @@
       "pmw:ger40fut|forward|R-SCALP-H6|london|none:win_rate",
       "pmw:ger40fut|forward|R-SCALP-H6|london|open15:median",
       "pmw:ger40fut|forward|R-SCALP-H6|london|open15:win_rate",
+      "pmw:ger40fut|forward|R-SCALP-H6|ny_only|close15:median",
       "pmw:ger40fut|forward|R-SCALP-H6|ny_only|none:median",
       "pmw:ger40fut|forward|R-SCALP-H6|ny_only|none:win_rate",
       "pmw:ger40fut|forward|R-SCALP-H6|overlap|none:median",
@@ -6633,6 +6520,7 @@
       "pmw:nas100fut|forward|R-SCALP-H6|london|none:median",
       "pmw:nas100fut|forward|R-SCALP-H6|london|none:win_rate",
       "pmw:nas100fut|forward|R-SCALP-H6|ny_only|none:median",
+      "pmw:nas100fut|forward|R-SCALP-H6|ny_only|none:win_rate",
       "pmw:nas100fut|forward|R-SCALP-H6|overlap|none:median",
       "pmw:nas100fut|forward|R-SCALP-H6|overlap|none:win_rate",
       "pmw:nas100fut|forward|R-SCALP-H6|overlap|open15:median",
@@ -6646,14 +6534,22 @@
       "pmw:uk100fut|backtest|R-SCALP-H6|london|none:median",
       "pmw:uk100fut|backtest|R-SCALP-H6|london|none:win_rate",
       "pmw:uk100fut|forward|R-NEXIT-FULL|london|open15:median",
+      "pmw:uk100fut|forward|R-NEXIT-FULL|london|open15:win_rate",
+      "pmw:uk100fut|forward|R-NOTRAIL|london|news15:median",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|asia|none:median",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|asia|none:win_rate",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|asia|open15:median",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|asia|open15:win_rate",
+      "pmw:uk100fut|forward|R-SCALP-H6-REF|dead|none:median",
+      "pmw:uk100fut|forward|R-SCALP-H6-REF|dead|none:win_rate",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|london|none:median",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|london|none:win_rate",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|london|open15:median",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|london|open15:win_rate",
+      "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|close15:median",
+      "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|close15:win_rate",
+      "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|none:median",
+      "pmw:uk100fut|forward|R-SCALP-H6-REF|ny_only|none:win_rate",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|overlap|none:median",
       "pmw:uk100fut|forward|R-SCALP-H6-REF|overlap|none:win_rate",
       "pmw:uk100fut|forward|R-SCALP-H6|asia|none:median",
@@ -6664,6 +6560,8 @@
       "pmw:uk100fut|forward|R-SCALP-H6|london|none:win_rate",
       "pmw:uk100fut|forward|R-SCALP-H6|london|open15:median",
       "pmw:uk100fut|forward|R-SCALP-H6|london|open15:win_rate",
+      "pmw:uk100fut|forward|R-SCALP-H6|ny_only|close15:median",
+      "pmw:uk100fut|forward|R-SCALP-H6|ny_only|close15:win_rate",
       "pmw:uk100fut|forward|R-SCALP-H6|overlap|none:median",
       "pmw:uk100fut|forward|R-SCALP-H6|overlap|none:win_rate",
       "pmw:us30fut|backtest|R-ARM15|dead|none:median",
@@ -6676,6 +6574,8 @@
       "pmw:us30fut|forward|R-NEXIT-SENT|ny_only|news15:median",
       "pmw:us30fut|forward|R-SCALP-H6-REF|asia|none:median",
       "pmw:us30fut|forward|R-SCALP-H6-REF|asia|none:win_rate",
+      "pmw:us30fut|forward|R-SCALP-H6-REF|london|news15:median",
+      "pmw:us30fut|forward|R-SCALP-H6-REF|london|news15:win_rate",
       "pmw:us30fut|forward|R-SCALP-H6-REF|london|none:median",
       "pmw:us30fut|forward|R-SCALP-H6-REF|london|none:win_rate",
       "pmw:us30fut|forward|R-SCALP-H6-REF|ny_only|none:median",
@@ -6685,6 +6585,10 @@
       "pmw:us30fut|forward|R-SCALP-H6-REF|overlap|open15:win_rate",
       "pmw:us30fut|forward|R-SCALP-H6|asia|none:median",
       "pmw:us30fut|forward|R-SCALP-H6|asia|none:win_rate",
+      "pmw:us30fut|forward|R-SCALP-H6|dead|none:median",
+      "pmw:us30fut|forward|R-SCALP-H6|dead|none:win_rate",
+      "pmw:us30fut|forward|R-SCALP-H6|london|news15:median",
+      "pmw:us30fut|forward|R-SCALP-H6|london|news15:win_rate",
       "pmw:us30fut|forward|R-SCALP-H6|london|none:median",
       "pmw:us30fut|forward|R-SCALP-H6|london|none:win_rate",
       "pmw:us30fut|forward|R-SCALP-H6|ny_only|none:median",
@@ -6693,9 +6597,12 @@
       "pmw:us30fut|forward|R-SCALP-H6|overlap|none:win_rate",
       "pmw:us30fut|forward|R-SCALP-H6|overlap|open15:median",
       "pmw:us30fut|forward|R-SCALP-H6|overlap|open15:win_rate",
+      "srg:cooldown|R-SCALP-H6-REF|forward|60|uk100fut",
       "srg:cooldown|R-SCALP-H6|forward|120|uk100fut",
       "srg:cooldown|R-SCALP-H6|forward|180|uk100fut",
       "srg:cooldown|R-SCALP-H6|forward|240|uk100fut",
+      "srg:cooldown|R-SCALP-H6|forward|60|uk100fut",
+      "srg:stop_ladder|R-SCALP-H6-REF|forward|1.5|us30fut",
       "survey-field:nas100fut:consistency",
       "survey-field:us30fut:consistency",
       "survey:nas100fut|S0-H14|15|backtest|map-arrival",
@@ -6703,9 +6610,13 @@
       "survey:nas100fut|S0-H14|15|forward|map-arrival",
       "survey:nas100fut|S0-H14|5|backtest|map-arrival",
       "survey:nas100fut|S0-H14|5|forward|map-arrival",
+      "survey:nas100fut|S0-H18|15|backtest|absorption",
       "survey:nas100fut|S0-H18|15|backtest|effortless-same",
+      "survey:nas100fut|S0-H18|15|forward|absorption",
       "survey:nas100fut|S0-H18|15|forward|effortless-same",
+      "survey:nas100fut|S0-H18|5|backtest|absorption",
       "survey:nas100fut|S0-H18|5|backtest|effortless-same",
+      "survey:nas100fut|S0-H18|5|forward|absorption",
       "survey:nas100fut|S0-H18|5|forward|effortless-same",
       "survey:nas100fut|S0-H19|15|backtest|opposing",
       "survey:nas100fut|S0-H19|15|forward|opposing",
@@ -6782,108 +6693,21 @@
       "vol:R-OP2|vol>=95|us30fut"
     ],
     "died": [
-      "census:ger40fut|forward|S0-H20",
-      "event:R-ARM15|news30:native|uk100fut",
-      "event:R-ARM15|open30|ger40fut",
-      "event:R-NEXIT-FULL|news30:native|uk100fut",
-      "event:R-NEXIT-SENT|news15:cross|nas100fut",
-      "event:R-NEXIT-SENT|news15:cross|uk100fut",
-      "event:R-NEXIT-SENT|news15:native|uk100fut",
-      "event:R-NEXIT-SENT|news30:native|uk100fut",
-      "event:R-NOTRAIL|news30:cross|us30fut",
-      "event:R-NOTRAIL|open15|us30fut",
-      "handoff:ger40fut|R-SCALP-H6|win_rate",
-      "handoff:us30fut|R-SCALP-H6|win_rate",
-      "jsurvey:candidate:True|B-RANDOM|-0.7|-2.1|0.9|{'ger40fut': {'n': 7, 'median': 1.6}, 'nas100fut': {'n': 18, 'median': 1.5}, 'uk100fut': {'n': 6, 'median': -1.25}, 'us30fut': {'n': 13, 'median': 6.4}}|S0-H6|dead|R-NEXIT-FULL",
-      "jsurvey:candidate:True|B-RANDOM|-0.8|-2.4|1.3|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 11, 'median': 0.0}, 'us30fut': {'n': 25, 'median': 2.4}}|S1-H1|london|R-NEXIT-FULL",
-      "jsurvey:candidate:True|B-RANDOM|-0.8|-3.6|1.3|{'ger40fut': {'n': 14, 'median': 1.15}, 'nas100fut': {'n': 7, 'median': 2.6}, 'uk100fut': {'n': 11, 'median': 0.0}, 'us30fut': {'n': 25, 'median': 2.4}}|S1-H1|london|R-NEXIT-EARLY",
-      "jsurvey:candidate:True|B-RANDOM|1.15|-3.6|9.05|{'ger40fut': {'n': 5, 'median': 11.8}, 'nas100fut': {'n': 10, 'median': 8.6}, 'uk100fut': {'n': 7, 'median': 4.0}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-EARLY",
-      "jsurvey:candidate:True|B-RANDOM|1.58|-5.5|7.45|{'ger40fut': {'n': 12, 'median': 1.9}, 'nas100fut': {'n': 2, 'median': -34.16}, 'uk100fut': {'n': 14, 'median': 9.19}, 'us30fut': {'n': 11, 'median': 10.4}}|S0-H13|london|R-NEXIT-SENT",
-      "jsurvey:candidate:True|B-RANDOM|2.61|-3.46|2.88|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 3, 'median': -1.89}, 'uk100fut': {'n': 10, 'median': -5.08}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT",
-      "jsurvey:candidate:True|B-RANDOM|2.9|-2.42|7.4|{'ger40fut': {'n': 5, 'median': 11.8}, 'nas100fut': {'n': 11, 'median': -1.5}, 'uk100fut': {'n': 7, 'median': 4.0}, 'us30fut': {'n': 4, 'median': 22.15}}|S1-H9|overlap|R-NEXIT-FULL",
-      "jsurvey:candidate:True|B-RANDOM|7.59|-13.78|10.12|{'ger40fut': {'n': 11, 'median': 14.76}, 'nas100fut': {'n': 2, 'median': -34.16}, 'uk100fut': {'n': 14, 'median': 9.19}, 'us30fut': {'n': 11, 'median': 10.4}}|S0-H13|london|R-ARM15",
-      "pmw:ger40fut|forward|R-SCALP-H6-REF|overlap|none:win_rate",
-      "pmw:nas100fut|forward|R-NEXIT-SENT|ny_only|news15:median",
-      "srg:cooldown|R-SCALP-H6-REF|forward|15|nas100fut",
-      "srg:cooldown|R-SCALP-H6-REF|forward|30|nas100fut",
-      "srg:cooldown|R-SCALP-H6|forward|15|nas100fut",
-      "srg:cooldown|R-SCALP-H6|forward|60|nas100fut",
-      "survey:nas100fut|S0-H10|15|backtest|trend-flip",
-      "survey:nas100fut|S0-H10|15|forward|trend-flip",
-      "survey:nas100fut|S0-H10|5|backtest|trend-flip",
-      "survey:nas100fut|S0-H10|5|forward|trend-flip",
-      "survey:nas100fut|S0-H20|15|backtest|effortless-same",
-      "survey:nas100fut|S0-H20|15|forward|effortless-same",
-      "survey:nas100fut|S0-H20|5|backtest|effortless-same",
-      "survey:nas100fut|S0-H20|5|forward|effortless-same",
-      "survey:nas100fut|S1-H11|15|backtest|absorption",
-      "survey:nas100fut|S1-H11|15|forward|absorption",
-      "survey:nas100fut|S1-H11|5|backtest|absorption",
-      "survey:nas100fut|S1-H11|5|forward|absorption",
-      "survey:us30fut|S0-H10|15|backtest|map-arrival",
-      "survey:us30fut|S0-H10|15|forward|map-arrival",
-      "survey:us30fut|S0-H10|5|backtest|map-arrival",
-      "survey:us30fut|S0-H10|5|forward|map-arrival",
-      "survey:us30fut|S1-H11|15|backtest|absorption",
-      "survey:us30fut|S1-H11|15|forward|absorption",
-      "survey:us30fut|S1-H11|5|backtest|absorption",
-      "survey:us30fut|S1-H11|5|forward|absorption",
-      "vol:R-H1-DELAY3|vol>=95|ger40fut"
+      "event:R-NEXIT-EARLY|news30:cross|nas100fut",
+      "event:R-SCALP-H6|held:high|us30fut",
+      "survey:us30fut|S0-H20|15|backtest|effortless-same",
+      "survey:us30fut|S0-H20|15|forward|effortless-same",
+      "survey:us30fut|S0-H20|5|backtest|effortless-same",
+      "survey:us30fut|S0-H20|5|forward|effortless-same",
+      "survey:us30fut|S0-H2|15|backtest|opposing",
+      "survey:us30fut|S0-H2|15|forward|opposing",
+      "survey:us30fut|S0-H2|5|backtest|opposing",
+      "survey:us30fut|S0-H2|5|forward|opposing"
     ],
     "watch_new": [
-      "anatomy-watch:us30fut|4h|S|forward|climax_rate",
-      "census:ger40fut|forward|S0-H11",
-      "census:ger40fut|forward|S0-H19",
-      "census:uk100fut|backtest|S0-H16",
-      "census:uk100fut|forward|S0-H16",
-      "census:uk100fut|forward|S0-H5",
-      "census:us30fut|backtest|S0-H19",
-      "census:us30fut|backtest|S1-H11",
-      "census:us30fut|forward|S0-H4",
-      "event-glint:R-ARM15|news15:cross",
-      "event-glint:R-ARM15|news30:cross",
-      "event-glint:R-BE|news15:cross",
-      "event-glint:R-BE|open15",
-      "event-glint:R-NEXIT-FULL|close15",
-      "event-glint:R-SCALP-H6-REF|held:high",
-      "h6-glint:cofire:S0-H1",
-      "h6-glint:cofire:S0-H17",
-      "h6-glint:cofire:S0-H18",
-      "h6-glint:cofire:S0-H7",
-      "h6-glint:session:dead",
-      "srg-glint:cooldown|R-SCALP-H6-REF|forward|60",
-      "srg-glint:stop_ladder|R-SCALP-H6-REF|forward|1.5"
+      "event-glint:R-H1-DELAY3|close30"
     ],
-    "watch_died": [
-      "anatomy-watch:ger40fut|4h|S|forward|nd_rate",
-      "anatomy-watch:ger40fut|4h|S|forward|rel_volume_median",
-      "anatomy-watch:ger40fut|4h|S|forward|spread_pctile_median",
-      "anatomy-watch:nas100fut|4h|S|forward|nd_rate",
-      "anatomy-watch:nas100fut|4h|S|forward|rel_volume_median",
-      "anatomy-watch:nas100fut|4h|S|forward|spread_pctile_median",
-      "anatomy-watch:us30fut|4h|S|forward|nd_rate",
-      "census:nas100fut|backtest|S0-H18",
-      "census:nas100fut|backtest|S0-H9",
-      "census:us30fut|forward|S0-H16",
-      "event-glint:R-ARM15|held:high",
-      "event-glint:R-ARM15|news30:native",
-      "event-glint:R-ARM15|open30",
-      "event-glint:R-NEXIT-FULL|news30:native",
-      "event-glint:R-NEXIT-SENT|news15:cross",
-      "event-glint:R-NEXIT-SENT|news15:native",
-      "event-glint:R-NEXIT-SENT|news30:native",
-      "event-glint:R-NOTRAIL|news30:cross",
-      "h6-glint:cofire:S0-H10",
-      "h6-glint:cofire:S0-H11",
-      "h6-glint:cofire:S0-H9",
-      "h6-glint:cofire:any",
-      "h6-glint:mtf:against-15M",
-      "h6-glint:quadrant:wide-quiet",
-      "h6-glint:session:asia",
-      "srg-glint:cooldown|R-SCALP-H6-REF|forward|15",
-      "srg-glint:cooldown|R-SCALP-H6-REF|forward|30",
-      "srg-glint:cooldown|R-SCALP-H6|forward|15"
-    ],
+    "watch_died": [],
     "first_seen": {
       "pmw:ger40fut|forward|R-SCALP-H6-REF|asia|none:win_rate": "2026-11-17",
       "census:ger40fut|forward|S0-H3": "2026-08-30",
@@ -7808,10 +7632,13 @@
       "event-glint:R-BE|news15:cross": "2026-12-20",
       "h6-glint:cofire:S0-H18": "2026-12-20",
       "survey:nas100fut|S0-H18|5|forward|absorption": "2026-12-20",
-      "jsurvey:candidate:True|B-RANDOM|1.8|-4.1|2.42|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 7, 'median': -1.89}, 'uk100fut': {'n': 11, 'median': -7.42}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT": "2026-12-20"
+      "jsurvey:candidate:True|B-RANDOM|1.8|-4.1|2.42|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 7, 'median': -1.89}, 'uk100fut': {'n': 11, 'median': -7.42}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT": "2026-12-20",
+      "event:R-H1-DELAY3|close30|nas100fut": "2026-12-22",
+      "event-glint:R-H1-DELAY3|close30": "2026-12-22",
+      "vol:R-H1-KNIFE|vol>=95|us30fut": "2026-12-22"
     },
     "rebased": false,
-    "previous_date": "2026-11-17",
+    "previous_date": "2026-12-20",
     "rebase": {
       "date": "2026-11-17",
       "previous_date": "2026-11-09",
@@ -7819,8 +7646,8 @@
       "entered": 81,
       "left": 34,
       "carried": 234,
-      "emissions_since": 2
+      "emissions_since": 3
     },
-    "slot_keyed_clearing": 144
+    "slot_keyed_clearing": 146
   }
 }

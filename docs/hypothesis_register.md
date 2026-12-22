@@ -313,6 +313,17 @@ entry is a separate decision.
   mode).
 - **Latest review:** keep-watching (2026-08-19, review R1 — first
   readout).
+  **EXPIRY RE-READ, RULED (the sitting, operator + reviewer,
+  2026-12-21; register 152): the at/below-base verdict STANDS;
+  closed.** Forward, initiation convention: S0-H8 fires begin a
+  qualifying move less often than the either-direction base on 4 of 4
+  legs (−5.3 / −1.5 / −7.0 / −5.2pp on 2,685–3,342 fires per leg), 18
+  of 20 session cells below base (reports/sitting/h8_expiry_reread.md).
+  The 4-of-4 negative is tagged **NAMED (not minted) — "H8-inverse"**:
+  the observation that these prints precede FEWER moves than chance.
+  It has no H-number, no row and no grading; it mints only through the
+  front door with an operator mechanism sentence (the register-97
+  pattern: parked with reasons, revisitable only by registration).
 - AUDIT: PASS under the either-direction mode.
 
 ## H9
@@ -421,6 +432,21 @@ entry is a separate decision.
     best-of-many (the cell was selected from a scanned matrix) and
     single-month backtest. STATUS: pending-conditions. No composite mints
     unless YES.
+    **GRADED: NOT CONFIRMED (the sitting, operator + reviewer,
+    2026-12-21; register 152).** Graded on the registered instrument —
+    the conditioning matrix, whose hit is NON-DIRECTIONAL (an episode
+    in either direction begins in the fire's forward hour; registers
+    52/53, quoted in reports/sitting/q1_h11_package.md). Home leg,
+    Overlap, forward: 54 hits of 179 fires, 30.2% against a
+    state-conditioned base of 30.4% — lift −0.2pp against the backtest
+    cell's +38.4pp (n=40). The lift did not persist. Descriptive, not
+    graded: 17 of 179 (9.5%) were followed by an episode in the fire's
+    own direction. INSTRUMENT DEFECT, a finding of the same sitting:
+    the matrix emitted cell totals only, so no row file could
+    reproduce its hit column; repaired — the matrix now emits both hit
+    columns and its own row file, and every cell is pinned
+    reproducible (tests/test_conditioning_matrix_rows.py). No
+    composite mints. S0-H11's rows accrue unchanged.
   - **Q2-H11** (registered 2026-08-28, the sitting, register 88;
     prereg_Q2-H11 counted): PREDICTION — the ger40fut S0-H11 ×
     R-NEXIT-EARLY × London cell RETAINS POSITIVE NET and floor
@@ -439,6 +465,15 @@ entry is a separate decision.
     forward-positive top cell); post-hoc discovery discounts apply.
     Census conventions; ex-lockbox (register 85); NO recipe until
     graded. STATUS: pending-conditions; clock on the dashboard.
+    **GRADED: NOT CONFIRMED, CLOSED (the sitting, operator + reviewer,
+    2026-12-21; register 152).** At the registered 30th further London
+    trade (2026-09-04): net +43.0 points — positive — but median −6.00
+    (−0.168 ATR) against a London-only B-RANDOM member maximum of
+    −0.028 ATR (20 members, identical management): floor clearance
+    −0.139 ATR. The prediction needed both; it kept the net and lost
+    the floor. THE FORWARD READ, trades 31–244 (through 2026-12-18),
+    recorded and never part of the grade: 214 trades, net −481.9,
+    median −3.75, win rate 40.2%. No recipe.
 - **Latest review:** keep-watching (rows begin at the next run).
 - AUDIT: PASS — both claim components now measurable (traversal S0,
   stall S1-suppression).

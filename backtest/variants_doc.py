@@ -109,6 +109,26 @@ EXIT_EN = {
 # THE VARIANT SLUG — a pre-registered question asked of a recipe (not of
 # a signal sentence) has no H-number; its schema home is the variant's
 # section here. Curated prose; every number cites its constant's home.
+# register 153: a question asked of EVERY variant has no single slug to
+# carry; it is listed once, after the journal set.
+CROSS_VARIANT_QUESTIONS = (
+    ("Q-FUND",
+     "H-number: none. Disaster stop as a fraction of a fixed fund "
+     "(operator, 2026-12-20; pre-registered as `prereg_q_fund`, "
+     "register 153). Stage 1 is a census on the existing journal: with "
+     "stake sized so one ATR(15M) against the trade costs a set "
+     "percentage of the fund (`fund_stop_census.py:SIZE_GRID`), how "
+     "many trades' maximum adverse excursion reaches each fund-"
+     "percentage rung (`fund_stop_census.py:LADDER`), and what share "
+     "of those still ended as winners. Output: "
+     "reports/fund_stop_census.md. Stage 2 (harvest arms R-FUND20, "
+     "R-FUND25, R-FUND50, R-FUND75, the registered stop replaced by "
+     "the fund-percentage stop) opens only by operator ruling, and "
+     "only for cells at or above "
+     "`fund_stop_census.py:STAGE2_MIN_EXCEED` exceedances. No "
+     "registered stop changes; nothing proposes from Stage 1."),
+)
+
 QUESTIONS = {
     "R-BE": (
         ("Q1-RBE",
@@ -330,6 +350,12 @@ def generate():
                     for v in JOURNAL_VARIANTS), ""]
     for name in JOURNAL_VARIANTS:
         L += _section(name, rset[name], cfg_yaml)
+    L += ["## Questions asked across variants (register 147 rule: a "
+          "question on variants lives here, not in the hypothesis "
+          "register)", ""]
+    for slug, text in CROSS_VARIANT_QUESTIONS:
+        L.append(f"- **Question {slug}:** {text}")
+    L.append("")
     L += ["## Registered recipes outside the journal ladder "
           "(experiments and historical spec)", ""]
     for name in sorted(rset):

@@ -197,3 +197,20 @@ no future-dated entry.
 - Same day, an incident: the ADP "Non-Farm Employment Change" row tripped
   the payroll anchor check and blocked the 2026-11-28 merge; names
   containing "ADP" no longer count as the payroll row (engine/macro.py).
+
+## 2026-12-21 — both feed-week exclusions LIFTED; staging re-keyed; daily fetch scheduled (register 152; logged under register 150)
+- VERIFIED by the operator (staging reviewed, 1,737 rows, 2026-08-23 →
+  2026-12-25): UTC conversion consistent across both clock changes; no
+  exact duplicates; no weekday gaps. The one open check — whether US
+  CPI y/y and Core CPI y/y were released on 2026-11-10 — answered by the
+  operator: NO, only the m/m pair that day. Nothing added.
+- LIFTED: feed weeks 2026-11-08 → 11-14 and 2026-11-29 → 12-05 re-enter
+  the event clock (`UNVERIFIED_GAPS` empty, backtest/event_clock.py).
+- RE-KEYED: staging dedup is now (UTC date, currency, name) within 5
+  minutes, later-arriving row kept. Dropped today, three Low rows:
+  2026-10-06T12:14Z USD ADP Weekly Employment Change (12:15Z kept);
+  2026-12-07T00:29Z AUD ANZ Job Advertisements m/m (00:30Z kept);
+  2026-12-08T13:14Z USD ADP Weekly Employment Change (13:15Z kept).
+- SCHEDULED: scripts/calendar_daily.sh runs the fetch and automatic
+  merge daily at 07:05 local (launchd, `local.vc-tx.calendar-daily`);
+  log in logs/calendar/. The gate stays in scripts/sync_daily.sh.

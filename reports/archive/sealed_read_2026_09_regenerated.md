@@ -2,7 +2,9 @@
 
 Terms: [docs/GLOSSARY.md](../docs/GLOSSARY.md).
 
-Engine `50a061f2b`. Docket: `docs/sealed_docket_2026_09_reconstructed.md` (5 items read, 0 struck). Slice = open time in [2026-09-01, 2026-09-15) UTC, ex-lockbox: 26098 journal rows. Tape from 2026-09-15 on is ordinary forward accrual and not part of the graded slice. ROWS-CONFIRM: nothing here enacts before the operator + reviewer sitting reviews rows. BASES-CONFIRM: current-emission bases; every number computed from stamped artifacts.
+Engine `5d7597d83`. Docket: `docs/sealed_docket_2026_09_reconstructed.md` (5 items read, 0 struck). Slice = open time in [2026-09-01, 2026-09-15) UTC, ex-lockbox: 26098 journal rows. Tape from 2026-09-15 on is ordinary forward accrual and not part of the graded slice. ROWS-CONFIRM: nothing here enacts before the operator + reviewer sitting reviews rows. BASES-CONFIRM: current-emission bases; every number computed from stamped artifacts.
+
+SEEDS (pinned; numpy RandomState): B-RANDOM member books 60..79 (20 seeds) (signal_points.BASELINE_SEEDS); R-OP2 within-stratum label-permutation null 0..99 (100 seeds) (vol_regime.NULL_SEEDS); WATCH best-of-field selection null 0..99 (100 seeds) (per_market_watch.NULL_SEEDS).
 
 ## (a) Per-variant slice rows (2026-09-01 to 2026-09-14; distinct paths)
 
@@ -29,7 +31,7 @@ Engine `50a061f2b`. Docket: `docs/sealed_docket_2026_09_reconstructed.md` (5 ite
 | R-H1-DELAY3 | ger40fut | 32 (32) | -635.4 | -21.55 | 0.38 |
 | R-H1-DELAY3 | nas100fut | 34 (34) | -373.0 | -17.55 | 0.38 |
 | R-H1-DELAY3 | uk100fut | 37 (37) | -154.6 | -0.21 | 0.49 |
-| R-H1-DELAY3 | us30fut | 42 (42) | +121.8 | -10.9 | 0.41 |
+| R-H1-DELAY3 | us30fut | 42 (42) | +121.8 | -10.9 | 0.4 |
 | R-H1-KNIFE | ger40fut | 57 (57) | -316.3 | -4.7 | 0.46 |
 | R-H1-KNIFE | nas100fut | 47 (47) | -218.2 | -1.71 | 0.43 |
 | R-H1-KNIFE | uk100fut | 65 (65) | -186.6 | -0.8 | 0.43 |
@@ -47,21 +49,21 @@ Engine `50a061f2b`. Docket: `docs/sealed_docket_2026_09_reconstructed.md` (5 ite
 | R-BE | nas100fut | 369 (333) | -2857.2 | -1.8 | 0.16 |
 | R-BE | uk100fut | 339 (302) | -1263.0 | -1.3 | 0.19 |
 | R-BE | us30fut | 419 (381) | +560.7 | -2.6 | 0.18 |
-| R-NEXIT-EARLY | ger40fut | 1493 (1214) | -2335.0 | -1.8 | 0.39 |
+| R-NEXIT-EARLY | ger40fut | 1493 (1214) | -2335.0 | -1.8 | 0.38 |
 | R-NEXIT-EARLY | nas100fut | 1115 (951) | -2274.3 | -4.2 | 0.38 |
 | R-NEXIT-EARLY | uk100fut | 1370 (1104) | -1285.4 | -1.3 | 0.3 |
-| R-NEXIT-EARLY | us30fut | 1702 (1445) | -6457.9 | -3.1 | 0.35 |
+| R-NEXIT-EARLY | us30fut | 1702 (1445) | -6457.9 | -3.1 | 0.36 |
 | R-NEXIT-FULL | ger40fut | 1596 (1314) | -1636.9 | -1.6 | 0.4 |
 | R-NEXIT-FULL | nas100fut | 1206 (1029) | -812.3 | -3.0 | 0.42 |
 | R-NEXIT-FULL | uk100fut | 1417 (1143) | -1298.1 | -1.3 | 0.31 |
 | R-NEXIT-FULL | us30fut | 1791 (1528) | -5722.2 | -2.8 | 0.38 |
 | R-NEXIT-SENT | ger40fut | 884 (720) | -1853.0 | -1.95 | 0.46 |
-| R-NEXIT-SENT | nas100fut | 715 (602) | -2885.5 | -6.0 | 0.42 |
+| R-NEXIT-SENT | nas100fut | 715 (602) | -2885.5 | -6.0 | 0.43 |
 | R-NEXIT-SENT | uk100fut | 866 (712) | -1103.4 | -0.5 | 0.46 |
 | R-NEXIT-SENT | us30fut | 1027 (868) | -6576.2 | -5.1 | 0.42 |
 | R-NOTRAIL | ger40fut | 265 (242) | +1510.9 | -32.16 | 0.4 |
 | R-NOTRAIL | nas100fut | 283 (260) | -2800.8 | -62.93 | 0.3 |
-| R-NOTRAIL | uk100fut | 251 (224) | -1019.1 | -17.65 | 0.34 |
+| R-NOTRAIL | uk100fut | 251 (224) | -1019.1 | -17.65 | 0.33 |
 | R-NOTRAIL | us30fut | 326 (298) | +1489.1 | -67.85 | 0.3 |
 | R-OP2 | ger40fut | 1420 (1204) | -1648.6 | -4.5 | 0.29 |
 | R-OP2 | nas100fut | 1225 (1076) | -378.6 | -6.25 | 0.31 |

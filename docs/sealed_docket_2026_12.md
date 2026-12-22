@@ -3,6 +3,20 @@
 Terms: [GLOSSARY.md](GLOSSARY.md). Policy: [lockbox_policy.md](lockbox_policy.md).
 Drafted 2026-11-15 under register 145 (re-entry order item 7).
 
+**GATE, added 2026-12-21 by operator order (register 152, item 6).**
+Dec 1–14 stays sealed and unread. Nothing reads it until three things
+are done: (1) the sealed-bar fault is closed in every per-bar artifact
+and the full campaign re-run (register 151, full scope); (2) the read
+package's generator is committed and pinned (`backtest/sealed_read.py`,
+register 152); (3) the operator has signed this docket. Signing is
+**strike-only: no additions.** Strike an item by wrapping its heading
+in `~~…~~`; the generator reads only unstruck headings, refuses an
+unsigned docket, and refuses a window not yet in the `SPENT_SEALED`
+ledger. Items 1 and 7 were ruled at the sitting of 2026-12-21
+(register 152: clause 3 fired; Q1-H11 and Q2-H11 not confirmed) — the
+docket's own text says the operator should strike or reword them at
+sign-off. This note changes no item.
+
 **Status: DRAFT — not signed, nothing spent.** The window is born sealed
 (register 30) and stays sealed until a registered ruling spends it. A
 window is spent by exactly ONE evaluation; after it the fortnight is

@@ -240,8 +240,11 @@ def generate():
          "instruments VALIDATED (reg 40 amdts): every leg's clock LIVE "
          "from the next sync"),
         (f"Q1-H{7}", "same gate as Q1-H1 — all legs LIVE"),
-        ("Q1-H11", f"≥30 fwd Overlap fires (home accrued: "
-         f"{_sess_fires('uk100fut', 'S0-H11', 'overlap')})"),
+        ("Q1-H11", "**GRADED: NOT CONFIRMED** (the sitting 2026-12-21, "
+         "register 152 — on the registered non-directional matrix: "
+         "home Overlap forward lift −0.2pp on n=179 against the "
+         "backtest cell's +38.4pp; no composite mints; home fires "
+         f"accrued: {_sess_fires('uk100fut', 'S0-H11', 'overlap')})"),
         (f"Q2-H{9}", "≥30 fwd NY-session fires on nas100 — VALIDATED "
          "2026-08-25: clock LIVE from the next sync"),
         (f"Q1-H{6}", "**GRADED: PARTIAL** (YES 2026-08-27 amended "
@@ -260,9 +263,11 @@ def generate():
         ("Q1-H19", "**GRADED: NO** (the sitting 2026-08-28, register "
          "88 — the register's first grade; fwd London pooled −16.84 "
          "median, n=38; row accrues unchanged)"),
-        ("Q2-H11", "≥30 FURTHER fwd London ger40fut S0-H11 "
-         "R-NEXIT-EARLY trades from mint 2026-08-28 "
-         f"(accrued: {_journal_q2h11()})"),
+        ("Q2-H11", "**GRADED: NOT CONFIRMED, CLOSED** (the sitting "
+         "2026-12-21, register 152 — at the registered 30th trade: net "
+         "+43.0 but floor clearance −0.139 ATR against the London-only "
+         "random band; trades 31 onward are the forward read; accrued: "
+         f"{_journal_q2h11()})"),
     ]
     for q, clock in q_lines:
         L.append(f"- **{q}** — {clock}")

@@ -68,24 +68,37 @@ spread-by-bin, graduation-stop distributions by stop basis, and the basis-at-ent
 
 ---
 
-## Weekly — macro calendar merge (~1 minute, human gate is deliberate)
+## Daily, unattended — macro calendar fetch and merge (register 152)
 
 ```
-venv/bin/python scripts/macro_fetch.py     # runs alongside daily sync too
+scripts/install_calendar_schedule.sh            # install / re-install (once per machine)
+scripts/install_calendar_schedule.sh --remove   # uninstall
+scripts/calendar_daily.sh                       # run it by hand
 ```
 
-The fetcher writes **staging only** (`data/macro_releases_staging.csv`) from the
-FairEconomy `thisweek` feed (High impact, GBP/USD, UTC-normalized). It never touches the
-live file — that merge is yours:
+A launchd user agent (`local.vc-tx.calendar-daily`) runs
+`scripts/calendar_daily.sh` every day at 07:05 local; a missed slot runs
+at the next wake. It fetches the FairEconomy this-week feed into staging
+(`data/macro_releases_staging.csv`, every currency and tier) and
+**automatically merges** High-impact USD, GBP and EUR rows into the live
+file (`data/macro_releases.csv`), with a dated entry in
+`data/macro_releases_log.md` (registers 141, 150). Log:
+`logs/calendar/YYYY-MM-DD.log`.
 
-1. Eyeball staged rows against the validation output (schema, UTC `Z` suffix, and the
-   NFP anchor: any "Non-Farm" row must sit at 12:30/13:30 UTC).
-2. Append accepted rows to `data/macro_releases.csv`. Keep it red-impact GBP/USD only.
+Why daily: the feed serves the **current week only**. A week nobody
+fetches is a permanent hole (2026-11-08 and 2026-11-29 were two), and
+only a hand backfill fills it.
 
-**Failure signals:** fetcher exits nonzero on rate-limit/HTML poisoning (it never writes
-bad data — just re-run later; it makes one request + one mirror retry, nothing aggressive).
-The loader warns if the live file's newest event is >10 days old → a week went uncaptured;
-backfill manually from a UTC-mode ForexFactory printout (see register for the procedure).
+The **gate** is not in this job. It runs in your sync
+(`scripts/sync_daily.sh`): it fails on an unmerged High USD/GBP/EUR row
+or an unfetched current week, and warns on past week holes.
+
+Staging keeps one row per (UTC date, currency, name) within 5 minutes,
+the later row kept — a release the feed re-times by a minute is one row.
+
+**Failure signals:** `!!! FAILURE` in the day's log (full output in
+`logs/calendar/.last_run.txt`). A rate-limited fetch writes nothing;
+the next day's run recovers the same week.
 
 ---
 
