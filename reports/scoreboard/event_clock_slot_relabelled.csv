@@ -1,4 +1,4 @@
-# Register 140 Evidence Regression: journal rows (ex-lockbox) whose auction-slot tag differs between the retired UTC constants and the native-zone slots. Engine 5d7597d83. Readers: comment='#'.
+# Register 140 Evidence Regression: journal rows (ex-lockbox) whose auction-slot tag differs between the retired UTC constants and the native-zone slots. Engine fdbdaa0a8. Readers: comment='#'.
 instrument,variant,open_ts,tag,legacy_utc,native,slot_relabelled
 ger40fut,R-ARM15,2026-08-19 16:04:00+00:00,close30,False,True,True
 ger40fut,R-ARM15,2026-08-24 16:03:00+00:00,close30,False,True,True

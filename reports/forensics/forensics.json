@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL trade forensics \u2014 luck priced; candidate-generation only, read at an operator+reviewer sitting; questions through the front door; never validation",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "min_cell_n": 25,
   "min_side_n": 10,
   "split_min_pp": 10.0,

@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL seam & gap census \u2014 measurement, never validation; gap-fill folk strategy NOT registered (mint-on-lift only)",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "buckets_atr_FLAGGED": [
     0.25,
     1.0

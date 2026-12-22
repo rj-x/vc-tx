@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL event-clock census \u2014 scheduled news and auction slots, mechanisms separated; survivors propose as ex-ante entry pauses via the front door; never validation",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "slot_relabel": {
     "ger40fut|open15|before_2026-10-25": {
       "rows": 35066,

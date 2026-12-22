@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL thesis-campaign study \u2014 the operator's loop measured, never adopted; random-thesis controls mandatory; per-campaign risk accounting mandatory; never validation",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "loop_rung_atr": 0.25,
   "thesis_v1": "15M phase-tracker trend state",
   "v2_candidates_recorded_not_built": "sentence-family states",

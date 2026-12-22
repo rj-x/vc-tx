@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL underwater census \u2014 measurement before machinery (flip-cut precedent, register 44); no cut/BE/re-entry/backoff rule registers without its own Q-number and forward grade; never validation",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "conventions": {
     "base_variant": "R-NOTRAIL",
     "stop_atr": 2.5,

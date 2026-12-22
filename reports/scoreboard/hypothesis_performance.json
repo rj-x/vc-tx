@@ -1,10 +1,10 @@
 {
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "REGISTER_40_AMENDMENT": "per-instrument sections (operator, 2026-08-19): replay-only cross-instrument runs permitted; uk100 canonical; ger40/nas100/us30 PROVISIONAL pending validation evenings; NO POOLING across instruments",
   "instruments": {
     "uk100fut": {
       "STAMP": "OBSERVATIONAL signal scoreboard - move-detection, not trading; no fills exist here by construction; never validation (docs/hypothesis_lifecycle.md stage 4)",
-      "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+      "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
       "instrument": "uk100fut",
       "pair": "uk100",
       "status": "canonical",
@@ -13177,7 +13177,7 @@
     },
     "ger40fut": {
       "STAMP": "OBSERVATIONAL signal scoreboard - move-detection, not trading; no fills exist here by construction; never validation (docs/hypothesis_lifecycle.md stage 4)",
-      "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+      "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
       "instrument": "ger40fut",
       "pair": "ger40",
       "status": "canonical",
@@ -26349,7 +26349,7 @@
     },
     "nas100fut": {
       "STAMP": "OBSERVATIONAL signal scoreboard - move-detection, not trading; no fills exist here by construction; never validation (docs/hypothesis_lifecycle.md stage 4)",
-      "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+      "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
       "instrument": "nas100fut",
       "pair": "nas100",
       "status": "canonical",
@@ -39219,7 +39219,7 @@
     },
     "us30fut": {
       "STAMP": "OBSERVATIONAL signal scoreboard - move-detection, not trading; no fills exist here by construction; never validation (docs/hypothesis_lifecycle.md stage 4)",
-      "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+      "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
       "instrument": "us30fut",
       "pair": "us30",
       "status": "canonical",

@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](docs/GLOSSARY.md).
 
-Engine `311a5d414` — emission 2026-12-22; previous 2026-12-20. AN INDEX, NEVER EVIDENCE (register 109): nothing gains evidential status by appearing here — every line points at a stamped artifact and carries that artifact's own statistic, n and null. Statistic shapes are the sources' (74-B). Ages are weeks since first appearance in this ledger (founding emission = 0). Ex-lockbox throughout (the sources are). Nothing advances from this page.
+Engine `fdbdaa0a8` — emission 2026-12-22; previous 2026-12-20. AN INDEX, NEVER EVIDENCE (register 109): nothing gains evidential status by appearing here — every line points at a stamped artifact and carries that artifact's own statistic, n and null. Statistic shapes are the sources' (74-B). Ages are weeks since first appearance in this ledger (founding emission = 0). Ex-lockbox throughout (the sources are). Nothing advances from this page.
 
 ## A. Cells clearing a null on this emission (323)
 
@@ -595,13 +595,13 @@ Forensics WATCH list (reports/forensics/; thin cells tracked to measurability):
 
 | item | register | age (registers / days) | tag |
 |---|---|---|---|
-| item-22 session-JSONL persistence | 22 | 131 / 127 | parked-until-operator-restart-window (a live-loop restart is operator-supervised; tagged 2026-08-31, register 127) |
-| s9 scenario | 27 | 126 / 127 | parked-until-operator-ruling (one-line ruling owed; tagged 2026-08-31) |
-| scalp location census | 64 | 89 / 121 | parked-until-next-sitting-prioritization (tagged 2026-08-31) |
-| exit-and-reverse grammar (capability) | 78 | 75 / 120 | parked-until-in-trade-census-flip-legs-read-at-a-sitting (register 78's own gate; tagged 2026-08-31) |
-| pyramiding counterfactual | 79 | 74 / 120 | parked-until-next-sitting-prioritization (its stated gate — in-trade census reads — is MET; the park is a priority choice, dated 2026-08-31) |
-| R-SCOPED-BE (contingent variant) | 92 | 61 / 117 | parked-until-gate (the register-107 readout, re-read weekly — NOT PASSED on any leg) |
-| time-of-day-bucket variants of the register-130 cut and the 132/133 counterfactuals (second field, same machinery, same fences) | 134 | 19 / 112 | parked-until-the-first-native-slot-emission-is-read-at-a-sitting (re-parked 2026-11-15, register 143: four emissions overdue on its 'next emission' tag; the field was defective across clock changes until register 140) |
+| item-22 session-JSONL persistence | 22 | 132 / 127 | parked-until-operator-restart-window (a live-loop restart is operator-supervised; tagged 2026-08-31, register 127) |
+| s9 scenario | 27 | 127 / 127 | parked-until-operator-ruling (one-line ruling owed; tagged 2026-08-31) |
+| scalp location census | 64 | 90 / 121 | parked-until-next-sitting-prioritization (tagged 2026-08-31) |
+| exit-and-reverse grammar (capability) | 78 | 76 / 120 | parked-until-in-trade-census-flip-legs-read-at-a-sitting (register 78's own gate; tagged 2026-08-31) |
+| pyramiding counterfactual | 79 | 75 / 120 | parked-until-next-sitting-prioritization (its stated gate — in-trade census reads — is MET; the park is a priority choice, dated 2026-08-31) |
+| R-SCOPED-BE (contingent variant) | 92 | 62 / 117 | parked-until-gate (the register-107 readout, re-read weekly — NOT PASSED on any leg) |
+| time-of-day-bucket variants of the register-130 cut and the 132/133 counterfactuals (second field, same machinery, same fences) | 134 | 20 / 112 | parked-until-the-first-native-slot-emission-is-read-at-a-sitting (re-parked 2026-11-15, register 143: four emissions overdue on its 'next emission' tag; the field was defective across clock changes until register 140) |
 
 ### Expiry sweep (register 126 — negative-verdict expiries vs current n; a crossed expiry emits its re-read at the next sitting and can never age silently)
 

@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL recipe layer (grammar v1) \u2014 never validation; idealized fills per the honest-fill rules",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "recipe_set": "recipe_set_v0.8",
   "set_definition": {
     "R-NEXIT-SENT": "{'provenance': 'register 82 (counted; operator diagnosis: exits are sentences)', 'stages': [{'stop': [('atr', 2.5, '15min')], 'target': None, 'exit_on': [('opposing_sentence_fire',)], 'until': ('progress_atr', 1.0, '15min')}, {'stop': [('atr', 2.5, '15min'), ('trail_nth', 1, ('atr', 1.0, '15min'), '15min')], 'target': None, 'exit_on': [('opposing_sentence_fire',)]}]}",

@@ -7,7 +7,7 @@ prose can carry, each citing its register entry. **On any conflict
 between this file and a repo doc or artifact, the repo wins — and the
 divergence is itself a finding: flag it and propose the edit.**
 
-**Register-current-through: 153** — the marker §7 maintains. The weekly
+**Register-current-through: 154** — the marker §7 maintains. The weekly
 campaign warns (`!! ONBOARDING STALENESS`) when this lags the register
 by more than 3 entries.
 
@@ -179,8 +179,9 @@ that moves):**
    82). **Clause 3 FIRED at the sitting of 2026-12-21 (register 152):**
    the thesis stands falsified as tested, through the H17–H19
    composites on its named arbiter window. The narrative instruments
-   keep running as measurement; no successor principle has been
-   stated — that is the operator's.
+   keep running as measurement. H17–H19 are tagged EXPIRED (register
+   154). No successor principle is named; the Regime Program is the
+   pending proposal.
 4. **frozen_v1 is the unchanged null — its paper run is RETIRED.** The
    paper baseline, grandfathered by chronology (specified before any
    data), never validated; zero trades ever. The paper loop ended at

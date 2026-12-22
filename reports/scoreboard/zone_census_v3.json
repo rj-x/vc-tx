@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL zone census v3 \u2014 departure bases; a new definition, not a v2 rerun; scarcity check stated at registration; mint-on-lift only; never validation",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "ladder": {
     "source_tfs": [
       "1d",

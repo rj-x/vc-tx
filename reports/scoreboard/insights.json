@@ -1,6 +1,6 @@
 {
   "STAMP": "INSIGHTS ledger \u2014 an index of what clears, what is watched, what is benched, what is parked, and what changed; never evidence",
-  "engine_commit": "311a5d41434d077bf08b9ce2137109cfd1412f38",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "date": "2026-12-22",
   "clearing": [
     {
@@ -6282,7 +6282,7 @@
       "register": 22,
       "prereg_date": "2026-08-17",
       "tag": "parked-until-operator-restart-window (a live-loop restart is operator-supervised; tagged 2026-08-31, register 127)",
-      "age_registers": 131,
+      "age_registers": 132,
       "age_days": 127,
       "loud": false
     },
@@ -6291,7 +6291,7 @@
       "register": 27,
       "prereg_date": "2026-08-17",
       "tag": "parked-until-operator-ruling (one-line ruling owed; tagged 2026-08-31)",
-      "age_registers": 126,
+      "age_registers": 127,
       "age_days": 127,
       "loud": false
     },
@@ -6300,7 +6300,7 @@
       "register": 64,
       "prereg_date": "2026-08-23",
       "tag": "parked-until-next-sitting-prioritization (tagged 2026-08-31)",
-      "age_registers": 89,
+      "age_registers": 90,
       "age_days": 121,
       "loud": false
     },
@@ -6309,7 +6309,7 @@
       "register": 78,
       "prereg_date": "2026-08-24",
       "tag": "parked-until-in-trade-census-flip-legs-read-at-a-sitting (register 78's own gate; tagged 2026-08-31)",
-      "age_registers": 75,
+      "age_registers": 76,
       "age_days": 120,
       "loud": false
     },
@@ -6318,7 +6318,7 @@
       "register": 79,
       "prereg_date": "2026-08-24",
       "tag": "parked-until-next-sitting-prioritization (its stated gate \u2014 in-trade census reads \u2014 is MET; the park is a priority choice, dated 2026-08-31)",
-      "age_registers": 74,
+      "age_registers": 75,
       "age_days": 120,
       "loud": false
     },
@@ -6327,7 +6327,7 @@
       "register": 92,
       "prereg_date": "2026-08-27",
       "tag": "parked-until-gate (the register-107 readout, re-read weekly \u2014 NOT PASSED on any leg)",
-      "age_registers": 61,
+      "age_registers": 62,
       "age_days": 117,
       "loud": false
     },
@@ -6336,7 +6336,7 @@
       "register": 134,
       "prereg_date": "2026-09-01",
       "tag": "parked-until-the-first-native-slot-emission-is-read-at-a-sitting (re-parked 2026-11-15, register 143: four emissions overdue on its 'next emission' tag; the field was defective across clock changes until register 140)",
-      "age_registers": 19,
+      "age_registers": 20,
       "age_days": 112,
       "loud": false
     }
@@ -7633,9 +7633,9 @@
       "h6-glint:cofire:S0-H18": "2026-12-20",
       "survey:nas100fut|S0-H18|5|forward|absorption": "2026-12-20",
       "jsurvey:candidate:True|B-RANDOM|1.8|-4.1|2.42|{'ger40fut': {'n': 8, 'median': 30.4}, 'nas100fut': {'n': 7, 'median': -1.89}, 'uk100fut': {'n': 11, 'median': -7.42}, 'us30fut': {'n': 4, 'median': 30.81}}|S0-H13|asia|R-NEXIT-SENT": "2026-12-20",
-      "event-glint:R-H1-DELAY3|close30": "2026-12-22",
+      "vol:R-H1-KNIFE|vol>=95|us30fut": "2026-12-22",
       "event:R-H1-DELAY3|close30|nas100fut": "2026-12-22",
-      "vol:R-H1-KNIFE|vol>=95|us30fut": "2026-12-22"
+      "event-glint:R-H1-DELAY3|close30": "2026-12-22"
     },
     "rebased": false,
     "previous_date": "2026-12-20",

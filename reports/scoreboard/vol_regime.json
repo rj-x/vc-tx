@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL volatility-regime cut \u2014 ex-ante state conditioning; any pause rule via the front door only; never validation",
-  "engine_commit": "5d7597d836627be40c66dfdb1c208731a433f650",
+  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
   "rows_ex_lockbox": 231183,
   "rows_unmeasured_pctl": 0,
   "trail_sessions": 20,
