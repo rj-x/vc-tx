@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (register 137; the register-132 machinery, predicate INVERTED). ORIGIN: an operator pivot cut, post-hoc-selected BY RESULTS — the backtest half is MOTIVATING, NOT EVIDENTIAL; evidence reads forward/sealed only. MECHANISM EX-ANTE, scalp-specific: sub-median volatility cannot travel the 0.5xATR target before costs — entries there are spread donations; the bracket STARVES at the bottom of the distribution (the mirror of register 130's violence at the top). Entries SKIPPED under pooled-only (atr_pctl < X), tod-only (atr_pctl_tod < X, register 134), and the joint form (both < 50); X in [30, 50]; a None percentile never gates; row-level per registers 102/103 (skipped = foregone, no resurrection, stated). DISTINCT PATHS throughout (register 113). FLOORS: B-RANDOM members under the identical gate, SCALP ARMS ONLY (the mechanism's subject; the context ladder prints without floors — implementer-scoped, FLAGGED). A surviving forward/sealed cell composes as vol_gate(min=X) — gate-not-clones (register 132); NOTHING changes in any live recipe. Ex-lockbox; weekly under Part C.
+Engine `c03f49951` — OBSERVATIONAL, pre-registered (register 137; the register-132 machinery, predicate INVERTED). ORIGIN: an operator pivot cut, post-hoc-selected BY RESULTS — the backtest half is MOTIVATING, NOT EVIDENTIAL; evidence reads forward/sealed only. MECHANISM EX-ANTE, scalp-specific: sub-median volatility cannot travel the 0.5xATR target before costs — entries there are spread donations; the bracket STARVES at the bottom of the distribution (the mirror of register 130's violence at the top). Entries SKIPPED under pooled-only (atr_pctl < X), tod-only (atr_pctl_tod < X, register 134), and the joint form (both < 50); X in [30, 50]; a None percentile never gates; row-level per registers 102/103 (skipped = foregone, no resurrection, stated). DISTINCT PATHS throughout (register 113). FLOORS: B-RANDOM members under the identical gate, SCALP ARMS ONLY (the mechanism's subject; the context ladder prints without floors — implementer-scoped, FLAGGED). A surviving forward/sealed cell composes as vol_gate(min=X) — gate-not-clones (register 132); NOTHING changes in any live recipe. Ex-lockbox; weekly under Part C.
 
 ## Scalp arms — the evidence rows (net delta vs the member band; positive delta = the gate helped)
 
@@ -13,81 +13,81 @@ Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (register 137; the register
 | R-SCALP-H6 | ger40fut | backtest | tod | 30 | 25 (25) | 12 (0.48) | 133.5 | 120.1 | -13.4 | 8.8 [-301.1..320.4] (0.171) | no |
 | R-SCALP-H6 | ger40fut | backtest | tod | 50 | 25 (25) | 16 (0.64) | 194.2 | 120.1 | -74.1 | 60.3 [-742.0..632.9] (0.368) | no |
 | R-SCALP-H6 | ger40fut | backtest | joint | 50 | 25 (25) | 11 (0.44) | 100.9 | 120.1 | +19.2 | 22.8 [-200.4..569.6] (0.173) | no |
-| R-SCALP-H6 | ger40fut | forward | pooled | 30 | 403 (403) | 73 (0.181) | 443.9 | 561.2 | +117.3 | 185.8 [-279.0..581.5] (0.18) | no |
-| R-SCALP-H6 | ger40fut | forward | pooled | 50 | 403 (403) | 179 (0.444) | 1416.4 | 1632.1 | +215.7 | 426.5 [-62.0..1593.9] (0.402) | no |
-| R-SCALP-H6 | ger40fut | forward | tod | 30 | 403 (403) | 80 (0.199) | 725.3 | 1093.8 | +368.5 | 195.9 [-399.6..846.5] (0.17) | no |
-| R-SCALP-H6 | ger40fut | forward | tod | 50 | 403 (403) | 165 (0.409) | 1668.1 | 1605.9 | -62.2 | 463.8 [-32.1..1265.6] (0.343) | no |
-| R-SCALP-H6 | ger40fut | forward | joint | 50 | 403 (403) | 101 (0.251) | 777.2 | 942.9 | +165.7 | 255.6 [-290.3..729.3] (0.165) | no |
+| R-SCALP-H6 | ger40fut | forward | pooled | 30 | 447 (447) | 93 (0.208) | 619.6 | 682.0 | +62.4 | 298.1 [-295.2..886.1] (0.203) | no |
+| R-SCALP-H6 | ger40fut | forward | pooled | 50 | 447 (447) | 209 (0.468) | 1721.9 | 1830.9 | +109.0 | 655.3 [-57.8..2033.1] (0.417) | no |
+| R-SCALP-H6 | ger40fut | forward | tod | 30 | 447 (447) | 99 (0.221) | 913.1 | 1145.4 | +232.4 | 342.6 [-253.1..1069.0] (0.196) | no |
+| R-SCALP-H6 | ger40fut | forward | tod | 50 | 447 (447) | 194 (0.434) | 1998.2 | 1657.6 | -340.7 | 629.9 [123.1..1963.5] (0.37) | no |
+| R-SCALP-H6 | ger40fut | forward | joint | 50 | 447 (447) | 128 (0.286) | 1067.4 | 994.5 | -72.9 | 319.2 [-174.9..850.0] (0.191) | no |
 | R-SCALP-H6-REF | ger40fut | backtest | pooled | 30 | 24 (24) | 8 (0.333) | 76.4 | -0.0 | -76.4 | 17.0 [-124.4..412.8] (0.166) | no |
 | R-SCALP-H6-REF | ger40fut | backtest | pooled | 50 | 24 (24) | 12 (0.5) | 119.3 | 83.5 | -35.8 | 232.4 [-385.7..692.6] (0.345) | no |
 | R-SCALP-H6-REF | ger40fut | backtest | tod | 30 | 24 (24) | 12 (0.5) | 148.0 | 83.5 | -64.5 | 8.8 [-301.1..320.4] (0.171) | no |
 | R-SCALP-H6-REF | ger40fut | backtest | tod | 50 | 24 (24) | 16 (0.667) | 206.8 | 83.5 | -123.3 | 60.3 [-742.0..632.9] (0.368) | no |
 | R-SCALP-H6-REF | ger40fut | backtest | joint | 50 | 24 (24) | 10 (0.417) | 95.0 | 83.5 | -11.5 | 22.8 [-200.4..569.6] (0.173) | no |
-| R-SCALP-H6-REF | ger40fut | forward | pooled | 30 | 397 (397) | 73 (0.184) | 470.0 | 467.8 | -2.1 | 185.8 [-279.0..581.5] (0.18) | no |
-| R-SCALP-H6-REF | ger40fut | forward | pooled | 50 | 397 (397) | 180 (0.453) | 1437.0 | 1640.2 | +203.2 | 426.5 [-62.0..1593.9] (0.402) | no |
-| R-SCALP-H6-REF | ger40fut | forward | tod | 30 | 397 (397) | 84 (0.212) | 837.3 | 931.3 | +94.0 | 195.9 [-399.6..846.5] (0.17) | no |
-| R-SCALP-H6-REF | ger40fut | forward | tod | 50 | 397 (397) | 160 (0.403) | 1565.2 | 1921.5 | +356.3 | 463.8 [-32.1..1265.6] (0.343) | no |
-| R-SCALP-H6-REF | ger40fut | forward | joint | 50 | 397 (397) | 98 (0.247) | 763.2 | 997.2 | +234.0 | 255.6 [-290.3..729.3] (0.165) | no |
+| R-SCALP-H6-REF | ger40fut | forward | pooled | 30 | 439 (439) | 92 (0.21) | 637.6 | 588.6 | -49.0 | 298.1 [-295.2..886.1] (0.203) | no |
+| R-SCALP-H6-REF | ger40fut | forward | pooled | 50 | 439 (439) | 206 (0.469) | 1703.6 | 1760.9 | +57.4 | 655.3 [-57.8..2033.1] (0.417) | no |
+| R-SCALP-H6-REF | ger40fut | forward | tod | 30 | 439 (439) | 102 (0.232) | 1014.2 | 982.9 | -31.3 | 342.6 [-253.1..1069.0] (0.196) | no |
+| R-SCALP-H6-REF | ger40fut | forward | tod | 50 | 439 (439) | 186 (0.424) | 1857.9 | 1973.1 | +115.3 | 629.9 [123.1..1963.5] (0.37) | no |
+| R-SCALP-H6-REF | ger40fut | forward | joint | 50 | 439 (439) | 122 (0.278) | 1016.0 | 1048.8 | +32.8 | 319.2 [-174.9..850.0] (0.191) | no |
 | R-SCALP-H6 | nas100fut | backtest | pooled | 30 | 21 (21) | 0 (0.0) | 0.0 | 0.0 | +0.0 | -75.4 [-406.4..304.0] (0.219) | no |
 | R-SCALP-H6 | nas100fut | backtest | pooled | 50 | 21 (21) | 4 (0.19) | 69.6 | 131.5 | +61.9 | -172.6 [-727.2..462.9] (0.416) | no |
 | R-SCALP-H6 | nas100fut | backtest | tod | 30 | 21 (21) | 1 (0.048) | 0.0 | 152.1 | +152.1 | -125.2 [-481.8..368.8] (0.231) | no |
 | R-SCALP-H6 | nas100fut | backtest | tod | 50 | 21 (21) | 5 (0.238) | 69.6 | 304.4 | +234.7 | -6.0 [-816.3..627.2] (0.357) | no |
 | R-SCALP-H6 | nas100fut | backtest | joint | 50 | 21 (21) | 3 (0.143) | 69.6 | -0.0 | -69.6 | -122.8 [-425.4..290.8] (0.279) | no |
-| R-SCALP-H6 | nas100fut | forward | pooled | 30 | 353 (353) | 72 (0.204) | 791.8 | 1142.9 | +351.1 | 645.3 [-73.0..1647.1] (0.232) | no |
-| R-SCALP-H6 | nas100fut | forward | pooled | 50 | 353 (353) | 134 (0.38) | 1650.1 | 2638.6 | +988.5 | 1233.3 [172.3..2294.3] (0.427) | no |
-| R-SCALP-H6 | nas100fut | forward | tod | 30 | 353 (353) | 90 (0.255) | 1192.8 | 1634.6 | +441.7 | 876.6 [-285.9..2089.2] (0.217) | no |
-| R-SCALP-H6 | nas100fut | forward | tod | 50 | 353 (353) | 157 (0.445) | 2275.7 | 3467.4 | +1191.7 | 942.8 [-1480.7..3626.4] (0.391) | no |
-| R-SCALP-H6 | nas100fut | forward | joint | 50 | 353 (353) | 105 (0.297) | 1295.9 | 1875.8 | +579.9 | 752.0 [-353.3..1826.8] (0.298) | no |
+| R-SCALP-H6 | nas100fut | forward | pooled | 30 | 385 (385) | 76 (0.197) | 889.2 | 1142.9 | +253.8 | 948.8 [-157.5..2202.4] (0.248) | no |
+| R-SCALP-H6 | nas100fut | forward | pooled | 50 | 385 (385) | 142 (0.369) | 1840.7 | 2797.4 | +956.7 | 1444.6 [-68.1..3127.3] (0.44) | no |
+| R-SCALP-H6 | nas100fut | forward | tod | 30 | 385 (385) | 99 (0.257) | 1487.7 | 1634.6 | +146.9 | 1133.1 [-526.0..3064.7] (0.242) | no |
+| R-SCALP-H6 | nas100fut | forward | tod | 50 | 385 (385) | 173 (0.449) | 2743.1 | 3850.7 | +1107.6 | 1762.9 [-912.8..5431.4] (0.418) | no |
+| R-SCALP-H6 | nas100fut | forward | joint | 50 | 385 (385) | 113 (0.294) | 1486.5 | 2034.6 | +548.1 | 812.6 [21.4..2793.9] (0.323) | no |
 | R-SCALP-H6-REF | nas100fut | backtest | pooled | 30 | 18 (18) | 0 (0.0) | 0.0 | 0.0 | +0.0 | -75.4 [-406.4..304.0] (0.219) | no |
 | R-SCALP-H6-REF | nas100fut | backtest | pooled | 50 | 18 (18) | 5 (0.278) | 94.5 | 131.5 | +37.0 | -172.6 [-727.2..462.9] (0.416) | no |
 | R-SCALP-H6-REF | nas100fut | backtest | tod | 30 | 18 (18) | 1 (0.056) | 0.0 | 152.1 | +152.1 | -125.2 [-481.8..368.8] (0.231) | no |
 | R-SCALP-H6-REF | nas100fut | backtest | tod | 50 | 18 (18) | 6 (0.333) | 94.5 | 304.4 | +209.8 | -6.0 [-816.3..627.2] (0.357) | no |
 | R-SCALP-H6-REF | nas100fut | backtest | joint | 50 | 18 (18) | 4 (0.222) | 94.5 | -0.0 | -94.5 | -122.8 [-425.4..290.8] (0.279) | no |
-| R-SCALP-H6-REF | nas100fut | forward | pooled | 30 | 349 (349) | 64 (0.183) | 718.5 | 865.6 | +147.1 | 645.3 [-73.0..1647.1] (0.232) | no |
-| R-SCALP-H6-REF | nas100fut | forward | pooled | 50 | 349 (349) | 130 (0.372) | 1701.3 | 2259.1 | +557.8 | 1233.3 [172.3..2294.3] (0.427) | no |
-| R-SCALP-H6-REF | nas100fut | forward | tod | 30 | 349 (349) | 83 (0.238) | 1067.7 | 1763.9 | +696.3 | 876.6 [-285.9..2089.2] (0.217) | no |
-| R-SCALP-H6-REF | nas100fut | forward | tod | 50 | 349 (349) | 139 (0.398) | 1983.5 | 3328.5 | +1345.0 | 942.8 [-1480.7..3626.4] (0.391) | no |
-| R-SCALP-H6-REF | nas100fut | forward | joint | 50 | 349 (349) | 98 (0.281) | 1278.1 | 1503.5 | +225.4 | 752.0 [-353.3..1826.8] (0.298) | no |
+| R-SCALP-H6-REF | nas100fut | forward | pooled | 30 | 381 (381) | 69 (0.181) | 841.7 | 865.6 | +23.9 | 948.8 [-157.5..2202.4] (0.248) | no |
+| R-SCALP-H6-REF | nas100fut | forward | pooled | 50 | 381 (381) | 139 (0.365) | 1917.8 | 2417.9 | +500.0 | 1444.6 [-68.1..3127.3] (0.44) | no |
+| R-SCALP-H6-REF | nas100fut | forward | tod | 30 | 381 (381) | 91 (0.239) | 1321.0 | 1763.9 | +443.0 | 1133.1 [-526.0..3064.7] (0.242) | no |
+| R-SCALP-H6-REF | nas100fut | forward | tod | 50 | 381 (381) | 156 (0.409) | 2519.8 | 3487.3 | +967.5 | 1762.9 [-912.8..5431.4] (0.418) | no |
+| R-SCALP-H6-REF | nas100fut | forward | joint | 50 | 381 (381) | 107 (0.281) | 1494.6 | 1662.3 | +167.7 | 812.6 [21.4..2793.9] (0.323) | no |
 | R-SCALP-H6 | uk100fut | backtest | pooled | 30 | 45 (45) | 10 (0.222) | 25.9 | 14.9 | -11.0 | 32.7 [-33.5..153.0] (0.163) | no |
 | R-SCALP-H6 | uk100fut | backtest | pooled | 50 | 45 (45) | 19 (0.422) | 61.4 | 44.7 | -16.7 | 102.2 [-67.6..397.6] (0.337) | no |
 | R-SCALP-H6 | uk100fut | backtest | tod | 30 | 45 (45) | 5 (0.111) | 8.1 | 20.5 | +12.4 | 26.4 [-36.5..128.9] (0.104) | no |
 | R-SCALP-H6 | uk100fut | backtest | tod | 50 | 45 (45) | 18 (0.4) | 60.8 | 77.0 | +16.2 | 35.9 [-107.8..312.8] (0.238) | no |
 | R-SCALP-H6 | uk100fut | backtest | joint | 50 | 45 (45) | 12 (0.267) | 38.1 | 14.9 | -23.2 | 43.0 [-25.1..196.4] (0.136) | no |
-| R-SCALP-H6 | uk100fut | forward | pooled | 30 | 378 (378) | 72 (0.19) | 112.7 | 203.5 | +90.8 | 214.8 [126.5..364.4] (0.179) | no |
-| R-SCALP-H6 | uk100fut | forward | pooled | 50 | 378 (378) | 180 (0.476) | 410.5 | 546.4 | +135.8 | 543.0 [264.4..967.3] (0.394) | no |
-| R-SCALP-H6 | uk100fut | forward | tod | 30 | 378 (378) | 104 (0.275) | 316.9 | 192.2 | -124.7 | 321.1 [13.7..722.7] (0.211) | no |
-| R-SCALP-H6 | uk100fut | forward | tod | 50 | 378 (378) | 177 (0.468) | 567.8 | 462.1 | -105.6 | 605.7 [211.0..962.4] (0.37) | no |
-| R-SCALP-H6 | uk100fut | forward | joint | 50 | 378 (378) | 108 (0.286) | 243.2 | 267.1 | +23.8 | 261.9 [69.2..500.4] (0.165) | no |
+| R-SCALP-H6 | uk100fut | forward | pooled | 30 | 418 (418) | 81 (0.194) | 133.9 | 203.5 | +69.6 | 284.6 [182.7..454.1] (0.197) | no |
+| R-SCALP-H6 | uk100fut | forward | pooled | 50 | 418 (418) | 202 (0.483) | 475.2 | 600.0 | +124.9 | 634.1 [393.5..1159.0] (0.408) | no |
+| R-SCALP-H6 | uk100fut | forward | tod | 30 | 418 (418) | 122 (0.292) | 372.1 | 225.0 | -147.1 | 506.5 [218.0..879.5] (0.236) | no |
+| R-SCALP-H6 | uk100fut | forward | tod | 50 | 418 (418) | 200 (0.478) | 647.5 | 494.9 | -152.6 | 735.7 [422.1..996.9] (0.398) | no |
+| R-SCALP-H6 | uk100fut | forward | joint | 50 | 418 (418) | 125 (0.299) | 296.5 | 267.1 | -29.4 | 316.8 [210.8..656.3] (0.194) | no |
 | R-SCALP-H6-REF | uk100fut | backtest | pooled | 30 | 43 (43) | 9 (0.209) | 22.9 | 14.9 | -8.0 | 32.7 [-33.5..153.0] (0.163) | no |
 | R-SCALP-H6-REF | uk100fut | backtest | pooled | 50 | 43 (43) | 19 (0.442) | 57.4 | 73.0 | +15.6 | 102.2 [-67.6..397.6] (0.337) | no |
 | R-SCALP-H6-REF | uk100fut | backtest | tod | 30 | 43 (43) | 4 (0.093) | 5.0 | 23.0 | +18.0 | 26.4 [-36.5..128.9] (0.104) | no |
 | R-SCALP-H6-REF | uk100fut | backtest | tod | 50 | 43 (43) | 16 (0.372) | 63.0 | 23.0 | -40.0 | 35.9 [-107.8..312.8] (0.238) | no |
 | R-SCALP-H6-REF | uk100fut | backtest | joint | 50 | 43 (43) | 11 (0.256) | 33.4 | 14.9 | -18.4 | 43.0 [-25.1..196.4] (0.136) | no |
-| R-SCALP-H6-REF | uk100fut | forward | pooled | 30 | 374 (374) | 66 (0.176) | 93.6 | 283.4 | +189.8 | 214.8 [126.5..364.4] (0.179) | no |
-| R-SCALP-H6-REF | uk100fut | forward | pooled | 50 | 374 (374) | 176 (0.471) | 398.7 | 621.8 | +223.1 | 543.0 [264.4..967.3] (0.394) | no |
-| R-SCALP-H6-REF | uk100fut | forward | tod | 30 | 374 (374) | 96 (0.257) | 282.3 | 342.8 | +60.5 | 321.1 [13.7..722.7] (0.211) | no |
-| R-SCALP-H6-REF | uk100fut | forward | tod | 50 | 374 (374) | 168 (0.449) | 526.6 | 609.5 | +82.8 | 605.7 [211.0..962.4] (0.37) | no |
-| R-SCALP-H6-REF | uk100fut | forward | joint | 50 | 374 (374) | 98 (0.262) | 215.2 | 316.0 | +100.8 | 261.9 [69.2..500.4] (0.165) | no |
+| R-SCALP-H6-REF | uk100fut | forward | pooled | 30 | 410 (410) | 75 (0.183) | 115.1 | 283.4 | +168.2 | 284.6 [182.7..454.1] (0.197) | no |
+| R-SCALP-H6-REF | uk100fut | forward | pooled | 50 | 410 (410) | 196 (0.478) | 460.2 | 647.6 | +187.4 | 634.1 [393.5..1159.0] (0.408) | no |
+| R-SCALP-H6-REF | uk100fut | forward | tod | 30 | 410 (410) | 112 (0.273) | 327.6 | 375.6 | +48.0 | 506.5 [218.0..879.5] (0.236) | no |
+| R-SCALP-H6-REF | uk100fut | forward | tod | 50 | 410 (410) | 190 (0.463) | 600.1 | 642.2 | +42.1 | 735.7 [422.1..996.9] (0.398) | no |
+| R-SCALP-H6-REF | uk100fut | forward | joint | 50 | 410 (410) | 116 (0.283) | 273.0 | 316.0 | +43.1 | 316.8 [210.8..656.3] (0.194) | no |
 | R-SCALP-H6 | us30fut | backtest | pooled | 30 | 31 (31) | 3 (0.097) | 10.8 | 149.2 | +138.4 | -28.9 [-320.1..151.3] (0.215) | no |
 | R-SCALP-H6 | us30fut | backtest | pooled | 50 | 31 (31) | 7 (0.226) | 67.0 | 266.6 | +199.7 | 138.6 [-331.2..674.7] (0.396) | no |
 | R-SCALP-H6 | us30fut | backtest | tod | 30 | 31 (31) | 8 (0.258) | 67.0 | 354.7 | +287.8 | 163.8 [-474.6..924.5] (0.217) | no |
 | R-SCALP-H6 | us30fut | backtest | tod | 50 | 31 (31) | 12 (0.387) | 205.6 | 354.7 | +149.2 | 263.3 [-381.4..1184.8] (0.369) | no |
 | R-SCALP-H6 | us30fut | backtest | joint | 50 | 31 (31) | 7 (0.226) | 67.0 | 266.6 | +199.7 | 136.8 [-257.8..498.7] (0.206) | no |
-| R-SCALP-H6 | us30fut | forward | pooled | 30 | 412 (412) | 60 (0.146) | 541.7 | 1278.0 | +736.3 | 670.9 [-128.9..1543.3] (0.208) | no |
-| R-SCALP-H6 | us30fut | forward | pooled | 50 | 412 (412) | 124 (0.301) | 1489.2 | 2188.8 | +699.6 | 1038.1 [81.0..2822.5] (0.41) | no |
-| R-SCALP-H6 | us30fut | forward | tod | 30 | 412 (412) | 70 (0.17) | 1113.8 | 890.3 | -223.5 | 496.2 [-614.3..1574.0] (0.164) | no |
-| R-SCALP-H6 | us30fut | forward | tod | 50 | 412 (412) | 129 (0.313) | 2175.3 | 3044.3 | +869.0 | 1224.3 [-1386.9..3571.3] (0.34) | no |
-| R-SCALP-H6 | us30fut | forward | joint | 50 | 412 (412) | 62 (0.15) | 749.6 | 816.1 | +66.5 | 612.0 [-401.0..1704.1] (0.203) | no |
+| R-SCALP-H6 | us30fut | forward | pooled | 30 | 459 (459) | 68 (0.148) | 678.8 | 1392.9 | +714.2 | 763.8 [-36.6..2385.4] (0.226) | no |
+| R-SCALP-H6 | us30fut | forward | pooled | 50 | 459 (459) | 138 (0.301) | 1782.1 | 2303.7 | +521.6 | 1360.2 [164.7..3404.3] (0.423) | no |
+| R-SCALP-H6 | us30fut | forward | tod | 30 | 459 (459) | 85 (0.185) | 1512.7 | 1050.6 | -462.1 | 669.2 [-85.2..1913.9] (0.2) | no |
+| R-SCALP-H6 | us30fut | forward | tod | 50 | 459 (459) | 153 (0.333) | 2818.5 | 3319.6 | +501.1 | 1333.8 [-1244.7..4039.4] (0.374) | no |
+| R-SCALP-H6 | us30fut | forward | joint | 50 | 459 (459) | 73 (0.159) | 963.1 | 931.0 | -32.1 | 703.2 [-37.4..1893.5] (0.229) | no |
 | R-SCALP-H6-REF | us30fut | backtest | pooled | 30 | 34 (34) | 5 (0.147) | 56.9 | 78.0 | +21.2 | -28.9 [-320.1..151.3] (0.215) | no |
 | R-SCALP-H6-REF | us30fut | backtest | pooled | 50 | 34 (34) | 10 (0.294) | 112.6 | 301.6 | +189.0 | 138.6 [-331.2..674.7] (0.396) | no |
 | R-SCALP-H6-REF | us30fut | backtest | tod | 30 | 34 (34) | 9 (0.265) | 98.1 | 281.3 | +183.2 | 163.8 [-474.6..924.5] (0.217) | no |
 | R-SCALP-H6-REF | us30fut | backtest | tod | 50 | 34 (34) | 15 (0.441) | 229.1 | 407.8 | +178.6 | 263.3 [-381.4..1184.8] (0.369) | no |
 | R-SCALP-H6-REF | us30fut | backtest | joint | 50 | 34 (34) | 9 (0.265) | 98.1 | 301.6 | +203.4 | 136.8 [-257.8..498.7] (0.206) | no |
-| R-SCALP-H6-REF | us30fut | forward | pooled | 30 | 404 (404) | 58 (0.144) | 593.0 | 759.6 | +166.6 | 670.9 [-128.9..1543.3] (0.208) | no |
-| R-SCALP-H6-REF | us30fut | forward | pooled | 50 | 404 (404) | 120 (0.297) | 1482.0 | 1677.7 | +195.7 | 1038.1 [81.0..2822.5] (0.41) | no |
-| R-SCALP-H6-REF | us30fut | forward | tod | 30 | 404 (404) | 65 (0.161) | 1073.9 | 806.8 | -267.0 | 496.2 [-614.3..1574.0] (0.164) | no |
-| R-SCALP-H6-REF | us30fut | forward | tod | 50 | 404 (404) | 125 (0.309) | 2168.1 | 2799.7 | +631.6 | 1224.3 [-1386.9..3571.3] (0.34) | no |
-| R-SCALP-H6-REF | us30fut | forward | joint | 50 | 404 (404) | 57 (0.141) | 685.8 | 565.7 | -120.1 | 612.0 [-401.0..1704.1] (0.203) | no |
+| R-SCALP-H6-REF | us30fut | forward | pooled | 30 | 450 (450) | 65 (0.144) | 708.9 | 879.2 | +170.3 | 763.8 [-36.6..2385.4] (0.226) | no |
+| R-SCALP-H6-REF | us30fut | forward | pooled | 50 | 450 (450) | 134 (0.298) | 1752.7 | 1936.6 | +183.9 | 1360.2 [164.7..3404.3] (0.423) | no |
+| R-SCALP-H6-REF | us30fut | forward | tod | 30 | 450 (450) | 81 (0.18) | 1481.8 | 1106.5 | -375.3 | 669.2 [-85.2..1913.9] (0.2) | no |
+| R-SCALP-H6-REF | us30fut | forward | tod | 50 | 450 (450) | 147 (0.327) | 2763.7 | 3099.3 | +335.6 | 1333.8 [-1244.7..4039.4] (0.374) | no |
+| R-SCALP-H6-REF | us30fut | forward | joint | 50 | 450 (450) | 67 (0.149) | 877.1 | 705.0 | -172.1 | 703.2 [-37.4..1893.5] (0.229) | no |
 
 ## Context ladder (all arms; characterization — no floors here, stated; full grid in the JSON)
 
@@ -98,130 +98,130 @@ Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (register 137; the register
 | ger40fut | R-ARM15 | backtest | tod | 30 | 275 (248) | 47 (0.19) | -146.5 |
 | ger40fut | R-ARM15 | backtest | tod | 50 | 275 (248) | 85 (0.343) | -459.7 |
 | ger40fut | R-ARM15 | backtest | joint | 50 | 275 (248) | 37 (0.149) | -332.4 |
-| ger40fut | R-ARM15 | forward | pooled | 30 | 3348 (3022) | 482 (0.159) | +2695.8 |
-| ger40fut | R-ARM15 | forward | pooled | 50 | 3348 (3022) | 1139 (0.377) | +4162.5 |
-| ger40fut | R-ARM15 | forward | tod | 30 | 3348 (3022) | 499 (0.165) | -1148.7 |
-| ger40fut | R-ARM15 | forward | tod | 50 | 3348 (3022) | 1028 (0.34) | -2743.2 |
-| ger40fut | R-ARM15 | forward | joint | 50 | 3348 (3022) | 467 (0.155) | +1178.1 |
+| ger40fut | R-ARM15 | forward | pooled | 30 | 3719 (3357) | 571 (0.17) | +2595.7 |
+| ger40fut | R-ARM15 | forward | pooled | 50 | 3719 (3357) | 1287 (0.383) | +4890.5 |
+| ger40fut | R-ARM15 | forward | tod | 30 | 3719 (3357) | 611 (0.182) | -76.5 |
+| ger40fut | R-ARM15 | forward | tod | 50 | 3719 (3357) | 1208 (0.36) | -1057.6 |
+| ger40fut | R-ARM15 | forward | joint | 50 | 3719 (3357) | 579 (0.172) | +2275.1 |
 | ger40fut | R-BE | backtest | pooled | 30 | 222 (200) | 33 (0.165) | -190.5 |
 | ger40fut | R-BE | backtest | pooled | 50 | 222 (200) | 60 (0.3) | -182.0 |
 | ger40fut | R-BE | backtest | tod | 30 | 222 (200) | 32 (0.16) | +664.9 |
 | ger40fut | R-BE | backtest | tod | 50 | 222 (200) | 60 (0.3) | +511.5 |
 | ger40fut | R-BE | backtest | joint | 50 | 222 (200) | 24 (0.12) | +29.0 |
-| ger40fut | R-BE | forward | pooled | 30 | 2642 (2406) | 352 (0.146) | +2398.3 |
-| ger40fut | R-BE | forward | pooled | 50 | 2642 (2406) | 867 (0.36) | +3745.9 |
-| ger40fut | R-BE | forward | tod | 30 | 2642 (2406) | 404 (0.168) | -3060.5 |
-| ger40fut | R-BE | forward | tod | 50 | 2642 (2406) | 815 (0.339) | -6509.1 |
-| ger40fut | R-BE | forward | joint | 50 | 2642 (2406) | 367 (0.153) | +1424.0 |
+| ger40fut | R-BE | forward | pooled | 30 | 2916 (2659) | 410 (0.154) | +3835.4 |
+| ger40fut | R-BE | forward | pooled | 50 | 2916 (2659) | 968 (0.364) | +5528.3 |
+| ger40fut | R-BE | forward | tod | 30 | 2916 (2659) | 481 (0.181) | -1870.8 |
+| ger40fut | R-BE | forward | tod | 50 | 2916 (2659) | 948 (0.357) | -4739.0 |
+| ger40fut | R-BE | forward | joint | 50 | 2916 (2659) | 442 (0.166) | +2253.0 |
 | ger40fut | R-H1-CONFIRM | backtest | pooled | 50 | 6 (6) | 2 (0.333) | +34.9 |
 | ger40fut | R-H1-CONFIRM | backtest | tod | 50 | 6 (6) | 1 (0.167) | +116.8 |
-| ger40fut | R-H1-CONFIRM | forward | pooled | 30 | 41 (41) | 11 (0.268) | +145.2 |
-| ger40fut | R-H1-CONFIRM | forward | pooled | 50 | 41 (41) | 25 (0.61) | -126.1 |
-| ger40fut | R-H1-CONFIRM | forward | tod | 30 | 41 (41) | 4 (0.098) | +167.0 |
-| ger40fut | R-H1-CONFIRM | forward | tod | 50 | 41 (41) | 15 (0.366) | +220.2 |
-| ger40fut | R-H1-CONFIRM | forward | joint | 50 | 41 (41) | 9 (0.22) | +127.8 |
+| ger40fut | R-H1-CONFIRM | forward | pooled | 30 | 42 (42) | 11 (0.262) | +145.2 |
+| ger40fut | R-H1-CONFIRM | forward | pooled | 50 | 42 (42) | 25 (0.595) | -126.1 |
+| ger40fut | R-H1-CONFIRM | forward | tod | 30 | 42 (42) | 5 (0.119) | +258.4 |
+| ger40fut | R-H1-CONFIRM | forward | tod | 50 | 42 (42) | 16 (0.381) | +311.7 |
+| ger40fut | R-H1-CONFIRM | forward | joint | 50 | 42 (42) | 9 (0.214) | +127.8 |
 | ger40fut | R-H1-DELAY10 | backtest | pooled | 30 | 12 (12) | 1 (0.083) | -264.6 |
 | ger40fut | R-H1-DELAY10 | backtest | pooled | 50 | 12 (12) | 1 (0.083) | -264.6 |
 | ger40fut | R-H1-DELAY10 | backtest | tod | 30 | 12 (12) | 1 (0.083) | +110.8 |
 | ger40fut | R-H1-DELAY10 | backtest | tod | 50 | 12 (12) | 1 (0.083) | +110.8 |
-| ger40fut | R-H1-DELAY10 | forward | pooled | 30 | 204 (204) | 23 (0.113) | +153.9 |
-| ger40fut | R-H1-DELAY10 | forward | pooled | 50 | 204 (204) | 64 (0.314) | -129.6 |
-| ger40fut | R-H1-DELAY10 | forward | tod | 30 | 204 (204) | 20 (0.098) | +292.9 |
-| ger40fut | R-H1-DELAY10 | forward | tod | 50 | 204 (204) | 58 (0.284) | +257.3 |
-| ger40fut | R-H1-DELAY10 | forward | joint | 50 | 204 (204) | 25 (0.123) | +78.2 |
+| ger40fut | R-H1-DELAY10 | forward | pooled | 30 | 218 (218) | 24 (0.11) | +70.1 |
+| ger40fut | R-H1-DELAY10 | forward | pooled | 50 | 218 (218) | 69 (0.317) | -53.3 |
+| ger40fut | R-H1-DELAY10 | forward | tod | 30 | 218 (218) | 23 (0.106) | +304.3 |
+| ger40fut | R-H1-DELAY10 | forward | tod | 50 | 218 (218) | 65 (0.298) | +443.2 |
+| ger40fut | R-H1-DELAY10 | forward | joint | 50 | 218 (218) | 30 (0.138) | +154.5 |
 | ger40fut | R-H1-DELAY3 | backtest | pooled | 30 | 14 (14) | 1 (0.071) | -251.0 |
 | ger40fut | R-H1-DELAY3 | backtest | pooled | 50 | 14 (14) | 1 (0.071) | -251.0 |
 | ger40fut | R-H1-DELAY3 | backtest | tod | 50 | 14 (14) | 2 (0.143) | +101.9 |
-| ger40fut | R-H1-DELAY3 | forward | pooled | 30 | 213 (213) | 31 (0.146) | +451.6 |
-| ger40fut | R-H1-DELAY3 | forward | pooled | 50 | 213 (213) | 67 (0.315) | +88.5 |
-| ger40fut | R-H1-DELAY3 | forward | tod | 30 | 213 (213) | 31 (0.146) | +443.0 |
-| ger40fut | R-H1-DELAY3 | forward | tod | 50 | 213 (213) | 67 (0.315) | +325.0 |
-| ger40fut | R-H1-DELAY3 | forward | joint | 50 | 213 (213) | 30 (0.141) | +328.8 |
+| ger40fut | R-H1-DELAY3 | forward | pooled | 30 | 227 (227) | 32 (0.141) | +360.8 |
+| ger40fut | R-H1-DELAY3 | forward | pooled | 50 | 227 (227) | 72 (0.317) | +128.1 |
+| ger40fut | R-H1-DELAY3 | forward | tod | 30 | 227 (227) | 34 (0.15) | +454.7 |
+| ger40fut | R-H1-DELAY3 | forward | tod | 50 | 227 (227) | 74 (0.326) | +470.8 |
+| ger40fut | R-H1-DELAY3 | forward | joint | 50 | 227 (227) | 35 (0.154) | +368.4 |
 | ger40fut | R-H1-KNIFE | backtest | pooled | 30 | 22 (22) | 3 (0.136) | -230.9 |
 | ger40fut | R-H1-KNIFE | backtest | pooled | 50 | 22 (22) | 5 (0.227) | -225.9 |
 | ger40fut | R-H1-KNIFE | backtest | tod | 50 | 22 (22) | 4 (0.182) | +62.0 |
 | ger40fut | R-H1-KNIFE | backtest | joint | 50 | 22 (22) | 2 (0.091) | -3.9 |
-| ger40fut | R-H1-KNIFE | forward | pooled | 30 | 334 (334) | 56 (0.168) | +410.7 |
-| ger40fut | R-H1-KNIFE | forward | pooled | 50 | 334 (334) | 119 (0.356) | +219.6 |
-| ger40fut | R-H1-KNIFE | forward | tod | 30 | 334 (334) | 41 (0.123) | +506.4 |
-| ger40fut | R-H1-KNIFE | forward | tod | 50 | 334 (334) | 90 (0.269) | +404.6 |
-| ger40fut | R-H1-KNIFE | forward | joint | 50 | 334 (334) | 44 (0.132) | +253.9 |
+| ger40fut | R-H1-KNIFE | forward | pooled | 30 | 351 (351) | 57 (0.162) | +310.7 |
+| ger40fut | R-H1-KNIFE | forward | pooled | 50 | 351 (351) | 123 (0.35) | +150.1 |
+| ger40fut | R-H1-KNIFE | forward | tod | 30 | 351 (351) | 44 (0.125) | +410.7 |
+| ger40fut | R-H1-KNIFE | forward | tod | 50 | 351 (351) | 97 (0.276) | +341.6 |
+| ger40fut | R-H1-KNIFE | forward | joint | 50 | 351 (351) | 48 (0.137) | +184.4 |
 | ger40fut | R-H1-OWNCURVE | backtest | tod | 50 | 6 (6) | 1 (0.167) | -93.3 |
-| ger40fut | R-H1-OWNCURVE | forward | pooled | 30 | 129 (129) | 15 (0.116) | -296.9 |
-| ger40fut | R-H1-OWNCURVE | forward | pooled | 50 | 129 (129) | 33 (0.256) | -544.1 |
-| ger40fut | R-H1-OWNCURVE | forward | tod | 30 | 129 (129) | 24 (0.186) | +738.0 |
-| ger40fut | R-H1-OWNCURVE | forward | tod | 50 | 129 (129) | 44 (0.341) | +508.3 |
-| ger40fut | R-H1-OWNCURVE | forward | joint | 50 | 129 (129) | 16 (0.124) | +31.0 |
+| ger40fut | R-H1-OWNCURVE | forward | pooled | 30 | 139 (139) | 16 (0.115) | -242.3 |
+| ger40fut | R-H1-OWNCURVE | forward | pooled | 50 | 139 (139) | 37 (0.266) | -276.2 |
+| ger40fut | R-H1-OWNCURVE | forward | tod | 30 | 139 (139) | 26 (0.187) | +661.5 |
+| ger40fut | R-H1-OWNCURVE | forward | tod | 50 | 139 (139) | 50 (0.36) | +566.4 |
+| ger40fut | R-H1-OWNCURVE | forward | joint | 50 | 139 (139) | 20 (0.144) | +299.0 |
 | ger40fut | R-NEXIT-EARLY | backtest | pooled | 30 | 870 (716) | 134 (0.187) | -125.9 |
 | ger40fut | R-NEXIT-EARLY | backtest | pooled | 50 | 870 (716) | 284 (0.397) | +553.9 |
 | ger40fut | R-NEXIT-EARLY | backtest | tod | 30 | 870 (716) | 105 (0.147) | -198.2 |
 | ger40fut | R-NEXIT-EARLY | backtest | tod | 50 | 870 (716) | 193 (0.27) | -510.9 |
 | ger40fut | R-NEXIT-EARLY | backtest | joint | 50 | 870 (716) | 114 (0.159) | +7.2 |
-| ger40fut | R-NEXIT-EARLY | forward | pooled | 30 | 10786 (8873) | 1620 (0.183) | +3507.0 |
-| ger40fut | R-NEXIT-EARLY | forward | pooled | 50 | 10786 (8873) | 3756 (0.423) | +6626.8 |
-| ger40fut | R-NEXIT-EARLY | forward | tod | 30 | 10786 (8873) | 1024 (0.115) | +231.4 |
-| ger40fut | R-NEXIT-EARLY | forward | tod | 50 | 10786 (8873) | 2271 (0.256) | +48.8 |
-| ger40fut | R-NEXIT-EARLY | forward | joint | 50 | 10786 (8873) | 1265 (0.143) | +2296.0 |
+| ger40fut | R-NEXIT-EARLY | forward | pooled | 30 | 11953 (9842) | 1893 (0.192) | +4627.4 |
+| ger40fut | R-NEXIT-EARLY | forward | pooled | 50 | 11953 (9842) | 4164 (0.423) | +8124.1 |
+| ger40fut | R-NEXIT-EARLY | forward | tod | 30 | 11953 (9842) | 1267 (0.129) | +1400.9 |
+| ger40fut | R-NEXIT-EARLY | forward | tod | 50 | 11953 (9842) | 2657 (0.27) | +1675.8 |
+| ger40fut | R-NEXIT-EARLY | forward | joint | 50 | 11953 (9842) | 1546 (0.157) | +3701.7 |
 | ger40fut | R-NEXIT-FULL | backtest | pooled | 30 | 951 (786) | 157 (0.2) | +139.9 |
 | ger40fut | R-NEXIT-FULL | backtest | pooled | 50 | 951 (786) | 320 (0.407) | +370.3 |
 | ger40fut | R-NEXIT-FULL | backtest | tod | 30 | 951 (786) | 112 (0.142) | +247.8 |
 | ger40fut | R-NEXIT-FULL | backtest | tod | 50 | 951 (786) | 226 (0.288) | +140.4 |
 | ger40fut | R-NEXIT-FULL | backtest | joint | 50 | 951 (786) | 138 (0.176) | +117.5 |
-| ger40fut | R-NEXIT-FULL | forward | pooled | 30 | 11617 (9652) | 1875 (0.194) | +2271.5 |
-| ger40fut | R-NEXIT-FULL | forward | pooled | 50 | 11617 (9652) | 4181 (0.433) | +4825.7 |
-| ger40fut | R-NEXIT-FULL | forward | tod | 30 | 11617 (9652) | 1229 (0.127) | +890.6 |
-| ger40fut | R-NEXIT-FULL | forward | tod | 50 | 11617 (9652) | 2589 (0.268) | +1819.6 |
-| ger40fut | R-NEXIT-FULL | forward | joint | 50 | 11617 (9652) | 1470 (0.152) | +2386.9 |
+| ger40fut | R-NEXIT-FULL | forward | pooled | 30 | 12870 (10701) | 2173 (0.203) | +2888.7 |
+| ger40fut | R-NEXIT-FULL | forward | pooled | 50 | 12870 (10701) | 4636 (0.433) | +5658.2 |
+| ger40fut | R-NEXIT-FULL | forward | tod | 30 | 12870 (10701) | 1502 (0.14) | +945.0 |
+| ger40fut | R-NEXIT-FULL | forward | tod | 50 | 12870 (10701) | 3024 (0.283) | +2209.5 |
+| ger40fut | R-NEXIT-FULL | forward | joint | 50 | 12870 (10701) | 1790 (0.167) | +2768.5 |
 | ger40fut | R-NEXIT-SENT | backtest | pooled | 30 | 509 (418) | 86 (0.206) | +119.3 |
 | ger40fut | R-NEXIT-SENT | backtest | pooled | 50 | 509 (418) | 160 (0.383) | +659.2 |
 | ger40fut | R-NEXIT-SENT | backtest | tod | 30 | 509 (418) | 55 (0.132) | -20.7 |
 | ger40fut | R-NEXIT-SENT | backtest | tod | 50 | 509 (418) | 116 (0.278) | -91.6 |
 | ger40fut | R-NEXIT-SENT | backtest | joint | 50 | 509 (418) | 65 (0.156) | -10.5 |
-| ger40fut | R-NEXIT-SENT | forward | pooled | 30 | 6647 (5514) | 839 (0.152) | +2191.7 |
-| ger40fut | R-NEXIT-SENT | forward | pooled | 50 | 6647 (5514) | 2121 (0.385) | +4504.0 |
-| ger40fut | R-NEXIT-SENT | forward | tod | 30 | 6647 (5514) | 570 (0.103) | -1525.7 |
-| ger40fut | R-NEXIT-SENT | forward | tod | 50 | 6647 (5514) | 1325 (0.24) | +84.8 |
-| ger40fut | R-NEXIT-SENT | forward | joint | 50 | 6647 (5514) | 646 (0.117) | +891.7 |
+| ger40fut | R-NEXIT-SENT | forward | pooled | 30 | 7373 (6100) | 954 (0.156) | +3164.3 |
+| ger40fut | R-NEXIT-SENT | forward | pooled | 50 | 7373 (6100) | 2317 (0.38) | +6286.1 |
+| ger40fut | R-NEXIT-SENT | forward | tod | 30 | 7373 (6100) | 698 (0.114) | -368.5 |
+| ger40fut | R-NEXIT-SENT | forward | tod | 50 | 7373 (6100) | 1535 (0.252) | +1458.1 |
+| ger40fut | R-NEXIT-SENT | forward | joint | 50 | 7373 (6100) | 783 (0.128) | +1908.6 |
 | ger40fut | R-NOTRAIL | backtest | pooled | 30 | 159 (145) | 28 (0.193) | +291.2 |
 | ger40fut | R-NOTRAIL | backtest | pooled | 50 | 159 (145) | 51 (0.352) | -65.6 |
 | ger40fut | R-NOTRAIL | backtest | tod | 30 | 159 (145) | 27 (0.186) | +470.6 |
 | ger40fut | R-NOTRAIL | backtest | tod | 50 | 159 (145) | 48 (0.331) | +831.4 |
 | ger40fut | R-NOTRAIL | backtest | joint | 50 | 159 (145) | 23 (0.159) | +240.1 |
-| ger40fut | R-NOTRAIL | forward | pooled | 30 | 2002 (1820) | 262 (0.144) | +9.2 |
-| ger40fut | R-NOTRAIL | forward | pooled | 50 | 2002 (1820) | 639 (0.351) | -4710.6 |
-| ger40fut | R-NOTRAIL | forward | tod | 30 | 2002 (1820) | 309 (0.17) | -2502.8 |
-| ger40fut | R-NOTRAIL | forward | tod | 50 | 2002 (1820) | 624 (0.343) | -5846.9 |
-| ger40fut | R-NOTRAIL | forward | joint | 50 | 2002 (1820) | 272 (0.149) | -697.6 |
+| ger40fut | R-NOTRAIL | forward | pooled | 30 | 2224 (2026) | 309 (0.153) | +1914.5 |
+| ger40fut | R-NOTRAIL | forward | pooled | 50 | 2224 (2026) | 723 (0.357) | -1968.3 |
+| ger40fut | R-NOTRAIL | forward | tod | 30 | 2224 (2026) | 376 (0.186) | -1215.9 |
+| ger40fut | R-NOTRAIL | forward | tod | 50 | 2224 (2026) | 738 (0.364) | -4920.0 |
+| ger40fut | R-NOTRAIL | forward | joint | 50 | 2224 (2026) | 337 (0.166) | +749.2 |
 | ger40fut | R-OP2 | backtest | pooled | 30 | 812 (692) | 153 (0.221) | -146.8 |
 | ger40fut | R-OP2 | backtest | pooled | 50 | 812 (692) | 298 (0.431) | -139.6 |
 | ger40fut | R-OP2 | backtest | tod | 30 | 812 (692) | 135 (0.195) | +128.9 |
 | ger40fut | R-OP2 | backtest | tod | 50 | 812 (692) | 255 (0.368) | +570.1 |
 | ger40fut | R-OP2 | backtest | joint | 50 | 812 (692) | 143 (0.207) | +238.9 |
-| ger40fut | R-OP2 | forward | pooled | 30 | 10709 (9235) | 1943 (0.21) | +1606.8 |
-| ger40fut | R-OP2 | forward | pooled | 50 | 10709 (9235) | 4132 (0.447) | +5385.4 |
-| ger40fut | R-OP2 | forward | tod | 30 | 10709 (9235) | 1517 (0.164) | +500.2 |
-| ger40fut | R-OP2 | forward | tod | 50 | 10709 (9235) | 3004 (0.325) | +2247.4 |
-| ger40fut | R-OP2 | forward | joint | 50 | 10709 (9235) | 1663 (0.18) | +1316.2 |
+| ger40fut | R-OP2 | forward | pooled | 30 | 11954 (10340) | 2348 (0.227) | +2068.3 |
+| ger40fut | R-OP2 | forward | pooled | 50 | 11954 (10340) | 4726 (0.457) | +5975.3 |
+| ger40fut | R-OP2 | forward | tod | 30 | 11954 (10340) | 1916 (0.185) | +826.7 |
+| ger40fut | R-OP2 | forward | tod | 50 | 11954 (10340) | 3592 (0.347) | +2368.0 |
+| ger40fut | R-OP2 | forward | joint | 50 | 11954 (10340) | 2115 (0.205) | +1739.1 |
 | nas100fut | R-ARM15 | backtest | pooled | 30 | 290 (259) | 39 (0.151) | -1080.7 |
 | nas100fut | R-ARM15 | backtest | pooled | 50 | 290 (259) | 71 (0.274) | -855.6 |
 | nas100fut | R-ARM15 | backtest | tod | 30 | 290 (259) | 29 (0.112) | -1196.4 |
 | nas100fut | R-ARM15 | backtest | tod | 50 | 290 (259) | 68 (0.263) | -854.9 |
 | nas100fut | R-ARM15 | backtest | joint | 50 | 290 (259) | 48 (0.185) | -695.1 |
-| nas100fut | R-ARM15 | forward | pooled | 30 | 3617 (3236) | 649 (0.201) | -4125.2 |
-| nas100fut | R-ARM15 | forward | pooled | 50 | 3617 (3236) | 1216 (0.376) | -2634.6 |
-| nas100fut | R-ARM15 | forward | tod | 30 | 3617 (3236) | 659 (0.204) | -4262.6 |
-| nas100fut | R-ARM15 | forward | tod | 50 | 3617 (3236) | 1184 (0.366) | -1596.5 |
-| nas100fut | R-ARM15 | forward | joint | 50 | 3617 (3236) | 852 (0.263) | -825.7 |
+| nas100fut | R-ARM15 | forward | pooled | 30 | 4037 (3618) | 774 (0.214) | -5524.2 |
+| nas100fut | R-ARM15 | forward | pooled | 50 | 4037 (3618) | 1414 (0.391) | -2577.6 |
+| nas100fut | R-ARM15 | forward | tod | 30 | 4037 (3618) | 786 (0.217) | -4662.0 |
+| nas100fut | R-ARM15 | forward | tod | 50 | 4037 (3618) | 1399 (0.387) | -1713.9 |
+| nas100fut | R-ARM15 | forward | joint | 50 | 4037 (3618) | 1014 (0.28) | -898.3 |
 | nas100fut | R-BE | backtest | pooled | 30 | 205 (180) | 23 (0.128) | -2268.8 |
 | nas100fut | R-BE | backtest | pooled | 50 | 205 (180) | 39 (0.217) | -2003.2 |
 | nas100fut | R-BE | backtest | tod | 30 | 205 (180) | 17 (0.094) | -2336.8 |
 | nas100fut | R-BE | backtest | tod | 50 | 205 (180) | 43 (0.239) | -1909.4 |
 | nas100fut | R-BE | backtest | joint | 50 | 205 (180) | 27 (0.15) | -2511.8 |
-| nas100fut | R-BE | forward | pooled | 30 | 2781 (2504) | 484 (0.193) | +33.6 |
-| nas100fut | R-BE | forward | pooled | 50 | 2781 (2504) | 920 (0.367) | -826.6 |
-| nas100fut | R-BE | forward | tod | 30 | 2781 (2504) | 469 (0.187) | -2009.8 |
-| nas100fut | R-BE | forward | tod | 50 | 2781 (2504) | 876 (0.35) | -1610.3 |
-| nas100fut | R-BE | forward | joint | 50 | 2781 (2504) | 628 (0.251) | -409.3 |
+| nas100fut | R-BE | forward | pooled | 30 | 3134 (2822) | 580 (0.206) | +4234.9 |
+| nas100fut | R-BE | forward | pooled | 50 | 3134 (2822) | 1075 (0.381) | +4414.9 |
+| nas100fut | R-BE | forward | tod | 30 | 3134 (2822) | 572 (0.203) | -383.3 |
+| nas100fut | R-BE | forward | tod | 50 | 3134 (2822) | 1041 (0.369) | +2527.4 |
+| nas100fut | R-BE | forward | joint | 50 | 3134 (2822) | 751 (0.266) | +3822.4 |
 | nas100fut | R-H1-CONFIRM | forward | pooled | 30 | 21 (21) | 4 (0.19) | -110.1 |
 | nas100fut | R-H1-CONFIRM | forward | pooled | 50 | 21 (21) | 7 (0.333) | -275.6 |
 | nas100fut | R-H1-CONFIRM | forward | tod | 30 | 21 (21) | 5 (0.238) | -37.0 |
@@ -230,217 +230,217 @@ Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (register 137; the register
 | nas100fut | R-H1-DELAY10 | backtest | pooled | 50 | 15 (15) | 3 (0.2) | +212.4 |
 | nas100fut | R-H1-DELAY10 | backtest | tod | 50 | 15 (15) | 2 (0.133) | -27.6 |
 | nas100fut | R-H1-DELAY10 | backtest | joint | 50 | 15 (15) | 1 (0.067) | +118.8 |
-| nas100fut | R-H1-DELAY10 | forward | pooled | 30 | 215 (215) | 22 (0.102) | -288.9 |
-| nas100fut | R-H1-DELAY10 | forward | pooled | 50 | 215 (215) | 60 (0.279) | -831.0 |
-| nas100fut | R-H1-DELAY10 | forward | tod | 30 | 215 (215) | 25 (0.116) | +558.4 |
-| nas100fut | R-H1-DELAY10 | forward | tod | 50 | 215 (215) | 53 (0.247) | +707.7 |
-| nas100fut | R-H1-DELAY10 | forward | joint | 50 | 215 (215) | 29 (0.135) | -85.3 |
+| nas100fut | R-H1-DELAY10 | forward | pooled | 30 | 233 (233) | 25 (0.107) | -211.2 |
+| nas100fut | R-H1-DELAY10 | forward | pooled | 50 | 233 (233) | 66 (0.283) | -445.8 |
+| nas100fut | R-H1-DELAY10 | forward | tod | 30 | 233 (233) | 28 (0.12) | +864.7 |
+| nas100fut | R-H1-DELAY10 | forward | tod | 50 | 233 (233) | 60 (0.258) | +1089.9 |
+| nas100fut | R-H1-DELAY10 | forward | joint | 50 | 233 (233) | 34 (0.146) | +155.8 |
 | nas100fut | R-H1-DELAY3 | backtest | pooled | 50 | 13 (13) | 3 (0.231) | +134.5 |
 | nas100fut | R-H1-DELAY3 | backtest | tod | 50 | 13 (13) | 2 (0.154) | -72.6 |
 | nas100fut | R-H1-DELAY3 | backtest | joint | 50 | 13 (13) | 1 (0.077) | +51.5 |
-| nas100fut | R-H1-DELAY3 | forward | pooled | 30 | 216 (216) | 23 (0.106) | -143.8 |
-| nas100fut | R-H1-DELAY3 | forward | pooled | 50 | 216 (216) | 59 (0.273) | -629.3 |
-| nas100fut | R-H1-DELAY3 | forward | tod | 30 | 216 (216) | 29 (0.134) | +980.9 |
-| nas100fut | R-H1-DELAY3 | forward | tod | 50 | 216 (216) | 56 (0.259) | +397.6 |
-| nas100fut | R-H1-DELAY3 | forward | joint | 50 | 216 (216) | 34 (0.157) | -24.1 |
+| nas100fut | R-H1-DELAY3 | forward | pooled | 30 | 236 (236) | 26 (0.11) | +66.2 |
+| nas100fut | R-H1-DELAY3 | forward | pooled | 50 | 236 (236) | 67 (0.284) | +158.6 |
+| nas100fut | R-H1-DELAY3 | forward | tod | 30 | 236 (236) | 32 (0.136) | +1272.3 |
+| nas100fut | R-H1-DELAY3 | forward | tod | 50 | 236 (236) | 64 (0.271) | +992.5 |
+| nas100fut | R-H1-DELAY3 | forward | joint | 50 | 236 (236) | 40 (0.169) | +454.9 |
 | nas100fut | R-H1-KNIFE | backtest | pooled | 50 | 21 (21) | 3 (0.143) | +155.3 |
 | nas100fut | R-H1-KNIFE | backtest | tod | 50 | 21 (21) | 2 (0.095) | +94.1 |
 | nas100fut | R-H1-KNIFE | backtest | joint | 50 | 21 (21) | 1 (0.048) | +119.0 |
-| nas100fut | R-H1-KNIFE | forward | pooled | 30 | 317 (317) | 37 (0.117) | -145.8 |
-| nas100fut | R-H1-KNIFE | forward | pooled | 50 | 317 (317) | 84 (0.265) | +97.3 |
-| nas100fut | R-H1-KNIFE | forward | tod | 30 | 317 (317) | 35 (0.11) | -60.3 |
-| nas100fut | R-H1-KNIFE | forward | tod | 50 | 317 (317) | 78 (0.246) | +53.3 |
-| nas100fut | R-H1-KNIFE | forward | joint | 50 | 317 (317) | 48 (0.151) | -223.7 |
+| nas100fut | R-H1-KNIFE | forward | pooled | 30 | 337 (337) | 40 (0.119) | -32.1 |
+| nas100fut | R-H1-KNIFE | forward | pooled | 50 | 337 (337) | 92 (0.273) | +383.7 |
+| nas100fut | R-H1-KNIFE | forward | tod | 30 | 337 (337) | 38 (0.113) | -147.4 |
+| nas100fut | R-H1-KNIFE | forward | tod | 50 | 337 (337) | 85 (0.252) | +417.1 |
+| nas100fut | R-H1-KNIFE | forward | joint | 50 | 337 (337) | 54 (0.16) | -65.7 |
 | nas100fut | R-H1-OWNCURVE | backtest | tod | 50 | 7 (7) | 1 (0.143) | +190.2 |
-| nas100fut | R-H1-OWNCURVE | forward | pooled | 30 | 122 (122) | 21 (0.172) | -129.5 |
-| nas100fut | R-H1-OWNCURVE | forward | pooled | 50 | 122 (122) | 44 (0.361) | -988.6 |
-| nas100fut | R-H1-OWNCURVE | forward | tod | 30 | 122 (122) | 20 (0.164) | +1064.2 |
-| nas100fut | R-H1-OWNCURVE | forward | tod | 50 | 122 (122) | 34 (0.279) | +437.5 |
-| nas100fut | R-H1-OWNCURVE | forward | joint | 50 | 122 (122) | 24 (0.197) | +346.7 |
+| nas100fut | R-H1-OWNCURVE | forward | pooled | 30 | 135 (135) | 22 (0.163) | +7.0 |
+| nas100fut | R-H1-OWNCURVE | forward | pooled | 50 | 135 (135) | 49 (0.363) | -118.7 |
+| nas100fut | R-H1-OWNCURVE | forward | tod | 30 | 135 (135) | 22 (0.163) | +1297.1 |
+| nas100fut | R-H1-OWNCURVE | forward | tod | 50 | 135 (135) | 38 (0.281) | +1101.7 |
+| nas100fut | R-H1-OWNCURVE | forward | joint | 50 | 135 (135) | 28 (0.207) | +1011.0 |
 | nas100fut | R-NEXIT-EARLY | backtest | pooled | 30 | 1055 (851) | 86 (0.101) | -966.4 |
 | nas100fut | R-NEXIT-EARLY | backtest | pooled | 50 | 1055 (851) | 157 (0.184) | -1021.5 |
 | nas100fut | R-NEXIT-EARLY | backtest | tod | 30 | 1055 (851) | 67 (0.079) | -1144.9 |
 | nas100fut | R-NEXIT-EARLY | backtest | tod | 50 | 1055 (851) | 131 (0.154) | -1614.1 |
 | nas100fut | R-NEXIT-EARLY | backtest | joint | 50 | 1055 (851) | 92 (0.108) | -1521.5 |
-| nas100fut | R-NEXIT-EARLY | forward | pooled | 30 | 11511 (9536) | 1490 (0.156) | -73.7 |
-| nas100fut | R-NEXIT-EARLY | forward | pooled | 50 | 11511 (9536) | 2959 (0.31) | +4016.9 |
-| nas100fut | R-NEXIT-EARLY | forward | tod | 30 | 11511 (9536) | 1433 (0.15) | -1579.5 |
-| nas100fut | R-NEXIT-EARLY | forward | tod | 50 | 11511 (9536) | 2705 (0.284) | +1422.8 |
-| nas100fut | R-NEXIT-EARLY | forward | joint | 50 | 11511 (9536) | 1993 (0.209) | +2452.4 |
+| nas100fut | R-NEXIT-EARLY | forward | pooled | 30 | 12649 (10515) | 1757 (0.167) | +1106.0 |
+| nas100fut | R-NEXIT-EARLY | forward | pooled | 50 | 12649 (10515) | 3399 (0.323) | +5861.8 |
+| nas100fut | R-NEXIT-EARLY | forward | tod | 30 | 12649 (10515) | 1726 (0.164) | -132.2 |
+| nas100fut | R-NEXIT-EARLY | forward | tod | 50 | 12649 (10515) | 3173 (0.302) | +3517.6 |
+| nas100fut | R-NEXIT-EARLY | forward | joint | 50 | 12649 (10515) | 2349 (0.223) | +4009.8 |
 | nas100fut | R-NEXIT-FULL | backtest | pooled | 30 | 1125 (912) | 99 (0.109) | -56.8 |
 | nas100fut | R-NEXIT-FULL | backtest | pooled | 50 | 1125 (912) | 182 (0.2) | -212.4 |
 | nas100fut | R-NEXIT-FULL | backtest | tod | 30 | 1125 (912) | 82 (0.09) | -249.1 |
 | nas100fut | R-NEXIT-FULL | backtest | tod | 50 | 1125 (912) | 156 (0.171) | -779.1 |
 | nas100fut | R-NEXIT-FULL | backtest | joint | 50 | 1125 (912) | 106 (0.116) | -692.5 |
-| nas100fut | R-NEXIT-FULL | forward | pooled | 30 | 12525 (10471) | 1760 (0.168) | +2845.8 |
-| nas100fut | R-NEXIT-FULL | forward | pooled | 50 | 12525 (10471) | 3380 (0.323) | +5926.5 |
-| nas100fut | R-NEXIT-FULL | forward | tod | 30 | 12525 (10471) | 1721 (0.164) | +3162.9 |
-| nas100fut | R-NEXIT-FULL | forward | tod | 50 | 12525 (10471) | 3181 (0.304) | +6097.8 |
-| nas100fut | R-NEXIT-FULL | forward | joint | 50 | 12525 (10471) | 2323 (0.222) | +4434.1 |
+| nas100fut | R-NEXIT-FULL | forward | pooled | 30 | 13825 (11585) | 2079 (0.179) | +3314.7 |
+| nas100fut | R-NEXIT-FULL | forward | pooled | 50 | 13825 (11585) | 3905 (0.337) | +6264.5 |
+| nas100fut | R-NEXIT-FULL | forward | tod | 30 | 13825 (11585) | 2073 (0.179) | +4401.6 |
+| nas100fut | R-NEXIT-FULL | forward | tod | 50 | 13825 (11585) | 3726 (0.322) | +8052.6 |
+| nas100fut | R-NEXIT-FULL | forward | joint | 50 | 13825 (11585) | 2746 (0.237) | +5326.3 |
 | nas100fut | R-NEXIT-SENT | backtest | pooled | 30 | 658 (534) | 45 (0.084) | -1288.5 |
 | nas100fut | R-NEXIT-SENT | backtest | pooled | 50 | 658 (534) | 95 (0.178) | -531.0 |
 | nas100fut | R-NEXIT-SENT | backtest | tod | 30 | 658 (534) | 30 (0.056) | -1513.4 |
 | nas100fut | R-NEXIT-SENT | backtest | tod | 50 | 658 (534) | 72 (0.135) | -782.6 |
 | nas100fut | R-NEXIT-SENT | backtest | joint | 50 | 658 (534) | 51 (0.096) | -1039.3 |
-| nas100fut | R-NEXIT-SENT | forward | pooled | 30 | 7142 (5854) | 793 (0.135) | -2928.6 |
-| nas100fut | R-NEXIT-SENT | forward | pooled | 50 | 7142 (5854) | 1705 (0.291) | +3063.5 |
-| nas100fut | R-NEXIT-SENT | forward | tod | 30 | 7142 (5854) | 771 (0.132) | -2611.3 |
-| nas100fut | R-NEXIT-SENT | forward | tod | 50 | 7142 (5854) | 1510 (0.258) | +1498.7 |
-| nas100fut | R-NEXIT-SENT | forward | joint | 50 | 7142 (5854) | 1083 (0.185) | +2170.7 |
+| nas100fut | R-NEXIT-SENT | forward | pooled | 30 | 7843 (6443) | 947 (0.147) | -3587.6 |
+| nas100fut | R-NEXIT-SENT | forward | pooled | 50 | 7843 (6443) | 1959 (0.304) | +2696.6 |
+| nas100fut | R-NEXIT-SENT | forward | tod | 30 | 7843 (6443) | 933 (0.145) | -3542.1 |
+| nas100fut | R-NEXIT-SENT | forward | tod | 50 | 7843 (6443) | 1775 (0.275) | +644.0 |
+| nas100fut | R-NEXIT-SENT | forward | joint | 50 | 7843 (6443) | 1283 (0.199) | +1833.3 |
 | nas100fut | R-NOTRAIL | backtest | pooled | 30 | 153 (135) | 18 (0.133) | -1018.2 |
 | nas100fut | R-NOTRAIL | backtest | pooled | 50 | 153 (135) | 26 (0.193) | -645.2 |
 | nas100fut | R-NOTRAIL | backtest | tod | 30 | 153 (135) | 16 (0.119) | -1671.1 |
 | nas100fut | R-NOTRAIL | backtest | tod | 50 | 153 (135) | 36 (0.267) | -211.7 |
 | nas100fut | R-NOTRAIL | backtest | joint | 50 | 153 (135) | 19 (0.141) | -1192.2 |
-| nas100fut | R-NOTRAIL | forward | pooled | 30 | 2107 (1907) | 353 (0.185) | -3283.7 |
-| nas100fut | R-NOTRAIL | forward | pooled | 50 | 2107 (1907) | 702 (0.368) | -5114.8 |
-| nas100fut | R-NOTRAIL | forward | tod | 30 | 2107 (1907) | 355 (0.186) | -1267.8 |
-| nas100fut | R-NOTRAIL | forward | tod | 50 | 2107 (1907) | 644 (0.338) | -1071.0 |
-| nas100fut | R-NOTRAIL | forward | joint | 50 | 2107 (1907) | 474 (0.249) | -179.4 |
+| nas100fut | R-NOTRAIL | forward | pooled | 30 | 2355 (2134) | 418 (0.196) | +937.7 |
+| nas100fut | R-NOTRAIL | forward | pooled | 50 | 2355 (2134) | 806 (0.378) | -2933.5 |
+| nas100fut | R-NOTRAIL | forward | tod | 30 | 2355 (2134) | 423 (0.198) | +881.4 |
+| nas100fut | R-NOTRAIL | forward | tod | 50 | 2355 (2134) | 755 (0.354) | +2031.7 |
+| nas100fut | R-NOTRAIL | forward | joint | 50 | 2355 (2134) | 559 (0.262) | +2530.1 |
 | nas100fut | R-OP2 | backtest | pooled | 30 | 950 (810) | 127 (0.157) | +358.4 |
 | nas100fut | R-OP2 | backtest | pooled | 50 | 950 (810) | 216 (0.267) | +828.9 |
 | nas100fut | R-OP2 | backtest | tod | 30 | 950 (810) | 106 (0.131) | +459.1 |
 | nas100fut | R-OP2 | backtest | tod | 50 | 950 (810) | 188 (0.232) | +247.3 |
 | nas100fut | R-OP2 | backtest | joint | 50 | 950 (810) | 138 (0.17) | +103.7 |
-| nas100fut | R-OP2 | forward | pooled | 30 | 11512 (10020) | 2178 (0.217) | +2336.9 |
-| nas100fut | R-OP2 | forward | pooled | 50 | 11512 (10020) | 3882 (0.387) | +7405.2 |
-| nas100fut | R-OP2 | forward | tod | 30 | 11512 (10020) | 2181 (0.218) | +2756.4 |
-| nas100fut | R-OP2 | forward | tod | 50 | 11512 (10020) | 3775 (0.377) | +4060.4 |
-| nas100fut | R-OP2 | forward | joint | 50 | 11512 (10020) | 2841 (0.284) | +4747.6 |
+| nas100fut | R-OP2 | forward | pooled | 30 | 12861 (11233) | 2608 (0.232) | +2373.9 |
+| nas100fut | R-OP2 | forward | pooled | 50 | 12861 (11233) | 4560 (0.406) | +7724.8 |
+| nas100fut | R-OP2 | forward | tod | 30 | 12861 (11233) | 2677 (0.238) | +3270.9 |
+| nas100fut | R-OP2 | forward | tod | 50 | 12861 (11233) | 4479 (0.399) | +4874.3 |
+| nas100fut | R-OP2 | forward | joint | 50 | 12861 (11233) | 3398 (0.303) | +5092.9 |
 | uk100fut | R-ARM15 | backtest | pooled | 30 | 479 (428) | 64 (0.15) | +249.0 |
 | uk100fut | R-ARM15 | backtest | pooled | 50 | 479 (428) | 145 (0.339) | +92.1 |
 | uk100fut | R-ARM15 | backtest | tod | 30 | 479 (428) | 41 (0.096) | +206.4 |
 | uk100fut | R-ARM15 | backtest | tod | 50 | 479 (428) | 126 (0.294) | +402.6 |
 | uk100fut | R-ARM15 | backtest | joint | 50 | 479 (428) | 59 (0.138) | +249.2 |
-| uk100fut | R-ARM15 | forward | pooled | 30 | 3216 (2873) | 433 (0.151) | +913.5 |
-| uk100fut | R-ARM15 | forward | pooled | 50 | 3216 (2873) | 1034 (0.36) | +1797.9 |
-| uk100fut | R-ARM15 | forward | tod | 30 | 3216 (2873) | 579 (0.202) | +2316.6 |
-| uk100fut | R-ARM15 | forward | tod | 50 | 3216 (2873) | 1056 (0.368) | +3559.5 |
-| uk100fut | R-ARM15 | forward | joint | 50 | 3216 (2873) | 427 (0.149) | +2154.7 |
+| uk100fut | R-ARM15 | forward | pooled | 30 | 3539 (3165) | 517 (0.163) | +1117.3 |
+| uk100fut | R-ARM15 | forward | pooled | 50 | 3539 (3165) | 1179 (0.373) | +1962.0 |
+| uk100fut | R-ARM15 | forward | tod | 30 | 3539 (3165) | 703 (0.222) | +2699.3 |
+| uk100fut | R-ARM15 | forward | tod | 50 | 3539 (3165) | 1233 (0.39) | +3727.8 |
+| uk100fut | R-ARM15 | forward | joint | 50 | 3539 (3165) | 542 (0.171) | +2387.0 |
 | uk100fut | R-BE | backtest | pooled | 30 | 397 (357) | 47 (0.132) | +368.3 |
 | uk100fut | R-BE | backtest | pooled | 50 | 397 (357) | 106 (0.297) | +664.7 |
 | uk100fut | R-BE | backtest | tod | 30 | 397 (357) | 31 (0.087) | +126.2 |
 | uk100fut | R-BE | backtest | tod | 50 | 397 (357) | 100 (0.28) | +217.7 |
 | uk100fut | R-BE | backtest | joint | 50 | 397 (357) | 46 (0.129) | +395.1 |
-| uk100fut | R-BE | forward | pooled | 30 | 2613 (2345) | 334 (0.142) | +1434.4 |
-| uk100fut | R-BE | forward | pooled | 50 | 2613 (2345) | 805 (0.343) | +2315.2 |
-| uk100fut | R-BE | forward | tod | 30 | 2613 (2345) | 491 (0.209) | +1285.4 |
-| uk100fut | R-BE | forward | tod | 50 | 2613 (2345) | 868 (0.37) | +3040.9 |
-| uk100fut | R-BE | forward | joint | 50 | 2613 (2345) | 342 (0.146) | +1462.7 |
+| uk100fut | R-BE | forward | pooled | 30 | 2893 (2602) | 399 (0.153) | +1665.3 |
+| uk100fut | R-BE | forward | pooled | 50 | 2893 (2602) | 926 (0.356) | +2711.2 |
+| uk100fut | R-BE | forward | tod | 30 | 2893 (2602) | 594 (0.228) | +1732.6 |
+| uk100fut | R-BE | forward | tod | 50 | 2893 (2602) | 1022 (0.393) | +3266.2 |
+| uk100fut | R-BE | forward | joint | 50 | 2893 (2602) | 439 (0.169) | +1705.3 |
 | uk100fut | R-H1-CONFIRM | backtest | pooled | 50 | 8 (8) | 4 (0.5) | +40.9 |
 | uk100fut | R-H1-CONFIRM | backtest | tod | 50 | 8 (8) | 3 (0.375) | +26.0 |
 | uk100fut | R-H1-CONFIRM | backtest | joint | 50 | 8 (8) | 1 (0.125) | -48.9 |
-| uk100fut | R-H1-CONFIRM | forward | pooled | 30 | 46 (46) | 7 (0.152) | +39.7 |
-| uk100fut | R-H1-CONFIRM | forward | pooled | 50 | 46 (46) | 23 (0.5) | +100.7 |
-| uk100fut | R-H1-CONFIRM | forward | tod | 30 | 46 (46) | 11 (0.239) | +76.1 |
-| uk100fut | R-H1-CONFIRM | forward | tod | 50 | 46 (46) | 17 (0.37) | +25.6 |
-| uk100fut | R-H1-CONFIRM | forward | joint | 50 | 46 (46) | 6 (0.13) | +82.1 |
+| uk100fut | R-H1-CONFIRM | forward | pooled | 30 | 47 (47) | 8 (0.17) | +42.0 |
+| uk100fut | R-H1-CONFIRM | forward | pooled | 50 | 47 (47) | 24 (0.511) | +102.9 |
+| uk100fut | R-H1-CONFIRM | forward | tod | 30 | 47 (47) | 12 (0.255) | +78.4 |
+| uk100fut | R-H1-CONFIRM | forward | tod | 50 | 47 (47) | 18 (0.383) | +27.9 |
+| uk100fut | R-H1-CONFIRM | forward | joint | 50 | 47 (47) | 7 (0.149) | +84.4 |
 | uk100fut | R-H1-DELAY10 | backtest | pooled | 30 | 28 (28) | 2 (0.071) | +5.5 |
 | uk100fut | R-H1-DELAY10 | backtest | pooled | 50 | 28 (28) | 7 (0.25) | -119.9 |
 | uk100fut | R-H1-DELAY10 | backtest | tod | 50 | 28 (28) | 6 (0.214) | +46.3 |
 | uk100fut | R-H1-DELAY10 | backtest | joint | 50 | 28 (28) | 2 (0.071) | -6.1 |
-| uk100fut | R-H1-DELAY10 | forward | pooled | 30 | 207 (207) | 29 (0.14) | +117.5 |
-| uk100fut | R-H1-DELAY10 | forward | pooled | 50 | 207 (207) | 69 (0.333) | +201.5 |
-| uk100fut | R-H1-DELAY10 | forward | tod | 30 | 207 (207) | 36 (0.174) | +197.5 |
-| uk100fut | R-H1-DELAY10 | forward | tod | 50 | 207 (207) | 60 (0.29) | +116.3 |
-| uk100fut | R-H1-DELAY10 | forward | joint | 50 | 207 (207) | 21 (0.101) | +259.8 |
+| uk100fut | R-H1-DELAY10 | forward | pooled | 30 | 216 (216) | 31 (0.144) | +109.1 |
+| uk100fut | R-H1-DELAY10 | forward | pooled | 50 | 216 (216) | 73 (0.338) | +133.4 |
+| uk100fut | R-H1-DELAY10 | forward | tod | 30 | 216 (216) | 38 (0.176) | +223.4 |
+| uk100fut | R-H1-DELAY10 | forward | tod | 50 | 216 (216) | 63 (0.292) | +128.9 |
+| uk100fut | R-H1-DELAY10 | forward | joint | 50 | 216 (216) | 24 (0.111) | +272.4 |
 | uk100fut | R-H1-DELAY3 | backtest | pooled | 30 | 29 (29) | 2 (0.069) | -9.4 |
 | uk100fut | R-H1-DELAY3 | backtest | pooled | 50 | 29 (29) | 7 (0.241) | -38.9 |
 | uk100fut | R-H1-DELAY3 | backtest | tod | 50 | 29 (29) | 7 (0.241) | +67.0 |
 | uk100fut | R-H1-DELAY3 | backtest | joint | 50 | 29 (29) | 3 (0.103) | -3.9 |
-| uk100fut | R-H1-DELAY3 | forward | pooled | 30 | 206 (206) | 27 (0.131) | +94.0 |
-| uk100fut | R-H1-DELAY3 | forward | pooled | 50 | 206 (206) | 69 (0.335) | +230.7 |
-| uk100fut | R-H1-DELAY3 | forward | tod | 30 | 206 (206) | 37 (0.18) | +164.9 |
-| uk100fut | R-H1-DELAY3 | forward | tod | 50 | 206 (206) | 64 (0.311) | +36.0 |
-| uk100fut | R-H1-DELAY3 | forward | joint | 50 | 206 (206) | 21 (0.102) | +207.4 |
+| uk100fut | R-H1-DELAY3 | forward | pooled | 30 | 216 (216) | 29 (0.134) | +78.4 |
+| uk100fut | R-H1-DELAY3 | forward | pooled | 50 | 216 (216) | 74 (0.343) | +131.7 |
+| uk100fut | R-H1-DELAY3 | forward | tod | 30 | 216 (216) | 40 (0.185) | +177.4 |
+| uk100fut | R-H1-DELAY3 | forward | tod | 50 | 216 (216) | 67 (0.31) | +48.5 |
+| uk100fut | R-H1-DELAY3 | forward | joint | 50 | 216 (216) | 24 (0.111) | +219.9 |
 | uk100fut | R-H1-KNIFE | backtest | pooled | 30 | 44 (44) | 3 (0.068) | +16.3 |
 | uk100fut | R-H1-KNIFE | backtest | pooled | 50 | 44 (44) | 14 (0.318) | -14.2 |
 | uk100fut | R-H1-KNIFE | backtest | tod | 50 | 44 (44) | 8 (0.182) | +34.4 |
 | uk100fut | R-H1-KNIFE | backtest | joint | 50 | 44 (44) | 3 (0.068) | +24.7 |
-| uk100fut | R-H1-KNIFE | forward | pooled | 30 | 362 (362) | 65 (0.18) | +32.7 |
-| uk100fut | R-H1-KNIFE | forward | pooled | 50 | 362 (362) | 144 (0.398) | +161.7 |
-| uk100fut | R-H1-KNIFE | forward | tod | 30 | 362 (362) | 52 (0.144) | +213.6 |
-| uk100fut | R-H1-KNIFE | forward | tod | 50 | 362 (362) | 102 (0.282) | +99.0 |
-| uk100fut | R-H1-KNIFE | forward | joint | 50 | 362 (362) | 49 (0.135) | +144.2 |
+| uk100fut | R-H1-KNIFE | forward | pooled | 30 | 375 (375) | 68 (0.181) | +54.0 |
+| uk100fut | R-H1-KNIFE | forward | pooled | 50 | 375 (375) | 151 (0.403) | +96.8 |
+| uk100fut | R-H1-KNIFE | forward | tod | 30 | 375 (375) | 55 (0.147) | +210.9 |
+| uk100fut | R-H1-KNIFE | forward | tod | 50 | 375 (375) | 105 (0.28) | +96.3 |
+| uk100fut | R-H1-KNIFE | forward | joint | 50 | 375 (375) | 52 (0.139) | +141.5 |
 | uk100fut | R-H1-OWNCURVE | backtest | pooled | 30 | 19 (19) | 1 (0.053) | +19.4 |
 | uk100fut | R-H1-OWNCURVE | backtest | pooled | 50 | 19 (19) | 3 (0.158) | +66.3 |
 | uk100fut | R-H1-OWNCURVE | backtest | tod | 50 | 19 (19) | 5 (0.263) | +9.7 |
 | uk100fut | R-H1-OWNCURVE | backtest | joint | 50 | 19 (19) | 2 (0.105) | +38.9 |
-| uk100fut | R-H1-OWNCURVE | forward | pooled | 30 | 149 (149) | 22 (0.148) | +341.0 |
-| uk100fut | R-H1-OWNCURVE | forward | pooled | 50 | 149 (149) | 49 (0.329) | +650.1 |
-| uk100fut | R-H1-OWNCURVE | forward | tod | 30 | 149 (149) | 32 (0.215) | +317.6 |
-| uk100fut | R-H1-OWNCURVE | forward | tod | 50 | 149 (149) | 54 (0.362) | +203.2 |
-| uk100fut | R-H1-OWNCURVE | forward | joint | 50 | 149 (149) | 20 (0.134) | +265.4 |
+| uk100fut | R-H1-OWNCURVE | forward | pooled | 30 | 157 (157) | 24 (0.153) | +379.1 |
+| uk100fut | R-H1-OWNCURVE | forward | pooled | 50 | 157 (157) | 54 (0.344) | +735.6 |
+| uk100fut | R-H1-OWNCURVE | forward | tod | 30 | 157 (157) | 35 (0.223) | +379.2 |
+| uk100fut | R-H1-OWNCURVE | forward | tod | 50 | 157 (157) | 57 (0.363) | +264.8 |
+| uk100fut | R-H1-OWNCURVE | forward | joint | 50 | 157 (157) | 23 (0.146) | +327.0 |
 | uk100fut | R-NEXIT-EARLY | backtest | pooled | 30 | 1399 (1171) | 158 (0.135) | +281.5 |
 | uk100fut | R-NEXIT-EARLY | backtest | pooled | 50 | 1399 (1171) | 422 (0.36) | +926.9 |
 | uk100fut | R-NEXIT-EARLY | backtest | tod | 30 | 1399 (1171) | 89 (0.076) | +354.7 |
 | uk100fut | R-NEXIT-EARLY | backtest | tod | 50 | 1399 (1171) | 256 (0.219) | +744.1 |
 | uk100fut | R-NEXIT-EARLY | backtest | joint | 50 | 1399 (1171) | 138 (0.118) | +346.6 |
-| uk100fut | R-NEXIT-EARLY | forward | pooled | 30 | 10625 (8643) | 1493 (0.173) | +2905.8 |
-| uk100fut | R-NEXIT-EARLY | forward | pooled | 50 | 10625 (8643) | 3551 (0.411) | +6006.6 |
-| uk100fut | R-NEXIT-EARLY | forward | tod | 30 | 10625 (8643) | 1264 (0.146) | +2312.7 |
-| uk100fut | R-NEXIT-EARLY | forward | tod | 50 | 10625 (8643) | 2356 (0.273) | +3905.6 |
-| uk100fut | R-NEXIT-EARLY | forward | joint | 50 | 10625 (8643) | 1202 (0.139) | +2641.8 |
+| uk100fut | R-NEXIT-EARLY | forward | pooled | 30 | 11605 (9447) | 1719 (0.182) | +3488.9 |
+| uk100fut | R-NEXIT-EARLY | forward | pooled | 50 | 11605 (9447) | 3906 (0.413) | +6688.4 |
+| uk100fut | R-NEXIT-EARLY | forward | tod | 30 | 11605 (9447) | 1510 (0.16) | +2666.0 |
+| uk100fut | R-NEXIT-EARLY | forward | tod | 50 | 11605 (9447) | 2718 (0.288) | +4471.7 |
+| uk100fut | R-NEXIT-EARLY | forward | joint | 50 | 11605 (9447) | 1466 (0.155) | +3184.2 |
 | uk100fut | R-NEXIT-FULL | backtest | pooled | 30 | 1500 (1262) | 190 (0.151) | +172.4 |
 | uk100fut | R-NEXIT-FULL | backtest | pooled | 50 | 1500 (1262) | 468 (0.371) | +839.9 |
 | uk100fut | R-NEXIT-FULL | backtest | tod | 30 | 1500 (1262) | 104 (0.082) | +362.6 |
 | uk100fut | R-NEXIT-FULL | backtest | tod | 50 | 1500 (1262) | 292 (0.231) | +697.9 |
 | uk100fut | R-NEXIT-FULL | backtest | joint | 50 | 1500 (1262) | 168 (0.133) | +289.7 |
-| uk100fut | R-NEXIT-FULL | forward | pooled | 30 | 11234 (9185) | 1630 (0.177) | +2802.3 |
-| uk100fut | R-NEXIT-FULL | forward | pooled | 50 | 11234 (9185) | 3826 (0.417) | +5718.2 |
-| uk100fut | R-NEXIT-FULL | forward | tod | 30 | 11234 (9185) | 1400 (0.152) | +1861.4 |
-| uk100fut | R-NEXIT-FULL | forward | tod | 50 | 11234 (9185) | 2619 (0.285) | +3382.3 |
-| uk100fut | R-NEXIT-FULL | forward | joint | 50 | 11234 (9185) | 1344 (0.146) | +2145.1 |
+| uk100fut | R-NEXIT-FULL | forward | pooled | 30 | 12271 (10045) | 1880 (0.187) | +3135.6 |
+| uk100fut | R-NEXIT-FULL | forward | pooled | 50 | 12271 (10045) | 4224 (0.421) | +6170.8 |
+| uk100fut | R-NEXIT-FULL | forward | tod | 30 | 12271 (10045) | 1679 (0.167) | +1992.1 |
+| uk100fut | R-NEXIT-FULL | forward | tod | 50 | 12271 (10045) | 3025 (0.301) | +3601.9 |
+| uk100fut | R-NEXIT-FULL | forward | joint | 50 | 12271 (10045) | 1647 (0.164) | +2378.4 |
 | uk100fut | R-NEXIT-SENT | backtest | pooled | 30 | 878 (735) | 93 (0.127) | +534.0 |
 | uk100fut | R-NEXIT-SENT | backtest | pooled | 50 | 878 (735) | 242 (0.329) | +1156.9 |
 | uk100fut | R-NEXIT-SENT | backtest | tod | 30 | 878 (735) | 44 (0.06) | +289.1 |
 | uk100fut | R-NEXIT-SENT | backtest | tod | 50 | 878 (735) | 152 (0.207) | +647.2 |
 | uk100fut | R-NEXIT-SENT | backtest | joint | 50 | 878 (735) | 74 (0.101) | +404.9 |
-| uk100fut | R-NEXIT-SENT | forward | pooled | 30 | 6529 (5319) | 747 (0.14) | +1608.6 |
-| uk100fut | R-NEXIT-SENT | forward | pooled | 50 | 6529 (5319) | 1927 (0.362) | +3913.4 |
-| uk100fut | R-NEXIT-SENT | forward | tod | 30 | 6529 (5319) | 719 (0.135) | +2024.0 |
-| uk100fut | R-NEXIT-SENT | forward | tod | 50 | 6529 (5319) | 1396 (0.262) | +3482.5 |
-| uk100fut | R-NEXIT-SENT | forward | joint | 50 | 6529 (5319) | 614 (0.115) | +2176.8 |
+| uk100fut | R-NEXIT-SENT | forward | pooled | 30 | 7149 (5822) | 858 (0.147) | +2059.5 |
+| uk100fut | R-NEXIT-SENT | forward | pooled | 50 | 7149 (5822) | 2123 (0.365) | +4375.7 |
+| uk100fut | R-NEXIT-SENT | forward | tod | 30 | 7149 (5822) | 855 (0.147) | +2278.4 |
+| uk100fut | R-NEXIT-SENT | forward | tod | 50 | 7149 (5822) | 1609 (0.276) | +3609.9 |
+| uk100fut | R-NEXIT-SENT | forward | joint | 50 | 7149 (5822) | 754 (0.13) | +2492.8 |
 | uk100fut | R-NOTRAIL | backtest | pooled | 30 | 302 (274) | 30 (0.109) | +408.4 |
 | uk100fut | R-NOTRAIL | backtest | pooled | 50 | 302 (274) | 75 (0.274) | +555.3 |
 | uk100fut | R-NOTRAIL | backtest | tod | 30 | 302 (274) | 16 (0.058) | +92.3 |
 | uk100fut | R-NOTRAIL | backtest | tod | 50 | 302 (274) | 69 (0.252) | -106.4 |
 | uk100fut | R-NOTRAIL | backtest | joint | 50 | 302 (274) | 29 (0.106) | +266.7 |
-| uk100fut | R-NOTRAIL | forward | pooled | 30 | 1938 (1749) | 251 (0.144) | +1382.1 |
-| uk100fut | R-NOTRAIL | forward | pooled | 50 | 1938 (1749) | 580 (0.332) | +2466.6 |
-| uk100fut | R-NOTRAIL | forward | tod | 30 | 1938 (1749) | 375 (0.214) | +551.6 |
-| uk100fut | R-NOTRAIL | forward | tod | 50 | 1938 (1749) | 649 (0.371) | +1564.8 |
-| uk100fut | R-NOTRAIL | forward | joint | 50 | 1938 (1749) | 244 (0.14) | +1485.5 |
+| uk100fut | R-NOTRAIL | forward | pooled | 30 | 2141 (1936) | 301 (0.155) | +1182.7 |
+| uk100fut | R-NOTRAIL | forward | pooled | 50 | 2141 (1936) | 665 (0.343) | +2470.7 |
+| uk100fut | R-NOTRAIL | forward | tod | 30 | 2141 (1936) | 453 (0.234) | +195.0 |
+| uk100fut | R-NOTRAIL | forward | tod | 50 | 2141 (1936) | 765 (0.395) | +924.8 |
+| uk100fut | R-NOTRAIL | forward | joint | 50 | 2141 (1936) | 310 (0.16) | +1208.5 |
 | uk100fut | R-OP2 | backtest | pooled | 30 | 1396 (1205) | 219 (0.182) | +254.1 |
 | uk100fut | R-OP2 | backtest | pooled | 50 | 1396 (1205) | 474 (0.393) | +458.9 |
 | uk100fut | R-OP2 | backtest | tod | 30 | 1396 (1205) | 137 (0.114) | +218.6 |
 | uk100fut | R-OP2 | backtest | tod | 50 | 1396 (1205) | 351 (0.291) | +396.0 |
 | uk100fut | R-OP2 | backtest | joint | 50 | 1396 (1205) | 204 (0.169) | +233.0 |
-| uk100fut | R-OP2 | forward | pooled | 30 | 10209 (8664) | 1685 (0.194) | +2407.6 |
-| uk100fut | R-OP2 | forward | pooled | 50 | 10209 (8664) | 3733 (0.431) | +4585.0 |
-| uk100fut | R-OP2 | forward | tod | 30 | 10209 (8664) | 1685 (0.194) | +2295.0 |
-| uk100fut | R-OP2 | forward | tod | 50 | 10209 (8664) | 2978 (0.344) | +4314.6 |
-| uk100fut | R-OP2 | forward | joint | 50 | 10209 (8664) | 1495 (0.173) | +2131.0 |
+| uk100fut | R-OP2 | forward | pooled | 30 | 11265 (9585) | 2004 (0.209) | +2741.5 |
+| uk100fut | R-OP2 | forward | pooled | 50 | 11265 (9585) | 4223 (0.441) | +5122.8 |
+| uk100fut | R-OP2 | forward | tod | 30 | 11265 (9585) | 2088 (0.218) | +2580.5 |
+| uk100fut | R-OP2 | forward | tod | 50 | 11265 (9585) | 3529 (0.368) | +4755.1 |
+| uk100fut | R-OP2 | forward | joint | 50 | 11265 (9585) | 1897 (0.198) | +2487.0 |
 | us30fut | R-ARM15 | backtest | pooled | 30 | 291 (258) | 31 (0.12) | -345.0 |
 | us30fut | R-ARM15 | backtest | pooled | 50 | 291 (258) | 84 (0.326) | -743.4 |
 | us30fut | R-ARM15 | backtest | tod | 30 | 291 (258) | 57 (0.221) | +19.3 |
 | us30fut | R-ARM15 | backtest | tod | 50 | 291 (258) | 96 (0.372) | -2075.7 |
 | us30fut | R-ARM15 | backtest | joint | 50 | 291 (258) | 49 (0.19) | -794.3 |
-| us30fut | R-ARM15 | forward | pooled | 30 | 3922 (3540) | 557 (0.157) | +4112.2 |
-| us30fut | R-ARM15 | forward | pooled | 50 | 3922 (3540) | 1246 (0.352) | +6255.6 |
-| us30fut | R-ARM15 | forward | tod | 30 | 3922 (3540) | 549 (0.155) | +1982.3 |
-| us30fut | R-ARM15 | forward | tod | 50 | 3922 (3540) | 1143 (0.323) | +4574.1 |
-| us30fut | R-ARM15 | forward | joint | 50 | 3922 (3540) | 608 (0.172) | -1702.9 |
+| us30fut | R-ARM15 | forward | pooled | 30 | 4306 (3884) | 650 (0.167) | +5030.2 |
+| us30fut | R-ARM15 | forward | pooled | 50 | 4306 (3884) | 1393 (0.359) | +8332.9 |
+| us30fut | R-ARM15 | forward | tod | 30 | 4306 (3884) | 696 (0.179) | +2086.5 |
+| us30fut | R-ARM15 | forward | tod | 50 | 4306 (3884) | 1334 (0.343) | +4205.1 |
+| us30fut | R-ARM15 | forward | joint | 50 | 4306 (3884) | 725 (0.187) | -94.7 |
 | us30fut | R-BE | backtest | pooled | 30 | 223 (201) | 22 (0.109) | +881.4 |
 | us30fut | R-BE | backtest | pooled | 50 | 223 (201) | 63 (0.313) | +1304.9 |
 | us30fut | R-BE | backtest | tod | 30 | 223 (201) | 30 (0.149) | +1100.4 |
 | us30fut | R-BE | backtest | tod | 50 | 223 (201) | 66 (0.328) | -1168.1 |
 | us30fut | R-BE | backtest | joint | 50 | 223 (201) | 32 (0.159) | -28.6 |
-| us30fut | R-BE | forward | pooled | 30 | 3146 (2866) | 435 (0.152) | +7724.4 |
-| us30fut | R-BE | forward | pooled | 50 | 3146 (2866) | 989 (0.345) | +9651.8 |
-| us30fut | R-BE | forward | tod | 30 | 3146 (2866) | 440 (0.154) | +5183.2 |
-| us30fut | R-BE | forward | tod | 50 | 3146 (2866) | 906 (0.316) | -420.1 |
-| us30fut | R-BE | forward | joint | 50 | 3146 (2866) | 488 (0.17) | -2664.4 |
+| us30fut | R-BE | forward | pooled | 30 | 3474 (3164) | 506 (0.16) | +10299.7 |
+| us30fut | R-BE | forward | pooled | 50 | 3474 (3164) | 1100 (0.348) | +12928.6 |
+| us30fut | R-BE | forward | tod | 30 | 3474 (3164) | 562 (0.178) | +7345.1 |
+| us30fut | R-BE | forward | tod | 50 | 3474 (3164) | 1070 (0.338) | +1610.7 |
+| us30fut | R-BE | forward | joint | 50 | 3474 (3164) | 581 (0.184) | -106.6 |
 | us30fut | R-H1-CONFIRM | backtest | pooled | 50 | 2 (2) | 1 (0.5) | -12.7 |
 | us30fut | R-H1-CONFIRM | backtest | tod | 30 | 2 (2) | 1 (0.5) | -12.7 |
 | us30fut | R-H1-CONFIRM | backtest | tod | 50 | 2 (2) | 1 (0.5) | -12.7 |
@@ -455,90 +455,90 @@ Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (register 137; the register
 | us30fut | R-H1-DELAY10 | backtest | tod | 30 | 15 (15) | 1 (0.067) | +104.6 |
 | us30fut | R-H1-DELAY10 | backtest | tod | 50 | 15 (15) | 6 (0.4) | -404.0 |
 | us30fut | R-H1-DELAY10 | backtest | joint | 50 | 15 (15) | 3 (0.2) | -200.3 |
-| us30fut | R-H1-DELAY10 | forward | pooled | 30 | 293 (293) | 39 (0.133) | +1040.5 |
-| us30fut | R-H1-DELAY10 | forward | pooled | 50 | 293 (293) | 94 (0.321) | +336.6 |
-| us30fut | R-H1-DELAY10 | forward | tod | 30 | 293 (293) | 24 (0.082) | +982.2 |
-| us30fut | R-H1-DELAY10 | forward | tod | 50 | 293 (293) | 67 (0.229) | +1030.0 |
-| us30fut | R-H1-DELAY10 | forward | joint | 50 | 293 (293) | 34 (0.116) | -334.9 |
+| us30fut | R-H1-DELAY10 | forward | pooled | 30 | 313 (313) | 42 (0.134) | +677.9 |
+| us30fut | R-H1-DELAY10 | forward | pooled | 50 | 313 (313) | 100 (0.319) | +140.6 |
+| us30fut | R-H1-DELAY10 | forward | tod | 30 | 313 (313) | 28 (0.089) | +717.7 |
+| us30fut | R-H1-DELAY10 | forward | tod | 50 | 313 (313) | 74 (0.236) | +1012.8 |
+| us30fut | R-H1-DELAY10 | forward | joint | 50 | 313 (313) | 38 (0.121) | -654.9 |
 | us30fut | R-H1-DELAY3 | backtest | pooled | 30 | 15 (15) | 1 (0.067) | +47.8 |
 | us30fut | R-H1-DELAY3 | backtest | pooled | 50 | 15 (15) | 5 (0.333) | +367.4 |
 | us30fut | R-H1-DELAY3 | backtest | tod | 30 | 15 (15) | 2 (0.133) | +3.2 |
 | us30fut | R-H1-DELAY3 | backtest | tod | 50 | 15 (15) | 5 (0.333) | -427.1 |
 | us30fut | R-H1-DELAY3 | backtest | joint | 50 | 15 (15) | 2 (0.133) | +115.6 |
-| us30fut | R-H1-DELAY3 | forward | pooled | 30 | 289 (289) | 42 (0.145) | +753.6 |
-| us30fut | R-H1-DELAY3 | forward | pooled | 50 | 289 (289) | 97 (0.336) | +343.4 |
-| us30fut | R-H1-DELAY3 | forward | tod | 30 | 289 (289) | 33 (0.114) | +678.1 |
-| us30fut | R-H1-DELAY3 | forward | tod | 50 | 289 (289) | 74 (0.256) | +839.4 |
-| us30fut | R-H1-DELAY3 | forward | joint | 50 | 289 (289) | 39 (0.135) | -534.8 |
+| us30fut | R-H1-DELAY3 | forward | pooled | 30 | 310 (310) | 45 (0.145) | +477.5 |
+| us30fut | R-H1-DELAY3 | forward | pooled | 50 | 310 (310) | 103 (0.332) | +284.4 |
+| us30fut | R-H1-DELAY3 | forward | tod | 30 | 310 (310) | 37 (0.119) | +424.0 |
+| us30fut | R-H1-DELAY3 | forward | tod | 50 | 310 (310) | 81 (0.261) | +716.1 |
+| us30fut | R-H1-DELAY3 | forward | joint | 50 | 310 (310) | 43 (0.139) | -793.3 |
 | us30fut | R-H1-KNIFE | backtest | pooled | 30 | 28 (28) | 1 (0.036) | +6.6 |
 | us30fut | R-H1-KNIFE | backtest | pooled | 50 | 28 (28) | 12 (0.429) | +133.3 |
 | us30fut | R-H1-KNIFE | backtest | tod | 30 | 28 (28) | 2 (0.071) | -28.3 |
 | us30fut | R-H1-KNIFE | backtest | tod | 50 | 28 (28) | 5 (0.179) | -387.4 |
 | us30fut | R-H1-KNIFE | backtest | joint | 50 | 28 (28) | 2 (0.071) | -40.3 |
-| us30fut | R-H1-KNIFE | forward | pooled | 30 | 488 (488) | 76 (0.156) | +372.8 |
-| us30fut | R-H1-KNIFE | forward | pooled | 50 | 488 (488) | 161 (0.33) | +473.6 |
-| us30fut | R-H1-KNIFE | forward | tod | 30 | 488 (488) | 45 (0.092) | +2.1 |
-| us30fut | R-H1-KNIFE | forward | tod | 50 | 488 (488) | 109 (0.223) | +405.7 |
-| us30fut | R-H1-KNIFE | forward | joint | 50 | 488 (488) | 60 (0.123) | +370.3 |
+| us30fut | R-H1-KNIFE | forward | pooled | 30 | 518 (518) | 79 (0.153) | +478.3 |
+| us30fut | R-H1-KNIFE | forward | pooled | 50 | 518 (518) | 168 (0.324) | +811.3 |
+| us30fut | R-H1-KNIFE | forward | tod | 30 | 518 (518) | 49 (0.095) | -39.4 |
+| us30fut | R-H1-KNIFE | forward | tod | 50 | 518 (518) | 118 (0.228) | +398.7 |
+| us30fut | R-H1-KNIFE | forward | joint | 50 | 518 (518) | 64 (0.124) | +465.4 |
 | us30fut | R-H1-OWNCURVE | backtest | pooled | 30 | 10 (10) | 1 (0.1) | +84.4 |
 | us30fut | R-H1-OWNCURVE | backtest | pooled | 50 | 10 (10) | 4 (0.4) | +358.6 |
 | us30fut | R-H1-OWNCURVE | backtest | tod | 50 | 10 (10) | 3 (0.3) | -268.1 |
 | us30fut | R-H1-OWNCURVE | backtest | joint | 50 | 10 (10) | 1 (0.1) | +91.7 |
-| us30fut | R-H1-OWNCURVE | forward | pooled | 30 | 188 (188) | 28 (0.149) | +1291.8 |
-| us30fut | R-H1-OWNCURVE | forward | pooled | 50 | 188 (188) | 69 (0.367) | +612.9 |
-| us30fut | R-H1-OWNCURVE | forward | tod | 30 | 188 (188) | 23 (0.122) | +49.7 |
-| us30fut | R-H1-OWNCURVE | forward | tod | 50 | 188 (188) | 46 (0.245) | -767.3 |
-| us30fut | R-H1-OWNCURVE | forward | joint | 50 | 188 (188) | 28 (0.149) | -544.6 |
+| us30fut | R-H1-OWNCURVE | forward | pooled | 30 | 203 (203) | 31 (0.153) | +942.4 |
+| us30fut | R-H1-OWNCURVE | forward | pooled | 50 | 203 (203) | 74 (0.365) | +503.1 |
+| us30fut | R-H1-OWNCURVE | forward | tod | 30 | 203 (203) | 27 (0.133) | -156.5 |
+| us30fut | R-H1-OWNCURVE | forward | tod | 50 | 203 (203) | 52 (0.256) | -688.8 |
+| us30fut | R-H1-OWNCURVE | forward | joint | 50 | 203 (203) | 32 (0.158) | -774.3 |
 | us30fut | R-NEXIT-EARLY | backtest | pooled | 30 | 1139 (922) | 168 (0.182) | +272.8 |
 | us30fut | R-NEXIT-EARLY | backtest | pooled | 50 | 1139 (922) | 407 (0.441) | +600.2 |
 | us30fut | R-NEXIT-EARLY | backtest | tod | 30 | 1139 (922) | 124 (0.134) | +409.6 |
 | us30fut | R-NEXIT-EARLY | backtest | tod | 50 | 1139 (922) | 245 (0.266) | +827.5 |
 | us30fut | R-NEXIT-EARLY | backtest | joint | 50 | 1139 (922) | 166 (0.18) | -354.3 |
-| us30fut | R-NEXIT-EARLY | forward | pooled | 30 | 13585 (11220) | 1880 (0.168) | +4597.7 |
-| us30fut | R-NEXIT-EARLY | forward | pooled | 50 | 13585 (11220) | 3944 (0.352) | +10410.3 |
-| us30fut | R-NEXIT-EARLY | forward | tod | 30 | 13585 (11220) | 1253 (0.112) | +3170.3 |
-| us30fut | R-NEXIT-EARLY | forward | tod | 50 | 13585 (11220) | 2664 (0.237) | +3729.5 |
-| us30fut | R-NEXIT-EARLY | forward | joint | 50 | 13585 (11220) | 1618 (0.144) | +3054.4 |
+| us30fut | R-NEXIT-EARLY | forward | pooled | 30 | 15042 (12441) | 2235 (0.18) | +5246.5 |
+| us30fut | R-NEXIT-EARLY | forward | pooled | 50 | 15042 (12441) | 4479 (0.36) | +12822.1 |
+| us30fut | R-NEXIT-EARLY | forward | tod | 30 | 15042 (12441) | 1678 (0.135) | +2802.3 |
+| us30fut | R-NEXIT-EARLY | forward | tod | 50 | 15042 (12441) | 3249 (0.261) | +3987.9 |
+| us30fut | R-NEXIT-EARLY | forward | joint | 50 | 15042 (12441) | 2016 (0.162) | +4456.9 |
 | us30fut | R-NEXIT-FULL | backtest | pooled | 30 | 1198 (980) | 188 (0.192) | +981.7 |
 | us30fut | R-NEXIT-FULL | backtest | pooled | 50 | 1198 (980) | 441 (0.45) | +1053.8 |
 | us30fut | R-NEXIT-FULL | backtest | tod | 30 | 1198 (980) | 145 (0.148) | +1105.5 |
 | us30fut | R-NEXIT-FULL | backtest | tod | 50 | 1198 (980) | 272 (0.278) | +1357.2 |
 | us30fut | R-NEXIT-FULL | backtest | joint | 50 | 1198 (980) | 191 (0.195) | +119.3 |
-| us30fut | R-NEXIT-FULL | forward | pooled | 30 | 14546 (12097) | 2125 (0.176) | +5837.5 |
-| us30fut | R-NEXIT-FULL | forward | pooled | 50 | 14546 (12097) | 4345 (0.359) | +11706.7 |
-| us30fut | R-NEXIT-FULL | forward | tod | 30 | 14546 (12097) | 1488 (0.123) | +4773.9 |
-| us30fut | R-NEXIT-FULL | forward | tod | 50 | 14546 (12097) | 3086 (0.255) | +6953.6 |
-| us30fut | R-NEXIT-FULL | forward | joint | 50 | 14546 (12097) | 1893 (0.156) | +4605.2 |
+| us30fut | R-NEXIT-FULL | forward | pooled | 30 | 16134 (13445) | 2552 (0.19) | +6294.3 |
+| us30fut | R-NEXIT-FULL | forward | pooled | 50 | 16134 (13445) | 4977 (0.37) | +13400.1 |
+| us30fut | R-NEXIT-FULL | forward | tod | 30 | 16134 (13445) | 2003 (0.149) | +5051.7 |
+| us30fut | R-NEXIT-FULL | forward | tod | 50 | 16134 (13445) | 3779 (0.281) | +7929.3 |
+| us30fut | R-NEXIT-FULL | forward | joint | 50 | 16134 (13445) | 2377 (0.177) | +5570.1 |
 | us30fut | R-NEXIT-SENT | backtest | pooled | 30 | 681 (547) | 70 (0.128) | -1066.6 |
 | us30fut | R-NEXIT-SENT | backtest | pooled | 50 | 681 (547) | 196 (0.358) | -975.0 |
 | us30fut | R-NEXIT-SENT | backtest | tod | 30 | 681 (547) | 72 (0.132) | -1276.1 |
 | us30fut | R-NEXIT-SENT | backtest | tod | 50 | 681 (547) | 140 (0.256) | -1333.5 |
 | us30fut | R-NEXIT-SENT | backtest | joint | 50 | 681 (547) | 81 (0.148) | -1542.1 |
-| us30fut | R-NEXIT-SENT | forward | pooled | 30 | 8377 (6858) | 983 (0.143) | +2235.6 |
-| us30fut | R-NEXIT-SENT | forward | pooled | 50 | 8377 (6858) | 2209 (0.322) | +5648.9 |
-| us30fut | R-NEXIT-SENT | forward | tod | 30 | 8377 (6858) | 693 (0.101) | +3151.7 |
-| us30fut | R-NEXIT-SENT | forward | tod | 50 | 8377 (6858) | 1518 (0.221) | +6394.7 |
-| us30fut | R-NEXIT-SENT | forward | joint | 50 | 8377 (6858) | 860 (0.125) | +1992.1 |
+| us30fut | R-NEXIT-SENT | forward | pooled | 30 | 9186 (7513) | 1126 (0.15) | +4414.1 |
+| us30fut | R-NEXIT-SENT | forward | pooled | 50 | 9186 (7513) | 2439 (0.325) | +7904.9 |
+| us30fut | R-NEXIT-SENT | forward | tod | 30 | 9186 (7513) | 869 (0.116) | +4427.8 |
+| us30fut | R-NEXIT-SENT | forward | tod | 50 | 9186 (7513) | 1782 (0.237) | +6540.8 |
+| us30fut | R-NEXIT-SENT | forward | joint | 50 | 9186 (7513) | 1027 (0.137) | +5145.4 |
 | us30fut | R-NOTRAIL | backtest | pooled | 30 | 185 (164) | 16 (0.098) | +1352.0 |
 | us30fut | R-NOTRAIL | backtest | pooled | 50 | 185 (164) | 48 (0.293) | +921.3 |
 | us30fut | R-NOTRAIL | backtest | tod | 30 | 185 (164) | 28 (0.171) | -236.1 |
 | us30fut | R-NOTRAIL | backtest | tod | 50 | 185 (164) | 59 (0.36) | -2242.2 |
 | us30fut | R-NOTRAIL | backtest | joint | 50 | 185 (164) | 30 (0.183) | +329.3 |
-| us30fut | R-NOTRAIL | forward | pooled | 30 | 2400 (2194) | 345 (0.157) | +7858.2 |
-| us30fut | R-NOTRAIL | forward | pooled | 50 | 2400 (2194) | 734 (0.335) | +9047.7 |
-| us30fut | R-NOTRAIL | forward | tod | 30 | 2400 (2194) | 326 (0.149) | +4202.5 |
-| us30fut | R-NOTRAIL | forward | tod | 50 | 2400 (2194) | 681 (0.31) | +4506.4 |
-| us30fut | R-NOTRAIL | forward | joint | 50 | 2400 (2194) | 376 (0.171) | +942.9 |
+| us30fut | R-NOTRAIL | forward | pooled | 30 | 2639 (2414) | 395 (0.164) | +9430.8 |
+| us30fut | R-NOTRAIL | forward | pooled | 50 | 2639 (2414) | 818 (0.339) | +13266.7 |
+| us30fut | R-NOTRAIL | forward | tod | 30 | 2639 (2414) | 427 (0.177) | +7040.5 |
+| us30fut | R-NOTRAIL | forward | tod | 50 | 2639 (2414) | 812 (0.336) | +9665.1 |
+| us30fut | R-NOTRAIL | forward | joint | 50 | 2639 (2414) | 450 (0.186) | +4316.0 |
 | us30fut | R-OP2 | backtest | pooled | 30 | 1028 (862) | 186 (0.216) | +742.6 |
 | us30fut | R-OP2 | backtest | pooled | 50 | 1028 (862) | 408 (0.473) | +1252.1 |
 | us30fut | R-OP2 | backtest | tod | 30 | 1028 (862) | 181 (0.21) | +750.1 |
 | us30fut | R-OP2 | backtest | tod | 50 | 1028 (862) | 307 (0.356) | +1146.1 |
 | us30fut | R-OP2 | backtest | joint | 50 | 1028 (862) | 215 (0.249) | +591.7 |
-| us30fut | R-OP2 | forward | pooled | 30 | 12840 (11141) | 2319 (0.208) | +4814.9 |
-| us30fut | R-OP2 | forward | pooled | 50 | 12840 (11141) | 4527 (0.406) | +8576.2 |
-| us30fut | R-OP2 | forward | tod | 30 | 12840 (11141) | 1874 (0.168) | +3457.6 |
-| us30fut | R-OP2 | forward | tod | 50 | 12840 (11141) | 3638 (0.327) | +6695.5 |
-| us30fut | R-OP2 | forward | joint | 50 | 12840 (11141) | 2277 (0.204) | +4053.2 |
+| us30fut | R-OP2 | forward | pooled | 30 | 14431 (12562) | 2879 (0.229) | +6901.4 |
+| us30fut | R-OP2 | forward | pooled | 50 | 14431 (12562) | 5293 (0.421) | +11513.2 |
+| us30fut | R-OP2 | forward | tod | 30 | 14431 (12562) | 2592 (0.206) | +6357.9 |
+| us30fut | R-OP2 | forward | tod | 50 | 14431 (12562) | 4540 (0.361) | +11188.9 |
+| us30fut | R-OP2 | forward | joint | 50 | 14431 (12562) | 2914 (0.232) | +6412.2 |
 
 Evidence cells beating their band max: 0.
 
@@ -551,6 +551,6 @@ The discovery row's bar is printed for orientation only; it grades nothing.
 | leg | tape | n rows (distinct) | median | win rate | pooled random book n | pooled win rate | win-rate bar (p95 at N) | positive weeks | status |
 |---|---|---|---|---|---|---|---|---|---|
 | nas100fut | discovery | 71 (62) | -1.8 | 0.468 | 205 | 0.434 | 0.532 | 5 of 7 | DISCOVERY TAPE — never evidence |
-| nas100fut | graded | 0 (0) | — | — | 0 | — | — | 0 of 0 | PENDING — 0 of 30 qualifying trades |
+| nas100fut | graded | 6 (5) | -505.19 | 0.0 | 7 | 0.0 | 0.0 | 0 of 1 | PENDING — 5 of 30 qualifying trades |
 | us30fut | discovery | 74 (63) | -2.6 | 0.492 | 175 | 0.429 | 0.524 | 5 of 8 | DISCOVERY TAPE — never evidence |
-| us30fut | graded | 0 (0) | — | — | 0 | — | — | 0 of 0 | PENDING — 0 of 30 qualifying trades |
+| us30fut | graded | 12 (9) | -2.6 | 0.333 | 10 | 0.3 | 0.556 | 1 of 1 | PENDING — 9 of 30 qualifying trades |

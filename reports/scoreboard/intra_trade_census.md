@@ -2,151 +2,151 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (prereg_intra_trade_census, register 78). MEASUREMENT BEFORE MACHINERY (the flip-gate precedent): no narrative-management recipe registers until this reports. Event classes are ANALYSIS SPLITS, not a partition. Arming split cites the ratified R-FLIPGUARD transition (+1.0×ATR(15M) OR 45 min). Floors: B-RANDOM members under the INCUMBENT variant (v1 floor; per-variant floors flagged follow-up). The flip trade exists only if BOTH legs clear — reverse-leg medians print beside their floor. FILL MODEL: PESSIMISTIC. ° = n<20. deceleration-against (register 95): the docketed divergence exit measured indicator-free — third successive new extreme in the position's direction with strictly declining leg velocity (registered swing convention, no new thresholds); measured here BEFORE any standalone hypothesis.
+Engine `c03f49951` — OBSERVATIONAL, pre-registered (prereg_intra_trade_census, register 78). MEASUREMENT BEFORE MACHINERY (the flip-gate precedent): no narrative-management recipe registers until this reports. Event classes are ANALYSIS SPLITS, not a partition. Arming split cites the ratified R-FLIPGUARD transition (+1.0×ATR(15M) OR 45 min). Floors: B-RANDOM members under the INCUMBENT variant (v1 floor; per-variant floors flagged follow-up). The flip trade exists only if BOTH legs clear — reverse-leg medians print beside their floor. FILL MODEL: PESSIMISTIC. ° = n<20. deceleration-against (register 95): the docketed divergence exit measured indicator-free — third successive new extreme in the position's direction with strictly declining leg velocity (registered swing convention, no new thresholds); measured here BEFORE any standalone hypothesis.
 
 ## uk100fut (CANONICAL)
 
 | variant | window | event | n w/ | n w/o | remaining med (pts) | w/o-hold med | floor rem med | early rem | post-arm rem | actual−exit med |
 |---|---|---|---|---|---|---|---|---|---|---|
 | R-ARM15 | backtest | absorption-against | 415 | 64 | -3.3 | -15.29 | -1.0 | -2.0 | -4.8 | -4.61 |
-| R-ARM15 | backtest | deceleration-against | 208 | 271 | -8.2 | -10.0 | -0.4 | 0.1 | -12.3 | -11.74 |
+| R-ARM15 | backtest | deceleration-against | 208 | 271 | -8.2 | -10.0 | -0.5 | 0.1 | -12.3 | -11.74 |
 | R-ARM15 | backtest | opposing-effort | 387 | 92 | -2.7 | -10.4 | 0.0 | -1.4 | -8.8 | -4.66 |
-| R-ARM15 | backtest | opposing-sentence | 277 | 202 | -4.5 | -10.96 | -1.1 | -0.8 | -5.0 | -5.43 |
+| R-ARM15 | backtest | opposing-sentence | 277 | 202 | -4.5 | -10.96 | -1.2 | -0.8 | -5.0 | -5.43 |
 | R-ARM15 | backtest | trend-flip | 433 | 46 | -4.0 | -21.82 | -1.0 | -2.8 | -7.5 | -5.91 |
-| R-ARM15 | forward | absorption-against | 2670 | 546 | -3.7 | -7.59 | -1.0 | -2.7 | -6.0 | -4.99 |
-| R-ARM15 | forward | deceleration-against | 1339 | 1877 | -6.5 | -8.14 | -0.4 | -4.0 | -6.8 | -7.62 |
-| R-ARM15 | forward | opposing-effort | 2549 | 667 | -4.1 | -5.3 | 0.0 | -2.0 | -6.0 | -5.1 |
-| R-ARM15 | forward | opposing-sentence | 1828 | 1388 | -4.0 | -7.0 | -1.1 | -3.5 | -4.75 | -5.5 |
-| R-ARM15 | forward | trend-flip | 3011 | 205 | -3.7 | -14.1 | -1.0 | -2.6 | -5.95 | -5.11 |
+| R-ARM15 | forward | absorption-against | 2882 | 657 | -3.8 | -7.0 | -1.0 | -2.7 | -6.0 | -5.08 |
+| R-ARM15 | forward | deceleration-against | 1467 | 2072 | -6.3 | -8.09 | -0.5 | -3.0 | -6.95 | -7.44 |
+| R-ARM15 | forward | opposing-effort | 2752 | 787 | -4.4 | -5.11 | 0.0 | -2.4 | -6.3 | -5.5 |
+| R-ARM15 | forward | opposing-sentence | 1983 | 1556 | -4.5 | -6.69 | -1.2 | -3.5 | -6.1 | -5.84 |
+| R-ARM15 | forward | trend-flip | 3314 | 225 | -3.7 | -13.35 | -1.0 | -2.5 | -5.7 | -5.09 |
 | R-BE | backtest | absorption-against | 338 | 59 | -3.5 | -1.3 | -1.0 | -1.8 | -9.5 | -5.3 |
-| R-BE | backtest | deceleration-against | 209 | 188 | -10.3 | -10.95 | -0.4 | -5.6 | -16.1 | -12.75 |
+| R-BE | backtest | deceleration-against | 209 | 188 | -10.3 | -10.95 | -0.5 | -5.6 | -16.1 | -12.75 |
 | R-BE | backtest | opposing-effort | 323 | 74 | -4.7 | -14.66 | 0.0 | -2.55 | -6.0 | -5.8 |
-| R-BE | backtest | opposing-sentence | 246 | 151 | -7.0 | -1.3 | -1.1 | -5.15 | -9.1 | -6.73 |
+| R-BE | backtest | opposing-sentence | 246 | 151 | -7.0 | -1.3 | -1.2 | -5.15 | -9.1 | -6.73 |
 | R-BE | backtest | trend-flip | 364 | 33 | -5.85 | -25.44 | -1.0 | -2.9 | -9.8 | -6.05 |
-| R-BE | forward | absorption-against | 2208 | 405 | -5.0 | -1.3 | -1.0 | -3.6 | -8.95 | -5.6 |
-| R-BE | forward | deceleration-against | 1237 | 1376 | -9.2 | -3.55 | -0.4 | -6.95 | -9.7 | -10.4 |
-| R-BE | forward | opposing-effort | 2128 | 485 | -5.85 | -1.3 | 0.0 | -3.2 | -9.3 | -6.61 |
-| R-BE | forward | opposing-sentence | 1605 | 1008 | -7.3 | -1.3 | -1.1 | -5.0 | -9.0 | -8.1 |
-| R-BE | forward | trend-flip | 2440 | 173 | -5.2 | -10.6 | -1.0 | -4.0 | -8.2 | -6.09 |
+| R-BE | forward | absorption-against | 2392 | 501 | -5.1 | -1.3 | -1.0 | -3.65 | -9.2 | -5.8 |
+| R-BE | forward | deceleration-against | 1355 | 1538 | -9.3 | -2.6 | -0.5 | -5.7 | -10.1 | -10.4 |
+| R-BE | forward | opposing-effort | 2308 | 585 | -5.9 | -1.3 | 0.0 | -3.3 | -9.3 | -6.65 |
+| R-BE | forward | opposing-sentence | 1749 | 1144 | -7.3 | -1.3 | -1.2 | -4.75 | -9.5 | -8.2 |
+| R-BE | forward | trend-flip | 2704 | 189 | -5.2 | -8.1 | -1.0 | -3.8 | -8.6 | -5.87 |
 | R-H1-CONFIRM | backtest | absorption-against | °7 | 1 | -19.8 | -36.85 | -1.0 | -25.2 | -19.2 | -22.28 |
 | R-H1-CONFIRM | backtest | opposing-effort | °7 | 1 | -17.0 | -36.85 | 0.0 | -17.0 | -8.85 | -12.2 |
-| R-H1-CONFIRM | backtest | opposing-sentence | °4 | 4 | -21.8 | -33.55 | -1.1 | -22.8 | -4.9 | -20.29 |
+| R-H1-CONFIRM | backtest | opposing-sentence | °4 | 4 | -21.8 | -33.55 | -1.2 | -22.8 | -4.9 | -20.29 |
 | R-H1-CONFIRM | backtest | trend-flip | °6 | 2 | -29.9 | -31.61 | -1.0 | -29.9 | None | -26.43 |
-| R-H1-CONFIRM | forward | absorption-against | 45 | 1 | -4.0 | -24.7 | -1.0 | -4.0 | -3.25 | -5.04 |
-| R-H1-CONFIRM | forward | deceleration-against | °19 | 27 | -8.2 | -4.23 | -0.4 | -2.55 | -8.2 | -10.7 |
-| R-H1-CONFIRM | forward | opposing-effort | 42 | 4 | -1.05 | -16.22 | 0.0 | -5.2 | 0.1 | -6.42 |
-| R-H1-CONFIRM | forward | opposing-sentence | 26 | 20 | -7.25 | -14.77 | -1.1 | 1.95 | -8.4 | -7.33 |
-| R-H1-CONFIRM | forward | trend-flip | 46 | 0 | -7.2 | None | -1.0 | -8.0 | -1.55 | -7.33 |
+| R-H1-CONFIRM | forward | absorption-against | 46 | 1 | -2.75 | -24.7 | -1.0 | -2.75 | -3.25 | -4.17 |
+| R-H1-CONFIRM | forward | deceleration-against | °19 | 28 | -8.2 | -3.94 | -0.5 | -2.55 | -8.2 | -10.7 |
+| R-H1-CONFIRM | forward | opposing-effort | 42 | 5 | -1.05 | -13.5 | 0.0 | -5.2 | 0.1 | -6.42 |
+| R-H1-CONFIRM | forward | opposing-sentence | 26 | 21 | -7.25 | -10.59 | -1.2 | 1.95 | -8.4 | -7.33 |
+| R-H1-CONFIRM | forward | trend-flip | 47 | 0 | -7.1 | None | -1.0 | -7.5 | -1.55 | -7.29 |
 | R-H1-DELAY10 | backtest | absorption-against | 26 | 2 | 6.8 | -19.07 | -1.0 | 7.2 | -2.1 | 5.2 |
-| R-H1-DELAY10 | backtest | deceleration-against | °12 | 16 | 14.0 | -5.89 | -0.4 | -6.35 | 22.0 | 11.82 |
+| R-H1-DELAY10 | backtest | deceleration-against | °12 | 16 | 14.0 | -5.89 | -0.5 | -6.35 | 22.0 | 11.82 |
 | R-H1-DELAY10 | backtest | opposing-effort | 25 | 3 | 6.5 | -1.3 | 0.0 | 6.5 | 0.0 | 3.44 |
-| R-H1-DELAY10 | backtest | opposing-sentence | 21 | 7 | -4.9 | -0.86 | -1.1 | 6.85 | -6.2 | -4.69 |
+| R-H1-DELAY10 | backtest | opposing-sentence | 21 | 7 | -4.9 | -0.86 | -1.2 | 6.85 | -6.2 | -4.69 |
 | R-H1-DELAY10 | backtest | trend-flip | 26 | 2 | 7.5 | -6.6 | -1.0 | -2.0 | 25.0 | 6.64 |
-| R-H1-DELAY10 | forward | absorption-against | 196 | 11 | -4.55 | -9.34 | -1.0 | -3.5 | -6.5 | -5.37 |
-| R-H1-DELAY10 | forward | deceleration-against | 82 | 125 | -3.4 | -8.0 | -0.4 | -10.75 | -3.0 | -5.54 |
-| R-H1-DELAY10 | forward | opposing-effort | 185 | 22 | -3.8 | -8.55 | 0.0 | -3.25 | -7.0 | -5.1 |
-| R-H1-DELAY10 | forward | opposing-sentence | 128 | 79 | -3.9 | -9.83 | -1.1 | 0.6 | -6.5 | -4.06 |
-| R-H1-DELAY10 | forward | trend-flip | 201 | 6 | -6.0 | -15.11 | -1.0 | -5.25 | -7.5 | -7.29 |
+| R-H1-DELAY10 | forward | absorption-against | 205 | 11 | -4.3 | -9.34 | -1.0 | -1.7 | -7.45 | -5.1 |
+| R-H1-DELAY10 | forward | deceleration-against | 88 | 128 | -3.1 | -8.55 | -0.5 | -10.5 | -2.8 | -4.81 |
+| R-H1-DELAY10 | forward | opposing-effort | 192 | 24 | -3.65 | -7.42 | 0.0 | -2.0 | -7.0 | -5.01 |
+| R-H1-DELAY10 | forward | opposing-sentence | 135 | 81 | -3.8 | -9.71 | -1.2 | 1.3 | -6.5 | -3.49 |
+| R-H1-DELAY10 | forward | trend-flip | 210 | 6 | -5.75 | -15.11 | -1.0 | -4.3 | -8.25 | -6.54 |
 | R-H1-DELAY3 | backtest | absorption-against | 27 | 2 | 7.4 | -24.52 | -1.0 | 5.55 | 33.0 | 10.32 |
-| R-H1-DELAY3 | backtest | deceleration-against | °11 | 18 | 6.5 | -2.75 | -0.4 | 6.5 | 10.95 | 3.44 |
+| R-H1-DELAY3 | backtest | deceleration-against | °11 | 18 | 6.5 | -2.75 | -0.5 | 6.5 | 10.95 | 3.44 |
 | R-H1-DELAY3 | backtest | opposing-effort | 24 | 5 | 17.25 | -5.3 | 0.0 | 21.4 | 4.6 | 18.58 |
-| R-H1-DELAY3 | backtest | opposing-sentence | 20 | 9 | 11.3 | -2.79 | -1.1 | 24.25 | 0.75 | 12.63 |
+| R-H1-DELAY3 | backtest | opposing-sentence | 20 | 9 | 11.3 | -2.79 | -1.2 | 24.25 | 0.75 | 12.63 |
 | R-H1-DELAY3 | backtest | trend-flip | 27 | 2 | 6.5 | -0.7 | -1.0 | 14.55 | -9.0 | 7.84 |
-| R-H1-DELAY3 | forward | absorption-against | 196 | 10 | -1.85 | -16.71 | -1.0 | -1.5 | -5.9 | -2.79 |
-| R-H1-DELAY3 | forward | deceleration-against | 80 | 126 | -3.65 | -7.38 | -0.4 | -11.35 | -3.35 | -5.44 |
-| R-H1-DELAY3 | forward | opposing-effort | 188 | 18 | -3.5 | -3.15 | 0.0 | -2.4 | -4.7 | -4.63 |
-| R-H1-DELAY3 | forward | opposing-sentence | 137 | 69 | -4.3 | -7.59 | -1.1 | -3.75 | -6.5 | -5.43 |
-| R-H1-DELAY3 | forward | trend-flip | 198 | 8 | -4.0 | -14.01 | -1.0 | -3.5 | -7.5 | -5.53 |
+| R-H1-DELAY3 | forward | absorption-against | 205 | 11 | -1.5 | -18.94 | -1.0 | -1.2 | -7.45 | -2.78 |
+| R-H1-DELAY3 | forward | deceleration-against | 86 | 130 | -3.1 | -7.53 | -0.5 | -6.5 | -3.1 | -4.85 |
+| R-H1-DELAY3 | forward | opposing-effort | 198 | 18 | -3.1 | -3.15 | 0.0 | -2.4 | -4.7 | -4.5 |
+| R-H1-DELAY3 | forward | opposing-sentence | 145 | 71 | -4.3 | -7.3 | -1.2 | -4.0 | -6.5 | -5.43 |
+| R-H1-DELAY3 | forward | trend-flip | 207 | 9 | -4.0 | -18.21 | -1.0 | -3.4 | -7.5 | -5.5 |
 | R-H1-KNIFE | backtest | absorption-against | 33 | 11 | 0.0 | -2.1 | -1.0 | 0.0 | 7.8 | -1.3 |
-| R-H1-KNIFE | backtest | deceleration-against | °6 | 38 | -6.15 | -1.85 | -0.4 | -15.65 | 12.6 | -7.54 |
+| R-H1-KNIFE | backtest | deceleration-against | °6 | 38 | -6.15 | -1.85 | -0.5 | -15.65 | 12.6 | -7.54 |
 | R-H1-KNIFE | backtest | opposing-effort | 29 | 15 | -3.7 | -0.5 | 0.0 | -2.6 | -10.0 | -5.0 |
-| R-H1-KNIFE | backtest | opposing-sentence | 20 | 24 | -3.75 | -1.3 | -1.1 | -4.7 | 20.05 | -5.05 |
+| R-H1-KNIFE | backtest | opposing-sentence | 20 | 24 | -3.75 | -1.3 | -1.2 | -4.7 | 20.05 | -5.05 |
 | R-H1-KNIFE | backtest | trend-flip | 38 | 6 | 0.0 | -3.3 | -1.0 | 0.0 | 7.8 | -1.3 |
-| R-H1-KNIFE | forward | absorption-against | 299 | 63 | -1.2 | -1.0 | -1.0 | -1.0 | -5.1 | -2.5 |
-| R-H1-KNIFE | forward | deceleration-against | 42 | 320 | -5.5 | -2.45 | -0.4 | -11.35 | -4.4 | -6.86 |
-| R-H1-KNIFE | forward | opposing-effort | 278 | 84 | -1.5 | -0.8 | 0.0 | -1.5 | -3.9 | -2.85 |
-| R-H1-KNIFE | forward | opposing-sentence | 164 | 198 | -1.6 | -1.65 | -1.1 | -1.5 | -1.7 | -2.95 |
-| R-H1-KNIFE | forward | trend-flip | 345 | 17 | 0.0 | -3.5 | -1.0 | 0.0 | -5.5 | -1.3 |
+| R-H1-KNIFE | forward | absorption-against | 309 | 66 | -1.2 | -0.8 | -1.0 | -1.0 | -5.1 | -2.46 |
+| R-H1-KNIFE | forward | deceleration-against | 48 | 327 | -5.5 | -2.4 | -0.5 | -8.75 | -4.4 | -6.86 |
+| R-H1-KNIFE | forward | opposing-effort | 290 | 85 | -1.5 | -0.8 | 0.0 | -1.5 | -4.6 | -3.0 |
+| R-H1-KNIFE | forward | opposing-sentence | 173 | 202 | -1.6 | -1.6 | -1.2 | -1.5 | -1.7 | -3.0 |
+| R-H1-KNIFE | forward | trend-flip | 357 | 18 | 0.0 | -3.27 | -1.0 | 0.0 | -4.6 | -1.3 |
 | R-H1-OWNCURVE | backtest | absorption-against | °19 | 0 | -16.6 | None | -1.0 | -17.95 | 55.8 | -18.68 |
-| R-H1-OWNCURVE | backtest | deceleration-against | °12 | 7 | -1.6 | -26.8 | -0.4 | 11.75 | -1.6 | -2.78 |
+| R-H1-OWNCURVE | backtest | deceleration-against | °12 | 7 | -1.6 | -26.8 | -0.5 | 11.75 | -1.6 | -2.78 |
 | R-H1-OWNCURVE | backtest | opposing-effort | °19 | 0 | -24.0 | None | 0.0 | -18.9 | -24.0 | -26.08 |
-| R-H1-OWNCURVE | backtest | opposing-sentence | °17 | 2 | -15.9 | -30.09 | -1.1 | -17.3 | 21.85 | -17.25 |
+| R-H1-OWNCURVE | backtest | opposing-sentence | °17 | 2 | -15.9 | -30.09 | -1.2 | -17.3 | 21.85 | -17.25 |
 | R-H1-OWNCURVE | backtest | trend-flip | °18 | 1 | -17.55 | -27.4 | -1.0 | -14.5 | -23.0 | -18.72 |
-| R-H1-OWNCURVE | forward | absorption-against | 143 | 6 | -16.2 | -22.73 | -1.0 | -16.7 | -14.85 | -17.74 |
-| R-H1-OWNCURVE | forward | deceleration-against | 73 | 76 | -13.0 | -22.18 | -0.4 | -12.5 | -13.4 | -15.24 |
-| R-H1-OWNCURVE | forward | opposing-effort | 142 | 7 | -15.85 | -9.64 | 0.0 | -15.3 | -19.2 | -17.49 |
-| R-H1-OWNCURVE | forward | opposing-sentence | 114 | 35 | -16.1 | -22.4 | -1.1 | -16.5 | -15.0 | -17.07 |
-| R-H1-OWNCURVE | forward | trend-flip | 141 | 8 | -15.2 | -24.18 | -1.0 | -15.1 | -15.25 | -16.08 |
+| R-H1-OWNCURVE | forward | absorption-against | 151 | 6 | -17.7 | -22.73 | -1.0 | -17.6 | -22.0 | -18.39 |
+| R-H1-OWNCURVE | forward | deceleration-against | 78 | 79 | -14.4 | -22.4 | -0.5 | -13.0 | -15.25 | -16.54 |
+| R-H1-OWNCURVE | forward | opposing-effort | 150 | 7 | -16.15 | -9.64 | 0.0 | -15.4 | -20.45 | -17.88 |
+| R-H1-OWNCURVE | forward | opposing-sentence | 121 | 36 | -16.2 | -22.05 | -1.2 | -16.6 | -15.2 | -17.97 |
+| R-H1-OWNCURVE | forward | trend-flip | 149 | 8 | -15.3 | -24.18 | -1.0 | -15.25 | -15.3 | -17.1 |
 | R-NEXIT-EARLY | backtest | absorption-against | 379 | 1020 | 0.0 | -1.8 | -1.0 | 0.0 | -6.5 | -1.3 |
-| R-NEXIT-EARLY | backtest | deceleration-against | 78 | 1321 | -4.15 | -1.8 | -0.4 | -0.4 | -7.75 | -5.45 |
+| R-NEXIT-EARLY | backtest | deceleration-against | 78 | 1321 | -4.15 | -1.8 | -0.5 | -0.4 | -7.75 | -5.45 |
 | R-NEXIT-EARLY | backtest | opposing-effort | 321 | 1078 | 0.0 | -1.3 | 0.0 | 0.0 | -8.8 | -1.3 |
-| R-NEXIT-EARLY | backtest | opposing-sentence | 140 | 1259 | 0.0 | -1.9 | -1.1 | 0.0 | -2.8 | -1.3 |
+| R-NEXIT-EARLY | backtest | opposing-sentence | 140 | 1259 | 0.0 | -1.9 | -1.2 | 0.0 | -2.8 | -1.3 |
 | R-NEXIT-EARLY | backtest | trend-flip | 350 | 1049 | -0.5 | -1.6 | -1.0 | 0.0 | -11.0 | -1.8 |
-| R-NEXIT-EARLY | forward | absorption-against | 2829 | 7796 | 0.0 | -1.6 | -1.0 | 0.0 | -2.1 | -1.3 |
-| R-NEXIT-EARLY | forward | deceleration-against | 425 | 10200 | -1.5 | -1.5 | -0.4 | 0.0 | -4.0 | -2.95 |
-| R-NEXIT-EARLY | forward | opposing-effort | 2067 | 8558 | 0.0 | -1.3 | 0.0 | 0.0 | -4.2 | -1.3 |
-| R-NEXIT-EARLY | forward | opposing-sentence | 989 | 9636 | 0.0 | -1.6 | -1.1 | 0.0 | -3.0 | -1.3 |
-| R-NEXIT-EARLY | forward | trend-flip | 1989 | 8636 | -0.5 | -1.4 | -1.0 | 0.0 | -5.2 | -1.8 |
+| R-NEXIT-EARLY | forward | absorption-against | 3035 | 8570 | 0.0 | -1.6 | -1.0 | 0.0 | -3.45 | -1.3 |
+| R-NEXIT-EARLY | forward | deceleration-against | 493 | 11112 | -1.8 | -1.5 | -0.5 | -0.3 | -4.0 | -3.1 |
+| R-NEXIT-EARLY | forward | opposing-effort | 2271 | 9334 | 0.0 | -1.3 | 0.0 | 0.0 | -4.5 | -1.3 |
+| R-NEXIT-EARLY | forward | opposing-sentence | 1077 | 10528 | 0.0 | -1.6 | -1.2 | 0.0 | -4.7 | -1.3 |
+| R-NEXIT-EARLY | forward | trend-flip | 2248 | 9357 | -0.5 | -1.4 | -1.0 | 0.0 | -5.1 | -1.8 |
 | R-NEXIT-FULL | backtest | absorption-against | 375 | 1125 | 0.0 | -1.6 | -1.0 | 0.0 | -0.2 | -1.3 |
-| R-NEXIT-FULL | backtest | deceleration-against | 60 | 1440 | -0.8 | -1.5 | -0.4 | -0.8 | 0.25 | -2.1 |
+| R-NEXIT-FULL | backtest | deceleration-against | 60 | 1440 | -0.8 | -1.5 | -0.5 | -0.8 | 0.25 | -2.1 |
 | R-NEXIT-FULL | backtest | opposing-effort | 294 | 1206 | 0.0 | -1.0 | 0.0 | 0.0 | 0.0 | -1.3 |
-| R-NEXIT-FULL | backtest | opposing-sentence | 107 | 1393 | 0.0 | -1.6 | -1.1 | 0.0 | -1.1 | -1.3 |
+| R-NEXIT-FULL | backtest | opposing-sentence | 107 | 1393 | 0.0 | -1.6 | -1.2 | 0.0 | -1.1 | -1.3 |
 | R-NEXIT-FULL | backtest | trend-flip | 359 | 1141 | 0.0 | -1.4 | -1.0 | 0.0 | -4.1 | -1.3 |
-| R-NEXIT-FULL | forward | absorption-against | 2848 | 8386 | 0.0 | -1.5 | -1.0 | 0.0 | 0.0 | -1.3 |
-| R-NEXIT-FULL | forward | deceleration-against | 342 | 10892 | 0.0 | -1.3 | -0.4 | 0.0 | 0.3 | -1.3 |
-| R-NEXIT-FULL | forward | opposing-effort | 1976 | 9258 | 0.0 | -1.1 | 0.0 | 0.0 | 0.0 | -1.3 |
-| R-NEXIT-FULL | forward | opposing-sentence | 890 | 10344 | 0.0 | -1.5 | -1.1 | 0.0 | 0.0 | -1.3 |
-| R-NEXIT-FULL | forward | trend-flip | 2010 | 9224 | 0.0 | -1.3 | -1.0 | 0.0 | 0.0 | -1.3 |
+| R-NEXIT-FULL | forward | absorption-against | 3042 | 9229 | 0.0 | -1.5 | -1.0 | 0.0 | 0.0 | -1.3 |
+| R-NEXIT-FULL | forward | deceleration-against | 397 | 11874 | 0.2 | -1.3 | -0.5 | 0.0 | 0.7 | -1.1 |
+| R-NEXIT-FULL | forward | opposing-effort | 2158 | 10113 | 0.0 | -1.1 | 0.0 | 0.0 | 0.0 | -1.3 |
+| R-NEXIT-FULL | forward | opposing-sentence | 957 | 11314 | 0.0 | -1.5 | -1.2 | 0.0 | 0.0 | -1.3 |
+| R-NEXIT-FULL | forward | trend-flip | 2277 | 9994 | 0.0 | -1.3 | -1.0 | 0.0 | 0.0 | -1.3 |
 | R-NEXIT-SENT | backtest | absorption-against | 585 | 293 | 0.0 | -2.3 | -1.0 | 0.0 | 0.0 | -1.3 |
-| R-NEXIT-SENT | backtest | deceleration-against | 162 | 716 | -4.5 | -1.8 | -0.4 | 1.0 | -6.4 | -2.97 |
+| R-NEXIT-SENT | backtest | deceleration-against | 162 | 716 | -4.5 | -1.8 | -0.5 | 1.0 | -6.4 | -2.97 |
 | R-NEXIT-SENT | backtest | opposing-effort | 597 | 281 | 0.0 | -1.16 | 0.0 | 0.3 | -2.7 | -1.3 |
-| R-NEXIT-SENT | backtest | opposing-sentence | 518 | 360 | 0.0 | -3.54 | -1.1 | 0.0 | 0.0 | -1.3 |
+| R-NEXIT-SENT | backtest | opposing-sentence | 518 | 360 | 0.0 | -3.54 | -1.2 | 0.0 | 0.0 | -1.3 |
 | R-NEXIT-SENT | backtest | trend-flip | 527 | 351 | 0.0 | -1.3 | -1.0 | 0.1 | -3.8 | -1.4 |
-| R-NEXIT-SENT | forward | absorption-against | 4365 | 2164 | 0.0 | -1.1 | -1.0 | 0.0 | -0.5 | -1.3 |
-| R-NEXIT-SENT | forward | deceleration-against | 1010 | 5519 | -2.6 | -1.5 | -0.4 | -0.8 | -3.8 | -4.0 |
-| R-NEXIT-SENT | forward | opposing-effort | 4374 | 2155 | 0.0 | 0.2 | 0.0 | 0.0 | -2.8 | -1.3 |
-| R-NEXIT-SENT | forward | opposing-sentence | 3869 | 2660 | 0.0 | -2.6 | -1.1 | 0.0 | 0.0 | -1.3 |
-| R-NEXIT-SENT | forward | trend-flip | 3795 | 2734 | -0.7 | -0.8 | -1.0 | -0.3 | -3.0 | -2.0 |
+| R-NEXIT-SENT | forward | absorption-against | 4700 | 2449 | 0.0 | -1.3 | -1.0 | 0.0 | -0.3 | -1.3 |
+| R-NEXIT-SENT | forward | deceleration-against | 1107 | 6042 | -2.5 | -1.5 | -0.5 | -0.6 | -3.8 | -3.9 |
+| R-NEXIT-SENT | forward | opposing-effort | 4746 | 2403 | 0.0 | 0.2 | 0.0 | 0.0 | -2.5 | -1.3 |
+| R-NEXIT-SENT | forward | opposing-sentence | 4197 | 2952 | 0.0 | -2.66 | -1.2 | 0.0 | 0.0 | -1.3 |
+| R-NEXIT-SENT | forward | trend-flip | 4130 | 3019 | -0.7 | -0.8 | -1.0 | -0.3 | -3.1 | -1.95 |
 | R-NOTRAIL | backtest | absorption-against | 272 | 30 | -19.15 | -26.32 | -1.0 | -22.4 | -11.45 | -20.77 |
-| R-NOTRAIL | backtest | deceleration-against | 190 | 112 | -22.0 | -28.27 | -0.4 | -31.1 | -21.8 | -23.57 |
+| R-NOTRAIL | backtest | deceleration-against | 190 | 112 | -22.0 | -28.27 | -0.5 | -31.1 | -21.8 | -23.57 |
 | R-NOTRAIL | backtest | opposing-effort | 260 | 42 | -22.3 | -24.24 | 0.0 | -23.4 | -17.6 | -23.29 |
-| R-NOTRAIL | backtest | opposing-sentence | 215 | 87 | -18.7 | -26.0 | -1.1 | -21.7 | -13.75 | -17.91 |
+| R-NOTRAIL | backtest | opposing-sentence | 215 | 87 | -18.7 | -26.0 | -1.2 | -21.7 | -13.75 | -17.91 |
 | R-NOTRAIL | backtest | trend-flip | 288 | 14 | -19.45 | -28.7 | -1.0 | -20.7 | -16.0 | -19.56 |
-| R-NOTRAIL | forward | absorption-against | 1717 | 221 | -15.3 | -15.59 | -1.0 | -15.55 | -12.4 | -16.59 |
-| R-NOTRAIL | forward | deceleration-against | 1160 | 778 | -13.1 | -19.96 | -0.4 | -17.4 | -11.5 | -14.29 |
-| R-NOTRAIL | forward | opposing-effort | 1665 | 273 | -15.4 | -14.0 | 0.0 | -14.7 | -16.7 | -16.8 |
-| R-NOTRAIL | forward | opposing-sentence | 1330 | 608 | -13.7 | -17.7 | -1.1 | -16.6 | -13.0 | -15.09 |
-| R-NOTRAIL | forward | trend-flip | 1850 | 88 | -13.85 | -17.7 | -1.0 | -14.0 | -13.5 | -15.17 |
+| R-NOTRAIL | forward | absorption-against | 1865 | 276 | -15.5 | -16.59 | -1.0 | -15.6 | -14.35 | -16.89 |
+| R-NOTRAIL | forward | deceleration-against | 1271 | 870 | -13.1 | -20.05 | -0.5 | -17.0 | -11.7 | -14.2 |
+| R-NOTRAIL | forward | opposing-effort | 1813 | 328 | -15.3 | -13.96 | 0.0 | -14.75 | -15.8 | -16.75 |
+| R-NOTRAIL | forward | opposing-sentence | 1457 | 684 | -14.1 | -17.68 | -1.2 | -16.0 | -13.5 | -15.62 |
+| R-NOTRAIL | forward | trend-flip | 2045 | 96 | -13.6 | -17.7 | -1.0 | -13.5 | -14.8 | -15.11 |
 | R-OP2 | backtest | absorption-against | 462 | 934 | -1.05 | -3.75 | -1.0 | -1.3 | -0.7 | -2.81 |
-| R-OP2 | backtest | deceleration-against | 64 | 1332 | -0.45 | -3.25 | -0.4 | 0.0 | -3.3 | -2.59 |
+| R-OP2 | backtest | deceleration-against | 64 | 1332 | -0.45 | -3.25 | -0.5 | 0.0 | -3.3 | -2.59 |
 | R-OP2 | backtest | opposing-effort | 512 | 884 | -0.5 | -3.29 | 0.0 | -0.5 | 0.0 | -2.66 |
-| R-OP2 | backtest | opposing-sentence | 213 | 1183 | -1.8 | -3.26 | -1.1 | -1.7 | -4.0 | -3.82 |
+| R-OP2 | backtest | opposing-sentence | 213 | 1183 | -1.8 | -3.26 | -1.2 | -1.7 | -4.0 | -3.82 |
 | R-OP2 | backtest | trend-flip | 349 | 1047 | -1.0 | -3.67 | -1.0 | -1.0 | 0.0 | -2.64 |
-| R-OP2 | forward | absorption-against | 4047 | 6162 | -1.0 | -3.27 | -1.0 | -1.0 | -1.5 | -2.71 |
-| R-OP2 | forward | deceleration-against | 465 | 9744 | -0.3 | -2.85 | -0.4 | -0.3 | -0.6 | -2.18 |
-| R-OP2 | forward | opposing-effort | 3986 | 6223 | -0.2 | -2.97 | 0.0 | -0.2 | 0.0 | -2.12 |
-| R-OP2 | forward | opposing-sentence | 1762 | 8447 | -1.0 | -2.97 | -1.1 | -1.0 | -1.2 | -2.81 |
-| R-OP2 | forward | trend-flip | 2600 | 7609 | -1.0 | -3.12 | -1.0 | -1.0 | -0.6 | -2.54 |
+| R-OP2 | forward | absorption-against | 4325 | 6940 | -1.0 | -3.25 | -1.0 | -1.0 | -1.4 | -2.71 |
+| R-OP2 | forward | deceleration-against | 515 | 10750 | -0.5 | -2.86 | -0.5 | -0.15 | -0.8 | -2.19 |
+| R-OP2 | forward | opposing-effort | 4345 | 6920 | -0.2 | -2.93 | 0.0 | -0.2 | 0.0 | -2.13 |
+| R-OP2 | forward | opposing-sentence | 1926 | 9339 | -1.1 | -2.96 | -1.2 | -1.1 | -1.2 | -2.87 |
+| R-OP2 | forward | trend-flip | 2841 | 8424 | -1.0 | -3.12 | -1.0 | -1.0 | -0.5 | -2.52 |
 | R-SCALP-H6-REF | backtest | absorption-against | 23 | 20 | 9.3 | 4.36 | -1.0 | 10.25 | 0.0 | 6.79 |
-| R-SCALP-H6-REF | backtest | deceleration-against | °3 | 40 | 9.9 | 4.36 | -0.4 | 18.0 | 5.2 | 9.39 |
+| R-SCALP-H6-REF | backtest | deceleration-against | °3 | 40 | 9.9 | 4.36 | -0.5 | 18.0 | 5.2 | 9.39 |
 | R-SCALP-H6-REF | backtest | opposing-effort | °19 | 24 | 10.5 | 4.36 | 0.0 | 12.5 | 0.2 | 9.1 |
-| R-SCALP-H6-REF | backtest | opposing-sentence | °12 | 31 | 12.0 | 4.23 | -1.1 | 15.0 | 2.2 | 9.57 |
+| R-SCALP-H6-REF | backtest | opposing-sentence | °12 | 31 | 12.0 | 4.23 | -1.2 | 15.0 | 2.2 | 9.57 |
 | R-SCALP-H6-REF | backtest | trend-flip | 20 | 23 | 11.1 | 4.23 | -1.0 | 11.1 | 17.8 | 9.79 |
-| R-SCALP-H6-REF | forward | absorption-against | 136 | 238 | 4.15 | 3.61 | -1.0 | 4.0 | 9.9 | 2.47 |
-| R-SCALP-H6-REF | forward | deceleration-against | °18 | 356 | 7.3 | 3.6 | -0.4 | 4.15 | 10.8 | 4.87 |
-| R-SCALP-H6-REF | forward | opposing-effort | 105 | 269 | 6.3 | 3.59 | 0.0 | 6.2 | 6.5 | 5.1 |
-| R-SCALP-H6-REF | forward | opposing-sentence | 63 | 311 | 2.0 | 3.59 | -1.1 | 4.3 | -3.9 | 0.87 |
-| R-SCALP-H6-REF | forward | trend-flip | 165 | 209 | 6.3 | 3.5 | -1.0 | 6.5 | -0.65 | 4.05 |
+| R-SCALP-H6-REF | forward | absorption-against | 151 | 259 | 4.5 | 3.61 | -1.0 | 4.5 | 12.0 | 2.78 |
+| R-SCALP-H6-REF | forward | deceleration-against | °19 | 391 | 8.5 | 3.63 | -0.5 | 4.3 | 10.8 | 4.2 |
+| R-SCALP-H6-REF | forward | opposing-effort | 115 | 295 | 6.5 | 3.59 | 0.0 | 6.3 | 6.95 | 5.4 |
+| R-SCALP-H6-REF | forward | opposing-sentence | 71 | 339 | 3.0 | 3.59 | -1.2 | 4.3 | -2.5 | 1.75 |
+| R-SCALP-H6-REF | forward | trend-flip | 181 | 229 | 6.5 | 3.59 | -1.0 | 6.5 | -0.65 | 4.21 |
 | R-SCALP-H6 | backtest | absorption-against | 21 | 24 | 6.0 | 4.23 | -1.0 | 6.8 | 0.0 | 3.95 |
-| R-SCALP-H6 | backtest | deceleration-against | °2 | 43 | 8.75 | 4.55 | -0.4 | 17.0 | 0.5 | 7.29 |
+| R-SCALP-H6 | backtest | deceleration-against | °2 | 43 | 8.75 | 4.55 | -0.5 | 17.0 | 0.5 | 7.29 |
 | R-SCALP-H6 | backtest | opposing-effort | °19 | 26 | 9.4 | 4.56 | 0.0 | 9.3 | 21.7 | 8.05 |
-| R-SCALP-H6 | backtest | opposing-sentence | °13 | 32 | 9.3 | 3.98 | -1.1 | 9.3 | None | 7.25 |
+| R-SCALP-H6 | backtest | opposing-sentence | °13 | 32 | 9.3 | 3.98 | -1.2 | 9.3 | None | 7.25 |
 | R-SCALP-H6 | backtest | trend-flip | °19 | 26 | 8.0 | 4.23 | -1.0 | 6.3 | 31.9 | 8.08 |
-| R-SCALP-H6 | forward | absorption-against | 124 | 254 | 5.4 | 3.69 | -1.0 | 5.5 | -7.5 | 3.35 |
-| R-SCALP-H6 | forward | deceleration-against | °16 | 362 | 9.9 | 3.61 | -0.4 | 6.9 | 10.65 | 6.37 |
-| R-SCALP-H6 | forward | opposing-effort | 101 | 277 | 7.2 | 3.59 | 0.0 | 7.35 | 3.7 | 4.7 |
-| R-SCALP-H6 | forward | opposing-sentence | 71 | 307 | 4.3 | 3.59 | -1.1 | 5.15 | 0.0 | 2.2 |
-| R-SCALP-H6 | forward | trend-flip | 159 | 219 | 5.8 | 3.61 | -1.0 | 5.8 | 10.5 | 3.69 |
+| R-SCALP-H6 | forward | absorption-against | 141 | 277 | 5.2 | 3.7 | -1.0 | 5.2 | 4.8 | 3.22 |
+| R-SCALP-H6 | forward | deceleration-against | °16 | 402 | 9.9 | 3.65 | -0.5 | 6.9 | 10.65 | 6.37 |
+| R-SCALP-H6 | forward | opposing-effort | 114 | 304 | 7.0 | 3.61 | 0.0 | 7.0 | 5.55 | 4.82 |
+| R-SCALP-H6 | forward | opposing-sentence | 84 | 334 | 4.4 | 3.61 | -1.2 | 5.15 | 0.0 | 2.94 |
+| R-SCALP-H6 | forward | trend-flip | 175 | 243 | 5.8 | 3.65 | -1.0 | 5.75 | 10.5 | 3.56 |
 
 | window | event | reverse n | reverse med pts | floor med pts |
 |---|---|---|---|---|
@@ -155,11 +155,11 @@ Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (prereg_intra_trade_census,
 | backtest | opposing-effort | 199 | -3.04 | -2.65 |
 | backtest | opposing-sentence | 86 | -2.24 | -2.65 |
 | backtest | trend-flip | 192 | -2.91 | -2.65 |
-| forward | absorption-against | 1804 | -2.94 | -2.65 |
-| forward | deceleration-against | 261 | -2.68 | -2.65 |
-| forward | opposing-effort | 1574 | -2.83 | -2.65 |
-| forward | opposing-sentence | 708 | -2.86 | -2.65 |
-| forward | trend-flip | 1373 | -2.79 | -2.65 |
+| forward | absorption-against | 1921 | -2.95 | -2.65 |
+| forward | deceleration-against | 290 | -2.68 | -2.65 |
+| forward | opposing-effort | 1702 | -2.83 | -2.65 |
+| forward | opposing-sentence | 768 | -2.87 | -2.65 |
+| forward | trend-flip | 1523 | -2.82 | -2.65 |
 
 ## ger40fut (CANONICAL)
 
@@ -168,463 +168,463 @@ Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (prereg_intra_trade_census,
 | R-ARM15 | backtest | absorption-against | 235 | 40 | -0.7 | -6.17 | -2.5 | 9.05 | -20.6 | -3.2 |
 | R-ARM15 | backtest | deceleration-against | 111 | 164 | -12.9 | -8.92 | -2.5 | -24.65 | -12.9 | -24.44 |
 | R-ARM15 | backtest | opposing-effort | 223 | 52 | -2.0 | -3.35 | 0.0 | 2.15 | -7.5 | -2.11 |
-| R-ARM15 | backtest | opposing-sentence | 174 | 101 | -8.2 | -5.74 | -1.9 | -1.3 | -15.3 | -12.14 |
+| R-ARM15 | backtest | opposing-sentence | 174 | 101 | -8.2 | -5.74 | -1.6 | -1.3 | -15.3 | -12.14 |
 | R-ARM15 | backtest | trend-flip | 260 | 15 | 3.25 | -22.74 | -2.1 | 1.9 | 6.9 | -1.84 |
-| R-ARM15 | forward | absorption-against | 2695 | 653 | -13.5 | -17.61 | -2.5 | -12.4 | -16.65 | -15.25 |
-| R-ARM15 | forward | deceleration-against | 1472 | 1876 | -13.9 | -26.13 | -2.5 | -6.1 | -14.9 | -14.96 |
-| R-ARM15 | forward | opposing-effort | 2597 | 751 | -14.5 | -14.14 | 0.0 | -13.1 | -16.0 | -15.26 |
-| R-ARM15 | forward | opposing-sentence | 1969 | 1379 | -15.6 | -13.11 | -1.9 | -14.5 | -16.7 | -16.64 |
-| R-ARM15 | forward | trend-flip | 3175 | 173 | -10.4 | -37.45 | -2.1 | -9.45 | -14.3 | -11.97 |
+| R-ARM15 | forward | absorption-against | 2943 | 776 | -14.6 | -18.09 | -2.5 | -13.0 | -17.6 | -16.01 |
+| R-ARM15 | forward | deceleration-against | 1615 | 2104 | -14.5 | -26.47 | -2.5 | -5.5 | -16.2 | -16.0 |
+| R-ARM15 | forward | opposing-effort | 2835 | 884 | -15.5 | -15.45 | 0.0 | -14.4 | -17.0 | -16.6 |
+| R-ARM15 | forward | opposing-sentence | 2171 | 1548 | -16.2 | -13.36 | -1.6 | -15.55 | -16.6 | -17.48 |
+| R-ARM15 | forward | trend-flip | 3524 | 195 | -10.8 | -38.7 | -2.1 | -10.0 | -15.55 | -12.86 |
 | R-BE | backtest | absorption-against | 194 | 28 | -9.35 | -1.5 | -2.5 | -6.05 | -28.8 | -12.1 |
 | R-BE | backtest | deceleration-against | 94 | 128 | -36.35 | -1.5 | -2.5 | -33.8 | -43.7 | -37.3 |
 | R-BE | backtest | opposing-effort | 182 | 40 | -7.05 | -1.5 | 0.0 | -6.2 | -19.7 | -11.45 |
-| R-BE | backtest | opposing-sentence | 153 | 69 | -18.3 | -1.5 | -1.9 | -11.4 | -32.3 | -19.8 |
+| R-BE | backtest | opposing-sentence | 153 | 69 | -18.3 | -1.5 | -1.6 | -11.4 | -32.3 | -19.8 |
 | R-BE | backtest | trend-flip | 209 | 13 | -10.5 | -36.4 | -2.1 | -8.2 | -28.1 | -12.4 |
-| R-BE | forward | absorption-against | 2195 | 447 | -12.7 | -1.5 | -2.5 | -9.2 | -19.3 | -13.5 |
-| R-BE | forward | deceleration-against | 1340 | 1302 | -19.9 | -29.76 | -2.5 | -12.1 | -22.05 | -21.45 |
-| R-BE | forward | opposing-effort | 2160 | 482 | -14.1 | -1.5 | 0.0 | -9.4 | -18.25 | -16.0 |
-| R-BE | forward | opposing-sentence | 1719 | 923 | -16.0 | -1.5 | -1.9 | -10.5 | -21.0 | -16.9 |
-| R-BE | forward | trend-flip | 2512 | 130 | -12.1 | -31.03 | -2.1 | -7.25 | -25.15 | -13.25 |
+| R-BE | forward | absorption-against | 2390 | 526 | -13.8 | -1.5 | -2.5 | -10.2 | -20.8 | -15.1 |
+| R-BE | forward | deceleration-against | 1480 | 1436 | -20.5 | -29.5 | -2.5 | -10.1 | -23.5 | -22.8 |
+| R-BE | forward | opposing-effort | 2355 | 561 | -15.2 | -1.5 | 0.0 | -9.55 | -19.7 | -17.0 |
+| R-BE | forward | opposing-sentence | 1889 | 1027 | -17.3 | -1.5 | -1.6 | -11.3 | -22.05 | -18.2 |
+| R-BE | forward | trend-flip | 2765 | 151 | -12.4 | -27.91 | -2.1 | -7.65 | -25.3 | -13.66 |
 | R-H1-CONFIRM | backtest | absorption-against | °6 | 0 | -5.8 | None | -2.5 | -29.0 | 32.9 | -10.98 |
 | R-H1-CONFIRM | backtest | deceleration-against | °2 | 4 | -9.1 | -96.94 | -2.5 | None | -9.1 | -19.09 |
 | R-H1-CONFIRM | backtest | opposing-effort | °6 | 0 | -21.7 | None | 0.0 | -77.8 | 15.05 | -23.81 |
-| R-H1-CONFIRM | backtest | opposing-sentence | °3 | 3 | -8.8 | 42.13 | -1.9 | -135.1 | -4.4 | -15.41 |
+| R-H1-CONFIRM | backtest | opposing-sentence | °3 | 3 | -8.8 | 42.13 | -1.6 | -135.1 | -4.4 | -15.41 |
 | R-H1-CONFIRM | backtest | trend-flip | °6 | 0 | -28.4 | None | -2.1 | -87.15 | 8.35 | -30.37 |
-| R-H1-CONFIRM | forward | absorption-against | 40 | 1 | 0.15 | -7.27 | -2.5 | 6.2 | -7.8 | 1.59 |
-| R-H1-CONFIRM | forward | deceleration-against | °17 | 24 | -7.0 | -15.39 | -2.5 | -5.4 | -7.45 | -2.05 |
-| R-H1-CONFIRM | forward | opposing-effort | 40 | 1 | -0.65 | -7.27 | 0.0 | 2.0 | -9.9 | -1.75 |
-| R-H1-CONFIRM | forward | opposing-sentence | 27 | 14 | -0.3 | -19.24 | -1.9 | -0.4 | 9.7 | -2.1 |
-| R-H1-CONFIRM | forward | trend-flip | 41 | 0 | -0.5 | None | -2.1 | 2.9 | -7.35 | -2.64 |
+| R-H1-CONFIRM | forward | absorption-against | 41 | 1 | -5.2 | -7.27 | -2.5 | 5.85 | -7.8 | -0.47 |
+| R-H1-CONFIRM | forward | deceleration-against | °17 | 25 | -7.0 | -19.13 | -2.5 | -5.4 | -7.45 | -2.05 |
+| R-H1-CONFIRM | forward | opposing-effort | 41 | 1 | -0.7 | -7.27 | 0.0 | 0.7 | -9.9 | -2.5 |
+| R-H1-CONFIRM | forward | opposing-sentence | 28 | 14 | -0.35 | -19.24 | -1.6 | -1.55 | 9.7 | -2.17 |
+| R-H1-CONFIRM | forward | trend-flip | 42 | 0 | -1.4 | None | -2.1 | 2.7 | -7.35 | -2.82 |
 | R-H1-DELAY10 | backtest | absorption-against | °12 | 0 | -3.1 | None | -2.5 | -3.1 | None | -1.34 |
 | R-H1-DELAY10 | backtest | deceleration-against | °5 | 7 | -12.6 | -64.8 | -2.5 | 265.7 | -14.25 | -12.1 |
 | R-H1-DELAY10 | backtest | opposing-effort | °12 | 0 | -26.4 | None | 0.0 | -41.0 | -10.6 | -23.88 |
-| R-H1-DELAY10 | backtest | opposing-sentence | °11 | 1 | 0.0 | 59.71 | -1.9 | -46.5 | 0.85 | 2.2 |
+| R-H1-DELAY10 | backtest | opposing-sentence | °11 | 1 | 0.0 | 59.71 | -1.6 | -46.5 | 0.85 | 2.2 |
 | R-H1-DELAY10 | backtest | trend-flip | °11 | 1 | -4.8 | -118.2 | -2.1 | -21.9 | 80.5 | -5.79 |
-| R-H1-DELAY10 | forward | absorption-against | 185 | 19 | -8.1 | -7.87 | -2.5 | -0.2 | -21.25 | -9.89 |
-| R-H1-DELAY10 | forward | deceleration-against | 95 | 109 | -5.7 | -20.75 | -2.5 | 40.25 | -13.6 | -6.55 |
-| R-H1-DELAY10 | forward | opposing-effort | 177 | 27 | -9.1 | 2.7 | 0.0 | -0.5 | -21.1 | -10.06 |
-| R-H1-DELAY10 | forward | opposing-sentence | 137 | 67 | -5.4 | -8.87 | -1.9 | -9.7 | -2.1 | -8.13 |
-| R-H1-DELAY10 | forward | trend-flip | 199 | 5 | -6.9 | -30.73 | -2.1 | -0.5 | -14.05 | -9.6 |
+| R-H1-DELAY10 | forward | absorption-against | 197 | 21 | -9.8 | -13.48 | -2.5 | -1.5 | -22.0 | -10.9 |
+| R-H1-DELAY10 | forward | deceleration-against | 104 | 114 | -9.55 | -23.55 | -2.5 | 42.7 | -16.5 | -10.63 |
+| R-H1-DELAY10 | forward | opposing-effort | 190 | 28 | -10.05 | -2.58 | 0.0 | -4.0 | -21.1 | -10.85 |
+| R-H1-DELAY10 | forward | opposing-sentence | 147 | 71 | -13.0 | -8.87 | -1.6 | -16.9 | -7.5 | -14.51 |
+| R-H1-DELAY10 | forward | trend-flip | 213 | 5 | -7.8 | -30.73 | -2.1 | -2.65 | -14.0 | -13.6 |
 | R-H1-DELAY3 | backtest | absorption-against | °14 | 0 | 8.2 | None | -2.5 | 8.2 | None | 5.21 |
 | R-H1-DELAY3 | backtest | deceleration-against | °4 | 10 | 71.85 | -17.83 | -2.5 | 265.7 | -12.6 | 71.26 |
 | R-H1-DELAY3 | backtest | opposing-effort | °14 | 0 | -1.0 | None | 0.0 | 10.0 | -10.6 | -8.91 |
-| R-H1-DELAY3 | backtest | opposing-sentence | °13 | 1 | -8.0 | 86.01 | -1.9 | 3.0 | -8.0 | -7.21 |
+| R-H1-DELAY3 | backtest | opposing-sentence | °13 | 1 | -8.0 | 86.01 | -1.6 | 3.0 | -8.0 | -7.21 |
 | R-H1-DELAY3 | backtest | trend-flip | °12 | 2 | 5.0 | -56.51 | -2.1 | 5.0 | 2.1 | 2.74 |
-| R-H1-DELAY3 | forward | absorption-against | 197 | 16 | -20.2 | 5.66 | -2.5 | -15.2 | -30.2 | -20.3 |
-| R-H1-DELAY3 | forward | deceleration-against | 86 | 127 | -24.0 | -22.3 | -2.5 | 29.3 | -27.25 | -24.7 |
-| R-H1-DELAY3 | forward | opposing-effort | 193 | 20 | -16.4 | 11.36 | 0.0 | -15.1 | -24.3 | -15.6 |
-| R-H1-DELAY3 | forward | opposing-sentence | 148 | 65 | -18.35 | -13.78 | -1.9 | -14.2 | -24.7 | -19.07 |
-| R-H1-DELAY3 | forward | trend-flip | 201 | 12 | -12.7 | -23.59 | -2.1 | -13.4 | -6.9 | -15.34 |
+| R-H1-DELAY3 | forward | absorption-against | 210 | 17 | -20.2 | 9.99 | -2.5 | -15.8 | -31.8 | -21.49 |
+| R-H1-DELAY3 | forward | deceleration-against | 94 | 133 | -24.0 | -24.1 | -2.5 | 44.95 | -27.25 | -26.21 |
+| R-H1-DELAY3 | forward | opposing-effort | 206 | 21 | -17.85 | 1.33 | 0.0 | -16.25 | -23.1 | -17.87 |
+| R-H1-DELAY3 | forward | opposing-sentence | 159 | 68 | -18.7 | -12.39 | -1.6 | -18.4 | -23.3 | -23.56 |
+| R-H1-DELAY3 | forward | trend-flip | 214 | 13 | -12.75 | -27.91 | -2.1 | -14.6 | -4.7 | -15.57 |
 | R-H1-KNIFE | backtest | absorption-against | °18 | 4 | -1.65 | -1.75 | -2.5 | -0.85 | -49.15 | -3.15 |
 | R-H1-KNIFE | backtest | deceleration-against | °4 | 18 | 62.55 | -7.25 | -2.5 | -27.5 | 152.6 | 57.57 |
 | R-H1-KNIFE | backtest | opposing-effort | °19 | 3 | 1.7 | 0.7 | 0.0 | 0.85 | 8.6 | 0.2 |
-| R-H1-KNIFE | backtest | opposing-sentence | °10 | 12 | 1.9 | -7.25 | -1.9 | 8.5 | -22.65 | -0.15 |
+| R-H1-KNIFE | backtest | opposing-sentence | °10 | 12 | 1.9 | -7.25 | -1.6 | 8.5 | -22.65 | -0.15 |
 | R-H1-KNIFE | backtest | trend-flip | 20 | 2 | 0.0 | -32.64 | -2.1 | 0.0 | -57.8 | -1.5 |
-| R-H1-KNIFE | forward | absorption-against | 261 | 73 | -4.7 | -2.1 | -2.5 | -4.2 | -24.1 | -6.2 |
-| R-H1-KNIFE | forward | deceleration-against | 48 | 286 | -9.9 | -5.85 | -2.5 | 23.2 | -16.2 | -11.4 |
-| R-H1-KNIFE | forward | opposing-effort | 257 | 77 | -1.7 | -0.2 | 0.0 | -1.35 | -9.9 | -4.1 |
-| R-H1-KNIFE | forward | opposing-sentence | 150 | 184 | -7.75 | -4.8 | -1.9 | -8.95 | -1.35 | -8.86 |
-| R-H1-KNIFE | forward | trend-flip | 312 | 22 | 0.0 | -38.12 | -2.1 | 0.0 | -10.0 | -1.5 |
+| R-H1-KNIFE | forward | absorption-against | 272 | 79 | -5.45 | -2.1 | -2.5 | -4.35 | -26.35 | -7.03 |
+| R-H1-KNIFE | forward | deceleration-against | 54 | 297 | -12.3 | -6.0 | -2.5 | 23.2 | -23.0 | -17.49 |
+| R-H1-KNIFE | forward | opposing-effort | 272 | 79 | -2.05 | 0.8 | 0.0 | -1.55 | -9.5 | -4.6 |
+| R-H1-KNIFE | forward | opposing-sentence | 162 | 189 | -7.45 | -4.9 | -1.6 | -7.75 | -1.35 | -8.55 |
+| R-H1-KNIFE | forward | trend-flip | 329 | 22 | 0.0 | -38.12 | -2.1 | 0.0 | -10.0 | -1.5 |
 | R-H1-OWNCURVE | backtest | absorption-against | °6 | 0 | 12.25 | None | -2.5 | 12.25 | None | 1.18 |
 | R-H1-OWNCURVE | backtest | deceleration-against | °4 | 2 | 21.95 | -130.37 | -2.5 | 203.5 | -12.8 | 20.45 |
 | R-H1-OWNCURVE | backtest | opposing-effort | °6 | 0 | -9.5 | None | 0.0 | -77.7 | 58.7 | -20.57 |
-| R-H1-OWNCURVE | backtest | opposing-sentence | °6 | 0 | -11.25 | None | -1.9 | -86.8 | 42.15 | -22.32 |
+| R-H1-OWNCURVE | backtest | opposing-sentence | °6 | 0 | -11.25 | None | -1.6 | -86.8 | 42.15 | -22.32 |
 | R-H1-OWNCURVE | backtest | trend-flip | °6 | 0 | -32.45 | None | -2.1 | -77.7 | 12.8 | -43.52 |
-| R-H1-OWNCURVE | forward | absorption-against | 126 | 3 | -51.65 | -123.75 | -2.5 | -58.1 | -38.8 | -55.4 |
-| R-H1-OWNCURVE | forward | deceleration-against | 76 | 53 | -10.4 | -71.63 | -2.5 | 7.1 | -19.7 | -11.9 |
-| R-H1-OWNCURVE | forward | opposing-effort | 124 | 5 | -49.35 | -59.92 | 0.0 | -49.35 | -46.15 | -48.21 |
-| R-H1-OWNCURVE | forward | opposing-sentence | 114 | 15 | -46.75 | -77.23 | -1.9 | -43.35 | -49.95 | -51.08 |
-| R-H1-OWNCURVE | forward | trend-flip | 127 | 2 | -53.7 | -96.06 | -2.1 | -55.05 | -22.8 | -54.35 |
+| R-H1-OWNCURVE | forward | absorption-against | 136 | 3 | -51.65 | -123.75 | -2.5 | -58.1 | -38.8 | -55.4 |
+| R-H1-OWNCURVE | forward | deceleration-against | 85 | 54 | -15.1 | -70.51 | -2.5 | 42.7 | -36.95 | -16.6 |
+| R-H1-OWNCURVE | forward | opposing-effort | 134 | 5 | -49.35 | -59.92 | 0.0 | -49.35 | -46.15 | -48.21 |
+| R-H1-OWNCURVE | forward | opposing-sentence | 122 | 17 | -49.95 | -67.95 | -1.6 | -45.1 | -51.5 | -52.54 |
+| R-H1-OWNCURVE | forward | trend-flip | 137 | 2 | -53.7 | -96.06 | -2.1 | -55.05 | -39.9 | -54.35 |
 | R-NEXIT-EARLY | backtest | absorption-against | 224 | 646 | 0.0 | -2.45 | -2.5 | 0.0 | -7.75 | -1.5 |
 | R-NEXIT-EARLY | backtest | deceleration-against | 28 | 842 | -11.85 | -2.2 | -2.5 | -5.5 | -12.9 | -13.19 |
 | R-NEXIT-EARLY | backtest | opposing-effort | 201 | 669 | 0.0 | -1.5 | 0.0 | 0.0 | 0.3 | -1.5 |
-| R-NEXIT-EARLY | backtest | opposing-sentence | 95 | 775 | 0.0 | -2.4 | -1.9 | 0.0 | -15.3 | -1.5 |
+| R-NEXIT-EARLY | backtest | opposing-sentence | 95 | 775 | 0.0 | -2.4 | -1.6 | 0.0 | -15.3 | -1.5 |
 | R-NEXIT-EARLY | backtest | trend-flip | 199 | 671 | 0.0 | -2.0 | -2.1 | 0.0 | -4.7 | -1.5 |
-| R-NEXIT-EARLY | forward | absorption-against | 2644 | 8142 | 0.0 | -2.0 | -2.5 | 0.0 | -11.65 | -1.5 |
-| R-NEXIT-EARLY | forward | deceleration-against | 520 | 10266 | -8.2 | -1.8 | -2.5 | -0.4 | -21.6 | -9.55 |
-| R-NEXIT-EARLY | forward | opposing-effort | 2232 | 8554 | 0.0 | -1.2 | 0.0 | 0.0 | -9.0 | -1.5 |
-| R-NEXIT-EARLY | forward | opposing-sentence | 1093 | 9693 | 0.0 | -2.1 | -1.9 | 0.0 | -14.0 | -1.5 |
-| R-NEXIT-EARLY | forward | trend-flip | 2193 | 8593 | -0.8 | -1.7 | -2.1 | 0.0 | -13.1 | -2.3 |
+| R-NEXIT-EARLY | forward | absorption-against | 2867 | 9086 | 0.0 | -2.1 | -2.5 | 0.0 | -12.6 | -1.5 |
+| R-NEXIT-EARLY | forward | deceleration-against | 588 | 11365 | -8.1 | -1.9 | -2.5 | -0.5 | -21.6 | -9.55 |
+| R-NEXIT-EARLY | forward | opposing-effort | 2442 | 9511 | 0.0 | -1.2 | 0.0 | 0.0 | -10.35 | -1.5 |
+| R-NEXIT-EARLY | forward | opposing-sentence | 1212 | 10741 | 0.0 | -2.1 | -1.6 | 0.0 | -14.1 | -1.5 |
+| R-NEXIT-EARLY | forward | trend-flip | 2486 | 9467 | -1.4 | -1.7 | -2.1 | 0.0 | -14.3 | -2.85 |
 | R-NEXIT-FULL | backtest | absorption-against | 220 | 731 | 0.0 | -1.9 | -2.5 | 0.0 | 0.3 | -1.5 |
 | R-NEXIT-FULL | backtest | deceleration-against | 23 | 928 | -0.2 | -1.5 | -2.5 | -0.2 | -0.25 | -1.7 |
 | R-NEXIT-FULL | backtest | opposing-effort | 198 | 753 | 0.0 | -0.8 | 0.0 | 0.0 | 1.5 | -1.5 |
-| R-NEXIT-FULL | backtest | opposing-sentence | 88 | 863 | 0.0 | -1.7 | -1.9 | 0.0 | 0.0 | -1.5 |
+| R-NEXIT-FULL | backtest | opposing-sentence | 88 | 863 | 0.0 | -1.7 | -1.6 | 0.0 | 0.0 | -1.5 |
 | R-NEXIT-FULL | backtest | trend-flip | 203 | 748 | 0.0 | -1.5 | -2.1 | 0.0 | 9.6 | -1.5 |
-| R-NEXIT-FULL | forward | absorption-against | 2665 | 8952 | 0.0 | -1.8 | -2.5 | 0.0 | 0.0 | -1.5 |
-| R-NEXIT-FULL | forward | deceleration-against | 392 | 11225 | -0.3 | -1.6 | -2.5 | 0.0 | -4.9 | -1.8 |
-| R-NEXIT-FULL | forward | opposing-effort | 2112 | 9505 | 0.0 | -0.9 | 0.0 | 0.0 | 0.0 | -1.5 |
-| R-NEXIT-FULL | forward | opposing-sentence | 918 | 10699 | 0.0 | -1.7 | -1.9 | 0.0 | 0.0 | -1.5 |
-| R-NEXIT-FULL | forward | trend-flip | 2270 | 9347 | 0.0 | -1.5 | -2.1 | 0.0 | 0.0 | -1.5 |
+| R-NEXIT-FULL | forward | absorption-against | 2881 | 9989 | 0.0 | -1.8 | -2.5 | 0.0 | 0.0 | -1.5 |
+| R-NEXIT-FULL | forward | deceleration-against | 451 | 12419 | -0.3 | -1.6 | -2.5 | 0.0 | -4.4 | -1.8 |
+| R-NEXIT-FULL | forward | opposing-effort | 2314 | 10556 | 0.0 | -0.9 | 0.0 | 0.0 | 0.0 | -1.5 |
+| R-NEXIT-FULL | forward | opposing-sentence | 1026 | 11844 | 0.0 | -1.8 | -1.6 | 0.0 | 0.0 | -1.5 |
+| R-NEXIT-FULL | forward | trend-flip | 2561 | 10309 | 0.0 | -1.5 | -2.1 | 0.0 | 0.0 | -1.5 |
 | R-NEXIT-SENT | backtest | absorption-against | 312 | 197 | 2.4 | -3.0 | -2.5 | 5.1 | -10.4 | -0.25 |
 | R-NEXIT-SENT | backtest | deceleration-against | 84 | 425 | -11.85 | -1.2 | -2.5 | -7.8 | -12.9 | -14.77 |
 | R-NEXIT-SENT | backtest | opposing-effort | 358 | 151 | 0.0 | -0.12 | 0.0 | 0.0 | -1.5 | -1.5 |
-| R-NEXIT-SENT | backtest | opposing-sentence | 315 | 194 | 0.8 | -2.8 | -1.9 | 0.0 | 1.8 | -0.4 |
+| R-NEXIT-SENT | backtest | opposing-sentence | 315 | 194 | 0.8 | -2.8 | -1.6 | 0.0 | 1.8 | -0.4 |
 | R-NEXIT-SENT | backtest | trend-flip | 310 | 199 | 0.0 | 0.0 | -2.1 | 0.0 | 2.2 | -1.5 |
-| R-NEXIT-SENT | forward | absorption-against | 4309 | 2338 | 0.0 | -1.45 | -2.5 | 0.0 | -5.7 | -1.5 |
-| R-NEXIT-SENT | forward | deceleration-against | 1083 | 5564 | -5.0 | -2.7 | -2.5 | -2.1 | -6.1 | -6.0 |
-| R-NEXIT-SENT | forward | opposing-effort | 4368 | 2279 | 0.0 | 1.9 | 0.0 | 0.0 | -5.8 | -1.5 |
-| R-NEXIT-SENT | forward | opposing-sentence | 4113 | 2534 | 0.0 | -4.83 | -1.9 | 0.0 | -0.1 | -1.5 |
-| R-NEXIT-SENT | forward | trend-flip | 4032 | 2615 | -1.5 | -0.1 | -2.1 | -0.5 | -9.1 | -3.03 |
+| R-NEXIT-SENT | forward | absorption-against | 4635 | 2738 | 0.0 | -1.7 | -2.5 | 0.0 | -6.2 | -1.5 |
+| R-NEXIT-SENT | forward | deceleration-against | 1196 | 6177 | -4.3 | -3.0 | -2.5 | -2.1 | -6.0 | -5.8 |
+| R-NEXIT-SENT | forward | opposing-effort | 4785 | 2588 | 0.0 | 1.6 | 0.0 | 0.0 | -6.0 | -1.5 |
+| R-NEXIT-SENT | forward | opposing-sentence | 4517 | 2856 | 0.0 | -4.9 | -1.6 | 0.0 | -0.1 | -1.5 |
+| R-NEXIT-SENT | forward | trend-flip | 4409 | 2964 | -1.7 | -0.3 | -2.1 | -0.7 | -9.3 | -3.2 |
 | R-NOTRAIL | backtest | absorption-against | 140 | 19 | -48.4 | -60.27 | -2.5 | -34.8 | -55.4 | -45.45 |
 | R-NOTRAIL | backtest | deceleration-against | 83 | 76 | -33.7 | -67.62 | -2.5 | -43.7 | -12.8 | -35.2 |
 | R-NOTRAIL | backtest | opposing-effort | 138 | 21 | -52.25 | -50.64 | 0.0 | -63.7 | -37.9 | -50.62 |
-| R-NOTRAIL | backtest | opposing-sentence | 116 | 43 | -38.0 | -60.27 | -1.9 | -50.55 | -30.4 | -40.6 |
+| R-NOTRAIL | backtest | opposing-sentence | 116 | 43 | -38.0 | -60.27 | -1.6 | -50.55 | -30.4 | -40.6 |
 | R-NOTRAIL | backtest | trend-flip | 152 | 7 | -57.45 | -88.11 | -2.1 | -51.9 | -71.95 | -57.65 |
-| R-NOTRAIL | forward | absorption-against | 1767 | 235 | -36.7 | -37.4 | -2.5 | -40.8 | -16.6 | -38.6 |
-| R-NOTRAIL | forward | deceleration-against | 1191 | 811 | -16.8 | -53.61 | -2.5 | -17.0 | -16.7 | -18.3 |
-| R-NOTRAIL | forward | opposing-effort | 1753 | 249 | -35.4 | -33.43 | 0.0 | -40.5 | -23.2 | -36.81 |
-| R-NOTRAIL | forward | opposing-sentence | 1492 | 510 | -28.7 | -43.14 | -1.9 | -36.1 | -22.4 | -30.84 |
-| R-NOTRAIL | forward | trend-flip | 1932 | 70 | -34.55 | -52.83 | -2.1 | -33.6 | -38.0 | -35.03 |
+| R-NOTRAIL | forward | absorption-against | 1943 | 281 | -37.5 | -38.7 | -2.5 | -42.2 | -18.05 | -39.18 |
+| R-NOTRAIL | forward | deceleration-against | 1324 | 900 | -16.9 | -55.52 | -2.5 | 1.15 | -19.6 | -18.4 |
+| R-NOTRAIL | forward | opposing-effort | 1926 | 298 | -36.4 | -34.91 | 0.0 | -41.1 | -25.8 | -37.73 |
+| R-NOTRAIL | forward | opposing-sentence | 1641 | 583 | -30.3 | -43.41 | -1.6 | -39.7 | -22.8 | -33.14 |
+| R-NOTRAIL | forward | trend-flip | 2143 | 81 | -35.0 | -54.0 | -2.1 | -34.5 | -38.95 | -36.33 |
 | R-OP2 | backtest | absorption-against | 284 | 528 | -1.05 | -7.97 | -2.5 | -1.1 | 0.0 | -4.06 |
 | R-OP2 | backtest | deceleration-against | 47 | 765 | 0.0 | -7.0 | -2.5 | -2.9 | 0.55 | -4.04 |
 | R-OP2 | backtest | opposing-effort | 325 | 487 | 0.0 | -7.48 | 0.0 | 0.0 | 0.0 | -3.38 |
-| R-OP2 | backtest | opposing-sentence | 153 | 659 | -4.3 | -7.28 | -1.9 | -3.9 | -11.2 | -7.16 |
+| R-OP2 | backtest | opposing-sentence | 153 | 659 | -4.3 | -7.28 | -1.6 | -3.9 | -11.2 | -7.16 |
 | R-OP2 | backtest | trend-flip | 259 | 553 | -0.6 | -8.22 | -2.1 | -0.3 | -7.6 | -4.87 |
-| R-OP2 | forward | absorption-against | 3856 | 6853 | -3.0 | -6.63 | -2.5 | -3.0 | -3.55 | -5.02 |
-| R-OP2 | forward | deceleration-against | 577 | 10132 | -2.7 | -5.61 | -2.5 | -2.8 | -2.6 | -4.61 |
-| R-OP2 | forward | opposing-effort | 4068 | 6641 | -0.2 | -5.81 | 0.0 | -0.2 | -0.8 | -3.22 |
-| R-OP2 | forward | opposing-sentence | 1763 | 8946 | -2.2 | -5.83 | -1.9 | -2.1 | -3.1 | -5.51 |
-| R-OP2 | forward | trend-flip | 3079 | 7630 | -1.7 | -6.37 | -2.1 | -2.0 | 0.0 | -4.42 |
+| R-OP2 | forward | absorption-against | 4170 | 7784 | -3.0 | -6.64 | -2.5 | -2.9 | -3.4 | -4.99 |
+| R-OP2 | forward | deceleration-against | 636 | 11318 | -2.9 | -5.67 | -2.5 | -2.9 | -2.6 | -4.73 |
+| R-OP2 | forward | opposing-effort | 4441 | 7513 | -0.3 | -5.8 | 0.0 | -0.2 | -1.1 | -3.3 |
+| R-OP2 | forward | opposing-sentence | 1958 | 9996 | -2.0 | -5.88 | -1.6 | -1.9 | -3.0 | -5.62 |
+| R-OP2 | forward | trend-flip | 3388 | 8566 | -1.6 | -6.45 | -2.1 | -1.8 | 0.0 | -4.44 |
 | R-SCALP-H6-REF | backtest | absorption-against | °6 | 18 | 23.4 | 15.01 | -2.5 | 22.5 | 105.2 | 24.79 |
 | R-SCALP-H6-REF | backtest | deceleration-against | °1 | 23 | -58.7 | 15.25 | -2.5 | None | -58.7 | -57.6 |
 | R-SCALP-H6-REF | backtest | opposing-effort | °7 | 17 | 24.9 | 13.98 | 0.0 | 19.6 | 112.0 | 26.76 |
-| R-SCALP-H6-REF | backtest | opposing-sentence | °6 | 18 | 37.8 | 13.85 | -1.9 | 37.8 | 30.55 | 29.27 |
+| R-SCALP-H6-REF | backtest | opposing-sentence | °6 | 18 | 37.8 | 13.85 | -1.6 | 37.8 | 30.55 | 29.27 |
 | R-SCALP-H6-REF | backtest | trend-flip | °10 | 14 | 18.65 | 14.62 | -2.1 | 18.65 | None | 15.34 |
-| R-SCALP-H6-REF | forward | absorption-against | 138 | 259 | 12.0 | 11.76 | -2.5 | 12.15 | -24.4 | 9.05 |
-| R-SCALP-H6-REF | forward | deceleration-against | 29 | 368 | 24.0 | 11.22 | -2.5 | 16.65 | 36.0 | 25.06 |
-| R-SCALP-H6-REF | forward | opposing-effort | 122 | 275 | 15.4 | 11.48 | 0.0 | 15.0 | 37.9 | 14.68 |
-| R-SCALP-H6-REF | forward | opposing-sentence | 77 | 320 | 7.6 | 11.71 | -1.9 | 8.05 | 4.5 | 3.69 |
-| R-SCALP-H6-REF | forward | trend-flip | 192 | 205 | 9.65 | 12.71 | -2.1 | 9.65 | -0.05 | 10.23 |
+| R-SCALP-H6-REF | forward | absorption-against | 148 | 291 | 12.3 | 11.94 | -2.5 | 12.7 | -24.4 | 10.35 |
+| R-SCALP-H6-REF | forward | deceleration-against | 31 | 408 | 24.0 | 11.61 | -2.5 | 16.7 | 35.15 | 28.64 |
+| R-SCALP-H6-REF | forward | opposing-effort | 132 | 307 | 16.3 | 11.74 | 0.0 | 16.0 | 37.9 | 16.21 |
+| R-SCALP-H6-REF | forward | opposing-sentence | 85 | 354 | 7.6 | 11.96 | -1.6 | 8.05 | 4.5 | 3.69 |
+| R-SCALP-H6-REF | forward | trend-flip | 207 | 232 | 9.6 | 12.78 | -2.1 | 9.6 | -0.05 | 10.64 |
 | R-SCALP-H6 | backtest | absorption-against | °8 | 17 | 20.9 | 14.9 | -2.5 | 20.9 | None | 22.19 |
 | R-SCALP-H6 | backtest | deceleration-against | °1 | 24 | 30.1 | 14.3 | -2.5 | None | 30.1 | 33.29 |
 | R-SCALP-H6 | backtest | opposing-effort | °6 | 19 | 7.4 | 14.9 | 0.0 | 7.4 | None | 16.6 |
-| R-SCALP-H6 | backtest | opposing-sentence | °5 | 20 | 20.2 | 14.3 | -1.9 | 21.7 | -38.1 | 21.84 |
+| R-SCALP-H6 | backtest | opposing-sentence | °5 | 20 | 20.2 | 14.3 | -1.6 | 21.7 | -38.1 | 21.84 |
 | R-SCALP-H6 | backtest | trend-flip | °10 | 15 | 4.1 | 14.9 | -2.1 | 4.1 | None | 4.55 |
-| R-SCALP-H6 | forward | absorption-against | 128 | 275 | 7.2 | 13.07 | -2.5 | 8.0 | -21.3 | 5.3 |
-| R-SCALP-H6 | forward | deceleration-against | 30 | 373 | 17.8 | 12.41 | -2.5 | 6.9 | 28.2 | 16.79 |
-| R-SCALP-H6 | forward | opposing-effort | 119 | 284 | 8.3 | 12.81 | 0.0 | 8.3 | 14.4 | 12.92 |
-| R-SCALP-H6 | forward | opposing-sentence | 83 | 320 | 8.6 | 12.55 | -1.9 | 9.2 | 2.25 | 7.41 |
-| R-SCALP-H6 | forward | trend-flip | 179 | 224 | 9.7 | 12.82 | -2.1 | 10.05 | -4.1 | 9.55 |
+| R-SCALP-H6 | forward | absorption-against | 139 | 308 | 8.0 | 12.9 | -2.5 | 8.05 | -21.3 | 6.91 |
+| R-SCALP-H6 | forward | deceleration-against | 30 | 417 | 17.8 | 12.41 | -2.5 | 6.9 | 28.2 | 16.79 |
+| R-SCALP-H6 | forward | opposing-effort | 129 | 318 | 8.3 | 12.61 | 0.0 | 8.3 | 14.4 | 12.92 |
+| R-SCALP-H6 | forward | opposing-sentence | 94 | 353 | 8.9 | 12.53 | -1.6 | 9.65 | 2.25 | 8.36 |
+| R-SCALP-H6 | forward | trend-flip | 193 | 254 | 10.2 | 12.69 | -2.1 | 10.3 | -4.1 | 9.95 |
 
 | window | event | reverse n | reverse med pts | floor med pts |
 |---|---|---|---|---|
-| backtest | absorption-against | 121 | -9.08 | -5.15 |
-| backtest | deceleration-against | 20 | -7.13 | -5.15 |
-| backtest | opposing-effort | 126 | -8.25 | -5.15 |
-| backtest | opposing-sentence | 64 | -6.6 | -5.15 |
-| backtest | trend-flip | 132 | -6.74 | -5.15 |
-| forward | absorption-against | 1693 | -5.38 | -5.15 |
-| forward | deceleration-against | 303 | -4.83 | -5.15 |
-| forward | opposing-effort | 1596 | -5.05 | -5.15 |
-| forward | opposing-sentence | 705 | -5.56 | -5.15 |
-| forward | trend-flip | 1614 | -5.82 | -5.15 |
+| backtest | absorption-against | 121 | -9.08 | -5.19 |
+| backtest | deceleration-against | 20 | -7.13 | -5.19 |
+| backtest | opposing-effort | 126 | -8.25 | -5.19 |
+| backtest | opposing-sentence | 64 | -6.6 | -5.19 |
+| backtest | trend-flip | 132 | -6.74 | -5.19 |
+| forward | absorption-against | 1834 | -5.46 | -5.19 |
+| forward | deceleration-against | 336 | -4.71 | -5.19 |
+| forward | opposing-effort | 1725 | -5.21 | -5.19 |
+| forward | opposing-sentence | 784 | -5.76 | -5.19 |
+| forward | trend-flip | 1793 | -5.99 | -5.19 |
 
 ## nas100fut (CANONICAL)
 
 | variant | window | event | n w/ | n w/o | remaining med (pts) | w/o-hold med | floor rem med | early rem | post-arm rem | actual−exit med |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-ARM15 | backtest | absorption-against | 234 | 56 | -5.6 | -24.76 | -5.1 | 2.0 | -49.6 | -5.78 |
-| R-ARM15 | backtest | deceleration-against | 149 | 141 | -12.9 | -48.33 | -3.3 | 25.1 | -24.6 | -14.68 |
+| R-ARM15 | backtest | absorption-against | 234 | 56 | -5.6 | -24.76 | -5.4 | 2.0 | -49.6 | -5.78 |
+| R-ARM15 | backtest | deceleration-against | 149 | 141 | -12.9 | -48.33 | -2.8 | 25.1 | -24.6 | -14.68 |
 | R-ARM15 | backtest | opposing-effort | 232 | 58 | -12.5 | -18.35 | 0.0 | -1.5 | -57.1 | -15.5 |
-| R-ARM15 | backtest | opposing-sentence | 208 | 82 | -26.55 | -22.93 | -2.6 | -10.45 | -28.95 | -23.58 |
-| R-ARM15 | backtest | trend-flip | 273 | 17 | -3.4 | -102.48 | -4.0 | 3.6 | -30.8 | -10.78 |
-| R-ARM15 | forward | absorption-against | 2694 | 923 | -18.95 | -21.4 | -5.1 | -18.0 | -20.8 | -20.24 |
-| R-ARM15 | forward | deceleration-against | 1487 | 2130 | -17.2 | -35.44 | -3.3 | -7.0 | -22.2 | -17.79 |
-| R-ARM15 | forward | opposing-effort | 2752 | 865 | -19.15 | -18.91 | 0.0 | -15.5 | -23.05 | -22.11 |
-| R-ARM15 | forward | opposing-sentence | 2130 | 1487 | -20.1 | -21.5 | -2.6 | -16.4 | -22.5 | -22.1 |
-| R-ARM15 | forward | trend-flip | 3387 | 230 | -16.1 | -65.19 | -4.0 | -13.6 | -26.6 | -18.89 |
-| R-BE | backtest | absorption-against | 175 | 30 | -3.4 | -3.6 | -5.1 | 2.0 | -70.8 | -11.5 |
-| R-BE | backtest | deceleration-against | 120 | 85 | -29.0 | -17.5 | -3.3 | -13.8 | -41.35 | -29.9 |
+| R-ARM15 | backtest | opposing-sentence | 208 | 82 | -26.55 | -22.93 | -2.5 | -10.45 | -28.95 | -23.58 |
+| R-ARM15 | backtest | trend-flip | 273 | 17 | -3.4 | -102.48 | -4.1 | 3.6 | -30.8 | -10.78 |
+| R-ARM15 | forward | absorption-against | 2986 | 1051 | -19.4 | -22.3 | -5.4 | -19.0 | -21.1 | -20.74 |
+| R-ARM15 | forward | deceleration-against | 1677 | 2360 | -18.1 | -36.77 | -2.8 | -8.0 | -22.85 | -18.51 |
+| R-ARM15 | forward | opposing-effort | 3027 | 1010 | -19.3 | -20.05 | 0.0 | -15.8 | -23.1 | -22.09 |
+| R-ARM15 | forward | opposing-sentence | 2377 | 1660 | -21.6 | -22.57 | -2.5 | -17.1 | -25.0 | -24.1 |
+| R-ARM15 | forward | trend-flip | 3784 | 253 | -18.6 | -66.67 | -4.1 | -15.1 | -27.5 | -19.9 |
+| R-BE | backtest | absorption-against | 175 | 30 | -3.4 | -3.6 | -5.4 | 2.0 | -70.8 | -11.5 |
+| R-BE | backtest | deceleration-against | 120 | 85 | -29.0 | -17.5 | -2.8 | -13.8 | -41.35 | -29.9 |
 | R-BE | backtest | opposing-effort | 173 | 32 | -14.1 | -3.6 | 0.0 | 2.4 | -74.8 | -19.7 |
-| R-BE | backtest | opposing-sentence | 161 | 44 | -29.1 | -1.8 | -2.6 | -8.1 | -51.1 | -35.8 |
-| R-BE | backtest | trend-flip | 196 | 9 | -8.1 | -1.8 | -4.0 | 5.45 | -73.4 | -14.1 |
-| R-BE | forward | absorption-against | 2164 | 617 | -21.35 | -10.6 | -5.1 | -15.1 | -34.55 | -20.85 |
-| R-BE | forward | deceleration-against | 1360 | 1421 | -28.25 | -45.6 | -3.3 | -12.7 | -34.6 | -30.0 |
-| R-BE | forward | opposing-effort | 2241 | 540 | -25.3 | -9.1 | 0.0 | -13.0 | -38.7 | -26.25 |
-| R-BE | forward | opposing-sentence | 1843 | 938 | -30.3 | -15.7 | -2.6 | -17.65 | -38.8 | -31.8 |
-| R-BE | forward | trend-flip | 2626 | 155 | -17.9 | -71.84 | -4.0 | -13.35 | -38.45 | -19.0 |
-| R-H1-CONFIRM | forward | absorption-against | °17 | 4 | 11.0 | 14.5 | -5.1 | 26.85 | -23.5 | -3.63 |
-| R-H1-CONFIRM | forward | deceleration-against | °13 | 8 | -17.2 | -22.68 | -3.3 | 21.6 | -29.5 | -8.29 |
+| R-BE | backtest | opposing-sentence | 161 | 44 | -29.1 | -1.8 | -2.5 | -8.1 | -51.1 | -35.8 |
+| R-BE | backtest | trend-flip | 196 | 9 | -8.1 | -1.8 | -4.1 | 5.45 | -73.4 | -14.1 |
+| R-BE | forward | absorption-against | 2418 | 716 | -22.4 | -12.2 | -5.4 | -16.05 | -36.5 | -22.3 |
+| R-BE | forward | deceleration-against | 1521 | 1613 | -30.9 | -46.8 | -2.8 | -14.25 | -36.9 | -32.6 |
+| R-BE | forward | opposing-effort | 2482 | 652 | -27.15 | -6.85 | 0.0 | -13.05 | -39.5 | -27.62 |
+| R-BE | forward | opposing-sentence | 2048 | 1086 | -31.4 | -15.2 | -2.5 | -19.55 | -42.0 | -33.93 |
+| R-BE | forward | trend-flip | 2957 | 177 | -20.6 | -74.34 | -4.1 | -14.65 | -40.6 | -22.3 |
+| R-H1-CONFIRM | forward | absorption-against | °17 | 4 | 11.0 | 14.5 | -5.4 | 26.85 | -23.5 | -3.63 |
+| R-H1-CONFIRM | forward | deceleration-against | °13 | 8 | -17.2 | -22.68 | -2.8 | 21.6 | -29.5 | -8.29 |
 | R-H1-CONFIRM | forward | opposing-effort | °15 | 6 | -25.9 | 37.89 | 0.0 | -3.2 | -40.35 | -10.66 |
-| R-H1-CONFIRM | forward | opposing-sentence | °13 | 8 | -26.0 | 16.99 | -2.6 | -8.3 | -26.65 | -28.97 |
-| R-H1-CONFIRM | forward | trend-flip | 20 | 1 | -4.15 | 33.7 | -4.0 | 26.25 | -46.45 | -3.85 |
-| R-H1-DELAY10 | backtest | absorption-against | °13 | 2 | -30.3 | -204.3 | -5.1 | -29.8 | -97.7 | -33.34 |
-| R-H1-DELAY10 | backtest | deceleration-against | °6 | 9 | -45.7 | -96.57 | -3.3 | None | -45.7 | -48.41 |
+| R-H1-CONFIRM | forward | opposing-sentence | °13 | 8 | -26.0 | 16.99 | -2.5 | -8.3 | -26.65 | -28.97 |
+| R-H1-CONFIRM | forward | trend-flip | 20 | 1 | -4.15 | 33.7 | -4.1 | 26.25 | -46.45 | -3.85 |
+| R-H1-DELAY10 | backtest | absorption-against | °13 | 2 | -30.3 | -204.3 | -5.4 | -29.8 | -97.7 | -33.34 |
+| R-H1-DELAY10 | backtest | deceleration-against | °6 | 9 | -45.7 | -96.57 | -2.8 | None | -45.7 | -48.41 |
 | R-H1-DELAY10 | backtest | opposing-effort | °15 | 0 | -71.0 | None | 0.0 | -21.5 | -163.5 | -65.62 |
-| R-H1-DELAY10 | backtest | opposing-sentence | °15 | 0 | -76.4 | None | -2.6 | -54.35 | -118.8 | -72.25 |
-| R-H1-DELAY10 | backtest | trend-flip | °14 | 1 | -81.9 | 176.7 | -4.0 | -38.8 | -174.5 | -87.43 |
-| R-H1-DELAY10 | forward | absorption-against | 185 | 30 | -17.3 | -22.04 | -5.1 | -17.3 | -17.85 | -20.2 |
-| R-H1-DELAY10 | forward | deceleration-against | 79 | 136 | -28.3 | -39.05 | -3.3 | -29.45 | -28.0 | -28.58 |
-| R-H1-DELAY10 | forward | opposing-effort | 185 | 30 | -27.0 | -10.02 | 0.0 | -23.45 | -33.8 | -29.16 |
-| R-H1-DELAY10 | forward | opposing-sentence | 141 | 74 | -20.4 | -24.11 | -2.6 | -16.0 | -21.5 | -23.69 |
-| R-H1-DELAY10 | forward | trend-flip | 205 | 10 | -23.4 | -55.95 | -4.0 | -20.4 | -25.6 | -26.07 |
-| R-H1-DELAY3 | backtest | absorption-against | °12 | 1 | -37.0 | -259.73 | -5.1 | -44.0 | 137.0 | -39.81 |
-| R-H1-DELAY3 | backtest | deceleration-against | °6 | 7 | -49.85 | -70.92 | -3.3 | None | -49.85 | -50.04 |
+| R-H1-DELAY10 | backtest | opposing-sentence | °15 | 0 | -76.4 | None | -2.5 | -54.35 | -118.8 | -72.25 |
+| R-H1-DELAY10 | backtest | trend-flip | °14 | 1 | -81.9 | 176.7 | -4.1 | -38.8 | -174.5 | -87.43 |
+| R-H1-DELAY10 | forward | absorption-against | 202 | 31 | -21.15 | -21.77 | -5.4 | -24.55 | -19.5 | -21.52 |
+| R-H1-DELAY10 | forward | deceleration-against | 85 | 148 | -30.8 | -43.34 | -2.8 | -29.45 | -34.0 | -33.89 |
+| R-H1-DELAY10 | forward | opposing-effort | 202 | 31 | -35.05 | -9.54 | 0.0 | -32.9 | -36.6 | -33.08 |
+| R-H1-DELAY10 | forward | opposing-sentence | 157 | 76 | -23.6 | -24.11 | -2.5 | -18.45 | -27.3 | -28.97 |
+| R-H1-DELAY10 | forward | trend-flip | 221 | 12 | -27.2 | -67.65 | -4.1 | -24.0 | -28.2 | -30.1 |
+| R-H1-DELAY3 | backtest | absorption-against | °12 | 1 | -37.0 | -259.73 | -5.4 | -44.0 | 137.0 | -39.81 |
+| R-H1-DELAY3 | backtest | deceleration-against | °6 | 7 | -49.85 | -70.92 | -2.8 | None | -49.85 | -50.04 |
 | R-H1-DELAY3 | backtest | opposing-effort | °13 | 0 | -37.1 | None | 0.0 | -37.1 | -17.7 | -58.46 |
-| R-H1-DELAY3 | backtest | opposing-sentence | °11 | 2 | -32.3 | -185.78 | -2.6 | -30.4 | -78.2 | -32.86 |
-| R-H1-DELAY3 | backtest | trend-flip | °11 | 2 | -30.8 | -198.04 | -4.0 | -48.7 | 4.4 | -29.79 |
-| R-H1-DELAY3 | forward | absorption-against | 192 | 24 | -20.85 | -8.66 | -5.1 | -20.55 | -20.85 | -20.9 |
-| R-H1-DELAY3 | forward | deceleration-against | 79 | 137 | -26.5 | -37.67 | -3.3 | -28.5 | -26.35 | -24.74 |
-| R-H1-DELAY3 | forward | opposing-effort | 191 | 25 | -25.4 | -0.34 | 0.0 | -24.7 | -27.8 | -23.89 |
-| R-H1-DELAY3 | forward | opposing-sentence | 149 | 67 | -9.3 | -18.51 | -2.6 | -9.1 | -11.1 | -15.18 |
-| R-H1-DELAY3 | forward | trend-flip | 205 | 11 | -20.8 | -22.91 | -4.0 | -17.9 | -24.5 | -22.6 |
-| R-H1-KNIFE | backtest | absorption-against | °16 | 5 | -16.95 | -30.1 | -5.1 | -14.3 | -65.6 | -17.26 |
-| R-H1-KNIFE | backtest | deceleration-against | °4 | 17 | -67.5 | -32.0 | -3.3 | -13.0 | -122.0 | -67.89 |
+| R-H1-DELAY3 | backtest | opposing-sentence | °11 | 2 | -32.3 | -185.78 | -2.5 | -30.4 | -78.2 | -32.86 |
+| R-H1-DELAY3 | backtest | trend-flip | °11 | 2 | -30.8 | -198.04 | -4.1 | -48.7 | 4.4 | -29.79 |
+| R-H1-DELAY3 | forward | absorption-against | 209 | 27 | -24.9 | -5.6 | -5.4 | -24.6 | -33.4 | -25.41 |
+| R-H1-DELAY3 | forward | deceleration-against | 85 | 151 | -28.5 | -44.24 | -2.8 | -29.0 | -28.3 | -29.31 |
+| R-H1-DELAY3 | forward | opposing-effort | 210 | 26 | -26.25 | 0.94 | 0.0 | -26.25 | -27.8 | -27.44 |
+| R-H1-DELAY3 | forward | opposing-sentence | 164 | 72 | -13.8 | -22.05 | -2.5 | -13.6 | -14.0 | -17.41 |
+| R-H1-DELAY3 | forward | trend-flip | 222 | 14 | -24.5 | -30.29 | -4.1 | -20.55 | -24.8 | -24.14 |
+| R-H1-KNIFE | backtest | absorption-against | °16 | 5 | -16.95 | -30.1 | -5.4 | -14.3 | -65.6 | -17.26 |
+| R-H1-KNIFE | backtest | deceleration-against | °4 | 17 | -67.5 | -32.0 | -2.8 | -13.0 | -122.0 | -67.89 |
 | R-H1-KNIFE | backtest | opposing-effort | 20 | 1 | 0.0 | 6.6 | 0.0 | 0.0 | -60.3 | 2.95 |
-| R-H1-KNIFE | backtest | opposing-sentence | °13 | 8 | -7.6 | -31.05 | -2.6 | -13.5 | 171.3 | -9.4 |
-| R-H1-KNIFE | backtest | trend-flip | °19 | 2 | 0.0 | -169.01 | -4.0 | 0.0 | -77.3 | -1.8 |
-| R-H1-KNIFE | forward | absorption-against | 236 | 81 | -8.9 | -3.2 | -5.1 | -7.7 | -50.5 | -11.4 |
-| R-H1-KNIFE | forward | deceleration-against | 40 | 277 | -28.0 | -7.2 | -3.3 | -10.5 | -34.0 | -29.85 |
-| R-H1-KNIFE | forward | opposing-effort | 251 | 66 | -8.1 | 2.45 | 0.0 | -6.8 | -21.95 | -10.2 |
-| R-H1-KNIFE | forward | opposing-sentence | 133 | 184 | -10.7 | -4.35 | -2.6 | -10.7 | -16.75 | -12.5 |
-| R-H1-KNIFE | forward | trend-flip | 285 | 32 | 0.0 | -4.75 | -4.0 | 0.0 | -35.0 | -1.8 |
-| R-H1-OWNCURVE | backtest | absorption-against | °7 | 0 | -197.7 | None | -5.1 | -203.6 | 620.0 | -201.52 |
-| R-H1-OWNCURVE | backtest | deceleration-against | °6 | 1 | -190.95 | -216.92 | -3.3 | -208.2 | -173.7 | -202.69 |
+| R-H1-KNIFE | backtest | opposing-sentence | °13 | 8 | -7.6 | -31.05 | -2.5 | -13.5 | 171.3 | -9.4 |
+| R-H1-KNIFE | backtest | trend-flip | °19 | 2 | 0.0 | -169.01 | -4.1 | 0.0 | -77.3 | -1.8 |
+| R-H1-KNIFE | forward | absorption-against | 253 | 84 | -9.6 | -3.3 | -5.4 | -7.7 | -51.1 | -11.6 |
+| R-H1-KNIFE | forward | deceleration-against | 42 | 295 | -28.25 | -7.1 | -2.8 | -10.55 | -34.9 | -30.74 |
+| R-H1-KNIFE | forward | opposing-effort | 267 | 70 | -8.4 | 2.65 | 0.0 | -6.8 | -22.45 | -11.3 |
+| R-H1-KNIFE | forward | opposing-sentence | 147 | 190 | -12.0 | -4.3 | -2.5 | -10.7 | -26.0 | -12.6 |
+| R-H1-KNIFE | forward | trend-flip | 303 | 34 | 0.0 | -7.1 | -4.1 | 0.0 | -38.0 | -1.8 |
+| R-H1-OWNCURVE | backtest | absorption-against | °7 | 0 | -197.7 | None | -5.4 | -203.6 | 620.0 | -201.52 |
+| R-H1-OWNCURVE | backtest | deceleration-against | °6 | 1 | -190.95 | -216.92 | -2.8 | -208.2 | -173.7 | -202.69 |
 | R-H1-OWNCURVE | backtest | opposing-effort | °7 | 0 | -185.7 | None | 0.0 | -98.2 | -271.0 | -199.52 |
-| R-H1-OWNCURVE | backtest | opposing-sentence | °7 | 0 | -43.2 | None | -2.6 | -37.2 | -163.0 | -47.02 |
-| R-H1-OWNCURVE | backtest | trend-flip | °7 | 0 | -195.2 | None | -4.0 | -195.2 | 67.4 | -209.42 |
-| R-H1-OWNCURVE | forward | absorption-against | 116 | 6 | -75.85 | -125.5 | -5.1 | -76.8 | -65.5 | -75.85 |
-| R-H1-OWNCURVE | forward | deceleration-against | 80 | 42 | -32.95 | -122.97 | -3.3 | -71.45 | -32.95 | -34.75 |
-| R-H1-OWNCURVE | forward | opposing-effort | 116 | 6 | -75.2 | -79.53 | 0.0 | -76.1 | -61.35 | -74.59 |
-| R-H1-OWNCURVE | forward | opposing-sentence | 100 | 22 | -60.55 | -91.82 | -2.6 | -68.15 | -30.85 | -64.74 |
-| R-H1-OWNCURVE | forward | trend-flip | 119 | 3 | -63.0 | -153.47 | -4.0 | -80.3 | -28.9 | -69.89 |
-| R-NEXIT-EARLY | backtest | absorption-against | 242 | 813 | 0.0 | -2.3 | -5.1 | 0.0 | -4.0 | -1.8 |
-| R-NEXIT-EARLY | backtest | deceleration-against | 44 | 1011 | -1.4 | -2.6 | -3.3 | 0.0 | -52.5 | -3.2 |
+| R-H1-OWNCURVE | backtest | opposing-sentence | °7 | 0 | -43.2 | None | -2.5 | -37.2 | -163.0 | -47.02 |
+| R-H1-OWNCURVE | backtest | trend-flip | °7 | 0 | -195.2 | None | -4.1 | -195.2 | 67.4 | -209.42 |
+| R-H1-OWNCURVE | forward | absorption-against | 128 | 7 | -81.4 | -154.52 | -5.4 | -81.4 | -77.35 | -84.87 |
+| R-H1-OWNCURVE | forward | deceleration-against | 86 | 49 | -59.7 | -129.39 | -2.8 | -114.9 | -50.5 | -58.94 |
+| R-H1-OWNCURVE | forward | opposing-effort | 128 | 7 | -85.7 | -37.5 | 0.0 | -86.7 | -84.7 | -86.19 |
+| R-H1-OWNCURVE | forward | opposing-sentence | 113 | 22 | -70.1 | -91.82 | -2.5 | -71.3 | -59.6 | -76.06 |
+| R-H1-OWNCURVE | forward | trend-flip | 131 | 4 | -81.2 | -174.0 | -4.1 | -83.65 | -58.8 | -80.6 |
+| R-NEXIT-EARLY | backtest | absorption-against | 242 | 813 | 0.0 | -2.3 | -5.4 | 0.0 | -4.0 | -1.8 |
+| R-NEXIT-EARLY | backtest | deceleration-against | 44 | 1011 | -1.4 | -2.6 | -2.8 | 0.0 | -52.5 | -3.2 |
 | R-NEXIT-EARLY | backtest | opposing-effort | 232 | 823 | 0.0 | -0.4 | 0.0 | 0.0 | -57.8 | -1.8 |
-| R-NEXIT-EARLY | backtest | opposing-sentence | 116 | 939 | 0.0 | -3.7 | -2.6 | 0.0 | -45.5 | -1.8 |
-| R-NEXIT-EARLY | backtest | trend-flip | 176 | 879 | 0.0 | -2.4 | -4.0 | 0.0 | -7.3 | -1.8 |
-| R-NEXIT-EARLY | forward | absorption-against | 2258 | 9253 | 0.0 | -3.3 | -5.1 | 0.0 | -16.8 | -1.8 |
-| R-NEXIT-EARLY | forward | deceleration-against | 633 | 10878 | -9.6 | -3.0 | -3.3 | -5.5 | -22.3 | -11.2 |
-| R-NEXIT-EARLY | forward | opposing-effort | 2280 | 9231 | 0.0 | -1.7 | 0.0 | 0.0 | -15.0 | -1.8 |
-| R-NEXIT-EARLY | forward | opposing-sentence | 1239 | 10272 | 0.0 | -3.6 | -2.6 | 0.0 | -22.3 | -1.8 |
-| R-NEXIT-EARLY | forward | trend-flip | 2571 | 8940 | -3.6 | -2.2 | -4.0 | -2.4 | -20.1 | -5.2 |
-| R-NEXIT-FULL | backtest | absorption-against | 247 | 878 | 0.0 | -1.3 | -5.1 | 0.0 | -4.0 | -1.8 |
-| R-NEXIT-FULL | backtest | deceleration-against | 40 | 1085 | 0.0 | -1.8 | -3.3 | 0.0 | 15.7 | -1.8 |
+| R-NEXIT-EARLY | backtest | opposing-sentence | 116 | 939 | 0.0 | -3.7 | -2.5 | 0.0 | -45.5 | -1.8 |
+| R-NEXIT-EARLY | backtest | trend-flip | 176 | 879 | 0.0 | -2.4 | -4.1 | 0.0 | -7.3 | -1.8 |
+| R-NEXIT-EARLY | forward | absorption-against | 2491 | 10158 | 0.0 | -3.4 | -5.4 | 0.0 | -16.8 | -1.8 |
+| R-NEXIT-EARLY | forward | deceleration-against | 729 | 11920 | -9.6 | -3.1 | -2.8 | -6.05 | -22.4 | -11.4 |
+| R-NEXIT-EARLY | forward | opposing-effort | 2505 | 10144 | 0.0 | -1.7 | 0.0 | 0.0 | -14.15 | -1.8 |
+| R-NEXIT-EARLY | forward | opposing-sentence | 1374 | 11275 | 0.0 | -3.7 | -2.5 | 0.0 | -23.45 | -1.8 |
+| R-NEXIT-EARLY | forward | trend-flip | 2882 | 9767 | -4.05 | -2.3 | -4.1 | -2.55 | -22.4 | -5.75 |
+| R-NEXIT-FULL | backtest | absorption-against | 247 | 878 | 0.0 | -1.3 | -5.4 | 0.0 | -4.0 | -1.8 |
+| R-NEXIT-FULL | backtest | deceleration-against | 40 | 1085 | 0.0 | -1.8 | -2.8 | 0.0 | 15.7 | -1.8 |
 | R-NEXIT-FULL | backtest | opposing-effort | 231 | 894 | 0.0 | 0.3 | 0.0 | 0.0 | -2.0 | -1.8 |
-| R-NEXIT-FULL | backtest | opposing-sentence | 110 | 1015 | 0.0 | -2.4 | -2.6 | 0.0 | 6.1 | -1.8 |
-| R-NEXIT-FULL | backtest | trend-flip | 186 | 939 | 0.0 | -1.8 | -4.0 | 0.0 | 2.7 | -1.8 |
-| R-NEXIT-FULL | forward | absorption-against | 2239 | 10286 | 0.0 | -2.5 | -5.1 | 0.0 | 0.0 | -1.8 |
-| R-NEXIT-FULL | forward | deceleration-against | 539 | 11986 | -4.2 | -2.3 | -3.3 | -2.0 | -7.7 | -6.0 |
-| R-NEXIT-FULL | forward | opposing-effort | 2200 | 10325 | 0.0 | -0.9 | 0.0 | 0.0 | 0.0 | -1.8 |
-| R-NEXIT-FULL | forward | opposing-sentence | 1088 | 11437 | 0.0 | -2.8 | -2.6 | 0.0 | 0.0 | -1.8 |
-| R-NEXIT-FULL | forward | trend-flip | 2717 | 9808 | 0.0 | -1.6 | -4.0 | 0.0 | 0.0 | -1.8 |
-| R-NEXIT-SENT | backtest | absorption-against | 402 | 256 | 0.0 | 1.05 | -5.1 | 0.0 | -49.0 | -1.8 |
-| R-NEXIT-SENT | backtest | deceleration-against | 87 | 571 | -1.6 | -1.8 | -3.3 | 22.3 | -35.55 | -3.4 |
+| R-NEXIT-FULL | backtest | opposing-sentence | 110 | 1015 | 0.0 | -2.4 | -2.5 | 0.0 | 6.1 | -1.8 |
+| R-NEXIT-FULL | backtest | trend-flip | 186 | 939 | 0.0 | -1.8 | -4.1 | 0.0 | 2.7 | -1.8 |
+| R-NEXIT-FULL | forward | absorption-against | 2479 | 11346 | 0.0 | -2.6 | -5.4 | 0.0 | 0.0 | -1.8 |
+| R-NEXIT-FULL | forward | deceleration-against | 623 | 13202 | -3.6 | -2.4 | -2.8 | -2.1 | -5.4 | -5.4 |
+| R-NEXIT-FULL | forward | opposing-effort | 2440 | 11385 | 0.0 | -0.9 | 0.0 | 0.0 | 0.0 | -1.8 |
+| R-NEXIT-FULL | forward | opposing-sentence | 1201 | 12624 | 0.0 | -2.8 | -2.5 | 0.0 | 0.0 | -1.8 |
+| R-NEXIT-FULL | forward | trend-flip | 3055 | 10770 | 0.0 | -1.7 | -4.1 | 0.0 | 0.0 | -1.8 |
+| R-NEXIT-SENT | backtest | absorption-against | 402 | 256 | 0.0 | 1.05 | -5.4 | 0.0 | -49.0 | -1.8 |
+| R-NEXIT-SENT | backtest | deceleration-against | 87 | 571 | -1.6 | -1.8 | -2.8 | 22.3 | -35.55 | -3.4 |
 | R-NEXIT-SENT | backtest | opposing-effort | 433 | 225 | 0.0 | 4.91 | 0.0 | 0.1 | -22.9 | -1.8 |
-| R-NEXIT-SENT | backtest | opposing-sentence | 461 | 197 | -1.0 | -5.3 | -2.6 | -1.8 | -0.3 | -3.2 |
-| R-NEXIT-SENT | backtest | trend-flip | 339 | 319 | -6.7 | 3.1 | -4.0 | 0.0 | -35.0 | -8.7 |
-| R-NEXIT-SENT | forward | absorption-against | 4052 | 3090 | 0.0 | -2.27 | -5.1 | 0.0 | -6.4 | -1.8 |
-| R-NEXIT-SENT | forward | deceleration-against | 1177 | 5965 | -9.7 | -3.43 | -3.3 | -6.35 | -13.6 | -10.9 |
-| R-NEXIT-SENT | forward | opposing-effort | 4485 | 2657 | 0.0 | 3.7 | 0.0 | 0.0 | -6.7 | -1.8 |
-| R-NEXIT-SENT | forward | opposing-sentence | 4432 | 2710 | 0.0 | -7.72 | -2.6 | 0.0 | 0.0 | -1.8 |
-| R-NEXIT-SENT | forward | trend-flip | 4087 | 3055 | -3.1 | 0.9 | -4.0 | -2.6 | -9.5 | -5.2 |
-| R-NOTRAIL | backtest | absorption-against | 134 | 19 | -120.5 | -17.5 | -5.1 | -127.2 | -113.3 | -123.22 |
-| R-NOTRAIL | backtest | deceleration-against | 98 | 55 | -103.05 | -145.6 | -3.3 | -172.5 | -68.0 | -107.37 |
+| R-NEXIT-SENT | backtest | opposing-sentence | 461 | 197 | -1.0 | -5.3 | -2.5 | -1.8 | -0.3 | -3.2 |
+| R-NEXIT-SENT | backtest | trend-flip | 339 | 319 | -6.7 | 3.1 | -4.1 | 0.0 | -35.0 | -8.7 |
+| R-NEXIT-SENT | forward | absorption-against | 4436 | 3407 | 0.0 | -2.7 | -5.4 | 0.0 | -6.05 | -1.8 |
+| R-NEXIT-SENT | forward | deceleration-against | 1317 | 6526 | -9.1 | -3.4 | -2.8 | -6.3 | -12.65 | -10.09 |
+| R-NEXIT-SENT | forward | opposing-effort | 4899 | 2944 | 0.0 | 3.5 | 0.0 | 0.0 | -5.8 | -1.8 |
+| R-NEXIT-SENT | forward | opposing-sentence | 4873 | 2970 | 0.0 | -8.93 | -2.5 | -0.1 | 0.0 | -1.8 |
+| R-NEXIT-SENT | forward | trend-flip | 4531 | 3312 | -3.5 | 1.0 | -4.1 | -2.75 | -9.5 | -5.4 |
+| R-NOTRAIL | backtest | absorption-against | 134 | 19 | -120.5 | -17.5 | -5.4 | -127.2 | -113.3 | -123.22 |
+| R-NOTRAIL | backtest | deceleration-against | 98 | 55 | -103.05 | -145.6 | -2.8 | -172.5 | -68.0 | -107.37 |
 | R-NOTRAIL | backtest | opposing-effort | 130 | 23 | -137.3 | -18.6 | 0.0 | -122.8 | -158.7 | -134.78 |
-| R-NOTRAIL | backtest | opposing-sentence | 128 | 25 | -113.9 | -18.1 | -2.6 | -114.9 | -111.75 | -118.6 |
-| R-NOTRAIL | backtest | trend-flip | 150 | 3 | -107.8 | 37.0 | -4.0 | -111.15 | -101.25 | -114.3 |
-| R-NOTRAIL | forward | absorption-against | 1768 | 339 | -66.05 | -67.12 | -5.1 | -70.7 | -54.9 | -69.6 |
-| R-NOTRAIL | forward | deceleration-against | 1272 | 835 | -52.1 | -93.23 | -3.3 | -67.5 | -50.0 | -54.0 |
-| R-NOTRAIL | forward | opposing-effort | 1812 | 295 | -68.05 | -52.51 | 0.0 | -71.7 | -63.5 | -69.74 |
-| R-NOTRAIL | forward | opposing-sentence | 1556 | 551 | -60.9 | -73.23 | -2.6 | -70.4 | -49.0 | -63.03 |
-| R-NOTRAIL | forward | trend-flip | 2024 | 83 | -65.1 | -93.91 | -4.0 | -63.2 | -72.5 | -65.86 |
-| R-OP2 | backtest | absorption-against | 387 | 563 | -6.0 | -13.6 | -5.1 | -7.65 | 0.0 | -11.93 |
-| R-OP2 | backtest | deceleration-against | 56 | 894 | 0.0 | -12.44 | -3.3 | -1.5 | 0.0 | -4.53 |
+| R-NOTRAIL | backtest | opposing-sentence | 128 | 25 | -113.9 | -18.1 | -2.5 | -114.9 | -111.75 | -118.6 |
+| R-NOTRAIL | backtest | trend-flip | 150 | 3 | -107.8 | 37.0 | -4.1 | -111.15 | -101.25 | -114.3 |
+| R-NOTRAIL | forward | absorption-against | 1963 | 392 | -69.2 | -73.34 | -5.4 | -73.4 | -58.0 | -71.58 |
+| R-NOTRAIL | forward | deceleration-against | 1416 | 939 | -57.0 | -98.75 | -2.8 | -73.7 | -51.2 | -59.35 |
+| R-NOTRAIL | forward | opposing-effort | 2005 | 350 | -70.4 | -58.01 | 0.0 | -74.8 | -63.5 | -71.85 |
+| R-NOTRAIL | forward | opposing-sentence | 1722 | 633 | -63.75 | -77.42 | -2.5 | -76.3 | -51.65 | -67.24 |
+| R-NOTRAIL | forward | trend-flip | 2258 | 97 | -67.45 | -97.44 | -4.1 | -67.0 | -73.5 | -69.3 |
+| R-OP2 | backtest | absorption-against | 387 | 563 | -6.0 | -13.6 | -5.4 | -7.65 | 0.0 | -11.93 |
+| R-OP2 | backtest | deceleration-against | 56 | 894 | 0.0 | -12.44 | -2.8 | -1.5 | 0.0 | -4.53 |
 | R-OP2 | backtest | opposing-effort | 451 | 499 | -2.9 | -12.46 | 0.0 | -3.0 | -0.75 | -7.31 |
-| R-OP2 | backtest | opposing-sentence | 225 | 725 | -9.5 | -13.6 | -2.6 | -8.3 | -27.0 | -13.68 |
-| R-OP2 | backtest | trend-flip | 271 | 679 | -9.1 | -14.16 | -4.0 | -8.2 | -15.7 | -11.13 |
-| R-OP2 | forward | absorption-against | 3514 | 7998 | -6.1 | -10.26 | -5.1 | -6.4 | -2.3 | -8.98 |
-| R-OP2 | forward | deceleration-against | 680 | 10832 | -5.0 | -9.27 | -3.3 | -4.8 | -5.4 | -7.85 |
-| R-OP2 | forward | opposing-effort | 4233 | 7279 | 0.0 | -9.12 | 0.0 | 0.0 | -2.15 | -5.81 |
-| R-OP2 | forward | opposing-sentence | 2046 | 9466 | -5.05 | -9.75 | -2.6 | -5.1 | -3.7 | -9.69 |
-| R-OP2 | forward | trend-flip | 3392 | 8120 | -4.3 | -10.87 | -4.0 | -4.4 | -2.7 | -7.12 |
-| R-SCALP-H6-REF | backtest | absorption-against | °8 | 10 | -37.55 | 24.08 | -5.1 | -37.55 | None | -30.55 |
-| R-SCALP-H6-REF | backtest | deceleration-against | °1 | 17 | -112.0 | 24.89 | -3.3 | None | -112.0 | -118.06 |
+| R-OP2 | backtest | opposing-sentence | 225 | 725 | -9.5 | -13.6 | -2.5 | -8.3 | -27.0 | -13.68 |
+| R-OP2 | backtest | trend-flip | 271 | 679 | -9.1 | -14.16 | -4.1 | -8.2 | -15.7 | -11.13 |
+| R-OP2 | forward | absorption-against | 3867 | 8994 | -6.2 | -10.39 | -5.4 | -6.5 | -3.1 | -9.21 |
+| R-OP2 | forward | deceleration-against | 760 | 12101 | -4.3 | -9.41 | -2.8 | -3.9 | -5.2 | -7.69 |
+| R-OP2 | forward | opposing-effort | 4640 | 8221 | 0.0 | -9.24 | 0.0 | 0.0 | -2.45 | -5.97 |
+| R-OP2 | forward | opposing-sentence | 2228 | 10633 | -5.25 | -9.83 | -2.5 | -5.5 | -4.1 | -10.01 |
+| R-OP2 | forward | trend-flip | 3807 | 9054 | -4.5 | -11.07 | -4.1 | -4.6 | -2.7 | -7.46 |
+| R-SCALP-H6-REF | backtest | absorption-against | °8 | 10 | -37.55 | 24.08 | -5.4 | -37.55 | None | -30.55 |
+| R-SCALP-H6-REF | backtest | deceleration-against | °1 | 17 | -112.0 | 24.89 | -2.8 | None | -112.0 | -118.06 |
 | R-SCALP-H6-REF | backtest | opposing-effort | °6 | 12 | -31.25 | 24.08 | 0.0 | -31.25 | None | -34.05 |
-| R-SCALP-H6-REF | backtest | opposing-sentence | °3 | 15 | 25.1 | 23.27 | -2.6 | 25.1 | None | 22.54 |
-| R-SCALP-H6-REF | backtest | trend-flip | °11 | 7 | -67.5 | 24.89 | -4.0 | -67.5 | None | -76.39 |
-| R-SCALP-H6-REF | forward | absorption-against | 127 | 222 | 17.4 | 19.51 | -5.1 | 18.3 | -51.1 | 18.29 |
-| R-SCALP-H6-REF | forward | deceleration-against | 26 | 323 | 5.5 | 18.87 | -3.3 | 18.75 | -27.35 | 11.75 |
-| R-SCALP-H6-REF | forward | opposing-effort | 123 | 226 | 24.1 | 19.4 | 0.0 | 26.5 | -60.65 | 23.42 |
-| R-SCALP-H6-REF | forward | opposing-sentence | 80 | 269 | 5.95 | 18.87 | -2.6 | 9.1 | 0.0 | 6.71 |
-| R-SCALP-H6-REF | forward | trend-flip | 165 | 184 | 14.2 | 20.2 | -4.0 | 14.0 | 41.2 | 13.64 |
-| R-SCALP-H6 | backtest | absorption-against | °7 | 14 | 13.9 | 32.88 | -5.1 | 13.9 | None | 22.12 |
-| R-SCALP-H6 | backtest | deceleration-against | °1 | 20 | -97.5 | 32.7 | -3.3 | None | -97.5 | -99.66 |
+| R-SCALP-H6-REF | backtest | opposing-sentence | °3 | 15 | 25.1 | 23.27 | -2.5 | 25.1 | None | 22.54 |
+| R-SCALP-H6-REF | backtest | trend-flip | °11 | 7 | -67.5 | 24.89 | -4.1 | -67.5 | None | -76.39 |
+| R-SCALP-H6-REF | forward | absorption-against | 137 | 244 | 19.9 | 20.27 | -5.4 | 19.9 | 1.05 | 19.28 |
+| R-SCALP-H6-REF | forward | deceleration-against | 29 | 352 | 12.7 | 19.78 | -2.8 | 20.8 | -25.0 | 14.22 |
+| R-SCALP-H6-REF | forward | opposing-effort | 132 | 249 | 27.2 | 20.65 | 0.0 | 28.9 | -50.7 | 24.93 |
+| R-SCALP-H6-REF | forward | opposing-sentence | 84 | 297 | 11.0 | 19.94 | -2.5 | 12.5 | 0.0 | 7.83 |
+| R-SCALP-H6-REF | forward | trend-flip | 182 | 199 | 17.7 | 21.34 | -4.1 | 17.6 | 41.2 | 14.88 |
+| R-SCALP-H6 | backtest | absorption-against | °7 | 14 | 13.9 | 32.88 | -5.4 | 13.9 | None | 22.12 |
+| R-SCALP-H6 | backtest | deceleration-against | °1 | 20 | -97.5 | 32.7 | -2.8 | None | -97.5 | -99.66 |
 | R-SCALP-H6 | backtest | opposing-effort | °7 | 14 | 46.1 | 32.7 | 0.0 | 46.1 | None | 47.66 |
-| R-SCALP-H6 | backtest | opposing-sentence | °4 | 17 | 18.9 | 32.7 | -2.6 | 18.9 | None | 27.99 |
-| R-SCALP-H6 | backtest | trend-flip | °7 | 14 | 0.0 | 32.7 | -4.0 | 0.0 | None | -1.21 |
-| R-SCALP-H6 | forward | absorption-against | 115 | 238 | 21.2 | 19.09 | -5.1 | 21.25 | -58.9 | 18.85 |
-| R-SCALP-H6 | forward | deceleration-against | 21 | 332 | 22.7 | 18.79 | -3.3 | 18.65 | 22.7 | 20.0 |
-| R-SCALP-H6 | forward | opposing-effort | 115 | 238 | 20.2 | 19.16 | 0.0 | 21.45 | 16.0 | 20.35 |
-| R-SCALP-H6 | forward | opposing-sentence | 95 | 258 | 15.1 | 18.26 | -2.6 | 15.5 | -0.6 | 12.8 |
-| R-SCALP-H6 | forward | trend-flip | 164 | 189 | 17.5 | 19.94 | -4.0 | 17.8 | 0.0 | 15.96 |
+| R-SCALP-H6 | backtest | opposing-sentence | °4 | 17 | 18.9 | 32.7 | -2.5 | 18.9 | None | 27.99 |
+| R-SCALP-H6 | backtest | trend-flip | °7 | 14 | 0.0 | 32.7 | -4.1 | 0.0 | None | -1.21 |
+| R-SCALP-H6 | forward | absorption-against | 125 | 260 | 21.3 | 19.86 | -5.4 | 21.25 | 28.6 | 20.26 |
+| R-SCALP-H6 | forward | deceleration-against | 23 | 362 | 23.6 | 19.56 | -2.8 | 23.6 | 26.65 | 20.22 |
+| R-SCALP-H6 | forward | opposing-effort | 122 | 263 | 23.15 | 20.25 | 0.0 | 23.6 | 16.0 | 23.12 |
+| R-SCALP-H6 | forward | opposing-sentence | 101 | 284 | 15.5 | 19.1 | -2.5 | 17.35 | 0.0 | 13.84 |
+| R-SCALP-H6 | forward | trend-flip | 182 | 203 | 19.25 | 20.78 | -4.1 | 19.25 | 22.75 | 18.14 |
 
 | window | event | reverse n | reverse med pts | floor med pts |
 |---|---|---|---|---|
-| backtest | absorption-against | 164 | -14.85 | -8.25 |
-| backtest | deceleration-against | 25 | -14.64 | -8.25 |
-| backtest | opposing-effort | 165 | -11.5 | -8.25 |
-| backtest | opposing-sentence | 96 | -16.62 | -8.25 |
-| backtest | trend-flip | 140 | -9.23 | -8.25 |
-| forward | absorption-against | 1484 | -10.21 | -8.25 |
-| forward | deceleration-against | 354 | -8.3 | -8.25 |
-| forward | opposing-effort | 1655 | -11.38 | -8.25 |
-| forward | opposing-sentence | 821 | -9.2 | -8.25 |
-| forward | trend-flip | 1834 | -8.93 | -8.25 |
+| backtest | absorption-against | 164 | -14.85 | -8.4 |
+| backtest | deceleration-against | 25 | -14.64 | -8.4 |
+| backtest | opposing-effort | 165 | -11.5 | -8.4 |
+| backtest | opposing-sentence | 96 | -16.62 | -8.4 |
+| backtest | trend-flip | 140 | -9.23 | -8.4 |
+| forward | absorption-against | 1640 | -10.43 | -8.4 |
+| forward | deceleration-against | 400 | -9.39 | -8.4 |
+| forward | opposing-effort | 1813 | -11.53 | -8.4 |
+| forward | opposing-sentence | 894 | -9.22 | -8.4 |
+| forward | trend-flip | 2077 | -9.03 | -8.4 |
 
 ## us30fut (CANONICAL)
 
 | variant | window | event | n w/ | n w/o | remaining med (pts) | w/o-hold med | floor rem med | early rem | post-arm rem | actual−exit med |
 |---|---|---|---|---|---|---|---|---|---|---|
 | R-ARM15 | backtest | absorption-against | 215 | 76 | -4.5 | -5.65 | -4.0 | -7.0 | -3.0 | -4.1 |
-| R-ARM15 | backtest | deceleration-against | 136 | 155 | -14.5 | -45.07 | -3.0 | 25.0 | -14.5 | -14.12 |
+| R-ARM15 | backtest | deceleration-against | 136 | 155 | -14.5 | -45.07 | -3.5 | 25.0 | -14.5 | -14.12 |
 | R-ARM15 | backtest | opposing-effort | 231 | 60 | 0.0 | -31.33 | 0.0 | -3.5 | 0.0 | -1.81 |
-| R-ARM15 | backtest | opposing-sentence | 198 | 93 | 8.3 | -15.6 | -2.5 | 10.5 | -32.0 | 6.15 |
-| R-ARM15 | backtest | trend-flip | 279 | 12 | -4.5 | -129.26 | -4.0 | -11.5 | 27.25 | -4.6 |
-| R-ARM15 | forward | absorption-against | 3138 | 784 | -20.0 | -34.62 | -4.0 | -18.0 | -22.65 | -22.26 |
-| R-ARM15 | forward | deceleration-against | 1584 | 2338 | -23.0 | -41.84 | -3.0 | -14.0 | -26.0 | -25.78 |
-| R-ARM15 | forward | opposing-effort | 3132 | 790 | -19.0 | -26.48 | 0.0 | -18.5 | -20.5 | -21.76 |
-| R-ARM15 | forward | opposing-sentence | 2369 | 1553 | -20.0 | -31.99 | -2.5 | -18.5 | -22.5 | -25.1 |
-| R-ARM15 | forward | trend-flip | 3721 | 201 | -21.0 | -82.96 | -4.0 | -16.5 | -33.5 | -23.76 |
+| R-ARM15 | backtest | opposing-sentence | 198 | 93 | 8.3 | -15.6 | -2.55 | 10.5 | -32.0 | 6.15 |
+| R-ARM15 | backtest | trend-flip | 279 | 12 | -4.5 | -129.26 | -4.5 | -11.5 | 27.25 | -4.6 |
+| R-ARM15 | forward | absorption-against | 3395 | 911 | -20.9 | -34.6 | -4.0 | -18.0 | -23.5 | -22.92 |
+| R-ARM15 | forward | deceleration-against | 1758 | 2548 | -22.8 | -43.56 | -3.5 | -14.5 | -25.9 | -26.29 |
+| R-ARM15 | forward | opposing-effort | 3402 | 904 | -19.5 | -26.67 | 0.0 | -19.0 | -21.0 | -23.14 |
+| R-ARM15 | forward | opposing-sentence | 2588 | 1718 | -20.0 | -33.28 | -2.55 | -18.0 | -23.2 | -25.67 |
+| R-ARM15 | forward | trend-flip | 4093 | 213 | -21.0 | -88.87 | -4.5 | -17.0 | -35.4 | -24.63 |
 | R-BE | backtest | absorption-against | 174 | 49 | -46.25 | -2.6 | -4.0 | -39.75 | -57.0 | -28.93 |
-| R-BE | backtest | deceleration-against | 107 | 116 | -23.5 | -75.14 | -3.0 | -8.5 | -36.5 | -33.1 |
+| R-BE | backtest | deceleration-against | 107 | 116 | -23.5 | -75.14 | -3.5 | -8.5 | -36.5 | -33.1 |
 | R-BE | backtest | opposing-effort | 180 | 43 | -21.5 | -11.1 | 0.0 | -15.7 | -45.75 | -23.1 |
-| R-BE | backtest | opposing-sentence | 163 | 60 | -47.0 | -2.6 | -2.5 | -7.0 | -65.0 | -37.6 |
-| R-BE | backtest | trend-flip | 214 | 9 | -24.0 | -41.6 | -4.0 | -24.5 | -5.0 | -26.35 |
-| R-BE | forward | absorption-against | 2590 | 556 | -22.0 | -18.35 | -4.0 | -16.0 | -37.5 | -21.6 |
-| R-BE | forward | deceleration-against | 1439 | 1707 | -36.4 | -33.6 | -3.0 | -17.5 | -42.5 | -38.5 |
-| R-BE | forward | opposing-effort | 2600 | 546 | -22.5 | -2.6 | 0.0 | -14.5 | -31.25 | -22.15 |
-| R-BE | forward | opposing-sentence | 2069 | 1077 | -29.0 | -11.1 | -2.5 | -19.0 | -40.0 | -31.6 |
-| R-BE | forward | trend-flip | 2974 | 172 | -21.0 | -69.69 | -4.0 | -15.0 | -43.5 | -21.36 |
+| R-BE | backtest | opposing-sentence | 163 | 60 | -47.0 | -2.6 | -2.55 | -7.0 | -65.0 | -37.6 |
+| R-BE | backtest | trend-flip | 214 | 9 | -24.0 | -41.6 | -4.5 | -24.5 | -5.0 | -26.35 |
+| R-BE | forward | absorption-against | 2824 | 650 | -23.0 | -14.05 | -4.0 | -16.0 | -39.0 | -22.6 |
+| R-BE | forward | deceleration-against | 1593 | 1881 | -36.0 | -34.6 | -3.5 | -19.65 | -40.5 | -38.5 |
+| R-BE | forward | opposing-effort | 2847 | 627 | -23.0 | -2.6 | 0.0 | -14.5 | -33.25 | -24.03 |
+| R-BE | forward | opposing-sentence | 2269 | 1205 | -28.5 | -11.1 | -2.55 | -19.5 | -41.0 | -31.6 |
+| R-BE | forward | trend-flip | 3290 | 184 | -21.5 | -72.89 | -4.5 | -15.5 | -40.0 | -22.1 |
 | R-H1-CONFIRM | backtest | absorption-against | °1 | 1 | -153.5 | 12.69 | -4.0 | -153.5 | None | -173.98 |
 | R-H1-CONFIRM | backtest | opposing-effort | °2 | 0 | -72.5 | None | 0.0 | -136.0 | -9.0 | -104.15 |
-| R-H1-CONFIRM | backtest | opposing-sentence | °1 | 1 | -40.5 | 12.69 | -2.5 | None | -40.5 | -60.98 |
-| R-H1-CONFIRM | backtest | trend-flip | °2 | 0 | -58.75 | None | -4.0 | -142.0 | 24.5 | -90.4 |
+| R-H1-CONFIRM | backtest | opposing-sentence | °1 | 1 | -40.5 | 12.69 | -2.55 | None | -40.5 | -60.98 |
+| R-H1-CONFIRM | backtest | trend-flip | °2 | 0 | -58.75 | None | -4.5 | -142.0 | 24.5 | -90.4 |
 | R-H1-CONFIRM | forward | absorption-against | 54 | 8 | -28.95 | -15.5 | -4.0 | -23.0 | -59.0 | -33.62 |
-| R-H1-CONFIRM | forward | deceleration-against | 26 | 36 | -22.0 | -73.23 | -3.0 | -10.0 | -34.0 | -22.42 |
+| R-H1-CONFIRM | forward | deceleration-against | 26 | 36 | -22.0 | -73.23 | -3.5 | -10.0 | -34.0 | -22.42 |
 | R-H1-CONFIRM | forward | opposing-effort | 55 | 7 | -26.0 | 19.19 | 0.0 | -29.4 | -14.8 | -27.1 |
-| R-H1-CONFIRM | forward | opposing-sentence | 36 | 26 | -31.0 | -56.05 | -2.5 | -64.0 | -7.25 | -32.38 |
-| R-H1-CONFIRM | forward | trend-flip | 60 | 2 | -32.5 | -37.66 | -4.0 | -32.0 | -33.0 | -35.19 |
+| R-H1-CONFIRM | forward | opposing-sentence | 36 | 26 | -31.0 | -56.05 | -2.55 | -64.0 | -7.25 | -32.38 |
+| R-H1-CONFIRM | forward | trend-flip | 60 | 2 | -32.5 | -37.66 | -4.5 | -32.0 | -33.0 | -35.19 |
 | R-H1-DELAY10 | backtest | absorption-against | °12 | 3 | 14.75 | -101.17 | -4.0 | 8.5 | 34.0 | 16.42 |
-| R-H1-DELAY10 | backtest | deceleration-against | °6 | 9 | -17.75 | -26.13 | -3.0 | -300.0 | -14.5 | -18.01 |
+| R-H1-DELAY10 | backtest | deceleration-against | °6 | 9 | -17.75 | -26.13 | -3.5 | -300.0 | -14.5 | -18.01 |
 | R-H1-DELAY10 | backtest | opposing-effort | °15 | 0 | 25.5 | None | 0.0 | 29.5 | 0.0 | -6.06 |
-| R-H1-DELAY10 | backtest | opposing-sentence | °13 | 2 | -52.0 | 8.67 | -2.5 | -76.75 | 73.6 | -49.13 |
-| R-H1-DELAY10 | backtest | trend-flip | °15 | 0 | 22.0 | None | -4.0 | -6.5 | 26.5 | -20.06 |
-| R-H1-DELAY10 | forward | absorption-against | 257 | 36 | -22.0 | -41.82 | -4.0 | -23.9 | -20.0 | -24.74 |
-| R-H1-DELAY10 | forward | deceleration-against | 117 | 176 | -20.5 | -57.03 | -3.0 | 0.0 | -27.2 | -23.24 |
-| R-H1-DELAY10 | forward | opposing-effort | 261 | 32 | -30.5 | -28.74 | 0.0 | -41.75 | -19.5 | -27.06 |
-| R-H1-DELAY10 | forward | opposing-sentence | 194 | 99 | -19.0 | -44.65 | -2.5 | -18.25 | -25.5 | -21.44 |
-| R-H1-DELAY10 | forward | trend-flip | 279 | 14 | -24.5 | -86.63 | -4.0 | -20.5 | -38.5 | -27.1 |
+| R-H1-DELAY10 | backtest | opposing-sentence | °13 | 2 | -52.0 | 8.67 | -2.55 | -76.75 | 73.6 | -49.13 |
+| R-H1-DELAY10 | backtest | trend-flip | °15 | 0 | 22.0 | None | -4.5 | -6.5 | 26.5 | -20.06 |
+| R-H1-DELAY10 | forward | absorption-against | 276 | 37 | -23.0 | -44.65 | -4.0 | -24.7 | -20.0 | -25.16 |
+| R-H1-DELAY10 | forward | deceleration-against | 125 | 188 | -23.0 | -60.23 | -3.5 | -4.0 | -27.5 | -23.8 |
+| R-H1-DELAY10 | forward | opposing-effort | 280 | 33 | -31.25 | -32.99 | 0.0 | -42.0 | -19.5 | -30.05 |
+| R-H1-DELAY10 | forward | opposing-sentence | 210 | 103 | -20.0 | -45.01 | -2.55 | -19.5 | -30.0 | -22.37 |
+| R-H1-DELAY10 | forward | trend-flip | 298 | 15 | -24.5 | -89.4 | -4.5 | -21.25 | -36.25 | -28.06 |
 | R-H1-DELAY3 | backtest | absorption-against | °12 | 3 | -19.75 | -8.77 | -4.0 | -19.75 | -73.5 | -11.86 |
-| R-H1-DELAY3 | backtest | deceleration-against | °6 | 9 | -17.75 | -11.06 | -3.0 | None | -17.75 | -18.01 |
+| R-H1-DELAY3 | backtest | deceleration-against | °6 | 9 | -17.75 | -11.06 | -3.5 | None | -17.75 | -18.01 |
 | R-H1-DELAY3 | backtest | opposing-effort | °15 | 0 | 0.0 | None | 0.0 | 16.0 | -34.75 | -6.06 |
-| R-H1-DELAY3 | backtest | opposing-sentence | °11 | 4 | -32.0 | -48.03 | -2.5 | 40.0 | -32.0 | -20.29 |
-| R-H1-DELAY3 | backtest | trend-flip | °15 | 0 | -21.5 | None | -4.0 | 22.0 | -103.25 | -24.1 |
-| R-H1-DELAY3 | forward | absorption-against | 264 | 25 | -15.75 | -33.49 | -4.0 | -17.25 | -8.75 | -20.37 |
-| R-H1-DELAY3 | forward | deceleration-against | 114 | 175 | -15.5 | -46.45 | -3.0 | 3.5 | -19.0 | -17.74 |
-| R-H1-DELAY3 | forward | opposing-effort | 263 | 26 | -19.1 | -25.44 | 0.0 | -20.4 | -16.0 | -19.78 |
-| R-H1-DELAY3 | forward | opposing-sentence | 199 | 90 | -17.5 | -35.92 | -2.5 | -24.45 | -12.0 | -21.39 |
-| R-H1-DELAY3 | forward | trend-flip | 270 | 19 | -24.5 | -75.46 | -4.0 | -15.0 | -38.25 | -27.11 |
+| R-H1-DELAY3 | backtest | opposing-sentence | °11 | 4 | -32.0 | -48.03 | -2.55 | 40.0 | -32.0 | -20.29 |
+| R-H1-DELAY3 | backtest | trend-flip | °15 | 0 | -21.5 | None | -4.5 | 22.0 | -103.25 | -24.1 |
+| R-H1-DELAY3 | forward | absorption-against | 284 | 26 | -17.25 | -33.05 | -4.0 | -17.5 | -12.0 | -20.55 |
+| R-H1-DELAY3 | forward | deceleration-against | 120 | 190 | -15.5 | -47.96 | -3.5 | 1.75 | -18.5 | -17.74 |
+| R-H1-DELAY3 | forward | opposing-effort | 284 | 26 | -20.45 | -25.44 | 0.0 | -23.0 | -17.75 | -23.66 |
+| R-H1-DELAY3 | forward | opposing-sentence | 216 | 94 | -18.25 | -37.17 | -2.55 | -28.5 | -15.5 | -25.72 |
+| R-H1-DELAY3 | forward | trend-flip | 290 | 20 | -24.5 | -75.76 | -4.5 | -16.5 | -38.25 | -28.7 |
 | R-H1-KNIFE | backtest | absorption-against | 22 | 6 | -19.25 | 14.15 | -4.0 | -12.25 | -27.25 | -22.34 |
-| R-H1-KNIFE | backtest | deceleration-against | °3 | 25 | -14.5 | -10.1 | -3.0 | -76.5 | 321.0 | -17.1 |
+| R-H1-KNIFE | backtest | deceleration-against | °3 | 25 | -14.5 | -10.1 | -3.5 | -76.5 | 321.0 | -17.1 |
 | R-H1-KNIFE | backtest | opposing-effort | 23 | 5 | -2.0 | 8.9 | 0.0 | -2.0 | -57.25 | -6.06 |
-| R-H1-KNIFE | backtest | opposing-sentence | °15 | 13 | 4.5 | -6.6 | -2.5 | 4.5 | 200.75 | 1.9 |
-| R-H1-KNIFE | backtest | trend-flip | 27 | 1 | 0.0 | 8.9 | -4.0 | 0.0 | 0.0 | -2.6 |
-| R-H1-KNIFE | forward | absorption-against | 372 | 116 | -5.25 | -6.37 | -4.0 | -5.0 | -20.5 | -9.1 |
-| R-H1-KNIFE | forward | deceleration-against | 69 | 419 | -27.5 | -9.71 | -3.0 | 0.5 | -40.0 | -39.78 |
-| R-H1-KNIFE | forward | opposing-effort | 375 | 113 | -6.0 | 0.4 | 0.0 | -4.4 | -28.5 | -8.6 |
-| R-H1-KNIFE | forward | opposing-sentence | 219 | 269 | -12.0 | -8.6 | -2.5 | -10.0 | -26.5 | -15.6 |
-| R-H1-KNIFE | forward | trend-flip | 453 | 35 | 0.0 | -32.39 | -4.0 | 0.0 | -39.5 | -2.6 |
+| R-H1-KNIFE | backtest | opposing-sentence | °15 | 13 | 4.5 | -6.6 | -2.55 | 4.5 | 200.75 | 1.9 |
+| R-H1-KNIFE | backtest | trend-flip | 27 | 1 | 0.0 | 8.9 | -4.5 | 0.0 | 0.0 | -2.6 |
+| R-H1-KNIFE | forward | absorption-against | 397 | 121 | -6.5 | -6.14 | -4.0 | -5.5 | -23.0 | -10.1 |
+| R-H1-KNIFE | forward | deceleration-against | 73 | 445 | -33.6 | -10.1 | -3.5 | 0.5 | -48.0 | -42.1 |
+| R-H1-KNIFE | forward | opposing-effort | 402 | 116 | -7.05 | 0.65 | 0.0 | -5.0 | -29.5 | -9.7 |
+| R-H1-KNIFE | forward | opposing-sentence | 237 | 281 | -11.1 | -9.1 | -2.55 | -10.25 | -29.5 | -15.6 |
+| R-H1-KNIFE | forward | trend-flip | 480 | 38 | 0.0 | -45.12 | -4.5 | 0.0 | -39.75 | -2.6 |
 | R-H1-OWNCURVE | backtest | absorption-against | °10 | 0 | -74.25 | None | -4.0 | -74.5 | -74.0 | -79.81 |
-| R-H1-OWNCURVE | backtest | deceleration-against | °5 | 5 | -34.0 | -90.75 | -3.0 | None | -34.0 | -30.24 |
+| R-H1-OWNCURVE | backtest | deceleration-against | °5 | 5 | -34.0 | -90.75 | -3.5 | None | -34.0 | -30.24 |
 | R-H1-OWNCURVE | backtest | opposing-effort | °10 | 0 | -96.5 | None | 0.0 | -100.5 | -92.5 | -94.32 |
-| R-H1-OWNCURVE | backtest | opposing-sentence | °9 | 1 | -55.9 | -91.7 | -2.5 | -75.5 | -55.45 | -54.41 |
-| R-H1-OWNCURVE | backtest | trend-flip | °10 | 0 | -102.0 | None | -4.0 | -103.0 | -39.75 | -99.5 |
-| R-H1-OWNCURVE | forward | absorption-against | 180 | 8 | -80.75 | -106.0 | -4.0 | -75.25 | -106.45 | -80.18 |
-| R-H1-OWNCURVE | forward | deceleration-against | 93 | 95 | -70.5 | -93.1 | -3.0 | -49.0 | -73.5 | -76.1 |
-| R-H1-OWNCURVE | forward | opposing-effort | 180 | 8 | -73.45 | -56.48 | 0.0 | -74.2 | -70.75 | -77.2 |
-| R-H1-OWNCURVE | forward | opposing-sentence | 156 | 32 | -76.0 | -82.81 | -2.5 | -73.0 | -83.5 | -85.39 |
-| R-H1-OWNCURVE | forward | trend-flip | 182 | 6 | -80.0 | -84.26 | -4.0 | -75.5 | -89.0 | -82.6 |
+| R-H1-OWNCURVE | backtest | opposing-sentence | °9 | 1 | -55.9 | -91.7 | -2.55 | -75.5 | -55.45 | -54.41 |
+| R-H1-OWNCURVE | backtest | trend-flip | °10 | 0 | -102.0 | None | -4.5 | -103.0 | -39.75 | -99.5 |
+| R-H1-OWNCURVE | forward | absorption-against | 195 | 8 | -81.0 | -106.0 | -4.0 | -76.0 | -107.25 | -83.21 |
+| R-H1-OWNCURVE | forward | deceleration-against | 100 | 103 | -64.5 | -95.62 | -3.5 | -55.0 | -70.5 | -73.09 |
+| R-H1-OWNCURVE | forward | opposing-effort | 195 | 8 | -74.5 | -56.48 | 0.0 | -74.2 | -79.0 | -80.16 |
+| R-H1-OWNCURVE | forward | opposing-sentence | 169 | 34 | -77.0 | -85.87 | -2.55 | -71.9 | -85.05 | -86.15 |
+| R-H1-OWNCURVE | forward | trend-flip | 196 | 7 | -80.0 | -85.36 | -4.5 | -74.75 | -92.25 | -82.6 |
 | R-NEXIT-EARLY | backtest | absorption-against | 244 | 895 | 0.0 | -3.1 | -4.0 | 0.0 | -3.0 | -2.6 |
-| R-NEXIT-EARLY | backtest | deceleration-against | 34 | 1105 | -8.5 | -3.1 | -3.0 | -7.5 | -16.3 | -9.1 |
+| R-NEXIT-EARLY | backtest | deceleration-against | 34 | 1105 | -8.5 | -3.1 | -3.5 | -7.5 | -16.3 | -9.1 |
 | R-NEXIT-EARLY | backtest | opposing-effort | 231 | 908 | 0.0 | -2.35 | 0.0 | 0.0 | -1.0 | -2.6 |
-| R-NEXIT-EARLY | backtest | opposing-sentence | 108 | 1031 | 0.0 | -3.6 | -2.5 | 0.0 | -32.0 | -2.6 |
-| R-NEXIT-EARLY | backtest | trend-flip | 216 | 923 | 0.0 | -3.6 | -4.0 | 0.0 | -2.0 | -2.6 |
-| R-NEXIT-EARLY | forward | absorption-against | 3040 | 10545 | 0.0 | -3.6 | -4.0 | 0.0 | -17.0 | -2.6 |
-| R-NEXIT-EARLY | forward | deceleration-against | 504 | 13081 | -9.0 | -3.1 | -3.0 | -0.5 | -19.0 | -11.6 |
-| R-NEXIT-EARLY | forward | opposing-effort | 2667 | 10918 | 0.0 | -2.1 | 0.0 | 0.0 | -11.5 | -2.6 |
-| R-NEXIT-EARLY | forward | opposing-sentence | 1315 | 12270 | 0.0 | -3.6 | -2.5 | 0.0 | -17.9 | -2.6 |
-| R-NEXIT-EARLY | forward | trend-flip | 2391 | 11194 | 0.0 | -3.1 | -4.0 | 0.0 | -17.0 | -2.6 |
+| R-NEXIT-EARLY | backtest | opposing-sentence | 108 | 1031 | 0.0 | -3.6 | -2.55 | 0.0 | -32.0 | -2.6 |
+| R-NEXIT-EARLY | backtest | trend-flip | 216 | 923 | 0.0 | -3.6 | -4.5 | 0.0 | -2.0 | -2.6 |
+| R-NEXIT-EARLY | forward | absorption-against | 3313 | 11729 | 0.0 | -3.6 | -4.0 | 0.0 | -17.5 | -2.6 |
+| R-NEXIT-EARLY | forward | deceleration-against | 585 | 14457 | -6.6 | -3.6 | -3.5 | 0.0 | -19.0 | -8.5 |
+| R-NEXIT-EARLY | forward | opposing-effort | 2957 | 12085 | 0.0 | -2.1 | 0.0 | 0.0 | -11.0 | -2.6 |
+| R-NEXIT-EARLY | forward | opposing-sentence | 1433 | 13609 | 0.0 | -4.1 | -2.55 | 0.0 | -17.9 | -2.6 |
+| R-NEXIT-EARLY | forward | trend-flip | 2750 | 12292 | 0.0 | -3.1 | -4.5 | 0.0 | -19.25 | -2.6 |
 | R-NEXIT-FULL | backtest | absorption-against | 244 | 954 | 0.0 | -3.1 | -4.0 | 0.0 | 1.0 | -2.6 |
-| R-NEXIT-FULL | backtest | deceleration-against | 29 | 1169 | -6.5 | -3.1 | -3.0 | -6.5 | -13.5 | -9.1 |
+| R-NEXIT-FULL | backtest | deceleration-against | 29 | 1169 | -6.5 | -3.1 | -3.5 | -6.5 | -13.5 | -9.1 |
 | R-NEXIT-FULL | backtest | opposing-effort | 232 | 966 | 0.0 | -2.1 | 0.0 | 0.0 | 0.0 | -2.6 |
-| R-NEXIT-FULL | backtest | opposing-sentence | 96 | 1102 | 0.0 | -3.6 | -2.5 | 0.0 | -34.0 | -2.6 |
-| R-NEXIT-FULL | backtest | trend-flip | 226 | 972 | 0.0 | -3.1 | -4.0 | 0.0 | -2.75 | -2.6 |
-| R-NEXIT-FULL | forward | absorption-against | 2994 | 11552 | 0.0 | -3.1 | -4.0 | 0.0 | 0.0 | -2.6 |
-| R-NEXIT-FULL | forward | deceleration-against | 414 | 14132 | 0.0 | -2.7 | -3.0 | 0.0 | 1.6 | -2.6 |
-| R-NEXIT-FULL | forward | opposing-effort | 2571 | 11975 | 0.0 | -1.6 | 0.0 | 0.0 | 0.0 | -2.6 |
-| R-NEXIT-FULL | forward | opposing-sentence | 1177 | 13369 | 0.0 | -3.1 | -2.5 | 0.0 | 0.0 | -2.6 |
-| R-NEXIT-FULL | forward | trend-flip | 2460 | 12086 | 0.0 | -2.6 | -4.0 | 0.0 | 0.0 | -2.6 |
+| R-NEXIT-FULL | backtest | opposing-sentence | 96 | 1102 | 0.0 | -3.6 | -2.55 | 0.0 | -34.0 | -2.6 |
+| R-NEXIT-FULL | backtest | trend-flip | 226 | 972 | 0.0 | -3.1 | -4.5 | 0.0 | -2.75 | -2.6 |
+| R-NEXIT-FULL | forward | absorption-against | 3260 | 12874 | 0.0 | -3.1 | -4.0 | 0.0 | 0.0 | -2.6 |
+| R-NEXIT-FULL | forward | deceleration-against | 490 | 15644 | 0.0 | -3.1 | -3.5 | 0.0 | 4.25 | -2.6 |
+| R-NEXIT-FULL | forward | opposing-effort | 2842 | 13292 | 0.0 | -1.6 | 0.0 | 0.0 | 0.0 | -2.6 |
+| R-NEXIT-FULL | forward | opposing-sentence | 1284 | 14850 | 0.0 | -3.5 | -2.55 | 0.0 | 0.0 | -2.6 |
+| R-NEXIT-FULL | forward | trend-flip | 2843 | 13291 | 0.0 | -3.0 | -4.5 | 0.0 | 0.0 | -2.6 |
 | R-NEXIT-SENT | backtest | absorption-against | 390 | 291 | 0.0 | -1.1 | -4.0 | 0.0 | 32.5 | -2.6 |
-| R-NEXIT-SENT | backtest | deceleration-against | 108 | 573 | 0.0 | -3.6 | -3.0 | 0.5 | 0.0 | -2.1 |
+| R-NEXIT-SENT | backtest | deceleration-against | 108 | 573 | 0.0 | -3.6 | -3.5 | 0.5 | 0.0 | -2.1 |
 | R-NEXIT-SENT | backtest | opposing-effort | 438 | 243 | 0.0 | -0.1 | 0.0 | 0.0 | 0.0 | -2.6 |
-| R-NEXIT-SENT | backtest | opposing-sentence | 477 | 204 | 0.0 | -1.1 | -2.5 | 0.5 | -2.0 | -2.6 |
-| R-NEXIT-SENT | backtest | trend-flip | 376 | 305 | 0.5 | -2.1 | -4.0 | 0.25 | 17.25 | -2.1 |
-| R-NEXIT-SENT | forward | absorption-against | 5261 | 3116 | 0.0 | -2.7 | -4.0 | 0.0 | -5.0 | -2.6 |
-| R-NEXIT-SENT | forward | deceleration-against | 1195 | 7182 | -8.0 | -3.6 | -3.0 | -2.5 | -14.0 | -11.1 |
-| R-NEXIT-SENT | forward | opposing-effort | 5482 | 2895 | 0.0 | 4.4 | 0.0 | 0.0 | -5.0 | -2.6 |
-| R-NEXIT-SENT | forward | opposing-sentence | 5328 | 3049 | 0.0 | -10.1 | -2.5 | 0.0 | 0.5 | -2.6 |
-| R-NEXIT-SENT | forward | trend-flip | 4627 | 3750 | -1.5 | -0.6 | -4.0 | -0.95 | -7.5 | -4.6 |
+| R-NEXIT-SENT | backtest | opposing-sentence | 477 | 204 | 0.0 | -1.1 | -2.55 | 0.5 | -2.0 | -2.6 |
+| R-NEXIT-SENT | backtest | trend-flip | 376 | 305 | 0.5 | -2.1 | -4.5 | 0.25 | 17.25 | -2.1 |
+| R-NEXIT-SENT | forward | absorption-against | 5702 | 3484 | 0.0 | -3.12 | -4.0 | 0.0 | -5.5 | -2.6 |
+| R-NEXIT-SENT | forward | deceleration-against | 1346 | 7840 | -8.5 | -3.6 | -3.5 | -4.0 | -14.0 | -11.15 |
+| R-NEXIT-SENT | forward | opposing-effort | 6021 | 3165 | 0.0 | 3.9 | 0.0 | 0.0 | -7.5 | -2.6 |
+| R-NEXIT-SENT | forward | opposing-sentence | 5826 | 3360 | 0.0 | -11.1 | -2.55 | 0.0 | 0.5 | -2.6 |
+| R-NEXIT-SENT | forward | trend-flip | 5074 | 4112 | -1.5 | -0.6 | -4.5 | -0.5 | -8.0 | -4.6 |
 | R-NOTRAIL | backtest | absorption-against | 144 | 41 | -107.25 | -46.1 | -4.0 | -113.0 | -74.0 | -108.48 |
-| R-NOTRAIL | backtest | deceleration-against | 101 | 84 | -67.5 | -106.08 | -3.0 | -8.5 | -73.0 | -75.17 |
+| R-NOTRAIL | backtest | deceleration-against | 101 | 84 | -67.5 | -106.08 | -3.5 | -8.5 | -73.0 | -75.17 |
 | R-NOTRAIL | backtest | opposing-effort | 151 | 34 | -99.0 | -63.45 | 0.0 | -97.25 | -102.0 | -99.65 |
-| R-NOTRAIL | backtest | opposing-sentence | 137 | 48 | -85.5 | -91.26 | -2.5 | -54.75 | -92.0 | -94.35 |
-| R-NOTRAIL | backtest | trend-flip | 175 | 10 | -90.5 | -81.18 | -4.0 | -94.0 | -5.0 | -96.15 |
-| R-NOTRAIL | forward | absorption-against | 2070 | 330 | -74.0 | -79.78 | -4.0 | -75.75 | -59.5 | -77.27 |
-| R-NOTRAIL | forward | deceleration-against | 1299 | 1101 | -65.5 | -95.14 | -3.0 | -70.25 | -61.5 | -69.67 |
-| R-NOTRAIL | forward | opposing-effort | 2077 | 323 | -74.0 | -68.21 | 0.0 | -77.5 | -63.5 | -76.87 |
-| R-NOTRAIL | forward | opposing-sentence | 1766 | 634 | -69.0 | -84.39 | -2.5 | -74.0 | -62.5 | -71.79 |
-| R-NOTRAIL | forward | trend-flip | 2303 | 97 | -71.0 | -99.1 | -4.0 | -69.5 | -80.5 | -74.1 |
+| R-NOTRAIL | backtest | opposing-sentence | 137 | 48 | -85.5 | -91.26 | -2.55 | -54.75 | -92.0 | -94.35 |
+| R-NOTRAIL | backtest | trend-flip | 175 | 10 | -90.5 | -81.18 | -4.5 | -94.0 | -5.0 | -96.15 |
+| R-NOTRAIL | forward | absorption-against | 2251 | 388 | -77.0 | -80.92 | -4.0 | -77.75 | -74.0 | -79.71 |
+| R-NOTRAIL | forward | deceleration-against | 1441 | 1198 | -70.5 | -96.78 | -3.5 | -77.0 | -66.5 | -73.99 |
+| R-NOTRAIL | forward | opposing-effort | 2269 | 370 | -79.0 | -67.1 | 0.0 | -81.0 | -72.5 | -80.53 |
+| R-NOTRAIL | forward | opposing-sentence | 1929 | 710 | -72.0 | -85.68 | -2.55 | -76.0 | -69.8 | -75.1 |
+| R-NOTRAIL | forward | trend-flip | 2537 | 102 | -74.5 | -96.77 | -4.5 | -72.1 | -82.0 | -77.05 |
 | R-OP2 | backtest | absorption-against | 364 | 664 | -5.75 | -11.93 | -4.0 | -5.0 | -13.0 | -9.51 |
-| R-OP2 | backtest | deceleration-against | 57 | 971 | -3.5 | -10.25 | -3.0 | -1.5 | -11.25 | -4.22 |
+| R-OP2 | backtest | deceleration-against | 57 | 971 | -3.5 | -10.25 | -3.5 | -1.5 | -11.25 | -4.22 |
 | R-OP2 | backtest | opposing-effort | 445 | 583 | 0.0 | -11.18 | 0.0 | 0.0 | -4.0 | -3.66 |
-| R-OP2 | backtest | opposing-sentence | 213 | 815 | -3.0 | -11.71 | -2.5 | -3.0 | -9.0 | -8.8 |
-| R-OP2 | backtest | trend-flip | 324 | 704 | -3.0 | -12.62 | -4.0 | -3.0 | -3.25 | -8.21 |
-| R-OP2 | forward | absorption-against | 4964 | 7876 | -5.5 | -11.15 | -4.0 | -5.5 | -7.5 | -9.22 |
-| R-OP2 | forward | deceleration-against | 660 | 12180 | -3.25 | -9.41 | -3.0 | -4.0 | 0.0 | -7.93 |
-| R-OP2 | forward | opposing-effort | 5400 | 7440 | 0.0 | -9.82 | 0.0 | 0.0 | -1.5 | -5.9 |
-| R-OP2 | forward | opposing-sentence | 2503 | 10337 | -3.0 | -10.18 | -2.5 | -3.0 | -2.25 | -8.12 |
-| R-OP2 | forward | trend-flip | 3668 | 9172 | -3.5 | -11.16 | -4.0 | -4.0 | -1.9 | -8.02 |
+| R-OP2 | backtest | opposing-sentence | 213 | 815 | -3.0 | -11.71 | -2.55 | -3.0 | -9.0 | -8.8 |
+| R-OP2 | backtest | trend-flip | 324 | 704 | -3.0 | -12.62 | -4.5 | -3.0 | -3.25 | -8.21 |
+| R-OP2 | forward | absorption-against | 5356 | 9075 | -5.05 | -11.38 | -4.0 | -5.0 | -7.5 | -9.28 |
+| R-OP2 | forward | deceleration-against | 751 | 13680 | -3.5 | -9.78 | -3.5 | -3.5 | -2.25 | -7.97 |
+| R-OP2 | forward | opposing-effort | 5878 | 8553 | 0.0 | -10.06 | 0.0 | 0.0 | -2.0 | -6.04 |
+| R-OP2 | forward | opposing-sentence | 2756 | 11675 | -3.0 | -10.41 | -2.55 | -3.0 | 0.0 | -8.51 |
+| R-OP2 | forward | trend-flip | 4098 | 10333 | -4.0 | -11.48 | -4.5 | -4.0 | -2.0 | -8.21 |
 | R-SCALP-H6-REF | backtest | absorption-against | °13 | 21 | 34.0 | 17.44 | -4.0 | 25.0 | 67.5 | 31.4 |
-| R-SCALP-H6-REF | backtest | deceleration-against | °2 | 32 | 84.45 | 17.82 | -3.0 | 106.9 | 62.0 | 81.42 |
+| R-SCALP-H6-REF | backtest | deceleration-against | °2 | 32 | 84.45 | 17.82 | -3.5 | 106.9 | 62.0 | 81.42 |
 | R-SCALP-H6-REF | backtest | opposing-effort | °15 | 19 | 43.5 | 15.13 | 0.0 | 40.0 | 106.0 | 37.4 |
-| R-SCALP-H6-REF | backtest | opposing-sentence | °11 | 23 | 27.0 | 15.88 | -2.5 | 26.0 | 173.0 | 27.7 |
-| R-SCALP-H6-REF | backtest | trend-flip | 20 | 14 | 8.25 | 26.73 | -4.0 | 8.25 | None | 7.41 |
-| R-SCALP-H6-REF | forward | absorption-against | 155 | 249 | 18.5 | 24.4 | -4.0 | 18.5 | 0.0 | 14.81 |
-| R-SCALP-H6-REF | forward | deceleration-against | °18 | 386 | 37.5 | 22.37 | -3.0 | 44.2 | 34.5 | 38.56 |
-| R-SCALP-H6-REF | forward | opposing-effort | 143 | 261 | 29.5 | 24.58 | 0.0 | 29.75 | 4.5 | 27.26 |
-| R-SCALP-H6-REF | forward | opposing-sentence | 88 | 316 | 6.75 | 22.94 | -2.5 | 4.75 | 28.5 | 9.75 |
-| R-SCALP-H6-REF | forward | trend-flip | 180 | 224 | 31.45 | 23.51 | -4.0 | 31.45 | None | 28.61 |
+| R-SCALP-H6-REF | backtest | opposing-sentence | °11 | 23 | 27.0 | 15.88 | -2.55 | 26.0 | 173.0 | 27.7 |
+| R-SCALP-H6-REF | backtest | trend-flip | 20 | 14 | 8.25 | 26.73 | -4.5 | 8.25 | None | 7.41 |
+| R-SCALP-H6-REF | forward | absorption-against | 170 | 280 | 18.5 | 24.62 | -4.0 | 18.5 | 0.0 | 14.88 |
+| R-SCALP-H6-REF | forward | deceleration-against | 20 | 430 | 40.25 | 22.98 | -3.5 | 46.95 | 34.5 | 38.56 |
+| R-SCALP-H6-REF | forward | opposing-effort | 157 | 293 | 29.5 | 25.01 | 0.0 | 29.75 | 4.5 | 27.26 |
+| R-SCALP-H6-REF | forward | opposing-sentence | 97 | 353 | 12.5 | 23.72 | -2.55 | 9.25 | 41.5 | 13.36 |
+| R-SCALP-H6-REF | forward | trend-flip | 196 | 254 | 31.45 | 24.56 | -4.5 | 31.9 | -176.9 | 28.61 |
 | R-SCALP-H6 | backtest | absorption-against | °14 | 17 | 39.05 | 20.04 | -4.0 | 34.55 | 58.0 | 33.9 |
-| R-SCALP-H6 | backtest | deceleration-against | °1 | 30 | 87.4 | 26.73 | -3.0 | 87.4 | None | 79.85 |
+| R-SCALP-H6 | backtest | deceleration-against | °1 | 30 | 87.4 | 26.73 | -3.5 | 87.4 | None | 79.85 |
 | R-SCALP-H6 | backtest | opposing-effort | °14 | 17 | 45.7 | 20.04 | 0.0 | 47.9 | 43.5 | 38.42 |
-| R-SCALP-H6 | backtest | opposing-sentence | °12 | 19 | 34.95 | 20.04 | -2.5 | 27.0 | 154.0 | 29.8 |
-| R-SCALP-H6 | backtest | trend-flip | °18 | 13 | 2.25 | 28.25 | -4.0 | 2.25 | None | 16.02 |
-| R-SCALP-H6 | forward | absorption-against | 152 | 260 | 20.0 | 23.19 | -4.0 | 20.0 | 24.0 | 20.57 |
-| R-SCALP-H6 | forward | deceleration-against | °17 | 395 | 37.0 | 22.86 | -3.0 | 19.75 | 49.5 | 31.17 |
-| R-SCALP-H6 | forward | opposing-effort | 138 | 274 | 27.5 | 23.84 | 0.0 | 26.75 | 58.25 | 27.05 |
-| R-SCALP-H6 | forward | opposing-sentence | 101 | 311 | 19.0 | 22.24 | -2.5 | 19.0 | 48.75 | 20.21 |
-| R-SCALP-H6 | forward | trend-flip | 187 | 225 | 22.5 | 23.95 | -4.0 | 23.0 | 3.95 | 20.43 |
+| R-SCALP-H6 | backtest | opposing-sentence | °12 | 19 | 34.95 | 20.04 | -2.55 | 27.0 | 154.0 | 29.8 |
+| R-SCALP-H6 | backtest | trend-flip | °18 | 13 | 2.25 | 28.25 | -4.5 | 2.25 | None | 16.02 |
+| R-SCALP-H6 | forward | absorption-against | 170 | 289 | 21.0 | 23.72 | -4.0 | 21.0 | 38.0 | 20.95 |
+| R-SCALP-H6 | forward | deceleration-against | °17 | 442 | 37.0 | 23.69 | -3.5 | 19.75 | 49.5 | 31.17 |
+| R-SCALP-H6 | forward | opposing-effort | 156 | 303 | 28.95 | 24.56 | 0.0 | 28.7 | 58.25 | 28.02 |
+| R-SCALP-H6 | forward | opposing-sentence | 115 | 344 | 24.0 | 22.95 | -2.55 | 23.0 | 48.75 | 21.53 |
+| R-SCALP-H6 | forward | trend-flip | 211 | 248 | 25.0 | 24.48 | -4.5 | 25.5 | 0.0 | 21.19 |
 
 | window | event | reverse n | reverse med pts | floor med pts |
 |---|---|---|---|---|
-| backtest | absorption-against | 144 | -11.81 | -8.4 |
-| backtest | deceleration-against | 25 | -11.31 | -8.4 |
-| backtest | opposing-effort | 171 | -12.72 | -8.4 |
-| backtest | opposing-sentence | 84 | -12.59 | -8.4 |
-| backtest | trend-flip | 158 | -10.73 | -8.4 |
-| forward | absorption-against | 2061 | -9.6 | -8.4 |
-| forward | deceleration-against | 326 | -8.46 | -8.4 |
-| forward | opposing-effort | 1972 | -9.77 | -8.4 |
-| forward | opposing-sentence | 992 | -9.92 | -8.4 |
-| forward | trend-flip | 1835 | -9.72 | -8.4 |
+| backtest | absorption-against | 144 | -11.81 | -8.56 |
+| backtest | deceleration-against | 25 | -11.31 | -8.56 |
+| backtest | opposing-effort | 171 | -12.72 | -8.56 |
+| backtest | opposing-sentence | 84 | -12.59 | -8.56 |
+| backtest | trend-flip | 158 | -10.73 | -8.56 |
+| forward | absorption-against | 2216 | -9.89 | -8.56 |
+| forward | deceleration-against | 371 | -8.78 | -8.56 |
+| forward | opposing-effort | 2140 | -10.07 | -8.56 |
+| forward | opposing-sentence | 1081 | -10.09 | -8.56 |
+| forward | trend-flip | 2079 | -9.78 | -8.56 |

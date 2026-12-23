@@ -2,27 +2,26 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (prereg_h6_refinement_program, register 100). A COUNTED EXPERIMENT FAMILY on the scalp thread; v0 (R-SCALP-the scalp signal) UNTOUCHED; every output is a CANDIDATE ARM through the front door — surviving candidates -> ratification -> v1 arms, forward-graded; the September sealed window examines whatever registers. SCOPE FENCE — CELL BUDGET: 40 features x 4 instruments x 2 windows = 282 split cells, 161 measurable (both sides >= 10). STATISTIC SHAPES (74-B): co-fire/enrichment splits = single-cell extremity vs a label-permutation null (100 pinned seeds) with the field count vs null as the luck budget; the discriminator = cross-instrument consistency (>= 3 of 4 legs, same sign); veto counterfactuals and the time-cap curve = descriptive re-pricing on identical fires. Outcome = net 0.5xATR/5-bar reach (registers 63/64). Time-cap: register 64's time-exit ruling CITED and DISTINGUISHED — the target is retained, only the non-reach tail is capped; the 10-bar hold is a PROXY for EOD-flat (true comparison from the scalp arms' journal rows); any cap proposes JOINTLY with the v1 price-stop. Fires: 2436 (both windows, four instruments, no pooling).
+Engine `c03f49951` — OBSERVATIONAL, pre-registered (prereg_h6_refinement_program, register 100). A COUNTED EXPERIMENT FAMILY on the scalp thread; v0 (R-SCALP-the scalp signal) UNTOUCHED; every output is a CANDIDATE ARM through the front door — surviving candidates -> ratification -> v1 arms, forward-graded; the September sealed window examines whatever registers. SCOPE FENCE — CELL BUDGET: 40 features x 4 instruments x 2 windows = 282 split cells, 162 measurable (both sides >= 10). STATISTIC SHAPES (74-B): co-fire/enrichment splits = single-cell extremity vs a label-permutation null (100 pinned seeds) with the field count vs null as the luck budget; the discriminator = cross-instrument consistency (>= 3 of 4 legs, same sign); veto counterfactuals and the time-cap curve = descriptive re-pricing on identical fires. Outcome = net 0.5xATR/5-bar reach (registers 63/64). Time-cap: register 64's time-exit ruling CITED and DISTINGUISHED — the target is retained, only the non-reach tail is capped; the 10-bar hold is a PROXY for EOD-flat (true comparison from the scalp arms' journal rows); any cap proposes JOINTLY with the v1 price-stop. Fires: 2681 (both windows, four instruments, no pooling).
 
-**Luck budget:** 61 of 161 measurable cells reach |split| >= 10pp vs null median 37.0 / p95 47.0; percentile 100.0.
+**Luck budget:** 60 of 162 measurable cells reach |split| >= 10pp vs null median 37.5 / p95 49.0; percentile 100.0.
 
 ## Discriminator (per feature: clearing legs; candidate-grade needs >= 3 same-signed)
 
 | feature | grade | sign | clearing legs | per-leg split (pp) / null p95 / n with:without |
 |---|---|---|---|---|
-| cofire:S0-H1 | glint | + | ger40fut | ger40fut: +11.2 / 9.7 / 74:558; nas100fut: +7.2 / 14.5 / 58:487; uk100fut: -1.3 / 13.1 / 55:528; us30fut: +3.1 / 10.0 / 89:587 |
-| cofire:S0-H14 | glint | - | ger40fut | ger40fut: -16.9 / 14.4 / 43:553; nas100fut: -10.9 / 16.6 / 27:489; uk100fut: -8.1 / 13.2 / 53:530; us30fut: -10.9 / 17.4 / 50:626 |
-| cofire:S0-H17 | glint | - | us30fut | ger40fut: -0.8 / 17.6 / 34:598; nas100fut: -5.6 / 16.1 / 35:510; uk100fut: -4.7 / 13.4 / 32:551; us30fut: -14.9 / 13.1 / 44:632 |
-| cofire:S0-H18 | glint | + | nas100fut | ger40fut: +5.2 / 14.4 / 44:588; nas100fut: +14.7 / 13.0 / 52:493; uk100fut: -6.0 / 16.7 / 30:553; us30fut: -7.1 / 16.1 / 51:625 |
-| cofire:S0-H20 | glint | + | ger40fut | ger40fut: +13.3 / 9.5 / 106:526; nas100fut: -7.3 / 9.9 / 107:438; uk100fut: -2.7 / 10.6 / 81:502; us30fut: -3.8 / 26.6 / 141:535 |
-| cofire:S0-H7 | glint | + | us30fut | ger40fut: +7.4 / 12.3 / 56:576; nas100fut: +14.5 / 14.9 / 46:499; uk100fut: -3.4 / 15.3 / 40:543; us30fut: +11.7 / 10.9 / 56:620 |
-| cofire:S1-H11 | glint | + | ger40fut, us30fut | ger40fut: +11.2 / 11.1 / 115:517; nas100fut: +7.8 / 11.5 / 69:476; uk100fut: +8.5 / 9.6 / 79:504; us30fut: +15.4 / 9.0 / 123:553 |
-| cofire:S1-H9 | glint | + | ger40fut | ger40fut: +28.4 / 22.8 / 14:582; nas100fut: +13.9 / 25.8 / 22:523; uk100fut: -8.8 / 28.4 / 11:513; us30fut: +3.3 / 21.5 / 17:659 |
-| mtf:no-15M-trend | glint | + | ger40fut | ger40fut: +11.7 / 10.8 / 71:561; nas100fut: -4.4 / 13.7 / 64:481; uk100fut: -6.8 / 28.8 / 74:509; us30fut: +0.9 / 10.3 / 73:603 |
-| quadrant:narrow-quiet | glint | + | ger40fut | ger40fut: +17.2 / 11.0 / 66:566; nas100fut: -6.7 / 11.9 / 49:496; uk100fut: +10.4 / 31.4 / 83:500; us30fut: +8.3 / 10.2 / 76:600 |
-| session:dead | glint | - | uk100fut | nas100fut: -12.1 / 23.4 / 20:525; uk100fut: -30.3 / 28.4 / 16:567; us30fut: +7.0 / 27.5 / 18:658 |
-| session:london | glint | - | nas100fut | ger40fut: +4.2 / 22.2 / 331:301; nas100fut: -11.9 / 8.5 / 159:386; uk100fut: +9.6 / 30.5 / 297:286; us30fut: -13.1 / 18.0 / 302:374 |
-| session:overlap | glint | + | ger40fut, nas100fut | ger40fut: -16.8 / 11.6 / 62:570; nas100fut: +16.4 / 8.4 / 250:295; uk100fut: +1.9 / 12.9 / 75:508; us30fut: +14.3 / 19.0 / 259:417 |
+| cofire:S0-H17 | glint | - | us30fut | ger40fut: -3.7 / 15.9 / 37:667; nas100fut: -2.2 / 18.2 / 38:550; uk100fut: -5.0 / 16.7 / 33:606; us30fut: -15.1 / 11.8 / 53:697 |
+| cofire:S0-H18 | glint | + | nas100fut | ger40fut: +8.7 / 14.5 / 50:654; nas100fut: +14.2 / 12.6 / 55:533; uk100fut: -8.2 / 18.2 / 33:606; us30fut: -5.6 / 13.4 / 54:696 |
+| cofire:S0-H20 | glint | + | ger40fut | ger40fut: +11.4 / 9.1 / 119:585; nas100fut: -5.7 / 9.2 / 117:471; uk100fut: -0.3 / 10.7 / 89:550; us30fut: -5.7 / 26.6 / 165:585 |
+| cofire:S0-H7 | glint | + | us30fut | ger40fut: +8.3 / 14.1 / 62:642; nas100fut: +16.1 / 19.3 / 47:541; uk100fut: -2.7 / 14.5 / 43:596; us30fut: +14.1 / 13.9 / 61:689 |
+| cofire:S1-H11 | glint | + | us30fut | ger40fut: +9.9 / 9.8 / 120:584; nas100fut: +4.7 / 10.4 / 87:501; uk100fut: +7.6 / 12.2 / 84:555; us30fut: +15.8 / 8.2 / 142:608 |
+| cofire:any | glint | + | nas100fut | ger40fut: +7.8 / 29.2 / 528:176; nas100fut: +11.5 / 10.6 / 487:101; uk100fut: -2.0 / 24.4 / 472:167; us30fut: +0.1 / 19.9 / 604:146 |
+| mtf:against-15M | glint | - | nas100fut | ger40fut: -0.8 / 15.1 / 37:667; nas100fut: -17.4 / 16.8 / 31:528; uk100fut: +1.7 / 15.7 / 30:609; us30fut: -9.1 / 15.1 / 37:713 |
+| quadrant:narrow-quiet | glint | + | ger40fut | ger40fut: +14.9 / 12.7 / 73:631; nas100fut: -6.0 / 11.3 / 52:536; uk100fut: +11.5 / 31.4 / 89:550; us30fut: +7.4 / 12.0 / 81:669 |
+| quadrant:wide-quiet | glint | - | nas100fut | ger40fut: -9.7 / 14.0 / 52:652; nas100fut: -12.9 / 12.7 / 57:531; uk100fut: -14.3 / 17.4 / 37:602; us30fut: -7.0 / 14.8 / 38:712 |
+| session:dead | glint | - | uk100fut | nas100fut: -11.6 / 24.8 / 20:568; uk100fut: -25.9 / 22.4 / 20:619; us30fut: +0.4 / 23.7 / 21:729 |
+| session:london | glint | - | nas100fut | ger40fut: +4.6 / 33.3 / 367:337; nas100fut: -12.3 / 8.3 / 171:417; uk100fut: +9.2 / 30.5 / 326:313; us30fut: -13.4 / 20.8 / 330:420 |
+| session:overlap | glint | + | ger40fut, nas100fut | ger40fut: -10.7 / 10.0 / 83:621; nas100fut: +15.5 / 7.9 / 274:314; uk100fut: +2.1 / 9.5 / 84:555; us30fut: +15.9 / 19.0 / 299:451 |
 
 ## Veto counterfactuals (candidate-grade classes only; identical fires; census scalp economics)
 
@@ -32,23 +31,23 @@ No candidate-grade class this emission — nothing to veto; glints listed above,
 
 | instrument | k=1 | k=2 | k=3 | k=4 | cap@3 Δ (n) | cap@5 Δ (n) | cap@8 Δ (n) |
 |---|---|---|---|---|---|---|---|
-| uk100fut | 0.337 (501) | 0.228 (430) | 0.147 (389) | 0.073 (358) | +354.3 (332) | +148.7 (332) | +66.9 (332) |
-| ger40fut | 0.348 (575) | 0.245 (497) | 0.157 (445) | 0.092 (413) | +836.5 (375) | -71.9 (375) | +61.8 (375) |
-| nas100fut | 0.325 (480) | 0.232 (422) | 0.147 (380) | 0.077 (351) | +2560.9 (324) | +858.7 (324) | +804.9 (324) |
-| us30fut | 0.285 (606) | 0.211 (549) | 0.143 (505) | 0.071 (466) | +1350.1 (433) | +160.9 (433) | -111.0 (433) |
+| uk100fut | 0.337 (552) | 0.229 (475) | 0.145 (428) | 0.069 (393) | +371.8 (366) | +111.4 (366) | +70.3 (366) |
+| ger40fut | 0.349 (641) | 0.247 (554) | 0.161 (497) | 0.088 (457) | +901.2 (417) | -213.4 (417) | +38.0 (417) |
+| nas100fut | 0.319 (520) | 0.229 (459) | 0.143 (413) | 0.071 (381) | +2152.5 (354) | +495.1 (354) | +607.1 (354) |
+| us30fut | 0.288 (670) | 0.217 (609) | 0.145 (558) | 0.07 (513) | +1133.7 (477) | -156.1 (477) | -453.7 (477) |
 
-## Time-cap on the REAL BASIS (register 101): exit-at-k for non-reachers vs the scalp arm's actual journal outcome, same fires, net of spread; 1668 scalp rows ex-lockbox; savings decomposed by the avoided tail's exit reason; stops dodged = exits after bar k
+## Time-cap on the REAL BASIS (register 101): exit-at-k for non-reachers vs the scalp arm's actual journal outcome, same fires, net of spread; 1831 scalp rows ex-lockbox; savings decomposed by the avoided tail's exit reason; stops dodged = exits after bar k
 
 | instrument | window | rows | eventual non-reach | dry@3 n | cap@3 Δ total (late-reach / eod / stop) | stops dodged : before cap | cap@5 Δ | cap@8 Δ | holds@3 |
 |---|---|---|---|---|---|---|---|---|---|
 | uk100fut | backtest | 45 | 8 | 34 | -78.2 (-231.3 / 24.0 / 129.1) | 5 : 0 | -74.7 | -143.1 | no |
-| uk100fut | forward | 378 | 57 | 259 | -119.0 (-1435.9 / 113.5 / 1203.3) | 49 : 0 | -94.2 | -149.4 | no |
+| uk100fut | forward | 418 | 64 | 288 | -99.7 (-1588.2 / 108.8 / 1379.6) | 55 : 0 | -103.7 | -154.1 | no |
 | ger40fut | backtest | 25 | 4 | 20 | -57.3 (-329.2 / 0.0 / 271.9) | 4 : 0 | -37.8 | 22.0 | no |
-| ger40fut | forward | 403 | 79 | 291 | 1259.6 (-4039.6 / 492.9 / 4806.3) | 67 : 0 | 974.6 | 871.2 | YES |
+| ger40fut | forward | 447 | 84 | 324 | 1140.5 (-4496.3 / 554.6 / 5082.2) | 71 : 0 | 806.9 | 731.7 | YES |
 | nas100fut | backtest | 21 | 3 | 12 | -262.7 (-550.7 / 0.0 / 288.1) | 3 : 0 | -205.3 | -215.3 | no |
-| nas100fut | forward | 353 | 75 | 251 | 1887.9 (-6842.4 / 7.1 / 8723.2) | 72 : 0 | 1331.7 | 1143.4 | YES |
+| nas100fut | forward | 385 | 78 | 275 | 1603.3 (-7793.3 / 372.5 / 9024.1) | 74 : 0 | 1153.2 | 1091.0 | YES |
 | us30fut | backtest | 31 | 10 | 27 | 393.1 (-685.9 / 84.0 / 995.0) | 8 : 0 | 400.0 | 223.0 | YES |
-| us30fut | forward | 412 | 80 | 306 | 956.7 (-8637.7 / 482.9 / 9111.4) | 75 : 1 | 1241.1 | 1145.6 | YES |
+| us30fut | forward | 459 | 87 | 342 | 699.6 (-10067.2 / 492.9 / 10273.8) | 81 : 1 | 957.5 | 763.5 | YES |
 
 Week-32 stop-cluster check on the scalp rows: 6 stop rows (6 with MFE <= 55) of 13 ex-lockbox rows — ISO week 32 (2026-08-03..09) straddles the excluded lockbox span from 2026-08-04 — only its pre-boundary rows count here.
 
@@ -58,10 +57,10 @@ Trigger: cap@3 holds forward on ['ger40fut', 'nas100fut', 'us30fut'] → TRIGGER
 
 | instrument | fwd non-reach n | non-reach MAE xATR p50 / p75 / p90 | candidate stop (p75) | reachers amputated (share) | derivation |
 |---|---|---|---|---|---|
-| uk100fut | 57 | 2.553 / 2.653 / 2.82 | 2.653 | 0.0 | p75 of forward non-reachers' MAE (xATR15 at fire), ex-lockbox |
-| ger40fut | 79 | 2.57 / 2.681 / 2.866 | 2.681 | 0.0 | p75 of forward non-reachers' MAE (xATR15 at fire), ex-lockbox |
-| nas100fut | 75 | 2.622 / 2.719 / 2.846 | 2.719 | 0.0 | p75 of forward non-reachers' MAE (xATR15 at fire), ex-lockbox |
-| us30fut | 80 | 2.599 / 2.704 / 2.939 | 2.704 | 0.0 | p75 of forward non-reachers' MAE (xATR15 at fire), ex-lockbox |
+| uk100fut | 64 | 2.553 / 2.657 / 2.849 | 2.657 | 0.0 | p75 of forward non-reachers' MAE (xATR15 at fire), ex-lockbox |
+| ger40fut | 84 | 2.575 / 2.679 / 2.858 | 2.679 | 0.0 | p75 of forward non-reachers' MAE (xATR15 at fire), ex-lockbox |
+| nas100fut | 78 | 2.617 / 2.723 / 2.84 | 2.723 | 0.0 | p75 of forward non-reachers' MAE (xATR15 at fire), ex-lockbox |
+| us30fut | 87 | 2.593 / 2.693 / 2.932 | 2.693 | 0.0 | p75 of forward non-reachers' MAE (xATR15 at fire), ex-lockbox |
 
 Package = bar-3 cap for non-reachers (target retained) + the per-instrument candidate stop above, registered as ONE v1 arm only on operator ratification; both derive from the same forward non-reach accrual (register 64 distinguished: no time-exit harvest).
 
@@ -73,65 +72,65 @@ Package = bar-3 cap for non-reachers (target retained) + the per-instrument cand
 | ger40fut | R-SCALP-H6 | backtest | halt@2stops | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 31.4 (-369.8..547.4) |
 | ger40fut | R-SCALP-H6 | backtest | halt@3losers | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-100.0..231.0) |
 | ger40fut | R-SCALP-H6 | backtest | halt@5losers | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
-| ger40fut | R-SCALP-H6 | forward | halt@1stops | 81 | 36 | 25 (2479.9) | 105 (1745.3) | 8 (-382.4) | +1117.0 | 1252.3 (-1576.1..2864.0) |
-| ger40fut | R-SCALP-H6 | forward | halt@2stops | 81 | 12 | 8 (879.1) | 34 (607.5) | 3 (-240.3) | +511.9 | 531.9 (-219.0..1734.5) |
-| ger40fut | R-SCALP-H6 | forward | halt@3losers | 81 | 2 | 3 (425.0) | 1 (32.3) | 1 (-89.9) | +482.6 | -40.8 (-331.9..383.0) |
-| ger40fut | R-SCALP-H6 | forward | halt@5losers | 81 | 1 | 1 (175.8) | 1 (32.3) | 0 (0.0) | +143.5 | 0.0 (0.0..0.0) |
+| ger40fut | R-SCALP-H6 | forward | halt@1stops | 90 | 39 | 26 (2558.1) | 117 (1993.3) | 9 (-456.0) | +1020.8 | 1352.0 (-1430.1..3558.6) |
+| ger40fut | R-SCALP-H6 | forward | halt@2stops | 90 | 13 | 8 (879.1) | 38 (710.1) | 3 (-240.3) | +409.3 | 580.3 (-426.7..2029.0) |
+| ger40fut | R-SCALP-H6 | forward | halt@3losers | 90 | 2 | 3 (425.0) | 1 (32.3) | 1 (-89.9) | +482.6 | -26.9 (-331.9..383.0) |
+| ger40fut | R-SCALP-H6 | forward | halt@5losers | 90 | 1 | 1 (175.8) | 1 (32.3) | 0 (0.0) | +143.5 | 0.0 (0.0..248.6) |
 | ger40fut | R-SCALP-H6-REF | backtest | halt@1stops | 6 | 1 | 0 (0.0) | 3 (59.5) | 0 (0.0) | -59.5 | 165.6 (-499.6..748.6) |
 | ger40fut | R-SCALP-H6-REF | backtest | halt@2stops | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 31.4 (-369.8..547.4) |
 | ger40fut | R-SCALP-H6-REF | backtest | halt@3losers | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-100.0..231.0) |
 | ger40fut | R-SCALP-H6-REF | backtest | halt@5losers | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
-| ger40fut | R-SCALP-H6-REF | forward | halt@1stops | 81 | 38 | 22 (2090.2) | 97 (1666.5) | 9 (-321.0) | +744.7 | 1252.3 (-1576.1..2864.0) |
-| ger40fut | R-SCALP-H6-REF | forward | halt@2stops | 81 | 14 | 7 (789.2) | 32 (531.8) | 3 (-101.3) | +358.7 | 531.9 (-219.0..1734.5) |
-| ger40fut | R-SCALP-H6-REF | forward | halt@3losers | 81 | 1 | 1 (175.8) | 2 (63.3) | 0 (0.0) | +112.4 | -40.8 (-331.9..383.0) |
-| ger40fut | R-SCALP-H6-REF | forward | halt@5losers | 81 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
+| ger40fut | R-SCALP-H6-REF | forward | halt@1stops | 90 | 41 | 23 (2281.5) | 109 (1917.0) | 9 (-321.0) | +685.6 | 1352.0 (-1430.1..3558.6) |
+| ger40fut | R-SCALP-H6-REF | forward | halt@2stops | 90 | 14 | 7 (789.2) | 32 (531.8) | 3 (-101.3) | +358.7 | 580.3 (-426.7..2029.0) |
+| ger40fut | R-SCALP-H6-REF | forward | halt@3losers | 90 | 1 | 1 (175.8) | 2 (63.3) | 0 (0.0) | +112.4 | -26.9 (-331.9..383.0) |
+| ger40fut | R-SCALP-H6-REF | forward | halt@5losers | 90 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..248.6) |
 | nas100fut | R-SCALP-H6 | backtest | halt@1stops | 6 | 1 | 0 (0.0) | 1 (44.6) | 0 (0.0) | -44.6 | 660.1 (-865.8..1771.3) |
 | nas100fut | R-SCALP-H6 | backtest | halt@2stops | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 38.5 (-633.8..1219.1) |
 | nas100fut | R-SCALP-H6 | backtest | halt@3losers | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-271.8..75.8) |
 | nas100fut | R-SCALP-H6 | backtest | halt@5losers | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
-| nas100fut | R-SCALP-H6 | forward | halt@1stops | 84 | 36 | 27 (4709.6) | 93 (3082.4) | 0 (0.0) | +1627.2 | 1522.9 (-2331.9..4012.4) |
-| nas100fut | R-SCALP-H6 | forward | halt@2stops | 84 | 16 | 9 (2005.6) | 30 (1195.4) | 0 (0.0) | +810.2 | 634.6 (-2222.1..3125.5) |
-| nas100fut | R-SCALP-H6 | forward | halt@3losers | 84 | 1 | 0 (0.0) | 1 (14.3) | 0 (0.0) | -14.3 | -20.6 (-516.5..1154.1) |
-| nas100fut | R-SCALP-H6 | forward | halt@5losers | 84 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..344.4) |
+| nas100fut | R-SCALP-H6 | forward | halt@1stops | 94 | 37 | 27 (4709.6) | 96 (3241.4) | 0 (0.0) | +1468.1 | 1645.6 (-2322.7..4964.1) |
+| nas100fut | R-SCALP-H6 | forward | halt@2stops | 94 | 16 | 9 (2005.6) | 30 (1195.4) | 0 (0.0) | +810.2 | 807.6 (-2927.2..2958.1) |
+| nas100fut | R-SCALP-H6 | forward | halt@3losers | 94 | 1 | 0 (0.0) | 1 (14.3) | 0 (0.0) | -14.3 | -25.0 (-516.5..1154.1) |
+| nas100fut | R-SCALP-H6 | forward | halt@5losers | 94 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-23.6..344.4) |
 | nas100fut | R-SCALP-H6-REF | backtest | halt@1stops | 6 | 4 | 2 (329.3) | 3 (107.4) | 0 (0.0) | +221.9 | 660.1 (-865.8..1771.3) |
 | nas100fut | R-SCALP-H6-REF | backtest | halt@2stops | 6 | 1 | 1 (152.3) | 0 (0.0) | 0 (0.0) | +152.3 | 38.5 (-633.8..1219.1) |
 | nas100fut | R-SCALP-H6-REF | backtest | halt@3losers | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-271.8..75.8) |
 | nas100fut | R-SCALP-H6-REF | backtest | halt@5losers | 6 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
-| nas100fut | R-SCALP-H6-REF | forward | halt@1stops | 84 | 42 | 26 (4869.9) | 95 (3140.8) | 1 (-20.6) | +1749.7 | 1522.9 (-2331.9..4012.4) |
-| nas100fut | R-SCALP-H6-REF | forward | halt@2stops | 84 | 12 | 6 (1175.0) | 18 (966.1) | 0 (0.0) | +209.0 | 634.6 (-2222.1..3125.5) |
-| nas100fut | R-SCALP-H6-REF | forward | halt@3losers | 84 | 1 | 1 (82.3) | 0 (0.0) | 0 (0.0) | +82.3 | -20.6 (-516.5..1154.1) |
-| nas100fut | R-SCALP-H6-REF | forward | halt@5losers | 84 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..344.4) |
+| nas100fut | R-SCALP-H6-REF | forward | halt@1stops | 94 | 43 | 26 (4869.9) | 98 (3303.5) | 1 (-20.6) | +1586.9 | 1645.6 (-2322.7..4964.1) |
+| nas100fut | R-SCALP-H6-REF | forward | halt@2stops | 94 | 12 | 6 (1175.0) | 18 (966.1) | 0 (0.0) | +209.0 | 807.6 (-2927.2..2958.1) |
+| nas100fut | R-SCALP-H6-REF | forward | halt@3losers | 94 | 1 | 1 (82.3) | 0 (0.0) | 0 (0.0) | +82.3 | -25.0 (-516.5..1154.1) |
+| nas100fut | R-SCALP-H6-REF | forward | halt@5losers | 94 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-23.6..344.4) |
 | uk100fut | R-SCALP-H6 | backtest | halt@1stops | 11 | 3 | 1 (41.1) | 11 (66.5) | 3 (-21.0) | -4.3 | 48.1 (-172.5..376.8) |
 | uk100fut | R-SCALP-H6 | backtest | halt@2stops | 11 | 1 | 0 (0.0) | 2 (16.8) | 1 (1.7) | -18.4 | 38.6 (-178.3..167.5) |
 | uk100fut | R-SCALP-H6 | backtest | halt@3losers | 11 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-78.8..83.8) |
 | uk100fut | R-SCALP-H6 | backtest | halt@5losers | 11 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
-| uk100fut | R-SCALP-H6 | forward | halt@1stops | 82 | 34 | 10 (327.8) | 114 (624.3) | 2 (-62.4) | -234.1 | 901.3 (356.0..1321.7) |
-| uk100fut | R-SCALP-H6 | forward | halt@2stops | 82 | 6 | 3 (137.7) | 19 (104.2) | 0 (0.0) | +33.5 | 368.7 (-10.6..712.6) |
-| uk100fut | R-SCALP-H6 | forward | halt@3losers | 82 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 9.9 (-58.9..140.6) |
-| uk100fut | R-SCALP-H6 | forward | halt@5losers | 82 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-31.6..0.0) |
+| uk100fut | R-SCALP-H6 | forward | halt@1stops | 92 | 37 | 12 (391.0) | 121 (667.9) | 2 (-62.4) | -214.5 | 1036.0 (440.5..1469.1) |
+| uk100fut | R-SCALP-H6 | forward | halt@2stops | 92 | 7 | 4 (173.0) | 23 (129.7) | 0 (0.0) | +43.3 | 396.8 (-5.7..751.2) |
+| uk100fut | R-SCALP-H6 | forward | halt@3losers | 92 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 9.6 (-55.9..140.6) |
+| uk100fut | R-SCALP-H6 | forward | halt@5losers | 92 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-31.6..0.0) |
 | uk100fut | R-SCALP-H6-REF | backtest | halt@1stops | 11 | 4 | 0 (0.0) | 12 (85.5) | 3 (-7.1) | -78.4 | 48.1 (-172.5..376.8) |
 | uk100fut | R-SCALP-H6-REF | backtest | halt@2stops | 11 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 38.6 (-178.3..167.5) |
 | uk100fut | R-SCALP-H6-REF | backtest | halt@3losers | 11 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-78.8..83.8) |
 | uk100fut | R-SCALP-H6-REF | backtest | halt@5losers | 11 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
-| uk100fut | R-SCALP-H6-REF | forward | halt@1stops | 83 | 34 | 20 (686.3) | 102 (532.3) | 6 (-165.2) | +319.1 | 901.3 (356.0..1321.7) |
-| uk100fut | R-SCALP-H6-REF | forward | halt@2stops | 83 | 14 | 3 (146.7) | 37 (210.9) | 2 (-62.3) | -1.9 | 368.7 (-10.6..712.6) |
-| uk100fut | R-SCALP-H6-REF | forward | halt@3losers | 83 | 1 | 0 (0.0) | 1 (7.2) | 0 (0.0) | -7.2 | 9.9 (-58.9..140.6) |
-| uk100fut | R-SCALP-H6-REF | forward | halt@5losers | 83 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-31.6..0.0) |
+| uk100fut | R-SCALP-H6-REF | forward | halt@1stops | 93 | 36 | 21 (721.6) | 107 (562.3) | 6 (-165.2) | +324.6 | 1036.0 (440.5..1469.1) |
+| uk100fut | R-SCALP-H6-REF | forward | halt@2stops | 93 | 15 | 3 (146.7) | 40 (231.7) | 2 (-62.3) | -22.7 | 396.8 (-5.7..751.2) |
+| uk100fut | R-SCALP-H6-REF | forward | halt@3losers | 93 | 1 | 0 (0.0) | 1 (7.2) | 0 (0.0) | -7.2 | 9.6 (-55.9..140.6) |
+| uk100fut | R-SCALP-H6-REF | forward | halt@5losers | 93 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-31.6..0.0) |
 | us30fut | R-SCALP-H6 | backtest | halt@1stops | 8 | 4 | 4 (620.0) | 11 (452.8) | 2 (-129.7) | +296.9 | 141.5 (-711.3..1079.0) |
 | us30fut | R-SCALP-H6 | backtest | halt@2stops | 8 | 1 | 2 (294.9) | 1 (28.2) | 1 (-88.1) | +354.8 | 123.8 (-403.1..561.9) |
 | us30fut | R-SCALP-H6 | backtest | halt@3losers | 8 | 1 | 1 (177.5) | 1 (28.2) | 1 (-88.1) | +237.3 | 0.0 (-53.5..201.0) |
 | us30fut | R-SCALP-H6 | backtest | halt@5losers | 8 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
-| us30fut | R-SCALP-H6 | forward | halt@1stops | 84 | 38 | 31 (5079.7) | 139 (4639.8) | 3 (-532.2) | +972.1 | 3318.3 (817.6..5861.3) |
-| us30fut | R-SCALP-H6 | forward | halt@2stops | 84 | 19 | 11 (2097.4) | 55 (2163.8) | 0 (0.0) | -66.5 | 1589.2 (-827.2..2948.6) |
-| us30fut | R-SCALP-H6 | forward | halt@3losers | 84 | 1 | 1 (197.8) | 3 (120.2) | 0 (0.0) | +77.6 | -35.6 (-487.8..1013.0) |
-| us30fut | R-SCALP-H6 | forward | halt@5losers | 84 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-21.4..0.0) |
+| us30fut | R-SCALP-H6 | forward | halt@1stops | 94 | 42 | 32 (5572.2) | 151 (5178.8) | 3 (-532.2) | +925.6 | 3929.1 (656.0..5930.4) |
+| us30fut | R-SCALP-H6 | forward | halt@2stops | 94 | 19 | 11 (2097.4) | 55 (2163.8) | 0 (0.0) | -66.5 | 1815.3 (-1255.8..3556.9) |
+| us30fut | R-SCALP-H6 | forward | halt@3losers | 94 | 1 | 1 (197.8) | 3 (120.2) | 0 (0.0) | +77.6 | -29.7 (-487.8..930.4) |
+| us30fut | R-SCALP-H6 | forward | halt@5losers | 94 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-21.4..0.0) |
 | us30fut | R-SCALP-H6-REF | backtest | halt@1stops | 8 | 4 | 5 (783.9) | 10 (410.5) | 3 (-100.3) | +473.7 | 141.5 (-711.3..1079.0) |
 | us30fut | R-SCALP-H6-REF | backtest | halt@2stops | 8 | 3 | 2 (292.3) | 5 (250.2) | 3 (-100.3) | +142.4 | 123.8 (-403.1..561.9) |
 | us30fut | R-SCALP-H6-REF | backtest | halt@3losers | 8 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-53.5..201.0) |
 | us30fut | R-SCALP-H6-REF | backtest | halt@5losers | 8 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (0.0..0.0) |
-| us30fut | R-SCALP-H6-REF | forward | halt@1stops | 84 | 35 | 25 (4537.0) | 122 (4113.4) | 6 (-762.6) | +1186.2 | 3318.3 (817.6..5861.3) |
-| us30fut | R-SCALP-H6-REF | forward | halt@2stops | 84 | 15 | 8 (1555.4) | 39 (1475.5) | 2 (-403.2) | +483.1 | 1589.2 (-827.2..2948.6) |
-| us30fut | R-SCALP-H6-REF | forward | halt@3losers | 84 | 2 | 1 (286.6) | 7 (270.7) | 0 (0.0) | +15.9 | -35.6 (-487.8..1013.0) |
-| us30fut | R-SCALP-H6-REF | forward | halt@5losers | 84 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-21.4..0.0) |
+| us30fut | R-SCALP-H6-REF | forward | halt@1stops | 94 | 39 | 26 (5029.5) | 130 (4495.6) | 7 (-744.2) | +1278.0 | 3929.1 (656.0..5930.4) |
+| us30fut | R-SCALP-H6-REF | forward | halt@2stops | 94 | 15 | 8 (1555.4) | 39 (1475.5) | 2 (-403.2) | +483.1 | 1815.3 (-1255.8..3556.9) |
+| us30fut | R-SCALP-H6-REF | forward | halt@3losers | 94 | 2 | 1 (286.6) | 7 (270.7) | 0 (0.0) | +15.9 | -29.7 (-487.8..930.4) |
+| us30fut | R-SCALP-H6-REF | forward | halt@5losers | 94 | 0 | 0 (0.0) | 0 (0.0) | 0 (0.0) | +0.0 | 0.0 (-21.4..0.0) |
 
 Halt dates per cell live in circuit_breaker.json. A rule survives only if its net vs no-halt clears the member band on >= 3 legs; survivors propose as a v1 arm COMPONENT alongside the price-stop — one package, front door.

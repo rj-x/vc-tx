@@ -2,138 +2,141 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `fdbdaa0a8` — OBSERVATIONAL, pre-registered (prereg_trade_forensics, register 84). FENCE: forensics is CANDIDATE-GENERATION ONLY — no pattern becomes a gate, filter, or recipe change without its own Q-number and forward grade; candidates are read at an operator+reviewer sitting on these files; questions minted through the front door only (closed namespace, register 54; counted trial log).
+Engine `c03f49951` — OBSERVATIONAL, pre-registered (prereg_trade_forensics, register 84). FENCE: forensics is CANDIDATE-GENERATION ONLY — no pattern becomes a gate, filter, or recipe change without its own Q-number and forward grade; candidates are read at an operator+reviewer sitting on these files; questions minted through the front door only (closed namespace, register 54; counted trial log).
 
-STATISTIC SHAPES (74-B): grids = per-cell medians (descriptive); separators = field count vs permutation null (win/loss labels shuffled within sentence x variant strata, 100 pinned shuffles; cell set fixed at observed measurability) plus per-cell extremity vs that null's p95; exit-efficiency and winner-MAE = descriptive medians/quantiles, DESIGN INPUTS with no null. Measurable separator cell: wins+losses >= 25 and each side >= 10; scratch = |points| < instrument median spread, excluded from labels. Exit-efficiency pools variants — the same fire appears under each management, so rows are management-outcomes, not independent fires (stated). Prices are the FUTURES leg (the journal's basis). FILL MODEL: PESSIMISTIC (inherited). ° = dimmed (below measurability), excluded from the arithmetic. NET LEDGER = per-cell pooled net with MANDATORY zone decomposition (descriptive, no null; ranking is best-of-field by construction): pooled INCLUDES the lockbox span under the dated operator order of 2026-08-27 — the one sanctioned decomposition display; register 85 stands for every evidential aggregate, and the decomposition columns are why the pooled number is candidate-generation only. NO CELL IS QUOTABLE FROM THE LEDGER WITHOUT ITS FORWARD COLUMN. EXCLUDED FROM AGGREGATES: 3517 lockbox-span rows, 0 sealed rows (of 56896 journal rows; 53379 used).
+STATISTIC SHAPES (74-B): grids = per-cell medians (descriptive); separators = field count vs permutation null (win/loss labels shuffled within sentence x variant strata, 100 pinned shuffles; cell set fixed at observed measurability) plus per-cell extremity vs that null's p95; exit-efficiency and winner-MAE = descriptive medians/quantiles, DESIGN INPUTS with no null. Measurable separator cell: wins+losses >= 25 and each side >= 10; scratch = |points| < instrument median spread, excluded from labels. Exit-efficiency pools variants — the same fire appears under each management, so rows are management-outcomes, not independent fires (stated). Prices are the FUTURES leg (the journal's basis). FILL MODEL: PESSIMISTIC (inherited). ° = dimmed (below measurability), excluded from the arithmetic. NET LEDGER = per-cell pooled net with MANDATORY zone decomposition (descriptive, no null; ranking is best-of-field by construction): pooled INCLUDES the lockbox span under the dated operator order of 2026-08-27 — the one sanctioned decomposition display; register 85 stands for every evidential aggregate, and the decomposition columns are why the pooled number is candidate-generation only. NO CELL IS QUOTABLE FROM THE LEDGER WITHOUT ITS FORWARD COLUMN. EXCLUDED FROM AGGREGATES: 3517 lockbox-span rows, 0 sealed rows (of 62296 journal rows; 58779 used).
 
-**Luck budget (ger40fut):** 3346 of 14373 measurable separator cells reach |split| >= 10pp vs null median 3218 / p95 3317.05; percentile 100.0. Survivors also clear their own cell's null p95.
+**Luck budget (ger40fut):** 3150 of 14744 measurable separator cells reach |split| >= 10pp vs null median 3139 / p95 3216.2; percentile 57.0. Survivors also clear their own cell's null p95.
 
 ## Session x variant x sentence grid (median pts; rows with a measurable session cell; full grid in the JSON)
 
 | sentence | variant | asia | london | overlap | ny_only | dead |
 |---|---|---|---|---|---|---|
-| S0-H1 | R-ARM15 | -15.09 (44) | -12.74 (74) | 8.2 (°14) | -10.16 (69) | 8.54 (°24) |
-| S0-H1 | R-BE | -1.5 (27) | -1.5 (59) | 13.4 (°9) | -1.5 (67) | -1.5 (°22) |
-| S0-H1 | R-H1-DELAY10 | 4.31 (45) | -12.36 (68) | 4.35 (°16) | -7.9 (63) | 8.17 (°24) |
-| S0-H1 | R-H1-DELAY3 | -2.92 (48) | -19.28 (73) | 15.7 (°13) | -14.36 (71) | 12.59 (°22) |
-| S0-H1 | R-H1-KNIFE | -5.45 (92) | -7.5 (101) | 9.1 (°20) | -2.9 (107) | -1.8 (36) |
-| S0-H1 | R-H1-OWNCURVE | -56.09 (°21) | -6.0 (36) | 13.4 (°5) | -94.89 (61) | -51.39 (°12) |
-| S0-H1 | R-NEXIT-EARLY | -1.9 (182) | -1.5 (130) | -3.15 (30) | -0.7 (157) | -1.45 (74) |
-| S0-H1 | R-NEXIT-FULL | -1.9 (182) | -1.5 (130) | -3.15 (30) | -0.7 (157) | -1.45 (74) |
-| S0-H1 | R-NEXIT-SENT | -1.4 (124) | -0.6 (96) | 13.4 (°21) | 1.4 (110) | -0.9 (48) |
-| S0-H1 | R-NOTRAIL | -42.02 (°22) | 2.1 (39) | 13.4 (°3) | -86.78 (62) | -43.19 (°16) |
-| S0-H1 | R-OP2 | -3.95 (127) | -5.02 (79) | -4.84 (°19) | -5.4 (81) | -2.62 (50) |
-| S0-H10 | R-ARM15 | -12.34 (88) | -8.82 (83) | -4.6 (°21) | 0.87 (64) | -8.67 (°17) |
-| S0-H10 | R-BE | -1.5 (50) | -1.5 (64) | -2.55 (°10) | -1.5 (64) | -1.5 (°16) |
-| S0-H10 | R-NEXIT-EARLY | -1.61 (232) | -6.9 (153) | 0.7 (42) | -2.4 (146) | -4.35 (70) |
-| S0-H10 | R-NEXIT-FULL | -0.8 (299) | -4.5 (173) | 1.95 (46) | -0.75 (156) | -2.55 (88) |
-| S0-H10 | R-NEXIT-SENT | -6.96 (127) | -4.0 (90) | -5.5 (°22) | -2.4 (71) | -0.98 (28) |
-| S0-H10 | R-NOTRAIL | -46.41 (30) | 3.9 (29) | -0.5 (°5) | -59.97 (64) | 27.39 (°16) |
-| S0-H10 | R-OP2 | -4.02 (356) | -8.65 (217) | -6.91 (63) | -5.51 (180) | -4.4 (93) |
-| S0-H11 | R-ARM15 | -8.21 (63) | -13.54 (96) | -1.9 (28) | -6.44 (39) | -17.02 (°20) |
-| S0-H11 | R-BE | -1.5 (43) | -1.5 (69) | 13.65 (°18) | -1.5 (36) | -55.41 (°17) |
-| S0-H11 | R-NEXIT-EARLY | -2.0 (343) | -2.7 (309) | -4.4 (83) | -1.5 (147) | -2.7 (85) |
-| S0-H11 | R-NEXIT-FULL | -1.65 (436) | -1.2 (369) | -2.8 (95) | -1.5 (155) | -2.7 (89) |
-| S0-H11 | R-NEXIT-SENT | -3.3 (167) | -3.21 (194) | -7.8 (44) | -3.6 (79) | -5.16 (41) |
-| S0-H11 | R-NOTRAIL | -41.36 (°22) | 35.4 (35) | -5.3 (°9) | 45.55 (36) | -55.41 (°17) |
-| S0-H11 | R-OP2 | -4.41 (425) | -6.76 (504) | -11.66 (141) | -7.21 (172) | -6.0 (79) |
-| S0-H14 | R-ARM15 | -6.62 (82) | -4.82 (79) | 4.2 (°17) | 9.28 (56) | -12.34 (°24) |
-| S0-H14 | R-BE | -1.5 (48) | -1.5 (48) | -3.65 (°8) | -1.5 (56) | -1.5 (°24) |
-| S0-H14 | R-NEXIT-EARLY | -2.0 (227) | -4.8 (136) | 1.05 (36) | -0.6 (123) | -4.1 (84) |
-| S0-H14 | R-NEXIT-FULL | -1.5 (292) | -1.75 (162) | -1.8 (44) | -0.1 (142) | -3.55 (98) |
-| S0-H14 | R-NEXIT-SENT | -7.13 (116) | 5.7 (89) | 4.2 (°17) | 9.16 (67) | -2.2 (36) |
-| S0-H14 | R-NOTRAIL | -42.17 (28) | 51.7 (25) | 11.4 (°3) | -56.74 (56) | -49.54 (°23) |
-| S0-H14 | R-OP2 | -4.75 (350) | -6.59 (214) | -8.31 (63) | -4.4 (166) | -4.04 (100) |
-| S0-H16 | R-ARM15 | — | — | -1.1 (90) | — | — |
-| S0-H16 | R-BE | — | — | -1.1 (90) | — | — |
-| S0-H16 | R-NEXIT-EARLY | — | — | 0.7 (90) | — | — |
-| S0-H16 | R-NEXIT-FULL | — | — | 0.7 (90) | — | — |
-| S0-H16 | R-NEXIT-SENT | — | — | -1.9 (90) | — | — |
-| S0-H16 | R-NOTRAIL | — | — | -1.1 (90) | — | — |
-| S0-H16 | R-OP2 | — | — | -4.8 (88) | — | — |
-| S0-H17 | R-ARM15 | 7.45 (41) | -15.08 (53) | 6.2 (°11) | -15.61 (48) | 14.28 (°17) |
-| S0-H17 | R-BE | -1.5 (29) | -1.5 (48) | 2.65 (°8) | -49.77 (46) | -1.5 (°18) |
-| S0-H17 | R-NEXIT-EARLY | -0.85 (118) | -0.95 (82) | 0.7 (°17) | -0.35 (72) | -1.7 (39) |
-| S0-H17 | R-NEXIT-FULL | -0.85 (118) | -0.95 (82) | 0.7 (°17) | -0.35 (72) | -1.7 (39) |
-| S0-H17 | R-NEXIT-SENT | -2.4 (95) | 4.48 (66) | 15.9 (°15) | -2.5 (56) | -1.14 (30) |
-| S0-H17 | R-NOTRAIL | -46.33 (°22) | 9.3 (35) | 20.35 (°6) | -89.43 (46) | -43.14 (°15) |
-| S0-H17 | R-OP2 | -3.8 (116) | -4.05 (80) | -11.34 (°17) | -4.39 (70) | -4.88 (36) |
-| S0-H18 | R-ARM15 | -12.11 (50) | -22.53 (71) | 7.05 (°18) | 3.9 (°18) | -5.37 (°7) |
-| S0-H18 | R-BE | -1.5 (39) | -1.5 (61) | 6.9 (°13) | -1.5 (°18) | -1.5 (°7) |
-| S0-H18 | R-NEXIT-EARLY | -2.2 (104) | -3.5 (179) | -0.1 (53) | -3.2 (44) | 0.0 (°12) |
-| S0-H18 | R-NEXIT-FULL | -1.8 (122) | -3.3 (195) | -1.9 (57) | -3.3 (45) | 0.0 (°12) |
-| S0-H18 | R-NEXIT-SENT | -6.44 (76) | -10.0 (115) | -16.3 (27) | -12.1 (28) | -25.05 (°10) |
-| S0-H18 | R-NOTRAIL | -43.67 (30) | -41.0 (42) | 7.05 (°12) | -8.45 (°18) | -54.48 (°7) |
-| S0-H18 | R-OP2 | -5.54 (116) | -10.27 (194) | -6.16 (55) | -7.9 (42) | 0.9 (°9) |
-| S0-H19 | R-ARM15 | -22.78 (74) | -4.4 (74) | -0.3 (°19) | -7.06 (67) | 1.56 (°19) |
-| S0-H19 | R-BE | -1.5 (47) | -1.5 (52) | -3.15 (°16) | -1.5 (62) | -1.5 (°19) |
-| S0-H19 | R-NEXIT-EARLY | -2.0 (474) | -2.7 (233) | -2.2 (95) | -1.8 (386) | -1.2 (179) |
-| S0-H19 | R-NEXIT-FULL | -2.0 (486) | -2.7 (233) | -2.2 (95) | -1.8 (391) | -1.2 (179) |
-| S0-H19 | R-NEXIT-SENT | 0.0 (243) | -3.2 (132) | 7.78 (46) | -1.0 (187) | -0.3 (78) |
-| S0-H19 | R-NOTRAIL | -41.88 (28) | -7.3 (31) | 9.6 (°10) | -84.53 (58) | -43.59 (°15) |
-| S0-H19 | R-OP2 | -4.8 (340) | -6.93 (183) | -7.14 (74) | -6.62 (243) | -3.67 (116) |
-| S0-H2 | R-ARM15 | -7.81 (93) | -18.11 (97) | -15.24 (37) | 13.54 (77) | 1.91 (28) |
-| S0-H2 | R-BE | -1.5 (57) | -1.5 (72) | -11.3 (°15) | -1.5 (74) | -1.5 (°17) |
-| S0-H2 | R-NEXIT-EARLY | -1.8 (789) | -0.55 (414) | -2.7 (146) | -1.5 (539) | -1.8 (283) |
-| S0-H2 | R-NEXIT-FULL | -1.7 (819) | -0.35 (426) | -2.9 (151) | -1.4 (543) | -1.8 (288) |
-| S0-H2 | R-NEXIT-SENT | -0.6 (455) | -1.8 (266) | -4.0 (96) | 0.2 (370) | -0.3 (162) |
-| S0-H2 | R-NOTRAIL | -34.36 (°24) | 9.1 (37) | -25.3 (°9) | -73.0 (73) | -41.14 (°14) |
-| S0-H2 | R-OP2 | -5.5 (618) | -7.51 (336) | -9.48 (125) | -6.21 (346) | -4.7 (173) |
-| S0-H20 | R-ARM15 | -2.53 (36) | -13.16 (66) | -23.3 (°17) | 9.08 (°21) | -39.45 (°4) |
-| S0-H20 | R-BE | -1.5 (30) | -1.5 (57) | -2.4 (°15) | -1.5 (°21) | -42.64 (°4) |
-| S0-H20 | R-NEXIT-EARLY | -5.0 (86) | -4.74 (119) | -3.4 (38) | -0.7 (35) | -5.85 (°8) |
-| S0-H20 | R-NEXIT-FULL | -3.8 (93) | -4.05 (144) | -0.3 (43) | -0.7 (37) | -5.4 (°8) |
-| S0-H20 | R-NEXIT-SENT | -4.9 (54) | -6.19 (85) | -11.5 (°24) | 1.5 (29) | -7.7 (°7) |
-| S0-H20 | R-NOTRAIL | -44.33 (28) | 7.8 (37) | -20.6 (°7) | 39.5 (°21) | -56.68 (°4) |
-| S0-H20 | R-OP2 | -5.69 (92) | -10.91 (135) | -11.21 (43) | -6.42 (32) | 17.39 (°6) |
-| S0-H3 | R-ARM15 | -12.44 (29) | -46.55 (°9) | -45.5 (°2) | -14.92 (°7) | — |
-| S0-H3 | R-BE | -29.82 (27) | -112.5 (°7) | -45.5 (°2) | -1.5 (°7) | — |
-| S0-H3 | R-NEXIT-EARLY | -1.0 (61) | 1.45 (°10) | 6.1 (°4) | -0.9 (°18) | — |
-| S0-H3 | R-NEXIT-FULL | -1.0 (61) | 1.45 (°10) | 6.1 (°4) | -0.9 (°18) | — |
-| S0-H3 | R-NEXIT-SENT | -10.2 (37) | -30.04 (°9) | -45.5 (°2) | -7.5 (°9) | — |
-| S0-H3 | R-NOTRAIL | -41.77 (26) | -112.5 (°5) | -45.5 (°2) | -50.64 (°7) | — |
-| S0-H3 | R-OP2 | -3.76 (51) | -6.99 (°9) | -12.56 (°3) | -6.83 (°13) | — |
-| S0-H6 | R-ARM15 | -12.86 (95) | -19.86 (122) | -24.34 (34) | -5.0 (29) | 22.7 (°8) |
-| S0-H6 | R-BE | -1.5 (83) | -1.5 (100) | -29.55 (°24) | -1.5 (27) | -1.5 (°8) |
-| S0-H6 | R-NEXIT-EARLY | -1.7 (159) | -4.2 (201) | -4.2 (49) | -0.2 (35) | -6.3 (°9) |
-| S0-H6 | R-NEXIT-FULL | -1.7 (165) | -2.65 (222) | -2.4 (55) | 3.4 (35) | -7.55 (°10) |
-| S0-H6 | R-NEXIT-SENT | -2.1 (128) | -10.49 (149) | -19.9 (41) | 2.55 (34) | 18.0 (°9) |
-| S0-H6 | R-NOTRAIL | -39.95 (66) | -38.91 (65) | -86.66 (°16) | -75.16 (26) | -54.16 (°8) |
-| S0-H6 | R-OP2 | -3.71 (166) | -8.96 (257) | -10.02 (56) | -3.03 (35) | -8.83 (°9) |
-| S0-H6 | R-SCALP-H6 | 7.62 (135) | 14.92 (204) | 14.78 (44) | 17.47 (35) | 13.46 (°10) |
-| S0-H6 | R-SCALP-H6-REF | 7.88 (136) | 14.79 (200) | 13.36 (42) | 18.49 (33) | 15.43 (°10) |
-| S0-H7 | R-ARM15 | -20.41 (67) | -7.95 (102) | -14.23 (36) | -21.77 (47) | 0.32 (°10) |
-| S0-H7 | R-BE | -1.5 (50) | -1.5 (68) | -12.2 (°23) | -60.27 (45) | -1.5 (°9) |
-| S0-H7 | R-NEXIT-EARLY | -2.7 (129) | -5.67 (171) | 2.0 (75) | -0.55 (72) | -3.8 (°14) |
-| S0-H7 | R-NEXIT-FULL | -2.55 (140) | -4.1 (186) | 2.4 (79) | -0.45 (72) | -2.9 (°15) |
-| S0-H7 | R-NEXIT-SENT | -6.47 (97) | -5.3 (131) | 3.6 (47) | -6.45 (54) | -8.0 (°12) |
-| S0-H7 | R-NOTRAIL | -44.23 (39) | -11.8 (51) | -18.9 (°13) | -75.34 (45) | -45.8 (°8) |
-| S0-H7 | R-OP2 | -3.13 (78) | -4.15 (124) | -3.95 (44) | -4.21 (62) | -3.49 (°14) |
-| S0-H9 | R-ARM15 | -10.74 (43) | -18.79 (42) | 8.5 (°13) | -14.04 (58) | -1.65 (°12) |
-| S0-H9 | R-BE | -1.5 (36) | -1.5 (31) | 6.55 (°12) | -34.53 (58) | -1.5 (°12) |
-| S0-H9 | R-NEXIT-EARLY | -2.5 (97) | -0.7 (57) | -0.4 (25) | -2.3 (103) | -2.45 (28) |
-| S0-H9 | R-NEXIT-FULL | -2.05 (110) | 0.5 (60) | -1.35 (30) | -2.2 (109) | -1.8 (29) |
-| S0-H9 | R-NEXIT-SENT | -4.6 (59) | -10.85 (50) | 9.3 (°15) | -0.4 (69) | -0.5 (°24) |
-| S0-H9 | R-NOTRAIL | -48.41 (31) | 30.3 (°21) | 24.6 (°6) | -80.58 (56) | -38.11 (°9) |
-| S0-H9 | R-OP2 | -3.92 (113) | -4.41 (58) | -4.58 (35) | -5.47 (129) | -3.97 (30) |
-| S1-H11 | R-ARM15 | -20.28 (66) | -8.11 (90) | 12.4 (26) | 10.79 (41) | -11.37 (°18) |
-| S1-H11 | R-BE | -1.5 (50) | -1.5 (66) | 20.4 (°15) | -1.5 (40) | -1.5 (°16) |
-| S1-H11 | R-NEXIT-EARLY | -2.0 (397) | -3.85 (270) | 2.2 (71) | -0.9 (216) | -1.35 (84) |
-| S1-H11 | R-NEXIT-FULL | -1.7 (472) | 0.15 (340) | 2.8 (99) | -0.8 (233) | -1.4 (102) |
-| S1-H11 | R-NEXIT-SENT | -5.12 (145) | -11.5 (125) | 11.95 (34) | 1.9 (85) | -3.9 (42) |
-| S1-H11 | R-NOTRAIL | -41.23 (27) | -23.45 (34) | 17.1 (°9) | -94.97 (38) | -33.43 (°15) |
-| S1-H11 | R-OP2 | -4.87 (535) | -8.56 (538) | -5.99 (162) | -6.11 (206) | -4.54 (91) |
-| S1-H2 | R-ARM15 | -4.22 (87) | -20.55 (88) | -13.77 (34) | 10.89 (73) | -4.05 (25) |
-| S1-H2 | R-BE | -1.5 (49) | -1.5 (61) | 3.15 (°14) | -1.5 (71) | -1.5 (°18) |
-| S1-H2 | R-NEXIT-EARLY | -1.7 (621) | -0.65 (312) | -2.1 (100) | -1.2 (409) | -1.9 (214) |
-| S1-H2 | R-NEXIT-FULL | -1.7 (639) | -0.5 (319) | -2.5 (103) | -1.2 (409) | -1.8 (216) |
-| S1-H2 | R-NEXIT-SENT | -0.7 (389) | -1.5 (215) | -4.2 (83) | -0.3 (301) | -0.2 (131) |
-| S1-H2 | R-NOTRAIL | -41.18 (25) | 12.4 (33) | -4.2 (°8) | -63.9 (70) | -56.86 (°17) |
-| S1-H2 | R-OP2 | -5.79 (519) | -6.32 (265) | -8.73 (96) | -7.11 (306) | -5.51 (142) |
-| S1-H9 | R-NEXIT-EARLY | -1.9 (37) | 3.8 (°23) | 8.75 (°6) | -1.6 (32) | -1.8 (°19) |
-| S1-H9 | R-NEXIT-FULL | -1.9 (37) | 3.8 (°23) | 8.75 (°6) | -0.65 (32) | -1.8 (°19) |
-| S1-H9 | R-NEXIT-SENT | -8.62 (34) | 2.7 (°21) | 7.25 (°6) | 0.05 (32) | 2.05 (°18) |
-| S1-H9 | R-OP2 | -5.88 (35) | -2.17 (°22) | 3.5 (°6) | -10.25 (31) | -3.72 (°15) |
+| S0-H1 | R-ARM15 | -15.09 (46) | -19.3 (79) | 8.2 (°14) | -8.85 (76) | 8.86 (25) |
+| S0-H1 | R-BE | -1.5 (29) | -1.5 (63) | 13.4 (°9) | -1.5 (73) | -1.5 (°23) |
+| S0-H1 | R-H1-DELAY10 | 4.55 (46) | -14.29 (74) | 4.35 (°16) | -12.69 (69) | 4.65 (25) |
+| S0-H1 | R-H1-DELAY3 | -1.97 (49) | -19.47 (79) | 15.7 (°13) | -14.36 (77) | 9.98 (°23) |
+| S0-H1 | R-H1-KNIFE | -5.45 (94) | -7.5 (107) | 9.1 (°20) | -2.9 (115) | -1.5 (37) |
+| S0-H1 | R-H1-OWNCURVE | -56.09 (°23) | -6.4 (39) | 13.4 (°5) | -92.8 (66) | -51.39 (°12) |
+| S0-H1 | R-NEXIT-EARLY | -1.9 (186) | -1.5 (136) | -3.15 (30) | -0.8 (170) | -1.4 (75) |
+| S0-H1 | R-NEXIT-FULL | -1.9 (186) | -1.5 (136) | -3.15 (30) | -0.8 (170) | -1.4 (75) |
+| S0-H1 | R-NEXIT-SENT | -1.5 (127) | -3.35 (102) | 13.4 (°21) | 1.4 (120) | -0.6 (49) |
+| S0-H1 | R-NOTRAIL | -44.3 (°24) | -1.75 (42) | 13.4 (°3) | -83.14 (67) | -43.19 (°16) |
+| S0-H1 | R-OP2 | -3.96 (130) | -5.25 (81) | -4.84 (°19) | -5.5 (90) | -2.62 (50) |
+| S0-H10 | R-ARM15 | -13.01 (95) | -8.09 (91) | -3.05 (°22) | 10.44 (72) | -8.67 (°19) |
+| S0-H10 | R-BE | -1.5 (54) | -1.5 (70) | -1.5 (°11) | -1.5 (72) | -1.5 (°17) |
+| S0-H10 | R-NEXIT-EARLY | -2.3 (263) | -6.4 (169) | -0.5 (49) | -2.45 (168) | -4.3 (77) |
+| S0-H10 | R-NEXIT-FULL | -0.95 (336) | -4.1 (195) | -0.5 (57) | -0.95 (178) | -2.1 (98) |
+| S0-H10 | R-NEXIT-SENT | -7.23 (136) | -4.0 (102) | -5.5 (°24) | 1.1 (81) | -8.28 (31) |
+| S0-H10 | R-NOTRAIL | -46.37 (32) | 47.1 (31) | -0.5 (°5) | -56.38 (72) | -35.12 (°17) |
+| S0-H10 | R-OP2 | -3.96 (418) | -8.5 (248) | -7.39 (74) | -5.51 (206) | -4.39 (108) |
+| S0-H11 | R-ARM15 | -9.78 (66) | -16.03 (108) | -5.3 (33) | -7.9 (44) | -18.8 (°23) |
+| S0-H11 | R-BE | -1.5 (45) | -1.5 (74) | -1.5 (°21) | -1.5 (40) | -56.13 (°20) |
+| S0-H11 | R-NEXIT-EARLY | -2.0 (359) | -2.91 (345) | -6.0 (95) | -1.6 (164) | -3.2 (97) |
+| S0-H11 | R-NEXIT-FULL | -1.7 (452) | -1.3 (419) | -3.4 (107) | -1.6 (172) | -2.7 (101) |
+| S0-H11 | R-NEXIT-SENT | -5.4 (174) | -4.75 (222) | -7.8 (53) | -2.0 (87) | -5.73 (50) |
+| S0-H11 | R-NOTRAIL | -41.36 (°24) | 20.05 (40) | -38.5 (°9) | 34.95 (40) | -56.13 (°20) |
+| S0-H11 | R-OP2 | -4.8 (445) | -6.36 (566) | -11.3 (164) | -7.21 (189) | -6.41 (89) |
+| S0-H14 | R-ARM15 | -2.04 (89) | -4.82 (91) | 1.3 (°21) | 12.95 (63) | -9.48 (25) |
+| S0-H14 | R-BE | -1.5 (52) | -1.5 (54) | -1.5 (°9) | -1.5 (63) | -1.5 (25) |
+| S0-H14 | R-NEXIT-EARLY | -1.95 (264) | -4.86 (158) | -4.3 (44) | -0.7 (143) | -4.1 (91) |
+| S0-H14 | R-NEXIT-FULL | -1.8 (335) | -1.75 (188) | -4.5 (53) | -0.4 (162) | -3.5 (107) |
+| S0-H14 | R-NEXIT-SENT | -6.55 (126) | 1.48 (104) | 1.3 (°21) | 10.03 (76) | -2.7 (37) |
+| S0-H14 | R-NOTRAIL | -38.7 (29) | 58.45 (28) | 11.4 (°3) | -25.3 (63) | -49.72 (°24) |
+| S0-H14 | R-OP2 | -4.79 (422) | -6.55 (249) | -8.32 (75) | -4.73 (191) | -3.92 (114) |
+| S0-H16 | R-ARM15 | — | — | -0.9 (100) | — | — |
+| S0-H16 | R-BE | — | — | -0.9 (100) | — | — |
+| S0-H16 | R-NEXIT-EARLY | — | — | 0.45 (100) | — | — |
+| S0-H16 | R-NEXIT-FULL | — | — | 0.45 (100) | — | — |
+| S0-H16 | R-NEXIT-SENT | — | — | -1.9 (100) | — | — |
+| S0-H16 | R-NOTRAIL | — | — | -0.9 (100) | — | — |
+| S0-H16 | R-OP2 | — | — | -4.5 (97) | — | — |
+| S0-H17 | R-ARM15 | 7.87 (42) | -16.64 (58) | 6.2 (°11) | -13.79 (51) | 14.28 (°17) |
+| S0-H17 | R-BE | -1.5 (30) | -1.5 (53) | 2.65 (°8) | -49.07 (49) | -1.5 (°18) |
+| S0-H17 | R-NEXIT-EARLY | -0.9 (119) | -0.7 (87) | 0.7 (°17) | -0.15 (76) | -1.7 (39) |
+| S0-H17 | R-NEXIT-FULL | -0.9 (119) | -0.7 (87) | 0.7 (°17) | -0.15 (76) | -1.7 (39) |
+| S0-H17 | R-NEXIT-SENT | -2.35 (96) | 3.2 (71) | 15.9 (°15) | -2.7 (59) | -1.14 (30) |
+| S0-H17 | R-NOTRAIL | -47.39 (°23) | -20.65 (40) | 20.35 (°6) | -86.34 (49) | -43.14 (°15) |
+| S0-H17 | R-OP2 | -3.81 (117) | -4.01 (85) | -11.34 (°17) | -4.39 (74) | -4.88 (36) |
+| S0-H18 | R-ARM15 | -11.34 (53) | -20.6 (79) | 6.9 (°21) | 13.05 (°20) | -29.45 (°10) |
+| S0-H18 | R-BE | -1.5 (41) | -1.5 (67) | 6.9 (°13) | -1.5 (°20) | -27.51 (°10) |
+| S0-H18 | R-NEXIT-EARLY | -2.5 (109) | -4.2 (213) | 0.55 (56) | -3.2 (48) | 0.6 (°17) |
+| S0-H18 | R-NEXIT-FULL | -1.8 (127) | -3.3 (230) | -0.1 (61) | -3.3 (49) | 0.6 (°17) |
+| S0-H18 | R-NEXIT-SENT | -6.11 (79) | -10.6 (135) | -16.1 (30) | -12.1 (31) | -27.2 (°14) |
+| S0-H18 | R-NOTRAIL | -43.67 (32) | -19.75 (46) | 7.05 (°12) | -8.45 (°20) | -56.29 (°10) |
+| S0-H18 | R-OP2 | -5.5 (121) | -9.63 (224) | -6.16 (61) | -7.47 (45) | -5.1 (°13) |
+| S0-H19 | R-ARM15 | -23.45 (79) | 8.14 (81) | -2.55 (°22) | -21.04 (75) | 3.77 (°22) |
+| S0-H19 | R-BE | -1.5 (50) | -1.5 (58) | -4.8 (°19) | -1.5 (69) | -1.5 (°21) |
+| S0-H19 | R-NEXIT-EARLY | -2.0 (502) | -2.5 (268) | -1.35 (112) | -1.8 (442) | -1.2 (195) |
+| S0-H19 | R-NEXIT-FULL | -1.95 (514) | -2.5 (268) | -1.35 (112) | -1.8 (447) | -1.2 (195) |
+| S0-H19 | R-NEXIT-SENT | 0.0 (257) | -3.2 (152) | 4.5 (53) | -1.55 (210) | -0.5 (88) |
+| S0-H19 | R-NOTRAIL | -44.32 (31) | -6.9 (36) | 17.9 (°12) | -84.53 (64) | -46.45 (°18) |
+| S0-H19 | R-OP2 | -4.9 (357) | -7.27 (214) | -7.24 (86) | -6.71 (270) | -3.81 (127) |
+| S0-H2 | R-ARM15 | -8.05 (99) | -22.55 (108) | -12.9 (39) | 12.0 (86) | 5.49 (31) |
+| S0-H2 | R-BE | -1.5 (59) | -1.5 (78) | -12.1 (°16) | -1.5 (82) | -1.5 (°20) |
+| S0-H2 | R-NEXIT-EARLY | -1.8 (839) | -0.4 (459) | -2.45 (166) | -1.5 (595) | -1.9 (304) |
+| S0-H2 | R-NEXIT-FULL | -1.8 (869) | -0.1 (471) | -2.7 (171) | -1.4 (603) | -1.8 (309) |
+| S0-H2 | R-NEXIT-SENT | -0.6 (478) | -1.6 (303) | -3.2 (109) | -0.15 (416) | -0.4 (180) |
+| S0-H2 | R-NOTRAIL | -38.62 (26) | -6.4 (42) | -25.3 (°9) | -73.0 (79) | -39.14 (°15) |
+| S0-H2 | R-OP2 | -5.57 (659) | -8.39 (367) | -8.29 (135) | -6.3 (382) | -4.7 (187) |
+| S0-H20 | R-ARM15 | -2.61 (37) | -16.31 (73) | -25.33 (°23) | 20.79 (°22) | -39.45 (°4) |
+| S0-H20 | R-BE | -1.5 (31) | -1.5 (64) | -2.4 (°19) | -1.5 (°22) | -42.64 (°4) |
+| S0-H20 | R-NEXIT-EARLY | -5.5 (91) | -4.7 (129) | -6.5 (45) | -0.7 (37) | -5.85 (°8) |
+| S0-H20 | R-NEXIT-FULL | -3.95 (98) | -3.2 (163) | -4.5 (49) | -0.7 (39) | -5.4 (°8) |
+| S0-H20 | R-NEXIT-SENT | -4.9 (58) | -8.2 (95) | -24.4 (31) | 1.5 (31) | -7.7 (°7) |
+| S0-H20 | R-NOTRAIL | -44.02 (29) | -34.35 (44) | -20.6 (°11) | 55.3 (°22) | -56.68 (°4) |
+| S0-H20 | R-OP2 | -5.69 (98) | -10.67 (151) | -11.09 (50) | -6.42 (34) | 17.39 (°6) |
+| S0-H3 | R-ARM15 | -13.16 (32) | -79.53 (°10) | -45.5 (°2) | -14.92 (°7) | — |
+| S0-H3 | R-BE | -30.99 (30) | -115.72 (°8) | -45.5 (°2) | -1.5 (°7) | — |
+| S0-H3 | R-NEXIT-EARLY | -1.4 (65) | 2.05 (°12) | 6.1 (°4) | -0.9 (°18) | — |
+| S0-H3 | R-NEXIT-FULL | -1.4 (65) | 2.05 (°12) | 6.1 (°4) | -0.9 (°18) | — |
+| S0-H3 | R-NEXIT-SENT | -10.9 (40) | -28.17 (°10) | -45.5 (°2) | -7.5 (°9) | — |
+| S0-H3 | R-NOTRAIL | -44.55 (29) | -115.72 (°6) | -45.5 (°2) | -50.64 (°7) | — |
+| S0-H3 | R-OP2 | -4.11 (55) | -8.93 (°10) | -12.56 (°3) | -6.83 (°13) | — |
+| S0-H6 | R-ARM15 | -12.94 (102) | -13.95 (139) | -24.34 (40) | -5.87 (30) | 22.7 (°8) |
+| S0-H6 | R-BE | -1.5 (90) | -1.5 (114) | -29.55 (28) | -1.5 (28) | -1.5 (°8) |
+| S0-H6 | R-NEXIT-EARLY | -1.8 (167) | -4.25 (222) | -2.8 (59) | -0.2 (37) | -6.3 (°9) |
+| S0-H6 | R-NEXIT-FULL | -1.7 (175) | -2.1 (244) | -2.1 (65) | 3.4 (37) | -7.55 (°10) |
+| S0-H6 | R-NEXIT-SENT | -2.5 (135) | -8.5 (169) | -13.57 (50) | 3.0 (36) | 18.0 (°9) |
+| S0-H6 | R-NOTRAIL | -40.85 (72) | -42.14 (75) | -85.48 (°19) | -77.09 (27) | -54.16 (°8) |
+| S0-H6 | R-OP2 | -3.75 (178) | -8.89 (284) | -8.58 (72) | -3.87 (37) | -8.83 (°9) |
+| S0-H6 | R-SCALP-H6 | 7.63 (146) | 14.79 (228) | 15.0 (52) | 17.81 (36) | 13.46 (°10) |
+| S0-H6 | R-SCALP-H6-REF | 7.88 (146) | 14.64 (223) | 14.14 (49) | 18.49 (35) | 15.43 (°10) |
+| S0-H7 | R-ARM15 | -23.63 (76) | -13.11 (109) | -14.56 (39) | -19.09 (52) | 18.81 (°11) |
+| S0-H7 | R-BE | -1.5 (56) | -1.5 (73) | -15.5 (25) | -51.91 (50) | -1.5 (°10) |
+| S0-H7 | R-NEXIT-EARLY | -2.6 (145) | -5.3 (181) | 2.0 (79) | -1.0 (79) | -3.3 (°15) |
+| S0-H7 | R-NEXIT-FULL | -2.4 (156) | -3.5 (197) | 2.5 (84) | -0.6 (79) | -2.9 (°17) |
+| S0-H7 | R-NEXIT-SENT | -6.83 (108) | -4.76 (139) | 3.6 (51) | -7.95 (60) | -10.5 (°13) |
+| S0-H7 | R-NOTRAIL | -46.02 (42) | -11.8 (55) | -24.9 (°15) | -74.28 (50) | -38.14 (°9) |
+| S0-H7 | R-OP2 | -3.11 (89) | -4.15 (132) | -3.96 (45) | -4.11 (67) | -3.06 (°15) |
+| S0-H9 | R-ARM15 | -8.8 (48) | -21.56 (49) | 8.25 (°16) | -14.04 (64) | -5.56 (°14) |
+| S0-H9 | R-BE | -1.5 (39) | -1.5 (35) | 6.3 (°16) | -9.25 (64) | -1.5 (°14) |
+| S0-H9 | R-NEXIT-EARLY | -2.5 (123) | -2.1 (71) | -1.35 (28) | -2.5 (117) | -3.2 (35) |
+| S0-H9 | R-NEXIT-FULL | -2.1 (137) | -2.0 (75) | -2.2 (34) | -2.3 (123) | -2.9 (36) |
+| S0-H9 | R-NEXIT-SENT | -4.6 (67) | -15.0 (59) | 8.25 (°18) | -0.55 (78) | -2.85 (28) |
+| S0-H9 | R-NOTRAIL | -45.12 (34) | 30.3 (25) | 9.6 (°9) | -82.56 (62) | -46.75 (°11) |
+| S0-H9 | R-OP2 | -3.77 (151) | -6.29 (74) | -4.8 (39) | -5.53 (142) | -4.5 (35) |
+| S1-H11 | R-ARM15 | -20.28 (78) | -7.32 (100) | 7.8 (31) | 2.09 (46) | -14.67 (°23) |
+| S1-H11 | R-BE | -1.5 (57) | -1.5 (69) | 20.4 (°19) | -1.5 (45) | -1.5 (°19) |
+| S1-H11 | R-NEXIT-EARLY | -1.9 (457) | -4.0 (293) | 2.0 (79) | -0.6 (232) | -1.5 (93) |
+| S1-H11 | R-NEXIT-FULL | -1.55 (534) | 0.1 (369) | 2.7 (109) | -0.5 (254) | -1.3 (111) |
+| S1-H11 | R-NEXIT-SENT | -5.8 (163) | -8.75 (135) | 7.9 (39) | 3.8 (95) | -3.9 (47) |
+| S1-H11 | R-NOTRAIL | -47.34 (31) | -20.0 (35) | 31.35 (°10) | -91.73 (43) | -34.95 (°18) |
+| S1-H11 | R-OP2 | -4.5 (612) | -8.43 (587) | -6.22 (174) | -6.33 (231) | -5.2 (107) |
+| S1-H2 | R-ARM15 | -5.76 (95) | -26.46 (98) | -12.6 (36) | 0.74 (81) | -1.92 (28) |
+| S1-H2 | R-BE | -1.5 (52) | -1.5 (66) | 2.9 (°15) | -1.5 (78) | -1.5 (°22) |
+| S1-H2 | R-NEXIT-EARLY | -1.7 (657) | -0.55 (348) | -1.8 (119) | -1.2 (453) | -2.05 (230) |
+| S1-H2 | R-NEXIT-FULL | -1.7 (675) | -0.4 (355) | -2.45 (122) | -1.2 (455) | -2.0 (232) |
+| S1-H2 | R-NEXIT-SENT | -0.7 (409) | -1.4 (244) | -3.2 (97) | -1.2 (336) | -0.25 (146) |
+| S1-H2 | R-NOTRAIL | -39.58 (28) | 7.1 (38) | -4.2 (°8) | -73.07 (76) | -56.44 (°20) |
+| S1-H2 | R-OP2 | -5.75 (548) | -7.0 (295) | -7.53 (106) | -7.07 (334) | -5.67 (154) |
+| S1-H9 | R-ARM15 | -20.96 (°23) | -21.98 (°17) | -10.61 (°5) | -23.51 (26) | 8.25 (°10) |
+| S1-H9 | R-BE | -1.5 (°21) | -1.5 (°14) | 4.6 (°5) | -9.25 (26) | -1.5 (°10) |
+| S1-H9 | R-NEXIT-EARLY | -1.9 (39) | 2.4 (27) | 5.7 (°7) | -3.3 (38) | -1.95 (°22) |
+| S1-H9 | R-NEXIT-FULL | -1.9 (39) | 3.8 (27) | 5.7 (°7) | -2.85 (38) | -1.95 (°22) |
+| S1-H9 | R-NEXIT-SENT | -6.93 (36) | -10.2 (25) | 5.2 (°7) | 0.05 (38) | 0.8 (°21) |
+| S1-H9 | R-NOTRAIL | -52.77 (°19) | 47.9 (°13) | 52.8 (°3) | -87.2 (25) | -39.17 (°8) |
+| S1-H9 | R-OP2 | -5.83 (37) | -6.96 (26) | 2.39 (°7) | -10.25 (37) | -4.5 (°17) |
 
 ## NET LEDGER — top 25 of 715 cells by pooled net points (the discovery lens; full ledger in the JSON)
 
@@ -141,734 +144,737 @@ STATISTIC SHAPES (74-B): grids = per-cell medians (descriptive); separators = fi
 
 | sentence | variant | session | pooled net | working net / med (n) | lockbox net / med (n) | forward net / med (n) | fwd wks +/tot | floor (base) | clears | verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| S1-H2 | R-NOTRAIL | ny_only | 3379.4 | -358.9 / -117.22 (4) | 160.3 / 7.6 (4) | 3578.0 / -54.3 (66) | 11/16 | B-RANDOM | no | forward-negative |
-| S0-H2 | R-NOTRAIL | ny_only | 2514.4 | -366.4 / -121.0 (4) | 92.1 / 0.07 (4) | 2788.7 / -72.05 (69) | 11/16 | B-RANDOM | no | forward-negative |
-| S0-H14 | R-BE | ny_only | 2231.1 | 235.1 / -1.5 (4) | -111.8 / -1.5 (8) | 2107.7 / -1.5 (52) | 8/18 | B-TREND | no | forward-negative |
-| S0-H11 | R-NOTRAIL | ny_only | 2014.8 | 371.4 / 185.7 (2) | 7.2 / 7.2 (1) | 1636.2 / 35.7 (34) | 10/14 | B-RANDOM | YES | forward-positive |
-| S0-H19 | R-ARM15 | london | 1994.4 | 277.8 / 74.91 (4) | 193.1 / 20.7 (3) | 1523.4 / -6.99 (70) | 9/16 | B-RANDOM | no | forward-negative |
-| S0-H2 | R-BE | ny_only | 1734.5 | -134.4 / -1.5 (5) | 45.7 / -23.12 (4) | 1823.1 / -1.5 (69) | 9/16 | B-RANDOM | no | forward-negative |
-| S1-H2 | R-BE | ny_only | 1730.8 | -355.3 / -106.05 (5) | -49.2 / -1.5 (4) | 2135.4 / -1.5 (66) | 11/16 | B-RANDOM | no | forward-negative |
-| S0-H14 | R-NEXIT-SENT | london | 1669.0 | -34.4 / -1.81 (5) | 309.0 / 2.72 (18) | 1394.4 / 6.95 (84) | 10/17 | B-TREND | YES | forward-positive |
-| S0-H11 | R-BE | asia | 1639.4 | 104.2 / 52.1 (2) | -194.4 / -49.17 (4) | 1729.6 / -1.5 (41) | 4/14 | B-RANDOM | no | forward-negative |
-| S1-H11 | R-NOTRAIL | dead | 1630.2 | -55.1 / -55.12 (1) | -73.7 / -36.83 (2) | 1759.0 / -6.16 (14) | 6/10 | B-RANDOM | no | forward-thin |
-| S0-H14 | R-NOTRAIL | london | 1604.8 | -227.9 / -113.94 (2) | -46.4 / -18.24 (4) | 1879.1 / 67.7 (23) | 10/14 | B-TREND | YES | forward-thin |
-| S0-H14 | R-NOTRAIL | ny_only | 1529.2 | 42.2 / -90.09 (4) | -487.0 / -82.32 (8) | 1974.0 / -40.74 (52) | 11/18 | B-TREND | no | forward-negative |
-| S0-H14 | R-BE | london | 1457.3 | -120.1 / -1.5 (3) | -443.4 / -62.3 (9) | 2020.8 / -1.5 (45) | 13/17 | B-TREND | no | forward-negative |
-| S0-H14 | R-ARM15 | london | 1386.8 | -34.1 / -1.81 (5) | 238.4 / -19.85 (17) | 1182.5 / -5.51 (74) | 7/17 | B-TREND | no | forward-negative |
-| S0-H7 | R-ARM15 | london | 1365.5 | 418.2 / 45.18 (8) | 84.9 / -7.23 (9) | 862.4 / -14.55 (94) | 7/17 | B-RANDOM | no | forward-negative |
-| S0-H17 | R-ARM15 | asia | 1316.5 | 406.1 / 95.03 (3) | -21.5 / -10.75 (2) | 931.9 / -0.14 (38) | 8/12 | B-RANDOM | YES | forward-negative |
-| S0-H11 | R-NOTRAIL | london | 1229.5 | -102.5 / -102.46 (1) | -345.9 / -78.45 (6) | 1677.9 / 37.85 (34) | 11/15 | B-RANDOM | YES | forward-positive |
-| S0-H20 | R-NOTRAIL | ny_only | 1214.8 | 0.0 / None (0) | 0.0 / None (0) | 1214.8 / 39.5 (21) | 6/12 | B-RANDOM | YES | forward-thin |
-| S0-H1 | R-H1-DELAY10 | asia | 1185.9 | 264.8 / 264.78 (1) | 16.9 / -6.14 (3) | 904.2 / 4.29 (44) | 9/14 | B-RANDOM | YES | forward-positive |
-| S0-H14 | R-NOTRAIL | asia | 1185.8 | 35.1 / 64.8 (3) | 108.8 / 108.8 (1) | 1041.9 / -43.05 (25) | 4/15 | B-TREND | no | forward-negative |
+| S0-H2 | R-NOTRAIL | ny_only | 2894.8 | -366.4 / -121.0 (4) | 92.1 / 0.07 (4) | 3169.1 / -72.05 (75) | 13/18 | B-RANDOM | no | forward-negative |
+| S1-H2 | R-NOTRAIL | ny_only | 2696.6 | -358.9 / -117.22 (4) | 160.3 / 7.6 (4) | 2895.3 / -72.3 (72) | 11/18 | B-RANDOM | no | forward-negative |
+| S0-H19 | R-ARM15 | london | 2459.2 | 277.8 / 74.91 (4) | 193.1 / 20.7 (3) | 1988.2 / -2.74 (77) | 11/18 | B-RANDOM | YES | forward-negative |
+| S0-H14 | R-NOTRAIL | ny_only | 2395.6 | 42.2 / -90.09 (4) | -487.0 / -82.32 (8) | 2840.4 / -10.9 (59) | 12/19 | B-TREND | no | forward-negative |
+| S0-H14 | R-BE | ny_only | 2367.5 | 235.1 / -1.5 (4) | -111.8 / -1.5 (8) | 2244.2 / -1.5 (59) | 9/19 | B-TREND | no | forward-negative |
+| S0-H2 | R-BE | ny_only | 2037.6 | -134.4 / -1.5 (5) | 45.7 / -23.12 (4) | 2126.2 / -1.5 (77) | 10/18 | B-RANDOM | no | forward-negative |
+| S0-H11 | R-NOTRAIL | ny_only | 1877.8 | 371.4 / 185.7 (2) | 7.2 / 7.2 (1) | 1499.2 / 21.65 (38) | 9/14 | B-RANDOM | YES | forward-positive |
+| S1-H11 | R-NOTRAIL | dead | 1807.4 | -55.1 / -55.12 (1) | -73.7 / -36.83 (2) | 1936.1 / -33.43 (17) | 7/12 | B-RANDOM | no | forward-thin |
+| S0-H14 | R-NOTRAIL | london | 1766.8 | -227.9 / -113.94 (2) | -46.4 / -18.24 (4) | 2041.1 / 66.45 (26) | 12/16 | B-TREND | YES | forward-positive |
+| S0-H10 | R-NOTRAIL | ny_only | 1756.5 | 213.3 / -21.52 (4) | -538.1 / -79.42 (8) | 2081.3 / -56.38 (68) | 11/19 | B-TREND | no | forward-negative |
+| S0-H14 | R-BE | london | 1625.6 | -120.1 / -1.5 (3) | -443.4 / -62.3 (9) | 2189.0 / -1.5 (51) | 14/18 | B-TREND | no | forward-negative |
+| S0-H14 | R-NEXIT-SENT | london | 1620.0 | -34.4 / -1.81 (5) | 309.0 / 2.72 (18) | 1345.4 / 1.84 (99) | 11/18 | B-TREND | YES | forward-positive |
+| S0-H11 | R-BE | asia | 1552.2 | 104.2 / 52.1 (2) | -194.4 / -49.17 (4) | 1642.4 / -1.5 (43) | 4/15 | B-RANDOM | no | forward-negative |
+| S0-H20 | R-NOTRAIL | ny_only | 1520.5 | 0.0 / None (0) | 0.0 / None (0) | 1520.5 / 55.3 (22) | 7/13 | B-RANDOM | YES | forward-thin |
+| S0-H17 | R-ARM15 | asia | 1404.1 | 406.1 / 95.03 (3) | -21.5 / -10.75 (2) | 1019.5 / 0.01 (39) | 9/13 | B-RANDOM | YES | forward-positive |
+| S0-H20 | R-BE | ny_only | 1389.3 | 0.0 / None (0) | 0.0 / None (0) | 1389.3 / -1.5 (22) | 5/13 | B-RANDOM | no | forward-thin |
+| S0-H14 | R-NOTRAIL | asia | 1293.2 | 35.1 / 64.8 (3) | 108.8 / 108.8 (1) | 1149.3 / -40.0 (26) | 5/16 | B-TREND | no | forward-negative |
+| S0-H1 | R-H1-DELAY10 | asia | 1269.6 | 264.8 / 264.78 (1) | 16.9 / -6.14 (3) | 988.0 / 4.31 (45) | 10/15 | B-RANDOM | YES | forward-positive |
+| S0-H10 | R-ARM15 | london | 1245.5 | -34.2 / -14.21 (5) | 153.3 / -20.59 (16) | 1126.4 / -7.25 (86) | 11/18 | B-TREND | no | forward-negative |
+| S0-H2 | R-ARM15 | ny_only | 1177.0 | -46.2 / 35.65 (5) | 156.9 / 4.56 (4) | 1066.3 / 10.89 (81) | 11/18 | B-RANDOM | YES | forward-positive |
+| S0-H10 | R-NOTRAIL | london | 1172.0 | -230.3 / -115.16 (2) | -332.5 / -50.61 (7) | 1734.8 / 65.3 (29) | 11/16 | B-TREND | YES | forward-positive |
+| S0-H7 | R-ARM15 | london | 1170.9 | 418.2 / 45.18 (8) | 84.9 / -7.23 (9) | 667.8 / -16.31 (101) | 7/18 | B-RANDOM | no | forward-negative |
 | S0-H17 | R-NOTRAIL | dead | 1166.3 | -199.2 / -99.62 (2) | 0.0 / None (0) | 1365.5 / -36.0 (13) | 6/10 | B-RANDOM | no | forward-thin |
-| S0-H1 | R-BE | dead | 1145.5 | -3.0 / -1.5 (2) | 82.8 / 82.8 (1) | 1065.7 / -1.5 (20) | 4/13 | B-RANDOM | no | forward-thin |
-| S0-H7 | R-BE | asia | 1131.7 | 54.4 / -1.5 (3) | -88.0 / -44.01 (2) | 1165.3 / -1.5 (47) | 6/15 | B-RANDOM | no | forward-negative |
-| S0-H10 | R-NEXIT-SENT | london | 1128.6 | -8.4 / -14.21 (5) | 217.7 / -11.65 (19) | 919.3 / -3.99 (85) | 11/17 | B-TREND | no | forward-negative |
-| S0-H10 | R-NOTRAIL | dead | 1109.1 | -88.1 / -88.11 (1) | 25.6 / 25.6 (1) | 1171.6 / 89.9 (15) | 7/11 | B-TREND | no | forward-thin |
+| S0-H10 | R-NEXIT-SENT | london | 1147.8 | -8.4 / -14.21 (5) | 217.7 / -11.65 (19) | 938.4 / -3.99 (97) | 12/18 | B-TREND | no | forward-negative |
+| S0-H1 | R-BE | dead | 1143.9 | -3.0 / -1.5 (2) | 82.8 / 82.8 (1) | 1064.2 / -1.5 (21) | 4/14 | B-RANDOM | no | forward-thin |
 | … | | | (690 more cells in the JSON) | | | | | | | |
 
 ## Winner/loser separators clearing their null
 
 | sentence | variant | session | feature | value | win% | loss% | base% | split | null p95 | n w/l |
 |---|---|---|---|---|---|---|---|---|---|---|
-| S0-H18 | R-NEXIT-SENT | overlap | with_trend | False | 27.3 | 81.2 | 59.3 | -54.0pp | 34.1pp | 11/16 |
-| S0-H18 | R-NEXIT-SENT | overlap | with_trend | True | 72.7 | 18.8 | 40.7 | +54.0pp | 34.1pp | 11/16 |
-| S0-H9 | R-NEXIT-FULL | overlap | vwap_signed | away | 80.0 | 26.7 | 48.0 | +53.3pp | 36.7pp | 10/15 |
-| S0-H9 | R-NEXIT-FULL | overlap | vwap_signed | toward | 20.0 | 73.3 | 52.0 | -53.3pp | 36.7pp | 10/15 |
-| S0-H14 | R-NEXIT-SENT | dead | retest_level | False | 47.1 | 94.7 | 72.2 | -47.7pp | 27.6pp | 17/19 |
-| S0-H14 | R-NEXIT-SENT | dead | retest_level | True | 52.9 | 5.3 | 27.8 | +47.7pp | 27.6pp | 17/19 |
-| S0-H7 | R-OP2 | asia | new_ll | False | 25.0 | 72.3 | 64.9 | -47.3pp | 35.8pp | 12/65 |
-| S0-H7 | R-OP2 | asia | new_ll | True | 75.0 | 27.7 | 35.1 | +47.3pp | 35.8pp | 12/65 |
-| S0-H1 | R-H1-DELAY10 | asia | new_lh | False | 92.0 | 45.0 | 71.1 | +47.0pp | 23.6pp | 25/20 |
-| S0-H1 | R-H1-DELAY10 | asia | new_lh | True | 8.0 | 55.0 | 28.9 | -47.0pp | 23.6pp | 25/20 |
-| S0-H1 | R-H1-OWNCURVE | london | with_trend | False | 94.1 | 47.4 | 69.4 | +46.7pp | 28.7pp | 17/19 |
-| S0-H1 | R-H1-OWNCURVE | london | with_trend | True | 5.9 | 52.6 | 30.6 | -46.7pp | 28.7pp | 17/19 |
-| S0-H17 | R-ARM15 | asia | new_lh | False | 90.5 | 44.4 | 69.2 | +46.0pp | 29.2pp | 21/18 |
-| S0-H17 | R-ARM15 | asia | new_lh | True | 9.5 | 55.6 | 30.8 | -46.0pp | 29.2pp | 21/18 |
-| S0-H7 | R-ARM15 | overlap | new_lh | False | 100.0 | 54.5 | 70.6 | +45.5pp | 27.1pp | 12/22 |
-| S0-H7 | R-ARM15 | overlap | new_lh | True | 0.0 | 45.5 | 29.4 | -45.5pp | 27.1pp | 12/22 |
-| S0-H20 | R-OP2 | ny_only | mtf | with-both | 7.7 | 52.6 | 34.4 | -44.9pp | 30.5pp | 13/19 |
-| S0-H18 | R-NEXIT-SENT | overlap | phase | ranging | 0.0 | 43.8 | 25.9 | -43.8pp | 35.0pp | 11/16 |
-| S0-H18 | R-NEXIT-SENT | overlap | phase | trending | 100.0 | 56.2 | 74.1 | +43.8pp | 35.0pp | 11/16 |
-| S0-H1 | R-NOTRAIL | london | with_trend | False | 90.0 | 47.4 | 69.2 | +42.6pp | 30.0pp | 20/19 |
-| S0-H1 | R-NOTRAIL | london | with_trend | True | 10.0 | 52.6 | 30.8 | -42.6pp | 30.0pp | 20/19 |
-| S0-H1 | R-H1-OWNCURVE | london | retest_level | False | 47.1 | 89.5 | 69.4 | -42.4pp | 29.7pp | 17/19 |
-| S0-H1 | R-H1-OWNCURVE | london | retest_level | True | 52.9 | 10.5 | 30.6 | +42.4pp | 29.7pp | 17/19 |
-| S0-H18 | R-OP2 | ny_only | dow | Fri | 7.7 | 50.0 | 36.6 | -42.3pp | 33.9pp | 13/28 |
-| S0-H9 | R-ARM15 | asia | quadrant | narrow-quiet | 82.4 | 41.7 | 58.5 | +40.7pp | 34.8pp | 17/24 |
-| S0-H20 | R-NEXIT-EARLY | overlap | with_trend | False | 64.7 | 25.0 | 43.2 | +39.7pp | 35.7pp | 17/20 |
-| S0-H20 | R-NEXIT-EARLY | overlap | with_trend | True | 35.3 | 75.0 | 56.8 | -39.7pp | 35.7pp | 17/20 |
-| S0-H20 | R-NEXIT-EARLY | overlap | dow | Mon | 5.9 | 45.0 | 27.0 | -39.1pp | 33.5pp | 17/20 |
-| S0-H1 | R-H1-OWNCURVE | ny_only | with_trend | False | 42.1 | 81.0 | 68.9 | -38.8pp | 25.2pp | 19/42 |
-| S0-H1 | R-H1-OWNCURVE | ny_only | with_trend | True | 57.9 | 19.0 | 31.1 | +38.8pp | 25.2pp | 19/42 |
-| S0-H14 | R-ARM15 | asia | mtf | no-15M-trend | 19.4 | 58.1 | 40.5 | -38.7pp | 20.7pp | 36/43 |
-| S0-H9 | R-NEXIT-SENT | asia | with_trend | False | 79.2 | 40.6 | 57.1 | +38.5pp | 27.7pp | 24/32 |
-| S0-H9 | R-NEXIT-SENT | asia | with_trend | True | 20.8 | 59.4 | 42.9 | -38.5pp | 27.7pp | 24/32 |
-| S0-H11 | R-NOTRAIL | ny_only | new_hl | False | 61.9 | 100.0 | 77.8 | -38.1pp | 31.0pp | 21/15 |
-| S0-H11 | R-NOTRAIL | ny_only | new_hl | True | 38.1 | 0.0 | 22.2 | +38.1pp | 31.0pp | 21/15 |
-| S0-H1 | R-H1-DELAY3 | asia | new_hh | False | 50.0 | 88.0 | 71.1 | -38.0pp | 25.1pp | 20/25 |
-| S0-H1 | R-H1-DELAY3 | asia | new_hh | True | 50.0 | 12.0 | 28.9 | +38.0pp | 25.1pp | 20/25 |
-| S0-H20 | R-NEXIT-FULL | overlap | dow | Mon | 5.0 | 42.9 | 24.4 | -37.9pp | 25.0pp | 20/21 |
-| S0-H6 | R-OP2 | ny_only | mtf | against-15M | 0.0 | 36.8 | 21.2 | -36.8pp | 29.3pp | 14/19 |
-| S0-H17 | R-NEXIT-SENT | ny_only | retest_level | False | 43.5 | 80.0 | 64.2 | -36.5pp | 23.1pp | 23/30 |
-| S0-H17 | R-NEXIT-SENT | ny_only | retest_level | True | 56.5 | 20.0 | 35.8 | +36.5pp | 23.1pp | 23/30 |
-| S0-H19 | R-BE | ny_only | new_hh | False | 50.0 | 86.5 | 80.6 | -36.5pp | 23.1pp | 10/52 |
-| S0-H19 | R-BE | ny_only | new_hh | True | 50.0 | 13.5 | 19.4 | +36.5pp | 23.1pp | 10/52 |
-| S0-H11 | R-ARM15 | overlap | retest_level | False | 57.1 | 92.9 | 75.0 | -35.7pp | 29.2pp | 14/14 |
-| S0-H11 | R-ARM15 | overlap | retest_level | True | 42.9 | 7.1 | 25.0 | +35.7pp | 29.2pp | 14/14 |
-| S0-H1 | R-NOTRAIL | ny_only | with_trend | False | 44.4 | 79.5 | 69.4 | -35.1pp | 22.9pp | 18/44 |
-| S0-H1 | R-NOTRAIL | ny_only | with_trend | True | 55.6 | 20.5 | 30.6 | +35.1pp | 22.9pp | 18/44 |
-| S0-H3 | R-NEXIT-SENT | asia | phase | ranging | 78.6 | 43.5 | 56.8 | +35.1pp | 34.0pp | 14/23 |
-| S0-H3 | R-NEXIT-SENT | asia | phase | trending | 21.4 | 56.5 | 43.2 | -35.1pp | 34.0pp | 14/23 |
-| S0-H9 | R-ARM15 | ny_only | phase | ranging | 63.6 | 28.6 | 42.1 | +35.1pp | 28.0pp | 22/35 |
-| S0-H9 | R-ARM15 | ny_only | phase | trending | 36.4 | 71.4 | 57.9 | -35.1pp | 28.0pp | 22/35 |
-| S0-H11 | R-NOTRAIL | london | vwap_band | 2s | 25.0 | 60.0 | 40.0 | -35.0pp | 28.7pp | 20/15 |
-| S0-H11 | R-NOTRAIL | london | dow | Wed | 35.0 | 0.0 | 20.0 | +35.0pp | 30.4pp | 20/15 |
-| S0-H20 | R-ARM15 | asia | new_hh | False | 87.5 | 52.6 | 68.6 | +34.9pp | 28.6pp | 16/19 |
-| S0-H20 | R-ARM15 | asia | new_hh | True | 12.5 | 47.4 | 31.4 | -34.9pp | 28.6pp | 16/19 |
-| S0-H14 | R-ARM15 | london | dow | Wed | 37.1 | 2.3 | 17.9 | +34.8pp | 18.7pp | 35/43 |
-| S0-H20 | R-ARM15 | london | mtf | no-15M-trend | 68.0 | 33.3 | 46.9 | +34.7pp | 29.5pp | 25/39 |
-| S1-H11 | R-NOTRAIL | london | mtf | with-both | 40.0 | 5.3 | 20.6 | +34.7pp | 27.6pp | 15/19 |
-| S0-H20 | R-OP2 | overlap | vwap_band | 2s | 53.8 | 88.5 | 76.9 | -34.6pp | 33.4pp | 13/26 |
-| S0-H1 | R-H1-KNIFE | dead | dow | Sun | 7.7 | 42.1 | 28.1 | -34.4pp | 31.8pp | 13/19 |
-| S0-H20 | R-ARM15 | asia | new_hl | False | 50.0 | 84.2 | 68.6 | -34.2pp | 28.6pp | 16/19 |
-| S0-H20 | R-ARM15 | asia | new_hl | True | 50.0 | 15.8 | 31.4 | +34.2pp | 28.6pp | 16/19 |
-| S0-H3 | R-NEXIT-SENT | asia | mtf | against-15M | 42.9 | 8.7 | 21.6 | +34.2pp | 26.0pp | 14/23 |
-| S1-H2 | R-OP2 | overlap | new_lh | False | 46.2 | 80.3 | 70.7 | -34.1pp | 19.5pp | 26/66 |
-| S1-H2 | R-OP2 | overlap | new_lh | True | 53.8 | 19.7 | 29.3 | +34.1pp | 19.5pp | 26/66 |
-| S0-H18 | R-NOTRAIL | london | vwap_band | 2s | 55.6 | 21.7 | 36.6 | +33.8pp | 29.0pp | 18/23 |
-| S0-H9 | R-OP2 | london | vwap_signed | away | 76.2 | 42.4 | 55.6 | +33.8pp | 29.1pp | 21/33 |
-| S0-H2 | R-ARM15 | overlap | dow | Fri | 41.7 | 8.0 | 18.9 | +33.7pp | 22.4pp | 12/25 |
-| S0-H2 | R-ARM15 | dead | mtf | no-15M-trend | 64.3 | 30.8 | 48.1 | +33.5pp | 33.3pp | 14/13 |
-| S0-H9 | R-NEXIT-SENT | asia | mtf | no-15M-trend | 16.7 | 50.0 | 35.7 | -33.3pp | 26.7pp | 24/32 |
-| S0-H10 | R-OP2 | dead | dow | Tue | 60.0 | 26.8 | 32.6 | +33.2pp | 25.2pp | 15/71 |
-| S0-H6 | R-OP2 | overlap | vwap_band | at | 43.8 | 10.5 | 20.4 | +33.2pp | 27.9pp | 16/38 |
-| S0-H19 | R-OP2 | overlap | mtf | against-15M | 40.9 | 7.8 | 17.8 | +33.1pp | 20.7pp | 22/51 |
-| S0-H3 | R-NEXIT-EARLY | asia | new_hl | False | 45.5 | 78.6 | 69.2 | -33.1pp | 27.9pp | 11/28 |
-| S0-H3 | R-NEXIT-EARLY | asia | new_hl | True | 54.5 | 21.4 | 30.8 | +33.1pp | 27.9pp | 11/28 |
-| S0-H3 | R-NEXIT-FULL | asia | new_hl | False | 45.5 | 78.6 | 69.2 | -33.1pp | 32.4pp | 11/28 |
-| S0-H3 | R-NEXIT-FULL | asia | new_hl | True | 54.5 | 21.4 | 30.8 | +33.1pp | 32.4pp | 11/28 |
-| S0-H7 | R-NOTRAIL | asia | dow | Tue | 40.0 | 6.9 | 15.4 | +33.1pp | 23.1pp | 10/29 |
-| S1-H11 | R-NOTRAIL | london | mtf | no-15M-trend | 20.0 | 52.6 | 38.2 | -32.6pp | 32.2pp | 15/19 |
-| S0-H17 | R-ARM15 | asia | new_ll | False | 61.9 | 94.4 | 76.9 | -32.5pp | 24.6pp | 21/18 |
-| S0-H17 | R-ARM15 | asia | new_ll | True | 38.1 | 5.6 | 23.1 | +32.5pp | 24.6pp | 21/18 |
-| S0-H10 | R-ARM15 | london | dow | Fri | 11.4 | 43.8 | 30.1 | -32.3pp | 24.9pp | 35/48 |
-| S0-H17 | R-NEXIT-SENT | ny_only | new_hh | False | 47.8 | 80.0 | 66.0 | -32.2pp | 29.1pp | 23/30 |
-| S0-H17 | R-NEXIT-SENT | ny_only | new_hh | True | 52.2 | 20.0 | 34.0 | +32.2pp | 29.1pp | 23/30 |
-| S0-H7 | R-BE | london | vwap_signed | away | 52.6 | 20.4 | 29.4 | +32.2pp | 25.0pp | 19/49 |
-| S0-H3 | R-NEXIT-SENT | asia | dow | Thu | 7.1 | 39.1 | 27.0 | -32.0pp | 29.9pp | 14/23 |
-| S0-H9 | R-OP2 | overlap | dow | Mon | 0.0 | 31.8 | 20.0 | -31.8pp | 28.6pp | 13/22 |
-| S0-H7 | R-OP2 | london | dow | Thu | 50.0 | 18.3 | 22.0 | +31.7pp | 19.3pp | 14/109 |
-| S0-H20 | R-NOTRAIL | london | quadrant | wide-quiet | 45.0 | 76.5 | 59.5 | -31.5pp | 27.4pp | 20/17 |
-| S0-H2 | R-NOTRAIL | london | new_hh | False | 90.0 | 58.8 | 75.7 | +31.2pp | 29.8pp | 20/17 |
-| S0-H2 | R-NOTRAIL | london | new_hh | True | 10.0 | 41.2 | 24.3 | -31.2pp | 29.8pp | 20/17 |
-| S0-H20 | R-NEXIT-EARLY | ny_only | quadrant | wide-loud | 50.0 | 81.2 | 65.6 | -31.2pp | 30.8pp | 16/16 |
-| S0-H1 | R-H1-DELAY10 | asia | new_hh | False | 64.0 | 95.0 | 77.8 | -31.0pp | 21.1pp | 25/20 |
-| S0-H1 | R-H1-DELAY10 | asia | new_hh | True | 36.0 | 5.0 | 22.2 | +31.0pp | 21.1pp | 25/20 |
-| S0-H7 | R-NOTRAIL | asia | dow | Thu | 0.0 | 31.0 | 23.1 | -31.0pp | 26.8pp | 10/29 |
-| S0-H1 | R-H1-KNIFE | dead | dow | Wed | 30.8 | 0.0 | 12.5 | +30.8pp | 23.5pp | 13/19 |
-| S0-H19 | R-NEXIT-SENT | overlap | vwap_band | at | 30.8 | 0.0 | 18.2 | +30.8pp | 21.4pp | 26/18 |
-| S0-H2 | R-ARM15 | dead | dow | Mon | 0.0 | 30.8 | 14.8 | -30.8pp | 26.7pp | 14/13 |
-| S0-H20 | R-OP2 | ny_only | quadrant | narrow-quiet | 30.8 | 0.0 | 12.5 | +30.8pp | 21.1pp | 13/19 |
-| S0-H1 | R-NEXIT-SENT | dead | retest_level | False | 94.1 | 63.6 | 76.9 | +30.5pp | 24.9pp | 17/22 |
-| S0-H1 | R-NEXIT-SENT | dead | retest_level | True | 5.9 | 36.4 | 23.1 | -30.5pp | 24.9pp | 17/22 |
-| S0-H6 | R-OP2 | ny_only | dow | Mon | 35.7 | 5.3 | 18.2 | +30.5pp | 24.0pp | 14/19 |
-| S1-H11 | R-NEXIT-EARLY | dead | phase | ranging | 63.6 | 33.3 | 43.8 | +30.3pp | 27.4pp | 22/42 |
-| S1-H11 | R-NEXIT-EARLY | dead | phase | trending | 36.4 | 66.7 | 56.2 | -30.3pp | 27.4pp | 22/42 |
-| S0-H1 | R-H1-DELAY10 | london | retest_level | False | 48.3 | 78.4 | 65.2 | -30.1pp | 23.1pp | 29/37 |
-| S0-H1 | R-H1-DELAY10 | london | retest_level | True | 51.7 | 21.6 | 34.8 | +30.1pp | 23.1pp | 29/37 |
-| S0-H10 | R-NEXIT-EARLY | dead | mtf | no-15M-trend | 15.4 | 45.5 | 38.6 | -30.1pp | 22.8pp | 13/44 |
-| S0-H1 | R-ARM15 | london | new_hh | False | 62.5 | 92.5 | 79.2 | -30.0pp | 18.8pp | 32/40 |
-| S0-H1 | R-ARM15 | london | new_hh | True | 37.5 | 7.5 | 20.8 | +30.0pp | 18.8pp | 32/40 |
-| S0-H11 | R-ARM15 | london | retest_level | False | 87.2 | 57.1 | 69.5 | +30.0pp | 16.7pp | 39/56 |
-| S0-H11 | R-ARM15 | london | retest_level | True | 12.8 | 42.9 | 30.5 | -30.0pp | 16.7pp | 39/56 |
-| S0-H9 | R-NEXIT-FULL | overlap | vwap_band | beyond | 30.0 | 0.0 | 12.0 | +30.0pp | 25.1pp | 10/15 |
-| S0-H6 | R-NEXIT-SENT | ny_only | phase | ranging | 23.5 | 53.3 | 37.5 | -29.8pp | 29.5pp | 17/15 |
-| S0-H6 | R-NEXIT-SENT | ny_only | phase | trending | 76.5 | 46.7 | 62.5 | +29.8pp | 29.5pp | 17/15 |
-| S0-H1 | R-H1-DELAY10 | london | vwap_band | 1s | 62.1 | 32.4 | 45.5 | +29.6pp | 24.3pp | 29/37 |
-| S0-H19 | R-NEXIT-SENT | overlap | phase | ranging | 46.2 | 16.7 | 34.1 | +29.5pp | 27.0pp | 26/18 |
-| S0-H19 | R-NEXIT-SENT | overlap | phase | trending | 53.8 | 83.3 | 65.9 | -29.5pp | 27.0pp | 26/18 |
-| S0-H11 | R-ARM15 | ny_only | new_hh | False | 94.4 | 65.0 | 78.9 | +29.4pp | 27.5pp | 18/20 |
-| S0-H11 | R-ARM15 | ny_only | new_hh | True | 5.6 | 35.0 | 21.1 | -29.4pp | 27.5pp | 18/20 |
-| S0-H7 | R-NOTRAIL | london | vwap_signed | toward | 50.0 | 79.3 | 66.7 | -29.3pp | 25.8pp | 22/29 |
-| S1-H2 | R-BE | ny_only | with_trend | False | 43.8 | 72.7 | 66.2 | -29.0pp | 25.0pp | 16/55 |
-| S1-H2 | R-BE | ny_only | with_trend | True | 56.2 | 27.3 | 33.8 | +29.0pp | 25.0pp | 16/55 |
-| S0-H6 | R-OP2 | overlap | new_hl | False | 100.0 | 71.1 | 79.6 | +28.9pp | 21.8pp | 16/38 |
-| S0-H6 | R-OP2 | overlap | new_hl | True | 0.0 | 28.9 | 20.4 | -28.9pp | 21.8pp | 16/38 |
-| S0-H17 | R-OP2 | ny_only | retest_level | False | 41.7 | 70.5 | 60.3 | -28.8pp | 25.7pp | 24/44 |
-| S0-H17 | R-OP2 | ny_only | retest_level | True | 58.3 | 29.5 | 39.7 | +28.8pp | 25.7pp | 24/44 |
-| S0-H11 | R-NEXIT-SENT | dead | dow | Thu | 8.3 | 37.0 | 28.2 | -28.7pp | 27.1pp | 12/27 |
-| S0-H6 | R-SCALP-H6-REF | overlap | new_ll | False | 84.6 | 56.2 | 73.8 | +28.4pp | 27.9pp | 26/16 |
-| S0-H6 | R-SCALP-H6-REF | overlap | new_ll | True | 15.4 | 43.8 | 26.2 | -28.4pp | 27.9pp | 26/16 |
-| S0-H10 | R-NEXIT-SENT | london | dow | Fri | 14.3 | 42.6 | 29.2 | -28.3pp | 18.0pp | 42/47 |
-| S0-H18 | R-OP2 | ny_only | dow | Tue | 46.2 | 17.9 | 26.8 | +28.3pp | 27.8pp | 13/28 |
-| S0-H7 | R-NOTRAIL | london | vwap_signed | away | 45.5 | 17.2 | 29.4 | +28.2pp | 26.6pp | 22/29 |
-| S0-H7 | R-NEXIT-EARLY | ny_only | dow | Thu | 31.0 | 2.9 | 15.9 | +28.1pp | 16.2pp | 29/34 |
-| S0-H20 | R-OP2 | asia | quadrant | wide-loud | 9.5 | 37.5 | 30.6 | -28.0pp | 22.0pp | 21/64 |
-| S1-H11 | R-ARM15 | asia | quadrant | narrow-quiet | 65.0 | 37.0 | 45.5 | +28.0pp | 20.6pp | 20/46 |
-| S0-H17 | R-NEXIT-EARLY | ny_only | mtf | no-15M-trend | 24.0 | 51.9 | 38.5 | -27.9pp | 26.1pp | 25/27 |
-| S0-H17 | R-NOTRAIL | london | mtf | with-15M-flat-1M | 27.8 | 0.0 | 14.3 | +27.8pp | 22.7pp | 18/17 |
-| S0-H9 | R-NEXIT-SENT | ny_only | phase | ranging | 58.1 | 30.3 | 43.8 | +27.8pp | 22.3pp | 31/33 |
-| S0-H9 | R-NEXIT-SENT | ny_only | phase | trending | 41.9 | 69.7 | 56.2 | -27.8pp | 22.3pp | 31/33 |
-| S1-H11 | R-NEXIT-FULL | dead | with_trend | False | 84.6 | 56.9 | 66.2 | +27.8pp | 20.1pp | 26/51 |
-| S1-H11 | R-NEXIT-FULL | dead | with_trend | True | 15.4 | 43.1 | 33.8 | -27.8pp | 20.1pp | 26/51 |
-| S0-H1 | R-OP2 | asia | phase | ranging | 14.3 | 41.8 | 37.0 | -27.6pp | 18.9pp | 21/98 |
-| S0-H1 | R-OP2 | asia | phase | trending | 85.7 | 58.2 | 63.0 | +27.6pp | 18.9pp | 21/98 |
-| S0-H19 | R-ARM15 | asia | new_lh | False | 43.5 | 70.8 | 62.0 | -27.4pp | 24.2pp | 23/48 |
-| S0-H19 | R-ARM15 | asia | new_lh | True | 56.5 | 29.2 | 38.0 | +27.4pp | 24.2pp | 23/48 |
-| S0-H18 | R-NEXIT-SENT | overlap | mtf | counter-15M | 27.3 | 0.0 | 11.1 | +27.3pp | 23.1pp | 11/16 |
-| S1-H11 | R-ARM15 | overlap | dow | Wed | 0.0 | 27.3 | 11.5 | -27.3pp | 21.5pp | 15/11 |
-| S1-H9 | R-NEXIT-SENT | asia | mtf | against-both | 27.3 | 0.0 | 9.1 | +27.3pp | 17.7pp | 11/22 |
-| S0-H1 | R-H1-OWNCURVE | ny_only | phase | ranging | 15.8 | 42.9 | 34.4 | -27.1pp | 26.5pp | 19/42 |
-| S0-H1 | R-H1-OWNCURVE | ny_only | phase | trending | 84.2 | 57.1 | 65.6 | +27.1pp | 26.5pp | 19/42 |
-| S0-H2 | R-BE | ny_only | dow | Tue | 0.0 | 27.1 | 21.6 | -27.1pp | 25.4pp | 15/59 |
-| S1-H2 | R-ARM15 | ny_only | dow | Tue | 5.3 | 32.4 | 18.1 | -27.1pp | 16.0pp | 38/34 |
-| S0-H7 | R-NEXIT-FULL | ny_only | dow | Thu | 30.0 | 3.0 | 15.9 | +27.0pp | 17.5pp | 30/33 |
-| S0-H1 | R-OP2 | london | dow | Thu | 5.9 | 32.8 | 26.9 | -26.9pp | 23.1pp | 17/61 |
-| S1-H11 | R-NEXIT-EARLY | dead | with_trend | False | 86.4 | 59.5 | 68.8 | +26.8pp | 22.8pp | 22/42 |
-| S1-H11 | R-NEXIT-EARLY | dead | with_trend | True | 13.6 | 40.5 | 31.2 | -26.8pp | 22.8pp | 22/42 |
-| S0-H7 | R-NEXIT-FULL | ny_only | phase | ranging | 60.0 | 33.3 | 46.0 | +26.7pp | 26.5pp | 30/33 |
-| S0-H7 | R-NEXIT-FULL | ny_only | phase | trending | 40.0 | 66.7 | 54.0 | -26.7pp | 26.5pp | 30/33 |
-| S0-H14 | R-NEXIT-SENT | london | dow | Fri | 14.9 | 41.5 | 27.3 | -26.6pp | 18.2pp | 47/41 |
-| S0-H19 | R-OP2 | overlap | phase | ranging | 50.0 | 23.5 | 31.5 | +26.5pp | 24.6pp | 22/51 |
-| S0-H19 | R-OP2 | overlap | phase | trending | 50.0 | 76.5 | 68.5 | -26.5pp | 24.6pp | 22/51 |
-| S0-H9 | R-NEXIT-EARLY | asia | mtf | with-15M-flat-1M | 33.3 | 6.9 | 15.3 | +26.4pp | 16.9pp | 27/58 |
-| S0-H20 | R-OP2 | ny_only | dow | Tue | 0.0 | 26.3 | 15.6 | -26.3pp | 24.1pp | 13/19 |
-| S1-H11 | R-NEXIT-FULL | dead | phase | ranging | 57.7 | 31.4 | 40.3 | +26.3pp | 19.8pp | 26/51 |
-| S1-H11 | R-NEXIT-FULL | dead | phase | trending | 42.3 | 68.6 | 59.7 | -26.3pp | 19.8pp | 26/51 |
-| S0-H7 | R-ARM15 | london | with_trend | False | 55.3 | 81.5 | 69.3 | -26.2pp | 16.6pp | 47/54 |
-| S0-H7 | R-ARM15 | london | with_trend | True | 44.7 | 18.5 | 30.7 | +26.2pp | 16.6pp | 47/54 |
-| S0-H6 | R-NEXIT-EARLY | overlap | vwap_band | at | 36.8 | 10.7 | 21.3 | +26.1pp | 22.9pp | 19/28 |
-| S0-H7 | R-NEXIT-SENT | ny_only | new_lh | False | 81.0 | 54.8 | 65.4 | +26.1pp | 23.0pp | 21/31 |
-| S0-H7 | R-NEXIT-SENT | ny_only | new_lh | True | 19.0 | 45.2 | 34.6 | -26.1pp | 23.0pp | 21/31 |
-| S0-H1 | R-H1-DELAY10 | london | vwap_band | 2s | 17.2 | 43.2 | 31.8 | -26.0pp | 23.2pp | 29/37 |
-| S0-H1 | R-H1-DELAY3 | asia | phase | ranging | 10.0 | 36.0 | 24.4 | -26.0pp | 25.7pp | 20/25 |
-| S0-H1 | R-H1-DELAY3 | asia | phase | trending | 90.0 | 64.0 | 75.6 | +26.0pp | 25.7pp | 20/25 |
-| S0-H2 | R-BE | london | phase | ranging | 20.8 | 46.8 | 38.0 | -26.0pp | 25.8pp | 24/47 |
-| S0-H2 | R-BE | london | phase | trending | 79.2 | 53.2 | 62.0 | +26.0pp | 25.8pp | 24/47 |
-| S0-H6 | R-NEXIT-FULL | overlap | vwap_band | at | 36.4 | 10.3 | 21.6 | +26.0pp | 20.6pp | 22/29 |
-| S0-H6 | R-SCALP-H6-REF | overlap | dow | Thu | 11.5 | 37.5 | 21.4 | -26.0pp | 25.8pp | 26/16 |
-| S0-H7 | R-ARM15 | london | phase | ranging | 27.7 | 53.7 | 41.6 | -26.0pp | 23.4pp | 47/54 |
-| S0-H7 | R-ARM15 | london | phase | trending | 72.3 | 46.3 | 58.4 | +26.0pp | 23.4pp | 47/54 |
-| S0-H16 | R-OP2 | overlap | new_lh | False | 92.6 | 66.7 | 75.3 | +25.9pp | 20.4pp | 27/54 |
-| S0-H16 | R-OP2 | overlap | new_lh | True | 7.4 | 33.3 | 24.7 | -25.9pp | 20.4pp | 27/54 |
-| S1-H2 | R-NEXIT-FULL | overlap | new_lh | False | 55.6 | 81.5 | 69.7 | -25.9pp | 18.9pp | 45/54 |
-| S1-H2 | R-NEXIT-FULL | overlap | new_lh | True | 44.4 | 18.5 | 30.3 | +25.9pp | 18.9pp | 45/54 |
-| S0-H1 | R-OP2 | ny_only | dow | Thu | 38.9 | 13.1 | 19.0 | +25.8pp | 23.4pp | 18/61 |
-| S0-H10 | R-OP2 | dead | dow | Thu | 0.0 | 25.4 | 20.9 | -25.4pp | 17.0pp | 15/71 |
-| S0-H17 | R-OP2 | ny_only | new_hh | False | 54.2 | 79.5 | 70.6 | -25.4pp | 24.7pp | 24/44 |
-| S0-H17 | R-OP2 | ny_only | new_hh | True | 45.8 | 20.5 | 29.4 | +25.4pp | 24.7pp | 24/44 |
-| S0-H6 | R-NEXIT-FULL | overlap | mtf | against-both | 9.1 | 34.5 | 23.5 | -25.4pp | 22.7pp | 22/29 |
-| S0-H7 | R-NEXIT-SENT | ny_only | new_hh | False | 71.4 | 96.8 | 86.5 | -25.3pp | 20.0pp | 21/31 |
-| S0-H7 | R-NEXIT-SENT | ny_only | new_hh | True | 28.6 | 3.2 | 13.5 | +25.3pp | 20.0pp | 21/31 |
-| S0-H7 | R-NOTRAIL | ny_only | mtf | with-15M-flat-1M | 28.6 | 3.2 | 11.1 | +25.3pp | 17.2pp | 14/31 |
-| S0-H1 | R-NEXIT-EARLY | london | new_hh | False | 62.5 | 87.7 | 77.0 | -25.2pp | 16.4pp | 48/65 |
-| S0-H1 | R-NEXIT-EARLY | london | new_hh | True | 37.5 | 12.3 | 23.0 | +25.2pp | 16.4pp | 48/65 |
-| S0-H1 | R-NEXIT-FULL | london | new_hh | False | 62.5 | 87.7 | 77.0 | -25.2pp | 15.5pp | 48/65 |
-| S0-H1 | R-NEXIT-FULL | london | new_hh | True | 37.5 | 12.3 | 23.0 | +25.2pp | 15.5pp | 48/65 |
-| S0-H19 | R-OP2 | dead | dow | Sun | 6.5 | 31.5 | 24.0 | -25.1pp | 19.1pp | 31/73 |
-| S0-H9 | R-OP2 | london | with_trend | False | 47.6 | 72.7 | 63.0 | -25.1pp | 22.6pp | 21/33 |
-| S0-H9 | R-OP2 | london | with_trend | True | 52.4 | 27.3 | 37.0 | +25.1pp | 22.6pp | 21/33 |
-| S0-H1 | R-NEXIT-EARLY | overlap | mtf | against-15M | 25.0 | 0.0 | 10.7 | +25.0pp | 20.0pp | 12/16 |
-| S0-H1 | R-NEXIT-EARLY | overlap | dow | Wed | 25.0 | 0.0 | 10.7 | +25.0pp | 20.0pp | 12/16 |
-| S0-H1 | R-NEXIT-FULL | overlap | mtf | against-15M | 25.0 | 0.0 | 10.7 | +25.0pp | 20.0pp | 12/16 |
+| S1-H2 | R-ARM15 | dead | dow | Tue | 8.3 | 64.3 | 38.5 | -56.0pp | 36.7pp | 12/14 |
+| S0-H18 | R-NEXIT-SENT | overlap | with_trend | False | 33.3 | 83.3 | 63.3 | -50.0pp | 33.5pp | 12/18 |
+| S0-H18 | R-NEXIT-SENT | overlap | with_trend | True | 66.7 | 16.7 | 36.7 | +50.0pp | 33.5pp | 12/18 |
+| S1-H9 | R-OP2 | london | quadrant | wide-loud | 9.1 | 57.1 | 36.0 | -48.1pp | 40.0pp | 11/14 |
+| S0-H14 | R-NEXIT-SENT | dead | retest_level | False | 47.1 | 95.0 | 73.0 | -47.9pp | 25.6pp | 17/20 |
+| S0-H14 | R-NEXIT-SENT | dead | retest_level | True | 52.9 | 5.0 | 27.0 | +47.9pp | 25.6pp | 17/20 |
+| S1-H9 | R-OP2 | london | quadrant | wide-quiet | 54.5 | 7.1 | 28.0 | +47.4pp | 38.9pp | 11/14 |
+| S0-H1 | R-H1-DELAY10 | asia | new_lh | False | 92.3 | 45.0 | 71.7 | +47.3pp | 28.2pp | 26/20 |
+| S0-H1 | R-H1-DELAY10 | asia | new_lh | True | 7.7 | 55.0 | 28.3 | -47.3pp | 28.2pp | 26/20 |
+| S0-H20 | R-OP2 | ny_only | mtf | with-both | 7.1 | 50.0 | 32.4 | -42.9pp | 27.4pp | 14/20 |
+| S1-H2 | R-ARM15 | dead | dow | Sun | 50.0 | 7.1 | 26.9 | +42.9pp | 37.5pp | 12/14 |
+| S1-H9 | R-OP2 | ny_only | dow | Wed | 63.6 | 20.8 | 34.3 | +42.8pp | 31.1pp | 11/24 |
+| S0-H1 | R-H1-OWNCURVE | london | with_trend | False | 94.4 | 52.4 | 71.8 | +42.1pp | 27.0pp | 18/21 |
+| S0-H1 | R-H1-OWNCURVE | london | with_trend | True | 5.6 | 47.6 | 28.2 | -42.1pp | 27.0pp | 18/21 |
+| S0-H17 | R-ARM15 | asia | new_lh | False | 86.4 | 44.4 | 67.5 | +41.9pp | 31.8pp | 22/18 |
+| S0-H17 | R-ARM15 | asia | new_lh | True | 13.6 | 55.6 | 32.5 | -41.9pp | 31.8pp | 22/18 |
+| S0-H18 | R-NEXIT-SENT | overlap | phase | ranging | 8.3 | 50.0 | 33.3 | -41.7pp | 36.2pp | 12/18 |
+| S0-H18 | R-NEXIT-SENT | overlap | phase | trending | 91.7 | 50.0 | 66.7 | +41.7pp | 36.2pp | 12/18 |
+| S0-H7 | R-ARM15 | overlap | new_lh | False | 100.0 | 58.3 | 73.0 | +41.7pp | 26.3pp | 13/24 |
+| S0-H7 | R-ARM15 | overlap | new_lh | True | 0.0 | 41.7 | 27.0 | -41.7pp | 26.3pp | 13/24 |
+| S0-H18 | R-OP2 | ny_only | dow | Fri | 6.7 | 48.3 | 34.1 | -41.6pp | 30.7pp | 15/29 |
+| S0-H6 | R-ARM15 | ny_only | quadrant | wide-loud | 41.7 | 82.4 | 65.5 | -40.7pp | 38.7pp | 12/17 |
+| S0-H7 | R-OP2 | asia | new_ll | False | 30.8 | 70.7 | 64.8 | -39.9pp | 26.9pp | 13/75 |
+| S0-H7 | R-OP2 | asia | new_ll | True | 69.2 | 29.3 | 35.2 | +39.9pp | 26.9pp | 13/75 |
+| S0-H1 | R-NOTRAIL | london | with_trend | False | 90.5 | 52.4 | 71.4 | +38.1pp | 30.0pp | 21/21 |
+| S0-H1 | R-NOTRAIL | london | with_trend | True | 9.5 | 47.6 | 28.6 | -38.1pp | 30.0pp | 21/21 |
+| S0-H2 | R-NOTRAIL | london | mtf | no-15M-trend | 57.1 | 19.0 | 38.1 | +38.1pp | 31.4pp | 21/21 |
+| S0-H20 | R-NEXIT-EARLY | overlap | with_trend | False | 64.7 | 26.9 | 41.9 | +37.8pp | 28.2pp | 17/26 |
+| S0-H20 | R-NEXIT-EARLY | overlap | with_trend | True | 35.3 | 73.1 | 58.1 | -37.8pp | 28.2pp | 17/26 |
+| S0-H9 | R-ARM15 | asia | quadrant | narrow-quiet | 83.3 | 46.4 | 60.9 | +36.9pp | 31.2pp | 18/28 |
+| S0-H1 | R-H1-OWNCURVE | ny_only | with_trend | False | 45.5 | 81.8 | 69.7 | -36.4pp | 21.1pp | 22/44 |
+| S0-H1 | R-H1-OWNCURVE | ny_only | with_trend | True | 54.5 | 18.2 | 30.3 | +36.4pp | 21.1pp | 22/44 |
+| S0-H14 | R-NEXIT-EARLY | overlap | new_hh | False | 42.1 | 78.3 | 61.9 | -36.2pp | 28.2pp | 19/23 |
+| S0-H14 | R-NEXIT-EARLY | overlap | new_hh | True | 57.9 | 21.7 | 38.1 | +36.2pp | 28.2pp | 19/23 |
+| S0-H9 | R-ARM15 | ny_only | phase | ranging | 62.5 | 26.3 | 40.3 | +36.2pp | 23.3pp | 24/38 |
+| S0-H9 | R-ARM15 | ny_only | phase | trending | 37.5 | 73.7 | 59.7 | -36.2pp | 23.3pp | 24/38 |
+| S0-H1 | R-NOTRAIL | ny_only | with_trend | False | 45.0 | 80.9 | 70.1 | -35.9pp | 22.6pp | 20/47 |
+| S0-H1 | R-NOTRAIL | ny_only | with_trend | True | 55.0 | 19.1 | 29.9 | +35.9pp | 22.6pp | 20/47 |
+| S0-H20 | R-ARM15 | london | mtf | no-15M-trend | 69.2 | 33.3 | 46.5 | +35.9pp | 19.9pp | 26/45 |
+| S0-H1 | R-H1-KNIFE | dead | dow | Wed | 35.7 | 0.0 | 15.2 | +35.7pp | 25.8pp | 14/19 |
+| S0-H1 | R-H1-OWNCURVE | london | retest_level | False | 50.0 | 85.7 | 69.2 | -35.7pp | 32.6pp | 18/21 |
+| S0-H1 | R-H1-OWNCURVE | london | retest_level | True | 50.0 | 14.3 | 30.8 | +35.7pp | 32.6pp | 18/21 |
+| S1-H9 | R-OP2 | london | vwap_signed | away | 100.0 | 64.3 | 80.0 | +35.7pp | 31.7pp | 11/14 |
+| S0-H1 | R-H1-DELAY3 | asia | new_hh | False | 52.4 | 88.0 | 71.7 | -35.6pp | 30.2pp | 21/25 |
+| S0-H1 | R-H1-DELAY3 | asia | new_hh | True | 47.6 | 12.0 | 28.3 | +35.6pp | 30.2pp | 21/25 |
+| S0-H17 | R-NEXIT-SENT | ny_only | retest_level | False | 45.8 | 81.2 | 66.1 | -35.4pp | 25.2pp | 24/32 |
+| S0-H17 | R-NEXIT-SENT | ny_only | retest_level | True | 54.2 | 18.8 | 33.9 | +35.4pp | 25.2pp | 24/32 |
+| S0-H9 | R-BE | ny_only | dow | Wed | 0.0 | 35.2 | 29.7 | -35.2pp | 24.9pp | 10/54 |
+| S0-H1 | R-H1-KNIFE | dead | dow | Sun | 7.1 | 42.1 | 27.3 | -35.0pp | 31.2pp | 14/19 |
+| S0-H14 | R-NEXIT-FULL | overlap | new_hh | False | 40.9 | 75.9 | 60.8 | -35.0pp | 31.9pp | 22/29 |
+| S0-H14 | R-NEXIT-FULL | overlap | new_hh | True | 59.1 | 24.1 | 39.2 | +35.0pp | 31.9pp | 22/29 |
+| S0-H7 | R-BE | ny_only | phase | ranging | 70.0 | 35.0 | 42.0 | +35.0pp | 30.4pp | 10/40 |
+| S0-H7 | R-BE | ny_only | phase | trending | 30.0 | 65.0 | 58.0 | -35.0pp | 30.4pp | 10/40 |
+| S0-H19 | R-BE | ny_only | new_hh | False | 50.0 | 84.7 | 79.7 | -34.7pp | 25.2pp | 10/59 |
+| S0-H19 | R-BE | ny_only | new_hh | True | 50.0 | 15.3 | 20.3 | +34.7pp | 25.2pp | 10/59 |
+| S0-H1 | R-BE | ny_only | with_trend | False | 40.0 | 74.6 | 69.9 | -34.6pp | 24.8pp | 10/63 |
+| S0-H1 | R-BE | ny_only | with_trend | True | 60.0 | 25.4 | 30.1 | +34.6pp | 24.8pp | 10/63 |
+| S0-H14 | R-ARM15 | london | dow | Wed | 38.5 | 4.0 | 19.1 | +34.5pp | 17.0pp | 39/50 |
+| S0-H11 | R-ARM15 | ny_only | new_hh | False | 95.0 | 60.9 | 76.7 | +34.1pp | 27.2pp | 20/23 |
+| S0-H11 | R-ARM15 | ny_only | new_hh | True | 5.0 | 39.1 | 23.3 | -34.1pp | 27.2pp | 20/23 |
+| S0-H6 | R-SCALP-H6-REF | overlap | dow | Wed | 45.2 | 11.1 | 32.7 | +34.1pp | 30.7pp | 31/18 |
+| S0-H9 | R-NEXIT-SENT | asia | with_trend | False | 78.6 | 44.4 | 59.4 | +34.1pp | 27.6pp | 28/36 |
+| S0-H9 | R-NEXIT-SENT | asia | with_trend | True | 21.4 | 55.6 | 40.6 | -34.1pp | 27.6pp | 28/36 |
+| S1-H11 | R-NOTRAIL | london | mtf | no-15M-trend | 18.8 | 52.6 | 37.1 | -33.9pp | 32.9pp | 16/19 |
+| S0-H20 | R-OP2 | overlap | vwap_band | 2s | 56.2 | 90.0 | 78.3 | -33.8pp | 23.9pp | 16/30 |
+| S0-H20 | R-NEXIT-FULL | overlap | dow | Mon | 4.8 | 38.5 | 23.4 | -33.7pp | 24.6pp | 21/26 |
+| S0-H9 | R-OP2 | london | vwap_signed | away | 73.9 | 40.4 | 51.4 | +33.5pp | 22.0pp | 23/47 |
+| S0-H11 | R-NOTRAIL | london | dow | Wed | 33.3 | 0.0 | 17.5 | +33.3pp | 25.3pp | 21/19 |
+| S0-H6 | R-OP2 | ny_only | mtf | against-15M | 0.0 | 33.3 | 20.0 | -33.3pp | 28.1pp | 14/21 |
+| S0-H9 | R-BE | london | dow | Wed | 41.7 | 8.7 | 20.0 | +33.0pp | 28.0pp | 12/23 |
+| S0-H14 | R-ARM15 | asia | mtf | no-15M-trend | 25.0 | 57.8 | 42.4 | -32.8pp | 18.6pp | 40/45 |
+| S0-H3 | R-NEXIT-EARLY | asia | new_hl | False | 45.5 | 78.1 | 69.8 | -32.7pp | 26.0pp | 11/32 |
+| S0-H3 | R-NEXIT-EARLY | asia | new_hl | True | 54.5 | 21.9 | 30.2 | +32.7pp | 26.0pp | 11/32 |
+| S0-H3 | R-NEXIT-FULL | asia | new_hl | False | 45.5 | 78.1 | 69.8 | -32.7pp | 28.0pp | 11/32 |
+| S0-H3 | R-NEXIT-FULL | asia | new_hl | True | 54.5 | 21.9 | 30.2 | +32.7pp | 28.0pp | 11/32 |
+| S0-H20 | R-NEXIT-EARLY | overlap | dow | Mon | 5.9 | 38.5 | 25.6 | -32.6pp | 25.6pp | 17/26 |
+| S0-H6 | R-NEXIT-SENT | ny_only | phase | ranging | 21.1 | 53.3 | 35.3 | -32.3pp | 30.1pp | 19/15 |
+| S0-H6 | R-NEXIT-SENT | ny_only | phase | trending | 78.9 | 46.7 | 64.7 | +32.3pp | 30.1pp | 19/15 |
+| S1-H11 | R-NOTRAIL | ny_only | new_lh | False | 92.3 | 60.0 | 69.8 | +32.3pp | 26.5pp | 13/30 |
+| S1-H11 | R-NOTRAIL | ny_only | new_lh | True | 7.7 | 40.0 | 30.2 | -32.3pp | 26.5pp | 13/30 |
+| S1-H11 | R-NOTRAIL | london | mtf | with-both | 37.5 | 5.3 | 20.0 | +32.2pp | 28.1pp | 16/19 |
+| S0-H6 | R-NEXIT-FULL | overlap | mtf | against-both | 7.4 | 39.4 | 25.0 | -32.0pp | 23.4pp | 27/33 |
+| S0-H9 | R-NEXIT-FULL | london | vwap_signed | away | 67.7 | 35.9 | 50.0 | +31.8pp | 28.1pp | 31/39 |
+| S0-H7 | R-NEXIT-SENT | ny_only | new_lh | False | 82.6 | 51.4 | 63.8 | +31.2pp | 24.1pp | 23/35 |
+| S0-H7 | R-NEXIT-SENT | ny_only | new_lh | True | 17.4 | 48.6 | 36.2 | -31.2pp | 24.1pp | 23/35 |
+| S0-H6 | R-OP2 | ny_only | dow | Mon | 35.7 | 4.8 | 17.1 | +31.0pp | 26.0pp | 14/21 |
+| S0-H7 | R-OP2 | london | dow | Thu | 50.0 | 19.1 | 22.9 | +30.9pp | 22.5pp | 16/115 |
+| S0-H1 | R-ARM15 | london | new_hh | False | 62.5 | 93.3 | 80.5 | -30.8pp | 22.9pp | 32/45 |
+| S0-H1 | R-ARM15 | london | new_hh | True | 37.5 | 6.7 | 19.5 | +30.8pp | 22.9pp | 32/45 |
+| S0-H10 | R-NEXIT-SENT | dead | mtf | with-both | 30.8 | 0.0 | 13.8 | +30.8pp | 25.1pp | 13/16 |
+| S0-H11 | R-NOTRAIL | ny_only | new_hl | False | 63.6 | 94.4 | 77.5 | -30.8pp | 25.5pp | 22/18 |
+| S0-H11 | R-NOTRAIL | ny_only | new_hl | True | 36.4 | 5.6 | 22.5 | +30.8pp | 25.5pp | 22/18 |
+| S0-H17 | R-ARM15 | asia | new_ll | False | 63.6 | 94.4 | 77.5 | -30.8pp | 22.9pp | 22/18 |
+| S0-H17 | R-ARM15 | asia | new_ll | True | 36.4 | 5.6 | 22.5 | +30.8pp | 22.9pp | 22/18 |
+| S0-H2 | R-ARM15 | overlap | dow | Fri | 38.5 | 7.7 | 17.9 | +30.8pp | 26.0pp | 13/26 |
+| S0-H19 | R-ARM15 | asia | new_lh | False | 40.0 | 70.6 | 60.5 | -30.6pp | 22.3pp | 25/51 |
+| S0-H19 | R-ARM15 | asia | new_lh | True | 60.0 | 29.4 | 39.5 | +30.6pp | 22.3pp | 25/51 |
+| S0-H14 | R-NOTRAIL | london | mtf | with-both | 5.9 | 36.4 | 17.9 | -30.5pp | 29.5pp | 17/11 |
+| S0-H14 | R-NOTRAIL | london | vwap_band | beyond | 5.9 | 36.4 | 17.9 | -30.5pp | 29.4pp | 17/11 |
+| S0-H20 | R-OP2 | asia | quadrant | wide-loud | 9.1 | 39.1 | 31.9 | -30.0pp | 20.7pp | 22/69 |
+| S0-H9 | R-ARM15 | asia | quadrant | wide-loud | 16.7 | 46.4 | 34.8 | -29.8pp | 28.9pp | 18/28 |
+| S0-H9 | R-NEXIT-FULL | overlap | vwap_band | 1s | 9.1 | 38.9 | 27.6 | -29.8pp | 29.5pp | 11/18 |
+| S0-H1 | R-H1-DELAY10 | asia | new_hh | False | 65.4 | 95.0 | 78.3 | -29.6pp | 20.8pp | 26/20 |
+| S0-H1 | R-H1-DELAY10 | asia | new_hh | True | 34.6 | 5.0 | 21.7 | +29.6pp | 20.8pp | 26/20 |
+| S0-H1 | R-H1-OWNCURVE | ny_only | phase | ranging | 13.6 | 43.2 | 33.3 | -29.5pp | 22.3pp | 22/44 |
+| S0-H1 | R-H1-OWNCURVE | ny_only | phase | trending | 86.4 | 56.8 | 66.7 | +29.5pp | 22.3pp | 22/44 |
+| S0-H10 | R-OP2 | dead | dow | Tue | 57.1 | 27.8 | 34.0 | +29.3pp | 23.7pp | 21/79 |
+| S0-H18 | R-BE | london | with_trend | False | 31.6 | 60.9 | 52.3 | -29.3pp | 27.3pp | 19/46 |
+| S0-H18 | R-BE | london | with_trend | True | 68.4 | 39.1 | 47.7 | +29.3pp | 27.3pp | 19/46 |
+| S0-H3 | R-NEXIT-SENT | asia | dow | Thu | 6.7 | 36.0 | 25.0 | -29.3pp | 25.6pp | 15/25 |
+| S0-H10 | R-NEXIT-EARLY | dead | mtf | no-15M-trend | 13.3 | 42.6 | 35.5 | -29.2pp | 29.0pp | 15/47 |
+| S0-H6 | R-NEXIT-EARLY | overlap | mtf | against-both | 8.3 | 37.5 | 25.0 | -29.2pp | 23.2pp | 24/32 |
+| S0-H11 | R-NEXIT-SENT | dead | dow | Thu | 13.3 | 42.4 | 33.3 | -29.1pp | 25.6pp | 15/33 |
+| S0-H7 | R-NEXIT-SENT | ny_only | new_hh | False | 65.2 | 94.3 | 82.8 | -29.1pp | 18.9pp | 23/35 |
+| S0-H7 | R-NEXIT-SENT | ny_only | new_hh | True | 34.8 | 5.7 | 17.2 | +29.1pp | 18.9pp | 23/35 |
+| S1-H11 | R-BE | ny_only | new_lh | False | 90.9 | 61.8 | 68.9 | +29.1pp | 28.9pp | 11/34 |
+| S1-H11 | R-BE | ny_only | new_lh | True | 9.1 | 38.2 | 31.1 | -29.1pp | 28.9pp | 11/34 |
+| S0-H9 | R-BE | ny_only | dow | Thu | 40.0 | 11.1 | 15.6 | +28.9pp | 19.2pp | 10/54 |
+| S0-H10 | R-ARM15 | london | dow | Fri | 12.5 | 41.2 | 28.6 | -28.7pp | 17.5pp | 40/51 |
+| S0-H19 | R-NEXIT-SENT | overlap | vwap_band | at | 28.6 | 0.0 | 15.7 | +28.6pp | 21.8pp | 28/23 |
+| S0-H20 | R-OP2 | ny_only | quadrant | narrow-quiet | 28.6 | 0.0 | 11.8 | +28.6pp | 18.2pp | 14/20 |
+| S1-H2 | R-ARM15 | dead | mtf | counter-15M | 0.0 | 28.6 | 15.4 | -28.6pp | 27.5pp | 12/14 |
+| S1-H9 | R-OP2 | london | vwap_signed | toward | 0.0 | 28.6 | 16.0 | -28.6pp | 27.2pp | 11/14 |
+| S0-H9 | R-NEXIT-EARLY | london | vwap_signed | away | 66.7 | 38.5 | 50.0 | +28.2pp | 25.5pp | 27/39 |
+| S0-H17 | R-NEXIT-SENT | ny_only | new_hh | False | 50.0 | 78.1 | 66.1 | -28.1pp | 23.0pp | 24/32 |
+| S0-H17 | R-NEXIT-SENT | ny_only | new_hh | True | 50.0 | 21.9 | 33.9 | +28.1pp | 23.0pp | 24/32 |
+| S0-H6 | R-NEXIT-EARLY | overlap | vwap_band | at | 37.5 | 9.4 | 21.4 | +28.1pp | 26.3pp | 24/32 |
+| S0-H3 | R-NEXIT-SENT | asia | mtf | against-15M | 40.0 | 12.0 | 22.5 | +28.0pp | 27.4pp | 15/25 |
+| S0-H9 | R-OP2 | overlap | dow | Mon | 0.0 | 28.0 | 17.9 | -28.0pp | 25.0pp | 14/25 |
+| S0-H1 | R-H1-DELAY10 | london | vwap_band | 1s | 64.5 | 36.6 | 48.6 | +27.9pp | 22.1pp | 31/41 |
+| S0-H6 | R-NEXIT-FULL | overlap | vwap_band | at | 37.0 | 9.1 | 21.7 | +27.9pp | 22.2pp | 27/33 |
+| S0-H18 | R-OP2 | ny_only | new_hh | False | 93.3 | 65.5 | 75.0 | +27.8pp | 22.9pp | 15/29 |
+| S0-H18 | R-OP2 | ny_only | new_hh | True | 6.7 | 34.5 | 25.0 | -27.8pp | 22.9pp | 15/29 |
+| S0-H17 | R-OP2 | ny_only | retest_level | False | 44.0 | 71.7 | 62.0 | -27.7pp | 21.6pp | 25/46 |
+| S0-H17 | R-OP2 | ny_only | retest_level | True | 56.0 | 28.3 | 38.0 | +27.7pp | 21.6pp | 25/46 |
+| S0-H7 | R-ARM15 | london | phase | ranging | 26.5 | 54.2 | 41.7 | -27.7pp | 15.0pp | 49/59 |
+| S0-H7 | R-ARM15 | london | phase | trending | 73.5 | 45.8 | 58.3 | +27.7pp | 15.0pp | 49/59 |
+| S0-H6 | R-ARM15 | ny_only | quadrant | narrow-quiet | 33.3 | 5.9 | 17.2 | +27.5pp | 26.4pp | 12/17 |
+| S1-H2 | R-ARM15 | ny_only | dow | Tue | 5.0 | 32.5 | 18.8 | -27.5pp | 14.8pp | 40/40 |
+| S0-H1 | R-BE | ny_only | dow | Thu | 40.0 | 12.7 | 16.4 | +27.3pp | 19.4pp | 10/63 |
+| S0-H9 | R-NEXIT-FULL | overlap | vwap_band | beyond | 27.3 | 0.0 | 10.3 | +27.3pp | 25.0pp | 11/18 |
+| S0-H1 | R-H1-DELAY10 | london | retest_level | False | 48.4 | 75.6 | 63.9 | -27.2pp | 24.0pp | 31/41 |
+| S0-H1 | R-H1-DELAY10 | london | retest_level | True | 51.6 | 24.4 | 36.1 | +27.2pp | 24.0pp | 31/41 |
+| S0-H9 | R-OP2 | london | vwap_signed | toward | 26.1 | 53.2 | 44.3 | -27.1pp | 20.1pp | 23/47 |
+| S0-H20 | R-NEXIT-FULL | overlap | vwap_band | 2s | 61.9 | 88.5 | 76.6 | -26.6pp | 25.1pp | 21/26 |
+| S0-H1 | R-H1-DELAY3 | asia | phase | ranging | 9.5 | 36.0 | 23.9 | -26.5pp | 22.9pp | 21/25 |
+| S0-H1 | R-H1-DELAY3 | asia | phase | trending | 90.5 | 64.0 | 76.1 | +26.5pp | 22.9pp | 21/25 |
+| S0-H7 | R-ARM15 | asia | retest_level | False | 48.0 | 74.5 | 65.8 | -26.5pp | 24.3pp | 25/51 |
+| S0-H7 | R-ARM15 | asia | retest_level | True | 52.0 | 25.5 | 34.2 | +26.5pp | 24.3pp | 25/51 |
+| S0-H7 | R-BE | london | vwap_signed | away | 47.6 | 21.2 | 28.8 | +26.5pp | 24.5pp | 21/52 |
+| S0-H7 | R-NEXIT-EARLY | ny_only | dow | Thu | 29.0 | 2.6 | 14.3 | +26.5pp | 15.1pp | 31/39 |
+| S0-H1 | R-OP2 | asia | phase | ranging | 14.3 | 40.6 | 36.1 | -26.3pp | 19.9pp | 21/101 |
+| S0-H1 | R-OP2 | asia | phase | trending | 85.7 | 59.4 | 63.9 | +26.3pp | 19.9pp | 21/101 |
+| S0-H17 | R-NOTRAIL | london | mtf | with-15M-flat-1M | 26.3 | 0.0 | 12.5 | +26.3pp | 20.9pp | 19/21 |
+| S0-H9 | R-BE | ny_only | h11 | node | 30.0 | 3.7 | 7.8 | +26.3pp | 14.5pp | 10/54 |
+| S0-H19 | R-OP2 | overlap | mtf | against-15M | 34.6 | 8.5 | 16.5 | +26.1pp | 20.6pp | 26/59 |
+| S1-H11 | R-ARM15 | ny_only | new_ll | False | 65.2 | 91.3 | 78.3 | -26.1pp | 21.4pp | 23/23 |
+| S1-H11 | R-ARM15 | ny_only | new_ll | True | 34.8 | 8.7 | 21.7 | +26.1pp | 21.4pp | 23/23 |
+| S0-H1 | R-OP2 | london | dow | Thu | 5.9 | 31.7 | 26.2 | -25.9pp | 18.4pp | 17/63 |
+| S0-H11 | R-ARM15 | london | retest_level | False | 83.7 | 57.8 | 68.2 | +25.9pp | 16.9pp | 43/64 |
+| S0-H11 | R-ARM15 | london | retest_level | True | 16.3 | 42.2 | 31.8 | -25.9pp | 16.9pp | 43/64 |
+| S0-H7 | R-NOTRAIL | ny_only | dow | Fri | 37.5 | 11.8 | 20.0 | +25.7pp | 25.0pp | 16/34 |
+| S0-H19 | R-NEXIT-SENT | overlap | vwap_band | 2s | 17.9 | 43.5 | 29.4 | -25.6pp | 23.4pp | 28/23 |
+| S0-H10 | R-NEXIT-FULL | dead | dow | Tue | 48.1 | 22.6 | 31.2 | +25.5pp | 20.7pp | 27/53 |
+| S0-H19 | R-NEXIT-SENT | overlap | phase | ranging | 42.9 | 17.4 | 31.4 | +25.5pp | 22.5pp | 28/23 |
+| S0-H19 | R-NEXIT-SENT | overlap | phase | trending | 57.1 | 82.6 | 68.6 | -25.5pp | 22.5pp | 28/23 |
+| S0-H7 | R-NEXIT-FULL | ny_only | dow | Thu | 28.1 | 2.6 | 14.3 | +25.5pp | 16.9pp | 32/38 |
+| S0-H1 | R-NOTRAIL | ny_only | phase | ranging | 15.0 | 40.4 | 32.8 | -25.4pp | 20.6pp | 20/47 |
+| S0-H1 | R-NOTRAIL | ny_only | phase | trending | 85.0 | 59.6 | 67.2 | +25.4pp | 20.6pp | 20/47 |
+| S0-H10 | R-BE | ny_only | new_hh | False | 64.3 | 89.7 | 84.7 | -25.4pp | 20.5pp | 14/58 |
+| S0-H10 | R-BE | ny_only | new_hh | True | 35.7 | 10.3 | 15.3 | +25.4pp | 20.5pp | 14/58 |
+| S0-H1 | R-H1-DELAY10 | london | vwap_band | 2s | 16.1 | 41.5 | 30.6 | -25.3pp | 20.1pp | 31/41 |
+| S1-H11 | R-NEXIT-EARLY | dead | with_trend | False | 87.0 | 61.7 | 70.0 | +25.3pp | 19.4pp | 23/47 |
+| S1-H11 | R-NEXIT-EARLY | dead | with_trend | True | 13.0 | 38.3 | 30.0 | -25.3pp | 19.4pp | 23/47 |
+| S0-H10 | R-NEXIT-EARLY | dead | mtf | with-both | 40.0 | 14.9 | 21.0 | +25.1pp | 22.7pp | 15/47 |
+| S1-H2 | R-OP2 | overlap | new_lh | False | 53.1 | 78.3 | 70.3 | -25.1pp | 22.3pp | 32/69 |
+| S1-H2 | R-OP2 | overlap | new_lh | True | 46.9 | 21.7 | 29.7 | +25.1pp | 22.3pp | 32/69 |
+| S0-H1 | R-NEXIT-EARLY | overlap | mtf | against-15M | 25.0 | 0.0 | 10.7 | +25.0pp | 23.1pp | 12/16 |
+| S0-H1 | R-NEXIT-EARLY | overlap | dow | Wed | 25.0 | 0.0 | 10.7 | +25.0pp | 23.8pp | 12/16 |
+| S0-H1 | R-NEXIT-FULL | overlap | mtf | against-15M | 25.0 | 0.0 | 10.7 | +25.0pp | 23.8pp | 12/16 |
 | S0-H1 | R-NEXIT-FULL | overlap | dow | Wed | 25.0 | 0.0 | 10.7 | +25.0pp | 20.0pp | 12/16 |
-| S0-H11 | R-NEXIT-SENT | dead | mtf | against-15M | 25.0 | 0.0 | 7.7 | +25.0pp | 17.6pp | 12/27 |
-| S0-H2 | R-NOTRAIL | london | new_hl | False | 75.0 | 100.0 | 86.5 | -25.0pp | 21.8pp | 20/17 |
-| S0-H2 | R-NOTRAIL | london | new_hl | True | 25.0 | 0.0 | 13.5 | +25.0pp | 21.8pp | 20/17 |
-| S0-H6 | R-ARM15 | ny_only | h11 | node | 25.0 | 0.0 | 10.7 | +25.0pp | 20.0pp | 12/16 |
-| S0-H7 | R-NEXIT-SENT | overlap | dow | Mon | 0.0 | 25.0 | 11.1 | -25.0pp | 17.3pp | 25/20 |
-| S0-H10 | R-NEXIT-EARLY | dead | mtf | with-both | 38.5 | 13.6 | 19.3 | +24.8pp | 20.1pp | 13/44 |
-| S0-H7 | R-NEXIT-EARLY | overlap | vwap_band | 1s | 53.8 | 29.0 | 42.9 | +24.8pp | 20.3pp | 39/31 |
-| S1-H11 | R-OP2 | dead | new_hl | False | 93.3 | 68.5 | 77.4 | +24.8pp | 19.1pp | 30/54 |
-| S1-H11 | R-OP2 | dead | new_hl | True | 6.7 | 31.5 | 22.6 | -24.8pp | 19.1pp | 30/54 |
-| S1-H2 | R-NEXIT-EARLY | overlap | new_lh | False | 55.6 | 80.4 | 68.8 | -24.8pp | 18.8pp | 45/51 |
-| S1-H2 | R-NEXIT-EARLY | overlap | new_lh | True | 44.4 | 19.6 | 31.2 | +24.8pp | 18.8pp | 45/51 |
-| S0-H14 | R-NOTRAIL | ny_only | new_hh | False | 56.0 | 80.6 | 69.6 | -24.6pp | 22.3pp | 25/31 |
-| S0-H14 | R-NOTRAIL | ny_only | new_hh | True | 44.0 | 19.4 | 30.4 | +24.6pp | 22.3pp | 25/31 |
-| S0-H20 | R-NEXIT-EARLY | overlap | mtf | with-15M-flat-1M | 29.4 | 5.0 | 16.2 | +24.4pp | 23.1pp | 17/20 |
-| S0-H20 | R-OP2 | asia | quadrant | wide-quiet | 61.9 | 37.5 | 43.5 | +24.4pp | 22.0pp | 21/64 |
-| S0-H6 | R-NEXIT-EARLY | overlap | dow | Thu | 31.6 | 7.1 | 17.0 | +24.4pp | 21.6pp | 19/28 |
-| S0-H7 | R-BE | ny_only | mtf | with-15M-flat-1M | 30.0 | 5.7 | 11.1 | +24.3pp | 17.1pp | 10/35 |
-| S0-H17 | R-BE | london | new_lh | False | 100.0 | 75.8 | 83.3 | +24.2pp | 20.5pp | 15/33 |
-| S0-H17 | R-BE | london | new_lh | True | 0.0 | 24.2 | 16.7 | -24.2pp | 20.5pp | 15/33 |
-| S0-H7 | R-OP2 | asia | dow | Mon | 33.3 | 9.2 | 13.0 | +24.1pp | 22.1pp | 12/65 |
-| S0-H20 | R-BE | london | dow | Mon | 30.8 | 6.8 | 12.3 | +24.0pp | 19.6pp | 13/44 |
-| S0-H1 | R-H1-DELAY3 | london | phase | ranging | 45.2 | 21.4 | 31.5 | +23.7pp | 21.8pp | 31/42 |
-| S0-H1 | R-H1-DELAY3 | london | phase | trending | 54.8 | 78.6 | 68.5 | -23.7pp | 21.8pp | 31/42 |
-| S1-H11 | R-NEXIT-EARLY | overlap | new_ll | False | 73.7 | 50.0 | 63.2 | +23.7pp | 20.5pp | 38/30 |
-| S1-H11 | R-NEXIT-EARLY | overlap | new_ll | True | 26.3 | 50.0 | 36.8 | -23.7pp | 20.5pp | 38/30 |
-| S0-H6 | R-ARM15 | london | retest_level | False | 75.0 | 51.4 | 60.7 | +23.6pp | 20.3pp | 48/74 |
-| S0-H6 | R-ARM15 | london | retest_level | True | 25.0 | 48.6 | 39.3 | -23.6pp | 20.3pp | 48/74 |
-| S1-H2 | R-BE | ny_only | dow | Tue | 0.0 | 23.6 | 18.3 | -23.6pp | 18.2pp | 16/55 |
-| S0-H1 | R-H1-OWNCURVE | london | mtf | with-15M-flat-1M | 23.5 | 0.0 | 11.1 | +23.5pp | 17.4pp | 17/19 |
-| S0-H1 | R-OP2 | dead | mtf | with-15M-flat-1M | 0.0 | 23.5 | 17.0 | -23.5pp | 22.9pp | 13/34 |
-| S0-H10 | R-BE | ny_only | dow | Wed | 0.0 | 23.5 | 18.8 | -23.5pp | 23.1pp | 13/51 |
-| S0-H19 | R-BE | london | h11 | node | 23.5 | 0.0 | 7.7 | +23.5pp | 17.6pp | 17/35 |
-| S0-H19 | R-NEXIT-SENT | overlap | vwap_band | 2s | 15.4 | 38.9 | 25.0 | -23.5pp | 22.7pp | 26/18 |
-| S0-H2 | R-NEXIT-SENT | dead | phase | ranging | 20.0 | 43.5 | 32.6 | -23.5pp | 17.2pp | 60/69 |
-| S0-H2 | R-NEXIT-SENT | dead | phase | trending | 80.0 | 56.5 | 67.4 | +23.5pp | 17.2pp | 60/69 |
-| S0-H7 | R-NEXIT-FULL | ny_only | with_trend | False | 90.0 | 66.7 | 77.8 | +23.3pp | 21.7pp | 30/33 |
-| S0-H7 | R-NEXIT-FULL | ny_only | with_trend | True | 10.0 | 33.3 | 22.2 | -23.3pp | 21.7pp | 30/33 |
-| S0-H10 | R-NOTRAIL | ny_only | dow | Mon | 36.0 | 12.8 | 21.9 | +23.2pp | 18.7pp | 25/39 |
-| S0-H7 | R-NEXIT-EARLY | london | new_ll | False | 90.2 | 67.0 | 75.6 | +23.2pp | 13.0pp | 61/103 |
-| S0-H7 | R-NEXIT-EARLY | london | new_ll | True | 9.8 | 33.0 | 24.4 | -23.2pp | 13.0pp | 61/103 |
-| S0-H6 | R-NEXIT-SENT | asia | quadrant | wide-loud | 56.9 | 33.8 | 44.7 | +23.1pp | 20.5pp | 58/65 |
-| S0-H6 | R-NEXIT-SENT | asia | dow | Tue | 13.8 | 36.9 | 26.0 | -23.1pp | 15.0pp | 58/65 |
-| S0-H17 | R-ARM15 | asia | mtf | with-15M-flat-1M | 4.8 | 27.8 | 15.4 | -23.0pp | 18.4pp | 21/18 |
-| S1-H11 | R-NEXIT-FULL | overlap | mtf | no-15M-trend | 29.8 | 52.8 | 38.7 | -23.0pp | 16.3pp | 57/36 |
-| S0-H14 | R-ARM15 | london | dow | Fri | 14.3 | 37.2 | 26.9 | -22.9pp | 18.0pp | 35/43 |
-| S0-H20 | R-NEXIT-SENT | london | mtf | no-15M-trend | 62.9 | 40.0 | 50.0 | +22.9pp | 20.2pp | 35/45 |
-| S1-H2 | R-ARM15 | asia | dow | Tue | 5.4 | 28.3 | 18.1 | -22.9pp | 15.2pp | 37/46 |
-| S0-H1 | R-OP2 | london | vwap_band | 1s | 58.8 | 36.1 | 41.0 | +22.8pp | 21.9pp | 17/61 |
-| S0-H14 | R-NEXIT-SENT | london | dow | Wed | 27.7 | 4.9 | 17.0 | +22.8pp | 12.3pp | 47/41 |
-| S0-H7 | R-ARM15 | overlap | dow | Mon | 0.0 | 22.7 | 14.7 | -22.7pp | 21.8pp | 12/22 |
-| S0-H18 | R-NEXIT-EARLY | overlap | mtf | against-both | 4.3 | 26.9 | 16.3 | -22.6pp | 18.1pp | 23/26 |
-| S0-H16 | R-NEXIT-SENT | overlap | mtf | no-15M-trend | 53.7 | 31.1 | 41.9 | +22.5pp | 19.6pp | 41/45 |
-| S0-H20 | R-NEXIT-EARLY | asia | new_ll | False | 64.0 | 86.5 | 79.2 | -22.5pp | 19.2pp | 25/52 |
-| S0-H20 | R-NEXIT-EARLY | asia | new_ll | True | 36.0 | 13.5 | 20.8 | +22.5pp | 19.2pp | 25/52 |
-| S0-H19 | R-ARM15 | london | with_trend | False | 75.0 | 52.6 | 63.5 | +22.4pp | 21.0pp | 36/38 |
-| S0-H19 | R-ARM15 | london | with_trend | True | 25.0 | 47.4 | 36.5 | -22.4pp | 21.0pp | 36/38 |
-| S0-H6 | R-SCALP-H6-REF | asia | dow | Tue | 19.7 | 42.1 | 22.8 | -22.4pp | 17.8pp | 117/19 |
-| S0-H1 | R-NEXIT-EARLY | dead | h11 | gap | 25.0 | 2.7 | 8.2 | +22.3pp | 14.5pp | 12/37 |
-| S0-H1 | R-NEXIT-FULL | dead | h11 | gap | 25.0 | 2.7 | 8.2 | +22.3pp | 14.8pp | 12/37 |
-| S0-H1 | R-H1-DELAY3 | london | retest_level | False | 51.6 | 73.8 | 64.4 | -22.2pp | 19.4pp | 31/42 |
-| S0-H1 | R-H1-DELAY3 | london | retest_level | True | 48.4 | 26.2 | 35.6 | +22.2pp | 19.4pp | 31/42 |
-| S0-H14 | R-ARM15 | asia | mtf | counter-15M | 36.1 | 14.0 | 24.1 | +22.2pp | 19.6pp | 36/43 |
-| S1-H11 | R-OP2 | dead | with_trend | False | 83.3 | 61.1 | 69.0 | +22.2pp | 20.8pp | 30/54 |
-| S1-H11 | R-OP2 | dead | with_trend | True | 16.7 | 38.9 | 31.0 | -22.2pp | 20.8pp | 30/54 |
-| S1-H2 | R-NOTRAIL | london | dow | Fri | 22.2 | 0.0 | 12.1 | +22.2pp | 21.0pp | 18/15 |
-| S0-H10 | R-OP2 | dead | mtf | no-15M-trend | 60.0 | 38.0 | 41.9 | +22.0pp | 20.1pp | 15/71 |
-| S0-H14 | R-NEXIT-FULL | dead | retest_level | False | 55.2 | 77.2 | 69.8 | -22.0pp | 16.7pp | 29/57 |
-| S0-H14 | R-NEXIT-FULL | dead | retest_level | True | 44.8 | 22.8 | 30.2 | +22.0pp | 16.7pp | 29/57 |
-| S0-H7 | R-NEXIT-EARLY | ny_only | with_trend | False | 89.7 | 67.6 | 77.8 | +22.0pp | 21.4pp | 29/34 |
-| S0-H7 | R-NEXIT-EARLY | ny_only | with_trend | True | 10.3 | 32.4 | 22.2 | -22.0pp | 21.4pp | 29/34 |
-| S0-H14 | R-NEXIT-SENT | ny_only | new_hl | False | 68.6 | 90.3 | 78.8 | -21.8pp | 17.5pp | 35/31 |
-| S0-H14 | R-NEXIT-SENT | ny_only | new_hl | True | 31.4 | 9.7 | 21.2 | +21.8pp | 17.5pp | 35/31 |
-| S1-H2 | R-NOTRAIL | ny_only | dow | Tue | 6.5 | 28.2 | 18.6 | -21.8pp | 19.1pp | 31/39 |
-| S0-H10 | R-NEXIT-EARLY | dead | dow | Wed | 30.8 | 9.1 | 14.0 | +21.7pp | 20.6pp | 13/44 |
-| S0-H14 | R-ARM15 | london | dow | Tue | 8.6 | 30.2 | 20.5 | -21.7pp | 17.5pp | 35/43 |
-| S0-H17 | R-NEXIT-EARLY | ny_only | dow | Mon | 8.0 | 29.6 | 19.2 | -21.6pp | 19.9pp | 25/27 |
-| S0-H6 | R-NEXIT-SENT | asia | quadrant | narrow-quiet | 13.8 | 35.4 | 25.2 | -21.6pp | 13.4pp | 58/65 |
-| S0-H10 | R-NEXIT-FULL | dead | dow | Thu | 4.5 | 26.0 | 19.4 | -21.5pp | 19.5pp | 22/50 |
-| S0-H10 | R-NEXIT-FULL | dead | dow | Tue | 45.5 | 24.0 | 30.6 | +21.5pp | 18.4pp | 22/50 |
-| S0-H7 | R-NEXIT-FULL | london | new_ll | False | 89.4 | 67.9 | 76.0 | +21.5pp | 15.6pp | 66/109 |
-| S0-H7 | R-NEXIT-FULL | london | new_ll | True | 10.6 | 32.1 | 24.0 | -21.5pp | 15.6pp | 66/109 |
-| S0-H19 | R-NEXIT-EARLY | london | vwap_band | 1s | 24.4 | 45.7 | 37.7 | -21.4pp | 12.4pp | 78/129 |
-| S0-H19 | R-NEXIT-FULL | london | vwap_band | 1s | 24.4 | 45.7 | 37.7 | -21.4pp | 14.5pp | 78/129 |
-| S0-H2 | R-NEXIT-FULL | overlap | vwap_band | 2s | 39.7 | 18.3 | 27.1 | +21.4pp | 14.6pp | 58/82 |
-| S0-H6 | R-NEXIT-EARLY | overlap | dow | Mon | 0.0 | 21.4 | 12.8 | -21.4pp | 18.6pp | 19/28 |
-| S1-H11 | R-NEXIT-EARLY | dead | dow | Thu | 0.0 | 21.4 | 14.1 | -21.4pp | 16.4pp | 22/42 |
-| S1-H11 | R-NEXIT-SENT | overlap | dow | Wed | 0.0 | 21.4 | 8.8 | -21.4pp | 17.6pp | 20/14 |
-| S0-H2 | R-OP2 | dead | with_trend | False | 87.0 | 65.7 | 73.0 | +21.3pp | 15.0pp | 54/105 |
-| S0-H2 | R-OP2 | dead | with_trend | True | 13.0 | 34.3 | 27.0 | -21.3pp | 15.0pp | 54/105 |
-| S0-H9 | R-NEXIT-FULL | asia | mtf | with-15M-flat-1M | 29.7 | 8.5 | 16.7 | +21.3pp | 15.1pp | 37/59 |
-| S0-H19 | R-NEXIT-SENT | dead | dow | Thu | 29.7 | 8.6 | 19.4 | +21.2pp | 20.2pp | 37/35 |
-| S1-H2 | R-ARM15 | london | h11 | gap | 0.0 | 21.2 | 12.6 | -21.2pp | 12.4pp | 35/52 |
-| S0-H17 | R-OP2 | asia | mtf | with-15M-flat-1M | 0.0 | 21.1 | 15.0 | -21.1pp | 14.6pp | 31/76 |
-| S0-H2 | R-NEXIT-EARLY | overlap | vwap_band | 2s | 40.4 | 19.2 | 28.1 | +21.1pp | 15.1pp | 57/78 |
-| S1-H11 | R-OP2 | dead | new_hh | False | 56.7 | 77.8 | 70.2 | -21.1pp | 20.3pp | 30/54 |
-| S1-H11 | R-OP2 | dead | new_hh | True | 43.3 | 22.2 | 29.8 | +21.1pp | 20.3pp | 30/54 |
-| S0-H10 | R-ARM15 | london | dow | Wed | 31.4 | 10.4 | 19.3 | +21.0pp | 17.2pp | 35/48 |
-| S0-H7 | R-NEXIT-SENT | overlap | h11 | neither | 96.0 | 75.0 | 86.7 | +21.0pp | 20.7pp | 25/20 |
-| S0-H17 | R-NEXIT-EARLY | ny_only | dow | Thu | 32.0 | 11.1 | 21.2 | +20.9pp | 19.7pp | 25/27 |
-| S0-H19 | R-NEXIT-SENT | dead | h11 | neither | 83.8 | 62.9 | 73.6 | +20.9pp | 19.4pp | 37/35 |
-| S0-H6 | R-NEXIT-EARLY | overlap | mtf | pullback | 31.6 | 10.7 | 19.1 | +20.9pp | 20.7pp | 19/28 |
-| S0-H6 | R-NOTRAIL | asia | dow | Mon | 28.6 | 7.7 | 12.1 | +20.9pp | 17.0pp | 14/52 |
-| S0-H6 | R-SCALP-H6 | asia | dow | Tue | 20.7 | 41.7 | 24.4 | -20.9pp | 17.1pp | 111/24 |
-| S1-H2 | R-NEXIT-SENT | overlap | dow | Tue | 18.2 | 39.1 | 30.4 | -20.9pp | 19.1pp | 33/46 |
-| S0-H11 | R-OP2 | overlap | vwap_band | 1s | 65.9 | 45.2 | 51.5 | +20.7pp | 15.5pp | 41/93 |
-| S1-H2 | R-ARM15 | overlap | vwap_band | beyond | 25.0 | 4.5 | 11.8 | +20.5pp | 20.0pp | 12/22 |
-| S0-H19 | R-BE | ny_only | mtf | counter-15M | 30.0 | 9.6 | 12.9 | +20.4pp | 20.2pp | 10/52 |
-| S0-H11 | R-OP2 | dead | new_hl | False | 87.0 | 66.7 | 73.0 | +20.3pp | 19.7pp | 23/51 |
-| S0-H11 | R-OP2 | dead | new_hl | True | 13.0 | 33.3 | 27.0 | -20.3pp | 19.7pp | 23/51 |
-| S0-H7 | R-OP2 | london | mtf | pullback | 28.6 | 8.3 | 10.6 | +20.3pp | 17.3pp | 14/109 |
-| S0-H19 | R-ARM15 | asia | dow | Thu | 34.8 | 14.6 | 21.1 | +20.2pp | 19.3pp | 23/48 |
-| S0-H10 | R-NEXIT-SENT | london | dow | Wed | 28.6 | 8.5 | 18.0 | +20.1pp | 15.2pp | 42/47 |
-| S0-H17 | R-NEXIT-EARLY | london | mtf | against-both | 22.9 | 2.8 | 12.7 | +20.1pp | 15.9pp | 35/36 |
-| S0-H17 | R-NEXIT-FULL | london | mtf | against-both | 22.9 | 2.8 | 12.7 | +20.1pp | 14.5pp | 35/36 |
-| S0-H1 | R-NOTRAIL | london | mtf | against-both | 20.0 | 0.0 | 10.3 | +20.0pp | 17.4pp | 20/19 |
-| S0-H11 | R-OP2 | ny_only | new_lh | False | 65.2 | 85.2 | 79.5 | -20.0pp | 15.7pp | 46/115 |
-| S0-H11 | R-OP2 | ny_only | new_lh | True | 34.8 | 14.8 | 20.5 | +20.0pp | 15.7pp | 46/115 |
-| S0-H7 | R-NEXIT-SENT | london | phase | ranging | 32.2 | 52.2 | 43.0 | -20.0pp | 14.9pp | 59/69 |
-| S0-H7 | R-NEXIT-SENT | london | phase | trending | 67.8 | 47.8 | 57.0 | +20.0pp | 14.9pp | 59/69 |
-| S0-H9 | R-NEXIT-FULL | overlap | mtf | against-both | 20.0 | 0.0 | 8.0 | +20.0pp | 18.2pp | 10/15 |
-| S0-H11 | R-NEXIT-FULL | overlap | phase | ranging | 41.0 | 21.2 | 29.7 | +19.9pp | 17.3pp | 39/52 |
-| S0-H11 | R-NEXIT-FULL | overlap | phase | trending | 59.0 | 78.8 | 70.3 | -19.9pp | 17.3pp | 39/52 |
-| S0-H14 | R-NEXIT-EARLY | asia | mtf | no-15M-trend | 32.2 | 52.1 | 43.7 | -19.9pp | 13.4pp | 87/119 |
-| S0-H19 | R-OP2 | london | vwap_band | 2s | 51.4 | 31.5 | 35.6 | +19.9pp | 17.5pp | 37/143 |
-| S0-H19 | R-OP2 | dead | dow | Thu | 32.3 | 12.3 | 18.3 | +19.9pp | 17.0pp | 31/73 |
-| S0-H9 | R-NOTRAIL | ny_only | dow | Tue | 27.8 | 7.9 | 14.3 | +19.9pp | 18.3pp | 18/38 |
-| S0-H11 | R-OP2 | overlap | vwap_signed | away | 41.5 | 61.3 | 55.2 | -19.8pp | 19.2pp | 41/93 |
-| S0-H11 | R-OP2 | overlap | vwap_signed | toward | 58.5 | 38.7 | 44.8 | +19.8pp | 19.2pp | 41/93 |
-| S1-H11 | R-NEXIT-SENT | london | dow | Tue | 34.5 | 14.7 | 23.6 | +19.8pp | 14.3pp | 55/68 |
-| S0-H1 | R-NEXIT-EARLY | asia | retest_level | False | 66.7 | 46.9 | 53.4 | +19.7pp | 17.2pp | 48/98 |
-| S0-H1 | R-NEXIT-EARLY | asia | retest_level | True | 33.3 | 53.1 | 46.6 | -19.7pp | 17.2pp | 48/98 |
-| S0-H1 | R-NEXIT-FULL | asia | retest_level | False | 66.7 | 46.9 | 53.4 | +19.7pp | 17.3pp | 48/98 |
-| S0-H1 | R-NEXIT-FULL | asia | retest_level | True | 33.3 | 53.1 | 46.6 | -19.7pp | 17.3pp | 48/98 |
-| S0-H10 | R-ARM15 | ny_only | dow | Wed | 9.4 | 29.0 | 19.0 | -19.7pp | 17.2pp | 32/31 |
-| S0-H16 | R-NEXIT-SENT | overlap | h11 | neither | 95.1 | 75.6 | 84.9 | +19.6pp | 17.7pp | 41/45 |
-| S0-H1 | R-NEXIT-SENT | ny_only | h11 | neither | 90.9 | 71.4 | 81.7 | +19.5pp | 14.9pp | 55/49 |
-| S0-H7 | R-ARM15 | asia | mtf | with-both | 21.7 | 2.3 | 9.0 | +19.5pp | 14.0pp | 23/44 |
-| S0-H1 | R-NOTRAIL | ny_only | new_hl | False | 94.4 | 75.0 | 80.6 | +19.4pp | 17.7pp | 18/44 |
-| S0-H1 | R-NOTRAIL | ny_only | new_hl | True | 5.6 | 25.0 | 19.4 | -19.4pp | 17.7pp | 18/44 |
-| S0-H20 | R-NEXIT-SENT | asia | retest_level | False | 100.0 | 80.6 | 88.5 | +19.4pp | 18.3pp | 21/31 |
-| S0-H20 | R-NEXIT-SENT | asia | retest_level | True | 0.0 | 19.4 | 11.5 | -19.4pp | 18.3pp | 21/31 |
-| S1-H2 | R-NEXIT-SENT | overlap | mtf | pullback | 30.3 | 10.9 | 19.0 | +19.4pp | 17.3pp | 33/46 |
-| S0-H10 | R-NEXIT-EARLY | london | mtf | no-15M-trend | 36.0 | 55.3 | 48.6 | -19.3pp | 17.3pp | 50/94 |
-| S0-H18 | R-NEXIT-FULL | overlap | vwap_band | 2s | 8.3 | 27.6 | 18.9 | -19.3pp | 18.1pp | 24/29 |
-| S0-H2 | R-OP2 | dead | mtf | against-15M | 25.9 | 6.7 | 13.2 | +19.3pp | 11.7pp | 54/105 |
-| S0-H20 | R-OP2 | asia | dow | Thu | 33.3 | 14.1 | 18.8 | +19.3pp | 17.3pp | 21/64 |
-| S0-H6 | R-NEXIT-SENT | london | new_hh | False | 82.8 | 63.5 | 71.8 | +19.3pp | 14.2pp | 64/85 |
-| S0-H6 | R-NEXIT-SENT | london | new_hh | True | 17.2 | 36.5 | 28.2 | -19.3pp | 14.2pp | 64/85 |
-| S0-H18 | R-NEXIT-EARLY | ny_only | mtf | against-15M | 0.0 | 19.2 | 12.5 | -19.2pp | 18.5pp | 14/26 |
-| S0-H2 | R-BE | london | mtf | with-15M-flat-1M | 0.0 | 19.1 | 12.7 | -19.1pp | 17.0pp | 24/47 |
-| S0-H6 | R-ARM15 | asia | dow | Wed | 29.4 | 10.5 | 17.6 | +18.9pp | 15.2pp | 34/57 |
-| S0-H1 | R-NEXIT-FULL | asia | phase | ranging | 27.1 | 45.9 | 39.7 | -18.8pp | 13.8pp | 48/98 |
-| S0-H1 | R-NEXIT-FULL | asia | phase | trending | 72.9 | 54.1 | 60.3 | +18.8pp | 13.8pp | 48/98 |
-| S0-H20 | R-NEXIT-EARLY | ny_only | quadrant | narrow-quiet | 18.8 | 0.0 | 9.4 | +18.8pp | 17.9pp | 16/16 |
-| S0-H6 | R-SCALP-H6 | asia | phase | ranging | 27.0 | 45.8 | 30.4 | -18.8pp | 18.7pp | 111/24 |
-| S0-H6 | R-SCALP-H6 | asia | phase | trending | 73.0 | 54.2 | 69.6 | +18.8pp | 18.7pp | 111/24 |
-| S0-H6 | R-SCALP-H6 | london | new_hl | False | 78.6 | 97.2 | 81.9 | -18.7pp | 13.8pp | 168/36 |
-| S0-H6 | R-SCALP-H6 | london | new_hl | True | 21.4 | 2.8 | 18.1 | +18.7pp | 13.8pp | 168/36 |
-| S0-H17 | R-OP2 | asia | mtf | against-both | 22.6 | 3.9 | 9.3 | +18.6pp | 11.6pp | 31/76 |
-| S0-H6 | R-BE | london | h11 | node | 21.1 | 2.5 | 6.0 | +18.6pp | 9.7pp | 19/81 |
-| S0-H19 | R-OP2 | london | vwap_band | 1s | 27.0 | 45.5 | 41.7 | -18.4pp | 16.1pp | 37/143 |
-| S0-H18 | R-NEXIT-EARLY | london | retest_level | False | 38.1 | 56.4 | 49.4 | -18.3pp | 17.3pp | 63/101 |
-| S0-H18 | R-NEXIT-EARLY | london | retest_level | True | 61.9 | 43.6 | 50.6 | +18.3pp | 17.3pp | 63/101 |
-| S0-H18 | R-NEXIT-SENT | london | retest_level | False | 48.8 | 67.2 | 60.0 | -18.3pp | 15.5pp | 43/67 |
-| S0-H18 | R-NEXIT-SENT | london | retest_level | True | 51.2 | 32.8 | 40.0 | +18.3pp | 15.5pp | 43/67 |
-| S0-H2 | R-OP2 | overlap | new_lh | False | 58.1 | 76.1 | 71.4 | -18.1pp | 17.7pp | 31/88 |
-| S0-H2 | R-OP2 | overlap | new_lh | True | 41.9 | 23.9 | 28.6 | +18.1pp | 17.7pp | 31/88 |
-| S0-H1 | R-H1-DELAY3 | london | new_hh | False | 67.7 | 85.7 | 78.1 | -18.0pp | 16.8pp | 31/42 |
-| S0-H1 | R-H1-DELAY3 | london | new_hh | True | 32.3 | 14.3 | 21.9 | +18.0pp | 16.8pp | 31/42 |
-| S0-H18 | R-NEXIT-FULL | london | retest_level | False | 41.1 | 59.0 | 51.7 | -18.0pp | 15.6pp | 73/105 |
-| S0-H18 | R-NEXIT-FULL | london | retest_level | True | 58.9 | 41.0 | 48.3 | +18.0pp | 15.6pp | 73/105 |
-| S0-H19 | R-NEXIT-SENT | london | new_lh | False | 64.4 | 82.4 | 74.0 | -17.9pp | 13.4pp | 59/68 |
-| S0-H19 | R-NEXIT-SENT | london | new_lh | True | 35.6 | 17.6 | 26.0 | +17.9pp | 13.4pp | 59/68 |
-| S0-H7 | R-NEXIT-EARLY | london | new_hl | False | 65.6 | 83.5 | 76.8 | -17.9pp | 13.1pp | 61/103 |
-| S0-H7 | R-NEXIT-EARLY | london | new_hl | True | 34.4 | 16.5 | 23.2 | +17.9pp | 13.1pp | 61/103 |
-| S1-H2 | R-ARM15 | asia | mtf | pullback | 24.3 | 6.5 | 14.5 | +17.8pp | 17.1pp | 37/46 |
-| S0-H6 | R-NEXIT-SENT | overlap | with_trend | False | 78.6 | 96.3 | 90.2 | -17.7pp | 16.0pp | 14/27 |
-| S0-H6 | R-NEXIT-SENT | overlap | with_trend | True | 21.4 | 3.7 | 9.8 | +17.7pp | 16.0pp | 14/27 |
-| S0-H7 | R-NEXIT-FULL | asia | phase | ranging | 45.7 | 28.0 | 34.7 | +17.7pp | 16.3pp | 46/75 |
-| S0-H7 | R-NEXIT-FULL | asia | phase | trending | 54.3 | 72.0 | 65.3 | -17.7pp | 16.3pp | 46/75 |
-| S0-H9 | R-NEXIT-SENT | asia | mtf | against-both | 20.8 | 3.1 | 10.7 | +17.7pp | 16.0pp | 24/32 |
-| S0-H1 | R-NEXIT-EARLY | london | with_trend | False | 79.2 | 61.5 | 69.0 | +17.6pp | 14.2pp | 48/65 |
-| S0-H1 | R-NEXIT-EARLY | london | with_trend | True | 20.8 | 38.5 | 31.0 | -17.6pp | 14.2pp | 48/65 |
-| S0-H1 | R-NEXIT-FULL | london | with_trend | False | 79.2 | 61.5 | 69.0 | +17.6pp | 15.6pp | 48/65 |
-| S0-H1 | R-NEXIT-FULL | london | with_trend | True | 20.8 | 38.5 | 31.0 | -17.6pp | 15.6pp | 48/65 |
-| S0-H7 | R-NEXIT-EARLY | london | mtf | no-15M-trend | 57.4 | 39.8 | 46.3 | +17.6pp | 16.4pp | 61/103 |
-| S0-H10 | R-NEXIT-EARLY | ny_only | dow | Mon | 33.3 | 15.8 | 23.1 | +17.5pp | 15.4pp | 54/76 |
-| S0-H17 | R-NEXIT-EARLY | asia | dow | Wed | 12.5 | 30.0 | 23.2 | -17.5pp | 16.5pp | 32/50 |
-| S0-H2 | R-NEXIT-FULL | overlap | new_lh | False | 56.9 | 74.4 | 67.1 | -17.5pp | 15.8pp | 58/82 |
-| S0-H2 | R-NEXIT-FULL | overlap | new_lh | True | 43.1 | 25.6 | 32.9 | +17.5pp | 15.8pp | 58/82 |
-| S0-H6 | R-OP2 | asia | phase | ranging | 24.1 | 41.7 | 35.1 | -17.5pp | 15.8pp | 58/96 |
-| S0-H6 | R-OP2 | asia | phase | trending | 75.9 | 58.3 | 64.9 | +17.5pp | 15.8pp | 58/96 |
-| S0-H1 | R-BE | london | dow | Wed | 22.7 | 5.4 | 11.9 | +17.3pp | 16.5pp | 22/37 |
-| S0-H7 | R-ARM15 | asia | dow | Tue | 21.7 | 4.5 | 10.4 | +17.2pp | 13.7pp | 23/44 |
-| S1-H11 | R-NEXIT-FULL | dead | dow | Mon | 26.9 | 9.8 | 15.6 | +17.1pp | 15.4pp | 26/51 |
-| S0-H1 | R-NEXIT-SENT | ny_only | h11 | node | 5.5 | 22.4 | 13.5 | -17.0pp | 12.0pp | 55/49 |
-| S0-H6 | R-NEXIT-EARLY | asia | dow | Tue | 11.8 | 28.7 | 22.5 | -17.0pp | 15.8pp | 51/87 |
-| S0-H6 | R-NEXIT-SENT | asia | dow | Thu | 29.3 | 12.3 | 20.3 | +17.0pp | 15.9pp | 58/65 |
-| S0-H7 | R-NEXIT-SENT | london | with_trend | False | 62.7 | 79.7 | 71.9 | -17.0pp | 15.4pp | 59/69 |
-| S0-H7 | R-NEXIT-SENT | london | with_trend | True | 37.3 | 20.3 | 28.1 | +17.0pp | 15.4pp | 59/69 |
-| S1-H11 | R-NEXIT-FULL | overlap | new_lh | False | 71.9 | 88.9 | 78.5 | -17.0pp | 14.9pp | 57/36 |
-| S1-H11 | R-NEXIT-FULL | overlap | new_lh | True | 28.1 | 11.1 | 21.5 | +17.0pp | 14.9pp | 57/36 |
-| S0-H14 | R-OP2 | ny_only | dow | Fri | 12.1 | 29.0 | 22.8 | -16.9pp | 14.0pp | 58/100 |
-| S0-H2 | R-NEXIT-EARLY | overlap | new_lh | False | 56.1 | 73.1 | 65.9 | -16.9pp | 15.7pp | 57/78 |
-| S0-H2 | R-NEXIT-EARLY | overlap | new_lh | True | 43.9 | 26.9 | 34.1 | +16.9pp | 15.7pp | 57/78 |
-| S1-H2 | R-ARM15 | asia | mtf | against-both | 2.7 | 19.6 | 12.0 | -16.9pp | 13.2pp | 37/46 |
-| S0-H7 | R-NEXIT-FULL | asia | new_ll | False | 56.5 | 73.3 | 66.9 | -16.8pp | 15.5pp | 46/75 |
-| S0-H7 | R-NEXIT-FULL | asia | new_ll | True | 43.5 | 26.7 | 33.1 | +16.8pp | 15.5pp | 46/75 |
-| S0-H1 | R-H1-KNIFE | london | new_hh | False | 63.6 | 80.3 | 74.5 | -16.7pp | 16.6pp | 33/61 |
-| S0-H1 | R-H1-KNIFE | london | new_hh | True | 36.4 | 19.7 | 25.5 | +16.7pp | 16.6pp | 33/61 |
-| S0-H11 | R-NEXIT-SENT | dead | dow | Sun | 16.7 | 0.0 | 5.1 | +16.7pp | 12.5pp | 12/27 |
-| S0-H1 | R-H1-DELAY3 | london | dow | Wed | 25.8 | 9.5 | 16.4 | +16.3pp | 16.1pp | 31/42 |
-| S0-H11 | R-NEXIT-EARLY | asia | dow | Thu | 37.1 | 20.9 | 26.7 | +16.3pp | 10.0pp | 105/187 |
-| S0-H11 | R-OP2 | overlap | vwap_band | 2s | 17.1 | 33.3 | 28.4 | -16.3pp | 16.0pp | 41/93 |
-| S0-H6 | R-NEXIT-SENT | london | quadrant | wide-loud | 32.8 | 16.5 | 23.5 | +16.3pp | 11.8pp | 64/85 |
-| S0-H18 | R-OP2 | london | vwap_band | at | 32.7 | 16.5 | 21.4 | +16.2pp | 12.2pp | 55/127 |
-| S0-H2 | R-OP2 | dead | mtf | no-15M-trend | 33.3 | 49.5 | 44.0 | -16.2pp | 14.6pp | 54/105 |
-| S0-H7 | R-NEXIT-EARLY | asia | with_trend | False | 84.2 | 68.1 | 73.6 | +16.2pp | 15.7pp | 38/72 |
-| S0-H7 | R-NEXIT-EARLY | asia | with_trend | True | 15.8 | 31.9 | 26.4 | -16.2pp | 15.7pp | 38/72 |
-| S1-H2 | R-ARM15 | asia | dow | Mon | 27.0 | 10.9 | 18.1 | +16.2pp | 15.6pp | 37/46 |
-| S0-H1 | R-NEXIT-SENT | london | dow | Fri | 24.4 | 8.3 | 16.1 | +16.1pp | 13.4pp | 45/48 |
-| S0-H11 | R-NEXIT-FULL | dead | dow | Sun | 16.0 | 0.0 | 5.1 | +16.0pp | 8.7pp | 25/54 |
-| S0-H2 | R-ARM15 | london | new_lh | False | 65.9 | 81.8 | 75.0 | -16.0pp | 15.8pp | 41/55 |
-| S0-H2 | R-ARM15 | london | new_lh | True | 34.1 | 18.2 | 25.0 | +16.0pp | 15.8pp | 41/55 |
-| S0-H9 | R-NEXIT-EARLY | london | quadrant | narrow-loud | 16.0 | 0.0 | 7.5 | +16.0pp | 12.5pp | 25/28 |
-| S1-H2 | R-NEXIT-SENT | ny_only | new_hh | False | 69.5 | 85.5 | 78.0 | -16.0pp | 9.4pp | 128/145 |
-| S1-H2 | R-NEXIT-SENT | ny_only | new_hh | True | 30.5 | 14.5 | 22.0 | +16.0pp | 9.4pp | 128/145 |
-| S0-H1 | R-NEXIT-EARLY | asia | dow | Fri | 27.1 | 11.2 | 16.4 | +15.9pp | 11.7pp | 48/98 |
-| S0-H1 | R-NEXIT-FULL | asia | dow | Fri | 27.1 | 11.2 | 16.4 | +15.9pp | 12.2pp | 48/98 |
-| S0-H11 | R-NEXIT-EARLY | ny_only | quadrant | wide-quiet | 29.4 | 13.5 | 20.0 | +15.9pp | 14.7pp | 51/74 |
+| S0-H18 | R-NEXIT-SENT | overlap | mtf | counter-15M | 25.0 | 0.0 | 10.0 | +25.0pp | 21.5pp | 12/18 |
+| S0-H20 | R-OP2 | ny_only | dow | Tue | 0.0 | 25.0 | 14.7 | -25.0pp | 22.7pp | 14/20 |
+| S0-H6 | R-ARM15 | ny_only | h11 | node | 25.0 | 0.0 | 10.3 | +25.0pp | 20.3pp | 12/17 |
+| S1-H2 | R-ARM15 | dead | h11 | gap | 25.0 | 0.0 | 11.5 | +25.0pp | 23.2pp | 12/14 |
+| S1-H2 | R-NOTRAIL | london | dow | Fri | 25.0 | 0.0 | 13.2 | +25.0pp | 20.8pp | 20/18 |
+| S0-H10 | R-NEXIT-EARLY | dead | dow | Wed | 33.3 | 8.5 | 14.5 | +24.8pp | 18.4pp | 15/47 |
+| S1-H11 | R-ARM15 | asia | quadrant | wide-quiet | 9.1 | 33.9 | 26.9 | -24.8pp | 20.5pp | 22/56 |
+| S1-H11 | R-OP2 | dead | new_hl | False | 90.9 | 66.2 | 74.5 | +24.8pp | 19.8pp | 33/65 |
+| S1-H11 | R-OP2 | dead | new_hl | True | 9.1 | 33.8 | 25.5 | -24.8pp | 19.8pp | 33/65 |
+| S1-H11 | R-NEXIT-EARLY | dead | phase | ranging | 60.9 | 36.2 | 44.3 | +24.7pp | 21.7pp | 23/47 |
+| S1-H11 | R-NEXIT-EARLY | dead | phase | trending | 39.1 | 63.8 | 55.7 | -24.7pp | 21.7pp | 23/47 |
+| S0-H20 | R-OP2 | overlap | vwap_band | beyond | 31.2 | 6.7 | 15.2 | +24.6pp | 22.5pp | 16/30 |
+| S0-H1 | R-NEXIT-EARLY | dead | h11 | neither | 53.8 | 78.4 | 72.0 | -24.5pp | 23.1pp | 13/37 |
+| S0-H20 | R-NEXIT-FULL | overlap | dow | Wed | 47.6 | 23.1 | 34.0 | +24.5pp | 24.4pp | 21/26 |
+| S0-H14 | R-ARM15 | london | dow | Tue | 7.7 | 32.0 | 21.3 | -24.3pp | 15.2pp | 39/50 |
+| S0-H10 | R-OP2 | overlap | mtf | no-15M-trend | 56.2 | 32.1 | 37.7 | +24.2pp | 21.1pp | 16/53 |
+| S0-H7 | R-ARM15 | london | with_trend | False | 57.1 | 81.4 | 70.4 | -24.2pp | 16.7pp | 49/59 |
+| S0-H7 | R-ARM15 | london | with_trend | True | 42.9 | 18.6 | 29.6 | +24.2pp | 16.7pp | 49/59 |
+| S1-H2 | R-BE | ny_only | dow | Tue | 0.0 | 24.2 | 19.2 | -24.2pp | 18.4pp | 16/62 |
+| S0-H10 | R-BE | ny_only | dow | Wed | 0.0 | 24.1 | 19.4 | -24.1pp | 23.0pp | 14/58 |
+| S0-H6 | R-NOTRAIL | asia | dow | Mon | 31.2 | 7.1 | 12.5 | +24.1pp | 18.8pp | 16/56 |
+| S0-H17 | R-NOTRAIL | ny_only | with_trend | False | 53.8 | 77.8 | 71.4 | -23.9pp | 22.6pp | 13/36 |
+| S0-H17 | R-NOTRAIL | ny_only | with_trend | True | 46.2 | 22.2 | 28.6 | +23.9pp | 22.6pp | 13/36 |
+| S0-H2 | R-NOTRAIL | london | new_hh | False | 90.5 | 66.7 | 78.6 | +23.8pp | 21.9pp | 21/21 |
+| S0-H2 | R-NOTRAIL | london | new_hh | True | 9.5 | 33.3 | 21.4 | -23.8pp | 21.9pp | 21/21 |
+| S0-H20 | R-OP2 | overlap | new_hh | False | 93.8 | 70.0 | 78.3 | +23.8pp | 23.5pp | 16/30 |
+| S0-H20 | R-OP2 | overlap | new_hh | True | 6.2 | 30.0 | 21.7 | -23.8pp | 23.5pp | 16/30 |
+| S0-H1 | R-H1-DELAY3 | london | phase | ranging | 45.5 | 21.7 | 31.6 | +23.7pp | 21.7pp | 33/46 |
+| S0-H1 | R-H1-DELAY3 | london | phase | trending | 54.5 | 78.3 | 68.4 | -23.7pp | 21.7pp | 33/46 |
+| S0-H1 | R-NEXIT-EARLY | london | new_hh | False | 64.7 | 88.2 | 78.2 | -23.5pp | 17.6pp | 51/68 |
+| S0-H1 | R-NEXIT-EARLY | london | new_hh | True | 35.3 | 11.8 | 21.8 | +23.5pp | 17.6pp | 51/68 |
+| S0-H1 | R-NEXIT-FULL | london | new_hh | False | 64.7 | 88.2 | 78.2 | -23.5pp | 17.6pp | 51/68 |
+| S0-H1 | R-NEXIT-FULL | london | new_hh | True | 35.3 | 11.8 | 21.8 | +23.5pp | 17.6pp | 51/68 |
+| S0-H2 | R-ARM15 | dead | mtf | pullback | 23.5 | 0.0 | 13.3 | +23.5pp | 22.4pp | 17/13 |
+| S0-H20 | R-NEXIT-SENT | asia | retest_level | False | 100.0 | 76.5 | 85.7 | +23.5pp | 17.0pp | 22/34 |
+| S0-H20 | R-NEXIT-SENT | asia | retest_level | True | 0.0 | 23.5 | 14.3 | -23.5pp | 17.0pp | 22/34 |
+| S0-H19 | R-NEXIT-SENT | overlap | dow | Tue | 32.1 | 8.7 | 21.6 | +23.4pp | 20.8pp | 28/23 |
+| S0-H7 | R-OP2 | london | mtf | pullback | 31.2 | 7.8 | 10.7 | +23.4pp | 13.4pp | 16/115 |
+| S0-H17 | R-ARM15 | asia | mtf | with-15M-flat-1M | 4.5 | 27.8 | 15.0 | -23.2pp | 18.7pp | 22/18 |
+| S0-H14 | R-ARM15 | ny_only | new_hl | False | 69.4 | 92.6 | 79.4 | -23.1pp | 19.3pp | 36/27 |
+| S0-H14 | R-ARM15 | ny_only | new_hl | True | 30.6 | 7.4 | 20.6 | +23.1pp | 19.3pp | 36/27 |
+| S0-H17 | R-BE | london | mtf | with-15M-flat-1M | 31.2 | 8.1 | 15.1 | +23.1pp | 22.0pp | 16/37 |
+| S0-H18 | R-NEXIT-EARLY | overlap | mtf | against-both | 3.8 | 26.9 | 15.4 | -23.1pp | 20.0pp | 26/26 |
+| S1-H9 | R-NEXIT-SENT | asia | mtf | against-both | 23.1 | 0.0 | 8.6 | +23.1pp | 18.8pp | 13/22 |
+| S0-H14 | R-NEXIT-SENT | london | dow | Wed | 28.8 | 6.0 | 17.6 | +22.8pp | 15.7pp | 52/50 |
+| S0-H10 | R-ARM15 | london | dow | Wed | 32.5 | 9.8 | 19.8 | +22.7pp | 14.7pp | 40/51 |
+| S0-H10 | R-NEXIT-FULL | dead | dow | Thu | 3.7 | 26.4 | 18.8 | -22.7pp | 16.8pp | 27/53 |
+| S0-H11 | R-NOTRAIL | ny_only | dow | Mon | 22.7 | 0.0 | 12.5 | +22.7pp | 20.9pp | 22/18 |
+| S0-H7 | R-NEXIT-SENT | overlap | dow | Mon | 0.0 | 22.7 | 10.2 | -22.7pp | 17.2pp | 27/22 |
+| S0-H9 | R-BE | ny_only | h11 | neither | 70.0 | 92.6 | 89.1 | -22.6pp | 17.3pp | 10/54 |
+| S0-H19 | R-NEXIT-SENT | london | new_lh | False | 62.1 | 84.6 | 74.3 | -22.5pp | 14.7pp | 66/78 |
+| S0-H19 | R-NEXIT-SENT | london | new_lh | True | 37.9 | 15.4 | 25.7 | +22.5pp | 14.7pp | 66/78 |
+| S0-H7 | R-BE | ny_only | mtf | with-15M-flat-1M | 30.0 | 7.5 | 12.0 | +22.5pp | 21.0pp | 10/40 |
+| S0-H9 | R-NEXIT-EARLY | london | quadrant | narrow-quiet | 51.9 | 74.4 | 65.2 | -22.5pp | 21.3pp | 27/39 |
+| S0-H14 | R-NEXIT-SENT | ny_only | new_hl | False | 65.9 | 88.2 | 76.0 | -22.4pp | 20.7pp | 41/34 |
+| S0-H14 | R-NEXIT-SENT | ny_only | new_hl | True | 34.1 | 11.8 | 24.0 | +22.4pp | 20.7pp | 41/34 |
+| S0-H6 | R-NEXIT-SENT | asia | dow | Tue | 13.3 | 35.7 | 25.4 | -22.4pp | 14.8pp | 60/70 |
+| S1-H2 | R-NOTRAIL | ny_only | dow | Tue | 6.5 | 28.9 | 19.7 | -22.4pp | 19.5pp | 31/45 |
+| S0-H1 | R-H1-OWNCURVE | london | mtf | with-15M-flat-1M | 22.2 | 0.0 | 10.3 | +22.2pp | 18.2pp | 18/21 |
+| S0-H14 | R-ARM15 | london | mtf | counter-15M | 46.2 | 24.0 | 33.7 | +22.2pp | 20.3pp | 39/50 |
+| S0-H1 | R-OP2 | ny_only | dow | Thu | 36.8 | 14.7 | 19.5 | +22.1pp | 22.0pp | 19/68 |
+| S0-H20 | R-NEXIT-SENT | london | mtf | no-15M-trend | 60.5 | 38.5 | 47.8 | +22.1pp | 20.2pp | 38/52 |
+| S1-H11 | R-NEXIT-FULL | dead | with_trend | False | 82.1 | 60.0 | 67.5 | +22.1pp | 20.3pp | 28/55 |
+| S1-H11 | R-NEXIT-FULL | dead | with_trend | True | 17.9 | 40.0 | 32.5 | -22.1pp | 20.3pp | 28/55 |
+| S0-H1 | R-H1-DELAY3 | ny_only | with_trend | False | 53.6 | 75.6 | 67.1 | -22.0pp | 19.7pp | 28/45 |
+| S0-H1 | R-H1-DELAY3 | ny_only | with_trend | True | 46.4 | 24.4 | 32.9 | +22.0pp | 19.7pp | 28/45 |
+| S0-H6 | R-ARM15 | asia | dow | Wed | 33.3 | 11.3 | 19.4 | +22.0pp | 16.7pp | 36/62 |
+| S0-H7 | R-ARM15 | asia | mtf | with-both | 24.0 | 2.0 | 9.2 | +22.0pp | 13.7pp | 25/51 |
+| S0-H2 | R-NEXIT-SENT | dead | phase | ranging | 23.1 | 45.0 | 35.2 | -21.9pp | 13.9pp | 65/80 |
+| S0-H2 | R-NEXIT-SENT | dead | phase | trending | 76.9 | 55.0 | 64.8 | +21.9pp | 13.9pp | 65/80 |
+| S0-H9 | R-OP2 | london | quadrant | wide-quiet | 30.4 | 8.5 | 15.7 | +21.9pp | 19.0pp | 23/47 |
+| S0-H7 | R-NEXIT-EARLY | london | new_ll | False | 89.4 | 67.6 | 75.9 | +21.8pp | 13.5pp | 66/108 |
+| S0-H7 | R-NEXIT-EARLY | london | new_ll | True | 10.6 | 32.4 | 24.1 | -21.8pp | 13.5pp | 66/108 |
+| S0-H20 | R-ARM15 | london | phase | ranging | 46.2 | 24.4 | 32.4 | +21.7pp | 20.3pp | 26/45 |
+| S0-H20 | R-ARM15 | london | phase | trending | 53.8 | 75.6 | 67.6 | -21.7pp | 20.3pp | 26/45 |
+| S1-H11 | R-NEXIT-EARLY | overlap | new_ll | False | 73.2 | 51.4 | 63.2 | +21.7pp | 19.3pp | 41/35 |
+| S1-H11 | R-NEXIT-EARLY | overlap | new_ll | True | 26.8 | 48.6 | 36.8 | -21.7pp | 19.3pp | 41/35 |
+| S0-H10 | R-NEXIT-SENT | london | dow | Wed | 29.2 | 7.5 | 17.8 | +21.6pp | 12.7pp | 48/53 |
+| S0-H19 | R-NOTRAIL | ny_only | new_hh | False | 65.0 | 86.4 | 79.7 | -21.4pp | 17.5pp | 20/44 |
+| S0-H19 | R-NOTRAIL | ny_only | new_hh | True | 35.0 | 13.6 | 20.3 | +21.4pp | 17.5pp | 20/44 |
+| S0-H19 | R-NOTRAIL | ny_only | new_lh | False | 85.0 | 63.6 | 70.3 | +21.4pp | 20.8pp | 20/44 |
+| S0-H19 | R-NOTRAIL | ny_only | new_lh | True | 15.0 | 36.4 | 29.7 | -21.4pp | 20.8pp | 20/44 |
+| S0-H20 | R-OP2 | asia | quadrant | wide-quiet | 59.1 | 37.7 | 42.9 | +21.4pp | 21.1pp | 22/69 |
+| S0-H7 | R-OP2 | asia | dow | Mon | 30.8 | 9.3 | 12.5 | +21.4pp | 19.1pp | 13/75 |
+| S1-H11 | R-ARM15 | overlap | dow | Wed | 0.0 | 21.4 | 9.7 | -21.4pp | 20.0pp | 17/14 |
+| S0-H1 | R-ARM15 | london | new_lh | False | 81.2 | 60.0 | 68.8 | +21.3pp | 19.8pp | 32/45 |
+| S0-H1 | R-ARM15 | london | new_lh | True | 18.8 | 40.0 | 31.2 | -21.3pp | 19.8pp | 32/45 |
+| S0-H10 | R-NOTRAIL | ny_only | new_lh | False | 87.1 | 65.9 | 75.0 | +21.2pp | 18.8pp | 31/41 |
+| S0-H10 | R-NOTRAIL | ny_only | new_lh | True | 12.9 | 34.1 | 25.0 | -21.2pp | 18.8pp | 31/41 |
+| S0-H17 | R-NEXIT-SENT | london | vwap_band | 2s | 36.8 | 15.6 | 27.1 | +21.2pp | 18.5pp | 38/32 |
+| S0-H10 | R-NEXIT-SENT | london | dow | Fri | 16.7 | 37.7 | 27.7 | -21.1pp | 17.6pp | 48/53 |
+| S0-H19 | R-BE | london | h11 | node | 21.1 | 0.0 | 6.9 | +21.1pp | 12.4pp | 19/39 |
+| S0-H10 | R-ARM15 | ny_only | dow | Wed | 10.3 | 31.2 | 19.7 | -21.0pp | 17.8pp | 39/32 |
+| S0-H10 | R-NEXIT-EARLY | dead | dow | Thu | 6.7 | 27.7 | 22.6 | -21.0pp | 20.6pp | 15/47 |
+| S0-H7 | R-OP2 | london | new_hl | False | 62.5 | 83.5 | 80.9 | -21.0pp | 18.9pp | 16/115 |
+| S0-H7 | R-OP2 | london | new_hl | True | 37.5 | 16.5 | 19.1 | +21.0pp | 18.9pp | 16/115 |
+| S0-H14 | R-NEXIT-SENT | ny_only | mtf | with-both | 41.5 | 20.6 | 32.0 | +20.9pp | 19.2pp | 41/34 |
+| S0-H19 | R-OP2 | dead | dow | Sun | 6.5 | 27.4 | 21.7 | -20.9pp | 16.3pp | 31/84 |
+| S0-H7 | R-NEXIT-EARLY | overlap | vwap_band | 1s | 51.2 | 30.3 | 41.9 | +20.9pp | 17.9pp | 41/33 |
+| S0-H7 | R-NEXIT-FULL | london | new_ll | False | 89.0 | 68.1 | 76.3 | +20.9pp | 9.1pp | 73/113 |
+| S0-H7 | R-NEXIT-FULL | london | new_ll | True | 11.0 | 31.9 | 23.7 | -20.9pp | 9.1pp | 73/113 |
+| S1-H11 | R-OP2 | dead | new_hh | False | 60.6 | 81.5 | 74.5 | -20.9pp | 17.8pp | 33/65 |
+| S1-H11 | R-OP2 | dead | new_hh | True | 39.4 | 18.5 | 25.5 | +20.9pp | 17.8pp | 33/65 |
+| S0-H17 | R-OP2 | asia | mtf | with-15M-flat-1M | 0.0 | 20.8 | 14.8 | -20.8pp | 14.8pp | 31/77 |
+| S0-H6 | R-OP2 | overlap | vwap_band | at | 33.3 | 12.5 | 18.8 | +20.8pp | 18.0pp | 21/48 |
+| S0-H6 | R-ARM15 | asia | quadrant | wide-quiet | 41.7 | 21.0 | 28.6 | +20.7pp | 18.7pp | 36/62 |
+| S1-H11 | R-NEXIT-SENT | london | dow | Tue | 35.6 | 14.9 | 24.1 | +20.7pp | 13.1pp | 59/74 |
+| S0-H10 | R-NEXIT-EARLY | london | mtf | no-15M-trend | 33.9 | 54.5 | 46.9 | -20.6pp | 16.8pp | 59/101 |
+| S0-H14 | R-NEXIT-SENT | london | dow | Fri | 15.4 | 36.0 | 25.5 | -20.6pp | 15.7pp | 52/50 |
+| S0-H10 | R-ARM15 | asia | new_hh | False | 54.5 | 75.0 | 67.7 | -20.5pp | 17.1pp | 33/60 |
+| S0-H10 | R-ARM15 | asia | new_hh | True | 45.5 | 25.0 | 32.3 | +20.5pp | 17.1pp | 33/60 |
+| S0-H1 | R-NEXIT-EARLY | dead | h11 | gap | 23.1 | 2.7 | 8.0 | +20.4pp | 14.6pp | 13/37 |
+| S0-H1 | R-NEXIT-FULL | dead | h11 | gap | 23.1 | 2.7 | 8.0 | +20.4pp | 15.4pp | 13/37 |
+| S0-H20 | R-NEXIT-EARLY | asia | new_ll | False | 65.4 | 85.7 | 79.3 | -20.3pp | 20.2pp | 26/56 |
+| S0-H20 | R-NEXIT-EARLY | asia | new_ll | True | 34.6 | 14.3 | 20.7 | +20.3pp | 20.2pp | 26/56 |
+| S0-H1 | R-H1-DELAY3 | london | retest_level | False | 51.5 | 71.7 | 63.3 | -20.2pp | 18.0pp | 33/46 |
+| S0-H1 | R-H1-DELAY3 | london | retest_level | True | 48.5 | 28.3 | 36.7 | +20.2pp | 18.0pp | 33/46 |
+| S0-H10 | R-NEXIT-FULL | overlap | new_ll | False | 91.7 | 71.4 | 80.8 | +20.2pp | 19.9pp | 24/28 |
+| S0-H10 | R-NEXIT-FULL | overlap | new_ll | True | 8.3 | 28.6 | 19.2 | -20.2pp | 19.9pp | 24/28 |
+| S0-H16 | R-NEXIT-SENT | overlap | mtf | no-15M-trend | 52.2 | 32.0 | 41.7 | +20.2pp | 17.4pp | 46/50 |
+| S0-H9 | R-NEXIT-SENT | ny_only | dow | Mon | 8.8 | 28.9 | 19.4 | -20.1pp | 19.4pp | 34/38 |
+| S1-H9 | R-OP2 | asia | mtf | against-both | 20.0 | 0.0 | 5.9 | +20.0pp | 18.2pp | 10/24 |
+| S1-H9 | R-OP2 | asia | mtf | with-both | 20.0 | 0.0 | 5.9 | +20.0pp | 18.2pp | 10/24 |
+| S0-H17 | R-NEXIT-EARLY | ny_only | mtf | pullback | 31.0 | 11.1 | 21.4 | +19.9pp | 19.0pp | 29/27 |
+| S0-H17 | R-NEXIT-FULL | ny_only | dow | Thu | 31.0 | 11.1 | 21.4 | +19.9pp | 19.1pp | 29/27 |
+| S0-H6 | R-SCALP-H6 | asia | phase | ranging | 28.1 | 48.0 | 31.5 | -19.9pp | 19.8pp | 121/25 |
+| S0-H6 | R-SCALP-H6 | asia | phase | trending | 71.9 | 52.0 | 68.5 | +19.9pp | 19.8pp | 121/25 |
+| S1-H2 | R-ARM15 | asia | dow | Tue | 5.1 | 25.0 | 16.5 | -19.9pp | 14.4pp | 39/52 |
+| S0-H20 | R-ARM15 | london | dow | Wed | 30.8 | 11.1 | 18.3 | +19.7pp | 19.3pp | 26/45 |
+| S0-H6 | R-ARM15 | london | retest_level | False | 74.5 | 54.9 | 62.8 | +19.7pp | 15.7pp | 55/82 |
+| S0-H6 | R-ARM15 | london | retest_level | True | 25.5 | 45.1 | 37.2 | -19.7pp | 15.7pp | 55/82 |
+| S0-H14 | R-NEXIT-FULL | dead | retest_level | False | 57.6 | 77.0 | 70.2 | -19.5pp | 17.9pp | 33/61 |
+| S0-H14 | R-NEXIT-FULL | dead | retest_level | True | 42.4 | 23.0 | 29.8 | +19.5pp | 17.9pp | 33/61 |
+| S0-H6 | R-NEXIT-SENT | asia | quadrant | narrow-quiet | 13.3 | 32.9 | 23.8 | -19.5pp | 17.7pp | 60/70 |
+| S0-H6 | R-NEXIT-SENT | london | quadrant | wide-loud | 36.5 | 17.0 | 25.6 | +19.5pp | 14.6pp | 74/94 |
+| S0-H6 | R-SCALP-H6 | london | new_hl | False | 77.9 | 97.4 | 81.1 | -19.5pp | 13.2pp | 190/38 |
+| S0-H6 | R-SCALP-H6 | london | new_hl | True | 22.1 | 2.6 | 18.9 | +19.5pp | 13.2pp | 190/38 |
+| S0-H6 | R-SCALP-H6-REF | asia | dow | Tue | 20.6 | 40.0 | 23.3 | -19.4pp | 18.5pp | 126/20 |
+| S0-H7 | R-NEXIT-SENT | asia | retest_level | False | 53.7 | 73.0 | 65.4 | -19.4pp | 16.9pp | 41/63 |
+| S0-H7 | R-NEXIT-SENT | asia | retest_level | True | 46.3 | 27.0 | 34.6 | +19.4pp | 16.9pp | 41/63 |
+| S0-H10 | R-OP2 | dead | dow | Mon | 4.8 | 24.1 | 20.0 | -19.3pp | 17.3pp | 21/79 |
+| S0-H10 | R-OP2 | dead | dow | Thu | 4.8 | 24.1 | 20.0 | -19.3pp | 17.4pp | 21/79 |
+| S0-H19 | R-NEXIT-EARLY | london | vwap_band | 1s | 25.6 | 44.9 | 37.6 | -19.3pp | 12.8pp | 90/147 |
+| S0-H19 | R-NEXIT-FULL | london | vwap_band | 1s | 25.6 | 44.9 | 37.6 | -19.3pp | 12.6pp | 90/147 |
+| S0-H6 | R-NEXIT-SENT | asia | quadrant | wide-loud | 55.0 | 35.7 | 44.6 | +19.3pp | 18.9pp | 60/70 |
+| S0-H7 | R-NEXIT-EARLY | london | mtf | no-15M-trend | 59.1 | 39.8 | 47.1 | +19.3pp | 15.7pp | 66/108 |
+| S1-H2 | R-NEXIT-FULL | overlap | new_lh | False | 58.5 | 77.8 | 69.0 | -19.3pp | 15.6pp | 53/63 |
+| S1-H2 | R-NEXIT-FULL | overlap | new_lh | True | 41.5 | 22.2 | 31.0 | +19.3pp | 15.6pp | 53/63 |
+| S0-H18 | R-NEXIT-EARLY | overlap | new_hl | False | 76.9 | 96.2 | 86.5 | -19.2pp | 19.0pp | 26/26 |
+| S0-H18 | R-NEXIT-EARLY | overlap | new_hl | True | 23.1 | 3.8 | 13.5 | +19.2pp | 19.0pp | 26/26 |
+| S0-H19 | R-OP2 | london | vwap_band | 2s | 52.4 | 33.1 | 37.0 | +19.2pp | 17.7pp | 42/169 |
+| S0-H2 | R-BE | london | mtf | with-15M-flat-1M | 0.0 | 19.2 | 13.0 | -19.2pp | 17.0pp | 25/52 |
+| S0-H6 | R-NEXIT-FULL | overlap | vwap_signed | away | 22.2 | 3.0 | 11.7 | +19.2pp | 16.0pp | 27/33 |
+| S0-H6 | R-NEXIT-FULL | overlap | vwap_signed | toward | 77.8 | 97.0 | 88.3 | -19.2pp | 16.0pp | 27/33 |
+| S0-H7 | R-NOTRAIL | ny_only | mtf | with-15M-flat-1M | 25.0 | 5.9 | 12.0 | +19.1pp | 17.6pp | 16/34 |
+| S1-H11 | R-NEXIT-EARLY | dead | dow | Thu | 0.0 | 19.1 | 12.9 | -19.1pp | 16.7pp | 23/47 |
+| S0-H1 | R-BE | ny_only | new_hl | False | 100.0 | 81.0 | 83.6 | +19.0pp | 17.2pp | 10/63 |
+| S0-H1 | R-BE | ny_only | new_hl | True | 0.0 | 19.0 | 16.4 | -19.0pp | 17.2pp | 10/63 |
+| S0-H1 | R-NOTRAIL | london | mtf | against-both | 19.0 | 0.0 | 9.5 | +19.0pp | 17.4pp | 21/21 |
+| S0-H11 | R-OP2 | ny_only | new_lh | False | 66.7 | 85.7 | 80.2 | -19.0pp | 12.7pp | 51/126 |
+| S0-H11 | R-OP2 | ny_only | new_lh | True | 33.3 | 14.3 | 19.8 | +19.0pp | 12.7pp | 51/126 |
+| S0-H14 | R-NEXIT-FULL | dead | dow | Thu | 9.1 | 27.9 | 21.3 | -18.8pp | 16.1pp | 33/61 |
+| S0-H20 | R-OP2 | asia | dow | Thu | 31.8 | 13.0 | 17.6 | +18.8pp | 16.9pp | 22/69 |
+| S0-H7 | R-NEXIT-EARLY | london | new_hl | False | 63.6 | 82.4 | 75.3 | -18.8pp | 13.7pp | 66/108 |
+| S0-H7 | R-NEXIT-EARLY | london | new_hl | True | 36.4 | 17.6 | 24.7 | +18.8pp | 13.7pp | 66/108 |
+| S0-H1 | R-NEXIT-SENT | ny_only | new_ll | False | 81.7 | 63.0 | 72.8 | +18.7pp | 17.2pp | 60/54 |
+| S0-H1 | R-NEXIT-SENT | ny_only | new_ll | True | 18.3 | 37.0 | 27.2 | -18.7pp | 17.2pp | 60/54 |
+| S0-H17 | R-OP2 | asia | mtf | against-both | 22.6 | 3.9 | 9.3 | +18.7pp | 10.0pp | 31/77 |
+| S0-H18 | R-NEXIT-SENT | london | dow | Thu | 40.4 | 21.7 | 28.5 | +18.7pp | 13.2pp | 47/83 |
+| S0-H9 | R-NEXIT-FULL | ny_only | new_hl | False | 87.8 | 69.1 | 76.1 | +18.7pp | 14.2pp | 41/68 |
+| S0-H9 | R-NEXIT-FULL | ny_only | new_hl | True | 12.2 | 30.9 | 23.9 | -18.7pp | 14.2pp | 41/68 |
+| S0-H11 | R-OP2 | overlap | vwap_signed | away | 44.9 | 63.5 | 57.5 | -18.6pp | 15.3pp | 49/104 |
+| S0-H11 | R-OP2 | overlap | vwap_signed | toward | 55.1 | 36.5 | 42.5 | +18.6pp | 15.3pp | 49/104 |
+| S0-H14 | R-ARM15 | london | dow | Fri | 15.4 | 34.0 | 25.8 | -18.6pp | 18.5pp | 39/50 |
+| S0-H2 | R-OP2 | dead | with_trend | False | 86.4 | 67.9 | 74.3 | +18.6pp | 12.2pp | 59/112 |
+| S0-H2 | R-OP2 | dead | with_trend | True | 13.6 | 32.1 | 25.7 | -18.6pp | 12.2pp | 59/112 |
+| S0-H7 | R-NEXIT-SENT | london | phase | ranging | 32.8 | 51.4 | 42.6 | -18.6pp | 13.9pp | 64/72 |
+| S0-H7 | R-NEXIT-SENT | london | phase | trending | 67.2 | 48.6 | 57.4 | +18.6pp | 13.9pp | 64/72 |
+| S0-H7 | R-NEXIT-EARLY | ny_only | with_trend | False | 90.3 | 71.8 | 80.0 | +18.5pp | 18.4pp | 31/39 |
+| S0-H7 | R-NEXIT-EARLY | ny_only | with_trend | True | 9.7 | 28.2 | 20.0 | -18.5pp | 18.4pp | 31/39 |
+| S0-H2 | R-OP2 | overlap | dow | Tue | 13.5 | 31.9 | 26.6 | -18.4pp | 16.0pp | 37/91 |
+| S0-H19 | R-ARM15 | asia | dow | Thu | 32.0 | 13.7 | 19.7 | +18.3pp | 16.1pp | 25/51 |
+| S1-H11 | R-NEXIT-FULL | dead | new_hl | False | 92.9 | 74.5 | 80.7 | +18.3pp | 14.9pp | 28/55 |
+| S1-H11 | R-NEXIT-FULL | dead | new_hl | True | 7.1 | 25.5 | 19.3 | -18.3pp | 14.9pp | 28/55 |
+| S0-H9 | R-NEXIT-SENT | dead | mtf | with-both | 18.2 | 0.0 | 7.4 | +18.2pp | 16.7pp | 11/16 |
+| S0-H14 | R-ARM15 | asia | mtf | with-both | 42.5 | 24.4 | 32.9 | +18.1pp | 16.8pp | 40/45 |
+| S0-H18 | R-OP2 | overlap | new_hl | False | 76.0 | 94.1 | 86.4 | -18.1pp | 16.0pp | 25/34 |
+| S0-H18 | R-OP2 | overlap | new_hl | True | 24.0 | 5.9 | 13.6 | +18.1pp | 16.0pp | 25/34 |
+| S0-H2 | R-ARM15 | london | new_hl | False | 85.7 | 67.7 | 74.8 | +18.0pp | 14.7pp | 42/65 |
+| S0-H2 | R-ARM15 | london | new_hl | True | 14.3 | 32.3 | 25.2 | -18.0pp | 14.7pp | 42/65 |
+| S0-H9 | R-NOTRAIL | ny_only | mtf | with-both | 25.0 | 7.1 | 12.9 | +17.9pp | 16.6pp | 20/42 |
+| S1-H2 | R-OP2 | overlap | dow | Tue | 12.5 | 30.4 | 24.8 | -17.9pp | 16.9pp | 32/69 |
+| S0-H1 | R-NEXIT-EARLY | asia | retest_level | False | 65.3 | 47.5 | 53.3 | +17.8pp | 17.2pp | 49/101 |
+| S0-H1 | R-NEXIT-EARLY | asia | retest_level | True | 34.7 | 52.5 | 46.7 | -17.8pp | 17.2pp | 49/101 |
+| S0-H1 | R-NEXIT-FULL | asia | retest_level | False | 65.3 | 47.5 | 53.3 | +17.8pp | 15.4pp | 49/101 |
+| S0-H1 | R-NEXIT-FULL | asia | retest_level | True | 34.7 | 52.5 | 46.7 | -17.8pp | 15.4pp | 49/101 |
+| S0-H1 | R-NEXIT-SENT | ny_only | h11 | neither | 90.0 | 72.2 | 81.6 | +17.8pp | 12.1pp | 60/54 |
+| S0-H1 | R-NEXIT-EARLY | asia | dow | Fri | 28.6 | 10.9 | 16.7 | +17.7pp | 12.9pp | 49/101 |
+| S0-H1 | R-NEXIT-FULL | asia | dow | Fri | 28.6 | 10.9 | 16.7 | +17.7pp | 12.7pp | 49/101 |
+| S0-H6 | R-NEXIT-EARLY | overlap | vwap_signed | away | 20.8 | 3.1 | 10.7 | +17.7pp | 16.7pp | 24/32 |
+| S0-H6 | R-NEXIT-EARLY | overlap | vwap_signed | toward | 79.2 | 96.9 | 89.3 | -17.7pp | 16.7pp | 24/32 |
+| S0-H6 | R-NEXIT-EARLY | asia | dow | Tue | 11.3 | 29.0 | 22.6 | -17.7pp | 14.1pp | 53/93 |
+| S1-H11 | R-NEXIT-SENT | overlap | dow | Wed | 0.0 | 17.6 | 7.7 | -17.6pp | 15.0pp | 22/17 |
+| S0-H10 | R-NEXIT-EARLY | ny_only | dow | Mon | 31.1 | 13.6 | 20.8 | +17.5pp | 14.6pp | 61/88 |
+| S0-H7 | R-NEXIT-FULL | london | new_hl | False | 63.0 | 80.5 | 73.7 | -17.5pp | 12.3pp | 73/113 |
+| S0-H7 | R-NEXIT-FULL | london | new_hl | True | 37.0 | 19.5 | 26.3 | +17.5pp | 12.3pp | 73/113 |
+| S0-H2 | R-OP2 | dead | mtf | against-15M | 25.4 | 8.0 | 14.0 | +17.4pp | 10.3pp | 59/112 |
+| S0-H7 | R-NEXIT-FULL | asia | phase | ranging | 44.2 | 26.8 | 33.6 | +17.4pp | 13.2pp | 52/82 |
+| S0-H7 | R-NEXIT-FULL | asia | phase | trending | 55.8 | 73.2 | 66.4 | -17.4pp | 13.2pp | 52/82 |
+| S0-H6 | R-NEXIT-SENT | london | new_hh | False | 81.1 | 63.8 | 71.4 | +17.3pp | 12.4pp | 74/94 |
+| S0-H6 | R-NEXIT-SENT | london | new_hh | True | 18.9 | 36.2 | 28.6 | -17.3pp | 12.4pp | 74/94 |
+| S1-H11 | R-OP2 | dead | with_trend | False | 81.8 | 64.6 | 70.4 | +17.2pp | 16.1pp | 33/65 |
+| S1-H11 | R-OP2 | dead | with_trend | True | 18.2 | 35.4 | 29.6 | -17.2pp | 16.1pp | 33/65 |
+| S0-H19 | R-NEXIT-SENT | overlap | mtf | against-15M | 21.4 | 4.3 | 13.7 | +17.1pp | 16.2pp | 28/23 |
+| S0-H20 | R-OP2 | london | new_lh | False | 57.4 | 74.5 | 69.1 | -17.1pp | 16.3pp | 47/102 |
+| S0-H20 | R-OP2 | london | new_lh | True | 42.6 | 25.5 | 30.9 | +17.1pp | 16.3pp | 47/102 |
+| S0-H14 | R-NEXIT-EARLY | asia | mtf | no-15M-trend | 33.3 | 50.4 | 43.3 | -17.0pp | 12.6pp | 99/139 |
+| S0-H14 | R-NEXIT-EARLY | london | dow | Wed | 30.0 | 13.0 | 19.7 | +17.0pp | 11.1pp | 60/92 |
+| S0-H1 | R-H1-KNIFE | asia | dow | Thu | 10.7 | 27.6 | 22.1 | -16.9pp | 16.4pp | 28/58 |
+| S0-H11 | R-NEXIT-EARLY | asia | dow | Thu | 36.7 | 19.8 | 25.8 | +16.9pp | 10.2pp | 109/197 |
+| S0-H2 | R-ARM15 | london | phase | ranging | 26.2 | 43.1 | 36.4 | -16.9pp | 16.5pp | 42/65 |
+| S0-H2 | R-ARM15 | london | phase | trending | 73.8 | 56.9 | 63.6 | +16.9pp | 16.5pp | 42/65 |
+| S0-H6 | R-NEXIT-SENT | asia | dow | Thu | 28.3 | 11.4 | 19.2 | +16.9pp | 13.3pp | 60/70 |
+| S0-H7 | R-NEXIT-SENT | london | new_hl | False | 60.9 | 77.8 | 69.9 | -16.8pp | 14.2pp | 64/72 |
+| S0-H7 | R-NEXIT-SENT | london | new_hl | True | 39.1 | 22.2 | 30.1 | +16.8pp | 14.2pp | 64/72 |
+| S0-H19 | R-ARM15 | ny_only | new_hh | False | 70.0 | 86.7 | 80.0 | -16.7pp | 16.1pp | 30/45 |
+| S0-H19 | R-ARM15 | ny_only | new_hh | True | 30.0 | 13.3 | 20.0 | +16.7pp | 16.1pp | 30/45 |
+| S0-H2 | R-ARM15 | asia | mtf | pullback | 25.6 | 8.9 | 15.8 | +16.7pp | 13.2pp | 39/56 |
+| S0-H20 | R-NEXIT-FULL | ny_only | quadrant | narrow-quiet | 16.7 | 0.0 | 8.3 | +16.7pp | 15.8pp | 18/18 |
+| S0-H18 | R-OP2 | ny_only | dow | Mon | 20.0 | 3.4 | 9.1 | +16.6pp | 15.4pp | 15/29 |
+| S0-H14 | R-NEXIT-SENT | london | dow | Tue | 11.5 | 28.0 | 19.6 | -16.5pp | 14.6pp | 52/50 |
+| S0-H6 | R-OP2 | asia | phase | ranging | 25.8 | 42.3 | 36.1 | -16.5pp | 15.0pp | 62/104 |
+| S0-H6 | R-OP2 | asia | phase | trending | 74.2 | 57.7 | 63.9 | +16.5pp | 15.0pp | 62/104 |
+| S0-H7 | R-NEXIT-FULL | asia | with_trend | False | 84.6 | 68.3 | 74.6 | +16.3pp | 16.1pp | 52/82 |
+| S0-H7 | R-NEXIT-FULL | asia | with_trend | True | 15.4 | 31.7 | 25.4 | -16.3pp | 16.1pp | 52/82 |
+| S0-H1 | R-ARM15 | london | dow | Wed | 25.0 | 8.9 | 15.6 | +16.1pp | 15.2pp | 32/45 |
+| S0-H18 | R-NEXIT-SENT | london | retest_level | False | 48.9 | 65.1 | 59.2 | -16.1pp | 15.0pp | 47/83 |
+| S0-H18 | R-NEXIT-SENT | london | retest_level | True | 51.1 | 34.9 | 40.8 | +16.1pp | 15.0pp | 47/83 |
+| S0-H1 | R-NEXIT-FULL | asia | phase | ranging | 28.6 | 44.6 | 39.3 | -16.0pp | 15.9pp | 49/101 |
+| S0-H1 | R-NEXIT-FULL | asia | phase | trending | 71.4 | 55.4 | 60.7 | +16.0pp | 15.9pp | 49/101 |
+| S0-H11 | R-OP2 | ny_only | new_hh | False | 88.2 | 72.2 | 76.8 | +16.0pp | 13.8pp | 51/126 |
+| S0-H11 | R-OP2 | ny_only | new_hh | True | 11.8 | 27.8 | 23.2 | -16.0pp | 13.8pp | 51/126 |
+| S0-H6 | R-BE | london | h11 | node | 18.2 | 2.2 | 5.3 | +16.0pp | 12.6pp | 22/92 |
 | S0-H17 | R-NEXIT-EARLY | asia | mtf | against-both | 21.9 | 6.0 | 12.2 | +15.9pp | 13.5pp | 32/50 |
-| S0-H17 | R-NEXIT-FULL | asia | mtf | against-both | 21.9 | 6.0 | 12.2 | +15.9pp | 13.6pp | 32/50 |
-| S0-H19 | R-NEXIT-EARLY | overlap | new_hl | False | 74.3 | 90.2 | 83.7 | -15.9pp | 14.1pp | 35/51 |
-| S0-H19 | R-NEXIT-EARLY | overlap | new_hl | True | 25.7 | 9.8 | 16.3 | +15.9pp | 14.1pp | 35/51 |
-| S1-H11 | R-BE | london | dow | Thu | 4.5 | 20.5 | 15.2 | -15.9pp | 15.8pp | 22/44 |
-| S1-H2 | R-OP2 | dead | new_lh | False | 66.7 | 82.6 | 77.9 | -15.9pp | 14.6pp | 39/92 |
-| S1-H2 | R-OP2 | dead | new_lh | True | 33.3 | 17.4 | 22.1 | +15.9pp | 14.6pp | 39/92 |
-| S0-H1 | R-NEXIT-EARLY | london | vwap_band | beyond | 4.2 | 20.0 | 13.3 | -15.8pp | 12.4pp | 48/65 |
-| S0-H1 | R-NEXIT-FULL | london | vwap_band | beyond | 4.2 | 20.0 | 13.3 | -15.8pp | 12.6pp | 48/65 |
-| S0-H9 | R-ARM15 | london | h11 | gap | 15.8 | 0.0 | 7.1 | +15.8pp | 15.0pp | 19/23 |
-| S1-H2 | R-BE | london | mtf | with-15M-flat-1M | 0.0 | 15.8 | 10.0 | -15.8pp | 14.4pp | 22/38 |
-| S0-H10 | R-NEXIT-EARLY | london | mtf | with-both | 38.0 | 22.3 | 27.8 | +15.7pp | 14.4pp | 50/94 |
-| S0-H6 | R-NEXIT-SENT | london | dow | Thu | 29.7 | 14.1 | 20.8 | +15.6pp | 12.0pp | 64/85 |
-| S0-H7 | R-NEXIT-FULL | london | new_hl | False | 65.2 | 80.7 | 74.9 | -15.6pp | 12.5pp | 66/109 |
-| S0-H7 | R-NEXIT-FULL | london | new_hl | True | 34.8 | 19.3 | 25.1 | +15.6pp | 12.5pp | 66/109 |
-| S0-H14 | R-BE | london | vwap_band | at | 0.0 | 15.4 | 8.3 | -15.4pp | 12.8pp | 22/26 |
-| S0-H2 | R-NEXIT-EARLY | dead | new_lh | False | 86.2 | 70.8 | 75.3 | +15.4pp | 10.6pp | 65/154 |
-| S0-H2 | R-NEXIT-EARLY | dead | new_lh | True | 13.8 | 29.2 | 24.7 | -15.4pp | 10.6pp | 65/154 |
-| S0-H1 | R-OP2 | asia | mtf | with-15M-flat-1M | 0.0 | 15.3 | 12.6 | -15.3pp | 12.6pp | 21/98 |
-| S0-H1 | R-NEXIT-EARLY | london | mtf | with-15M-flat-1M | 22.9 | 7.7 | 14.2 | +15.2pp | 12.5pp | 48/65 |
-| S0-H1 | R-NEXIT-FULL | london | mtf | with-15M-flat-1M | 22.9 | 7.7 | 14.2 | +15.2pp | 11.6pp | 48/65 |
-| S1-H11 | R-NEXIT-FULL | dead | mtf | against-15M | 23.1 | 7.8 | 13.0 | +15.2pp | 13.4pp | 26/51 |
-| S0-H20 | R-OP2 | london | mtf | with-both | 9.3 | 24.4 | 19.5 | -15.1pp | 15.0pp | 43/90 |
-| S0-H6 | R-OP2 | asia | new_lh | False | 77.6 | 62.5 | 68.2 | +15.1pp | 14.7pp | 58/96 |
-| S0-H6 | R-OP2 | asia | new_lh | True | 22.4 | 37.5 | 31.8 | -15.1pp | 14.7pp | 58/96 |
-| S0-H6 | R-SCALP-H6 | london | quadrant | wide-quiet | 23.8 | 38.9 | 26.5 | -15.1pp | 13.0pp | 168/36 |
-| S0-H11 | R-NEXIT-FULL | ny_only | quadrant | wide-quiet | 29.1 | 14.1 | 20.3 | +15.0pp | 13.6pp | 55/78 |
-| S0-H19 | R-OP2 | asia | new_hh | False | 62.7 | 77.7 | 74.5 | -15.0pp | 10.4pp | 67/251 |
-| S0-H19 | R-OP2 | asia | new_hh | True | 37.3 | 22.3 | 25.5 | +15.0pp | 10.4pp | 67/251 |
-| S0-H7 | R-NEXIT-SENT | overlap | h11 | node | 0.0 | 15.0 | 6.7 | -15.0pp | 14.3pp | 25/20 |
-| S0-H14 | R-NEXIT-EARLY | london | dow | Wed | 27.8 | 13.0 | 19.1 | +14.8pp | 13.6pp | 54/77 |
-| S0-H7 | R-NEXIT-FULL | london | mtf | no-15M-trend | 56.1 | 41.3 | 46.9 | +14.8pp | 13.6pp | 66/109 |
-| S0-H7 | R-ARM15 | london | dow | Thu | 27.7 | 13.0 | 19.8 | +14.7pp | 13.3pp | 47/54 |
-| S0-H1 | R-OP2 | asia | dow | Tue | 4.8 | 19.4 | 16.8 | -14.6pp | 14.2pp | 21/98 |
-| S0-H18 | R-OP2 | london | retest_level | False | 43.6 | 58.3 | 53.8 | -14.6pp | 13.3pp | 55/127 |
-| S0-H18 | R-OP2 | london | retest_level | True | 56.4 | 41.7 | 46.2 | +14.6pp | 13.3pp | 55/127 |
-| S0-H14 | R-OP2 | london | new_ll | False | 58.0 | 72.5 | 67.5 | -14.5pp | 12.3pp | 69/131 |
-| S0-H14 | R-OP2 | london | new_ll | True | 42.0 | 27.5 | 32.5 | +14.5pp | 12.3pp | 69/131 |
-| S0-H19 | R-NEXIT-SENT | asia | new_hh | False | 68.1 | 82.5 | 75.2 | -14.4pp | 10.0pp | 116/114 |
-| S0-H19 | R-NEXIT-SENT | asia | new_hh | True | 31.9 | 17.5 | 24.8 | +14.4pp | 10.0pp | 116/114 |
-| S0-H2 | R-NEXIT-SENT | ny_only | new_hh | False | 70.1 | 84.5 | 77.4 | -14.4pp | 9.3pp | 164/168 |
-| S0-H2 | R-NEXIT-SENT | ny_only | new_hh | True | 29.9 | 15.5 | 22.6 | +14.4pp | 9.3pp | 164/168 |
-| S0-H9 | R-OP2 | asia | mtf | against-both | 22.2 | 7.8 | 11.5 | +14.4pp | 12.5pp | 27/77 |
-| S0-H2 | R-NEXIT-FULL | dead | new_lh | False | 85.3 | 71.0 | 75.3 | +14.3pp | 11.6pp | 68/155 |
-| S0-H2 | R-NEXIT-FULL | dead | new_lh | True | 14.7 | 29.0 | 24.7 | -14.3pp | 11.6pp | 68/155 |
-| S0-H9 | R-NEXIT-EARLY | london | mtf | against-both | 0.0 | 14.3 | 7.5 | -14.3pp | 13.8pp | 25/28 |
-| S0-H9 | R-NEXIT-FULL | london | quadrant | narrow-loud | 14.3 | 0.0 | 7.1 | +14.3pp | 13.1pp | 28/28 |
-| S0-H9 | R-NEXIT-FULL | london | mtf | against-both | 0.0 | 14.3 | 7.1 | -14.3pp | 13.4pp | 28/28 |
-| S0-H1 | R-NEXIT-EARLY | asia | mtf | with-15M-flat-1M | 2.1 | 16.3 | 11.6 | -14.2pp | 11.6pp | 48/98 |
-| S0-H1 | R-NEXIT-EARLY | asia | dow | Tue | 6.2 | 20.4 | 15.8 | -14.2pp | 12.1pp | 48/98 |
-| S0-H1 | R-NEXIT-FULL | asia | mtf | with-15M-flat-1M | 2.1 | 16.3 | 11.6 | -14.2pp | 9.7pp | 48/98 |
-| S0-H1 | R-NEXIT-FULL | asia | dow | Tue | 6.2 | 20.4 | 15.8 | -14.2pp | 13.3pp | 48/98 |
-| S0-H10 | R-NEXIT-FULL | ny_only | dow | Mon | 30.2 | 16.0 | 22.5 | +14.2pp | 13.7pp | 63/75 |
-| S0-H6 | R-NEXIT-SENT | london | vwap_signed | toward | 90.6 | 76.5 | 82.6 | +14.2pp | 10.5pp | 64/85 |
-| S1-H2 | R-ARM15 | london | mtf | pullback | 20.0 | 5.8 | 11.5 | +14.2pp | 12.9pp | 35/52 |
-| S0-H14 | R-NEXIT-FULL | asia | mtf | no-15M-trend | 36.4 | 50.3 | 44.0 | -14.0pp | 10.9pp | 121/147 |
-| S0-H16 | R-ARM15 | overlap | mtf | against-both | 2.3 | 16.3 | 9.3 | -14.0pp | 9.3pp | 43/43 |
-| S0-H17 | R-NEXIT-EARLY | london | mtf | pullback | 2.9 | 16.7 | 9.9 | -13.8pp | 13.2pp | 35/36 |
-| S0-H17 | R-NEXIT-FULL | london | mtf | pullback | 2.9 | 16.7 | 9.9 | -13.8pp | 13.3pp | 35/36 |
-| S0-H2 | R-OP2 | overlap | h11 | neither | 80.6 | 94.3 | 90.8 | -13.7pp | 12.4pp | 31/88 |
-| S1-H11 | R-BE | london | mtf | against-15M | 0.0 | 13.6 | 9.1 | -13.6pp | 12.8pp | 22/44 |
-| S1-H11 | R-NEXIT-EARLY | dead | h11 | neither | 13.6 | 0.0 | 4.7 | +13.6pp | 10.7pp | 22/42 |
-| S1-H11 | R-NEXIT-EARLY | dead | h11 | node | 86.4 | 100.0 | 95.3 | -13.6pp | 10.7pp | 22/42 |
-| S1-H2 | R-BE | london | mtf | against-both | 13.6 | 0.0 | 5.0 | +13.6pp | 13.3pp | 22/38 |
-| S0-H19 | R-OP2 | asia | new_hl | False | 85.1 | 71.7 | 74.5 | +13.4pp | 10.3pp | 67/251 |
-| S0-H19 | R-OP2 | asia | new_hl | True | 14.9 | 28.3 | 25.5 | -13.4pp | 10.3pp | 67/251 |
-| S0-H2 | R-ARM15 | london | mtf | pullback | 17.1 | 3.6 | 9.4 | +13.4pp | 11.8pp | 41/55 |
-| S0-H1 | R-H1-KNIFE | london | mtf | with-both | 18.2 | 4.9 | 9.6 | +13.3pp | 11.7pp | 33/61 |
-| S0-H11 | R-NEXIT-FULL | ny_only | dow | Thu | 20.0 | 33.3 | 27.8 | -13.3pp | 12.5pp | 55/78 |
-| S0-H11 | R-NEXIT-SENT | london | phase | ranging | 27.3 | 40.6 | 34.4 | -13.3pp | 12.0pp | 88/101 |
-| S0-H11 | R-NEXIT-SENT | london | phase | trending | 72.7 | 59.4 | 65.6 | +13.3pp | 12.0pp | 88/101 |
-| S0-H11 | R-NOTRAIL | london | mtf | against-both | 0.0 | 13.3 | 5.7 | -13.3pp | 12.5pp | 20/15 |
-| S1-H11 | R-NEXIT-EARLY | overlap | mtf | against-both | 13.2 | 0.0 | 7.4 | +13.2pp | 11.7pp | 38/30 |
-| S1-H11 | R-OP2 | london | vwap_signed | away | 63.7 | 50.4 | 54.8 | +13.2pp | 9.6pp | 168/339 |
-| S0-H1 | R-H1-KNIFE | london | mtf | against-15M | 0.0 | 13.1 | 8.5 | -13.1pp | 10.2pp | 33/61 |
-| S0-H6 | R-SCALP-H6-REF | london | dow | Fri | 25.6 | 12.5 | 23.0 | +13.1pp | 12.5pp | 160/40 |
-| S0-H20 | R-OP2 | london | vwap_band | 1s | 7.0 | 20.0 | 15.8 | -13.0pp | 12.6pp | 43/90 |
-| S1-H2 | R-OP2 | dead | mtf | against-15M | 20.5 | 7.6 | 11.5 | +12.9pp | 11.7pp | 39/92 |
-| S1-H2 | R-OP2 | dead | dow | Mon | 20.5 | 7.6 | 11.5 | +12.9pp | 11.7pp | 39/92 |
-| S0-H9 | R-NEXIT-FULL | ny_only | mtf | against-both | 2.7 | 15.3 | 10.4 | -12.6pp | 12.2pp | 37/59 |
-| S0-H11 | R-NEXIT-SENT | london | quadrant | wide-loud | 20.5 | 7.9 | 13.8 | +12.5pp | 9.6pp | 88/101 |
-| S0-H14 | R-NEXIT-SENT | london | h11 | gap | 14.9 | 2.4 | 9.1 | +12.5pp | 11.1pp | 47/41 |
-| S0-H6 | R-SCALP-H6-REF | london | dow | Wed | 12.5 | 25.0 | 15.0 | -12.5pp | 11.5pp | 160/40 |
-| S0-H7 | R-ARM15 | london | mtf | against-15M | 4.3 | 16.7 | 10.9 | -12.4pp | 11.5pp | 47/54 |
-| S0-H10 | R-ARM15 | asia | dow | Tue | 19.4 | 7.1 | 11.5 | +12.2pp | 11.5pp | 31/56 |
-| S0-H7 | R-NEXIT-SENT | asia | mtf | with-both | 15.8 | 3.6 | 8.6 | +12.2pp | 10.1pp | 38/55 |
-| S1-H2 | R-NEXIT-SENT | overlap | mtf | against-15M | 3.0 | 15.2 | 10.1 | -12.2pp | 12.1pp | 33/46 |
-| S1-H2 | R-OP2 | ny_only | dow | Fri | 13.8 | 26.0 | 22.3 | -12.2pp | 9.9pp | 87/200 |
-| S0-H9 | R-OP2 | london | mtf | against-both | 0.0 | 12.1 | 7.4 | -12.1pp | 11.9pp | 21/33 |
-| S1-H11 | R-OP2 | london | vwap_signed | toward | 36.3 | 48.4 | 44.4 | -12.1pp | 9.1pp | 168/339 |
-| S0-H6 | R-SCALP-H6-REF | asia | quadrant | narrow-loud | 12.0 | 0.0 | 10.3 | +12.0pp | 11.9pp | 117/19 |
-| S0-H7 | R-NEXIT-EARLY | london | vwap_band | beyond | 1.6 | 13.6 | 9.1 | -12.0pp | 8.3pp | 61/103 |
-| S1-H11 | R-NEXIT-FULL | ny_only | phase | ranging | 47.7 | 35.7 | 41.0 | +12.0pp | 11.5pp | 88/112 |
-| S1-H11 | R-NEXIT-FULL | ny_only | phase | trending | 52.3 | 64.3 | 59.0 | -12.0pp | 11.5pp | 88/112 |
-| S0-H1 | R-H1-DELAY3 | london | h11 | node | 0.0 | 11.9 | 6.8 | -11.9pp | 11.4pp | 31/42 |
-| S0-H19 | R-NEXIT-EARLY | ny_only | new_hl | False | 83.1 | 71.1 | 75.5 | +11.9pp | 11.8pp | 118/201 |
-| S0-H19 | R-NEXIT-EARLY | ny_only | new_hl | True | 16.9 | 28.9 | 24.5 | -11.9pp | 11.8pp | 118/201 |
-| S1-H11 | R-NEXIT-FULL | london | new_hl | False | 69.8 | 81.6 | 75.6 | -11.9pp | 10.2pp | 162/158 |
-| S1-H11 | R-NEXIT-FULL | london | new_hl | True | 30.2 | 18.4 | 24.4 | +11.9pp | 10.2pp | 162/158 |
-| S0-H2 | R-OP2 | overlap | h11 | node | 12.9 | 1.1 | 4.2 | +11.8pp | 6.8pp | 31/88 |
-| S0-H6 | R-NEXIT-EARLY | london | new_hl | False | 74.3 | 86.1 | 81.5 | -11.8pp | 11.3pp | 74/115 |
-| S0-H6 | R-NEXIT-EARLY | london | new_hl | True | 25.7 | 13.9 | 18.5 | +11.8pp | 11.3pp | 74/115 |
-| S0-H20 | R-NEXIT-FULL | london | vwap_band | beyond | 26.0 | 14.3 | 18.7 | +11.7pp | 11.6pp | 50/84 |
-| S0-H6 | R-NEXIT-FULL | london | new_hl | False | 76.3 | 88.0 | 82.9 | -11.7pp | 9.5pp | 93/117 |
-| S0-H6 | R-NEXIT-FULL | london | new_hl | True | 23.7 | 12.0 | 17.1 | +11.7pp | 9.5pp | 93/117 |
-| S1-H11 | R-OP2 | ny_only | mtf | against-both | 2.9 | 14.6 | 10.4 | -11.7pp | 8.4pp | 69/123 |
-| S0-H19 | R-NEXIT-EARLY | asia | new_hh | False | 66.1 | 77.7 | 74.1 | -11.6pp | 8.7pp | 115/260 |
-| S0-H19 | R-NEXIT-EARLY | asia | new_hh | True | 33.9 | 22.3 | 25.9 | +11.6pp | 8.7pp | 115/260 |
-| S0-H11 | R-NEXIT-EARLY | asia | new_hl | False | 62.9 | 74.3 | 70.2 | -11.5pp | 10.0pp | 105/187 |
-| S0-H11 | R-NEXIT-EARLY | asia | new_hl | True | 37.1 | 25.7 | 29.8 | +11.5pp | 10.0pp | 105/187 |
-| S1-H11 | R-NEXIT-FULL | dead | h11 | neither | 11.5 | 0.0 | 3.9 | +11.5pp | 8.6pp | 26/51 |
-| S1-H11 | R-NEXIT-FULL | dead | h11 | node | 88.5 | 100.0 | 96.1 | -11.5pp | 8.6pp | 26/51 |
-| S1-H2 | R-OP2 | overlap | h11 | node | 11.5 | 0.0 | 3.3 | +11.5pp | 5.9pp | 26/66 |
-| S0-H19 | R-NEXIT-EARLY | london | vwap_band | at | 23.1 | 11.6 | 15.9 | +11.4pp | 10.2pp | 78/129 |
-| S0-H19 | R-NEXIT-FULL | london | vwap_band | at | 23.1 | 11.6 | 15.9 | +11.4pp | 10.2pp | 78/129 |
-| S1-H2 | R-OP2 | london | new_hl | False | 87.9 | 76.5 | 80.6 | +11.4pp | 10.1pp | 91/162 |
-| S1-H2 | R-OP2 | london | new_hl | True | 12.1 | 23.5 | 19.4 | -11.4pp | 10.1pp | 91/162 |
-| S0-H19 | R-ARM15 | london | h11 | node | 13.9 | 2.6 | 8.1 | +11.3pp | 10.9pp | 36/38 |
-| S0-H7 | R-NEXIT-EARLY | london | dow | Mon | 8.2 | 19.4 | 15.2 | -11.2pp | 10.4pp | 61/103 |
-| S0-H1 | R-NEXIT-SENT | ny_only | mtf | with-both | 7.3 | 18.4 | 12.5 | -11.1pp | 10.6pp | 55/49 |
-| S0-H11 | R-OP2 | dead | dow | Sun | 13.0 | 2.0 | 5.4 | +11.1pp | 9.1pp | 23/51 |
-| S0-H19 | R-NEXIT-FULL | ny_only | new_hl | False | 82.4 | 71.2 | 75.3 | +11.1pp | 10.0pp | 119/205 |
-| S0-H19 | R-NEXIT-FULL | ny_only | new_hl | True | 17.6 | 28.8 | 24.7 | -11.1pp | 10.0pp | 119/205 |
-| S0-H11 | R-NEXIT-FULL | asia | dow | Thu | 34.9 | 23.9 | 28.2 | +11.0pp | 9.5pp | 146/226 |
-| S0-H17 | R-NEXIT-SENT | london | mtf | against-15M | 2.8 | 13.8 | 7.7 | -11.0pp | 10.5pp | 36/29 |
-| S0-H2 | R-OP2 | ny_only | phase | ranging | 30.4 | 41.4 | 37.6 | -11.0pp | 10.6pp | 112/215 |
-| S0-H2 | R-OP2 | ny_only | phase | trending | 69.6 | 58.6 | 62.4 | +11.0pp | 10.6pp | 112/215 |
-| S1-H2 | R-BE | ny_only | mtf | counter-15M | 12.5 | 1.8 | 4.2 | +10.7pp | 9.9pp | 16/55 |
-| S0-H19 | R-NEXIT-SENT | london | vwap_band | beyond | 13.6 | 2.9 | 7.9 | +10.6pp | 9.3pp | 59/68 |
-| S0-H11 | R-BE | london | mtf | pullback | 10.5 | 0.0 | 2.9 | +10.5pp | 5.9pp | 19/50 |
-| S0-H17 | R-NEXIT-EARLY | asia | mtf | pullback | 12.5 | 2.0 | 6.1 | +10.5pp | 10.4pp | 32/50 |
-| S0-H6 | R-NEXIT-EARLY | overlap | mtf | with-15M-flat-1M | 10.5 | 0.0 | 4.3 | +10.5pp | 9.5pp | 19/28 |
-| S1-H11 | R-NEXIT-FULL | overlap | mtf | against-both | 10.5 | 0.0 | 6.5 | +10.5pp | 8.7pp | 57/36 |
-| S0-H6 | R-NEXIT-EARLY | london | dow | Thu | 24.3 | 13.9 | 18.0 | +10.4pp | 10.3pp | 74/115 |
-| S0-H19 | R-NEXIT-FULL | asia | new_hh | False | 67.5 | 77.7 | 74.5 | -10.2pp | 8.6pp | 120/265 |
-| S0-H19 | R-NEXIT-FULL | asia | new_hh | True | 32.5 | 22.3 | 25.5 | +10.2pp | 8.6pp | 120/265 |
-| S0-H11 | R-NEXIT-FULL | asia | with_trend | False | 63.0 | 73.0 | 69.1 | -10.0pp | 9.7pp | 146/226 |
-| S0-H11 | R-NEXIT-FULL | asia | with_trend | True | 37.0 | 27.0 | 30.9 | +10.0pp | 9.7pp | 146/226 |
-| S0-H18 | R-NEXIT-SENT | asia | mtf | against-15M | 10.0 | 0.0 | 4.0 | +10.0pp | 9.7pp | 30/45 |
-| S0-H6 | R-SCALP-H6-REF | london | h11 | gap | 7.5 | 17.5 | 9.5 | -10.0pp | 9.8pp | 160/40 |
-| S1-H11 | R-OP2 | asia | quadrant | narrow-quiet | 42.4 | 52.5 | 49.6 | -10.0pp | 9.2pp | 139/343 |
+| S0-H17 | R-NEXIT-FULL | asia | mtf | against-both | 21.9 | 6.0 | 12.2 | +15.9pp | 14.1pp | 32/50 |
+| S0-H19 | R-OP2 | dead | dow | Tue | 29.0 | 13.1 | 17.4 | +15.9pp | 15.3pp | 31/84 |
+| S0-H2 | R-OP2 | dead | mtf | no-15M-trend | 30.5 | 46.4 | 40.9 | -15.9pp | 15.4pp | 59/112 |
+| S0-H7 | R-NEXIT-FULL | london | mtf | no-15M-trend | 57.5 | 41.6 | 47.8 | +15.9pp | 12.7pp | 73/113 |
+| S0-H1 | R-H1-KNIFE | london | new_hh | False | 65.7 | 81.5 | 76.0 | -15.8pp | 13.1pp | 35/65 |
+| S0-H1 | R-H1-KNIFE | london | new_hh | True | 34.3 | 18.5 | 24.0 | +15.8pp | 13.1pp | 35/65 |
+| S0-H9 | R-ARM15 | ny_only | mtf | pullback | 0.0 | 15.8 | 9.7 | -15.8pp | 15.0pp | 24/38 |
+| S0-H1 | R-NEXIT-SENT | ny_only | h11 | node | 6.7 | 22.2 | 14.0 | -15.6pp | 11.7pp | 60/54 |
+| S0-H17 | R-NEXIT-EARLY | london | mtf | against-both | 21.1 | 5.4 | 13.3 | +15.6pp | 14.9pp | 38/37 |
+| S0-H17 | R-NEXIT-FULL | london | mtf | against-both | 21.1 | 5.4 | 13.3 | +15.6pp | 14.5pp | 38/37 |
+| S1-H2 | R-ARM15 | london | h11 | gap | 2.7 | 18.3 | 12.4 | -15.6pp | 13.4pp | 37/60 |
+| S0-H1 | R-H1-KNIFE | london | mtf | with-both | 20.0 | 4.6 | 10.0 | +15.4pp | 11.3pp | 35/65 |
+| S0-H10 | R-NOTRAIL | london | vwap_band | beyond | 0.0 | 15.4 | 6.5 | -15.4pp | 14.3pp | 18/13 |
+| S0-H20 | R-BE | london | mtf | counter-15M | 21.4 | 6.0 | 9.4 | +15.4pp | 15.0pp | 14/50 |
+| S0-H9 | R-NEXIT-FULL | london | mtf | against-both | 0.0 | 15.4 | 8.6 | -15.4pp | 13.0pp | 31/39 |
+| S1-H2 | R-NEXIT-SENT | overlap | mtf | pullback | 25.0 | 9.6 | 16.3 | +15.4pp | 15.3pp | 40/52 |
+| S0-H1 | R-NEXIT-EARLY | london | vwap_band | beyond | 3.9 | 19.1 | 12.6 | -15.2pp | 10.7pp | 51/68 |
+| S0-H1 | R-NEXIT-FULL | london | vwap_band | beyond | 3.9 | 19.1 | 12.6 | -15.2pp | 12.4pp | 51/68 |
+| S0-H1 | R-OP2 | ny_only | mtf | with-15M-flat-1M | 21.1 | 5.9 | 9.2 | +15.2pp | 14.4pp | 19/68 |
+| S0-H18 | R-ARM15 | asia | mtf | with-both | 0.0 | 15.2 | 9.4 | -15.2pp | 15.0pp | 20/33 |
+| S1-H11 | R-NEXIT-SENT | london | vwap_band | at | 11.9 | 27.0 | 20.3 | -15.2pp | 13.3pp | 59/74 |
+| S0-H14 | R-OP2 | ny_only | dow | Fri | 10.9 | 26.1 | 20.8 | -15.1pp | 11.4pp | 64/119 |
+| S0-H20 | R-NEXIT-EARLY | london | new_hh | False | 88.1 | 73.1 | 78.3 | +15.0pp | 13.3pp | 42/78 |
+| S0-H20 | R-NEXIT-EARLY | london | new_hh | True | 11.9 | 26.9 | 21.7 | -15.0pp | 13.3pp | 42/78 |
+| S0-H9 | R-ARM15 | london | h11 | gap | 15.0 | 0.0 | 6.1 | +15.0pp | 11.1pp | 20/29 |
+| S0-H1 | R-OP2 | asia | mtf | with-15M-flat-1M | 0.0 | 14.9 | 12.3 | -14.9pp | 14.7pp | 21/101 |
+| S0-H11 | R-OP2 | ny_only | new_ll | False | 78.4 | 63.5 | 67.8 | +14.9pp | 14.3pp | 51/126 |
+| S0-H11 | R-OP2 | ny_only | new_ll | True | 21.6 | 36.5 | 32.2 | -14.9pp | 14.3pp | 51/126 |
+| S0-H19 | R-OP2 | overlap | mtf | against-both | 3.8 | 18.6 | 14.1 | -14.8pp | 14.2pp | 26/59 |
+| S0-H6 | R-NEXIT-SENT | london | dow | Thu | 29.7 | 14.9 | 21.4 | +14.8pp | 12.3pp | 74/94 |
+| S0-H9 | R-NEXIT-EARLY | london | quadrant | narrow-loud | 14.8 | 0.0 | 6.1 | +14.8pp | 10.8pp | 27/39 |
+| S0-H14 | R-NEXIT-FULL | london | dow | Wed | 26.2 | 11.5 | 18.3 | +14.7pp | 11.7pp | 84/96 |
+| S0-H2 | R-ARM15 | asia | dow | Tue | 10.3 | 25.0 | 18.9 | -14.7pp | 14.0pp | 39/56 |
+| S1-H2 | R-ARM15 | asia | mtf | against-both | 2.6 | 17.3 | 11.0 | -14.7pp | 11.6pp | 39/52 |
+| S0-H10 | R-ARM15 | asia | dow | Tue | 21.2 | 6.7 | 11.8 | +14.5pp | 12.5pp | 33/60 |
+| S0-H2 | R-NEXIT-FULL | overlap | vwap_band | 2s | 36.4 | 22.0 | 28.0 | +14.4pp | 12.1pp | 66/91 |
+| S0-H17 | R-NOTRAIL | london | mtf | with-both | 0.0 | 14.3 | 7.5 | -14.3pp | 13.2pp | 19/21 |
+| S1-H11 | R-NEXIT-FULL | overlap | quadrant | wide-quiet | 26.2 | 11.9 | 20.4 | +14.3pp | 14.0pp | 61/42 |
+| S0-H10 | R-NEXIT-FULL | ny_only | dow | Mon | 28.2 | 14.0 | 20.4 | +14.2pp | 12.1pp | 71/86 |
+| S0-H18 | R-NEXIT-FULL | london | retest_level | False | 44.6 | 58.7 | 53.1 | -14.2pp | 13.1pp | 83/126 |
+| S0-H18 | R-NEXIT-FULL | london | retest_level | True | 55.4 | 41.3 | 46.9 | +14.2pp | 13.1pp | 83/126 |
+| S0-H2 | R-NEXIT-EARLY | dead | new_lh | False | 84.1 | 69.8 | 73.9 | +14.2pp | 11.0pp | 69/169 |
+| S0-H2 | R-NEXIT-EARLY | dead | new_lh | True | 15.9 | 30.2 | 26.1 | -14.2pp | 11.0pp | 69/169 |
+| S1-H2 | R-NEXIT-FULL | overlap | new_hh | False | 88.7 | 74.6 | 81.0 | +14.1pp | 12.3pp | 53/63 |
+| S1-H2 | R-NEXIT-FULL | overlap | new_hh | True | 11.3 | 25.4 | 19.0 | -14.1pp | 12.3pp | 53/63 |
+| S0-H20 | R-NEXIT-FULL | london | new_hh | False | 88.1 | 74.2 | 79.6 | +13.9pp | 13.0pp | 59/93 |
+| S0-H20 | R-NEXIT-FULL | london | new_hh | True | 11.9 | 25.8 | 20.4 | -13.9pp | 13.0pp | 59/93 |
+| S0-H7 | R-NEXIT-SENT | asia | mtf | with-both | 17.1 | 3.2 | 8.7 | +13.9pp | 11.3pp | 41/63 |
+| S0-H7 | R-NEXIT-SENT | london | new_hh | False | 87.5 | 73.6 | 80.1 | +13.9pp | 13.4pp | 64/72 |
+| S0-H7 | R-NEXIT-SENT | london | new_hh | True | 12.5 | 26.4 | 19.9 | -13.9pp | 13.4pp | 64/72 |
+| S0-H1 | R-NEXIT-EARLY | asia | mtf | with-15M-flat-1M | 2.0 | 15.8 | 11.3 | -13.8pp | 10.6pp | 49/101 |
+| S0-H1 | R-NEXIT-FULL | asia | mtf | with-15M-flat-1M | 2.0 | 15.8 | 11.3 | -13.8pp | 10.0pp | 49/101 |
+| S0-H19 | R-NEXIT-SENT | london | new_hl | False | 89.4 | 75.6 | 81.9 | +13.8pp | 12.7pp | 66/78 |
+| S0-H19 | R-NEXIT-SENT | london | new_hl | True | 10.6 | 24.4 | 18.1 | -13.8pp | 12.7pp | 66/78 |
+| S0-H1 | R-NEXIT-EARLY | asia | dow | Tue | 6.1 | 19.8 | 15.3 | -13.7pp | 13.1pp | 49/101 |
+| S0-H1 | R-NEXIT-FULL | asia | dow | Tue | 6.1 | 19.8 | 15.3 | -13.7pp | 10.9pp | 49/101 |
+| S0-H11 | R-NEXIT-EARLY | ny_only | quadrant | wide-quiet | 28.1 | 14.5 | 20.0 | +13.6pp | 11.3pp | 57/83 |
+| S0-H18 | R-NEXIT-EARLY | london | retest_level | False | 42.9 | 56.5 | 51.5 | -13.6pp | 12.5pp | 70/124 |
+| S0-H18 | R-NEXIT-EARLY | london | retest_level | True | 57.1 | 43.5 | 48.5 | +13.6pp | 12.5pp | 70/124 |
+| S0-H11 | R-OP2 | ny_only | new_hl | False | 66.7 | 80.2 | 76.3 | -13.5pp | 10.7pp | 51/126 |
+| S0-H11 | R-OP2 | ny_only | new_hl | True | 33.3 | 19.8 | 23.7 | +13.5pp | 10.7pp | 51/126 |
+| S0-H19 | R-OP2 | asia | new_hh | False | 64.8 | 78.3 | 75.4 | -13.5pp | 11.0pp | 71/263 |
+| S0-H19 | R-OP2 | asia | new_hh | True | 35.2 | 21.7 | 24.6 | +13.5pp | 11.0pp | 71/263 |
+| S0-H6 | R-SCALP-H6-REF | london | vwap_signed | away | 23.1 | 36.6 | 25.6 | -13.5pp | 12.9pp | 182/41 |
+| S0-H9 | R-OP2 | asia | mtf | against-both | 21.6 | 8.1 | 11.8 | +13.5pp | 12.3pp | 37/99 |
+| S1-H2 | R-OP2 | dead | dow | Mon | 21.4 | 7.9 | 11.9 | +13.5pp | 11.3pp | 42/101 |
+| S0-H2 | R-NEXIT-FULL | overlap | new_lh | False | 59.1 | 72.5 | 66.9 | -13.4pp | 12.9pp | 66/91 |
+| S0-H2 | R-NEXIT-FULL | overlap | new_lh | True | 40.9 | 27.5 | 33.1 | +13.4pp | 12.9pp | 66/91 |
+| S0-H18 | R-NEXIT-FULL | overlap | mtf | with-15M-flat-1M | 0.0 | 13.3 | 7.0 | -13.3pp | 12.9pp | 27/30 |
+| S0-H6 | R-OP2 | asia | mtf | against-both | 25.8 | 12.5 | 17.5 | +13.3pp | 12.4pp | 62/104 |
+| S0-H10 | R-OP2 | london | vwap_band | 2s | 39.1 | 25.9 | 29.4 | +13.2pp | 12.5pp | 64/174 |
+| S0-H10 | R-NEXIT-FULL | london | new_lh | False | 70.7 | 83.8 | 78.1 | -13.1pp | 11.4pp | 82/105 |
+| S0-H10 | R-NEXIT-FULL | london | new_lh | True | 29.3 | 16.2 | 21.9 | +13.1pp | 11.4pp | 82/105 |
+| S0-H11 | R-NEXIT-EARLY | overlap | dow | Mon | 0.0 | 13.0 | 7.7 | -13.0pp | 10.8pp | 37/54 |
+| S0-H11 | R-OP2 | overlap | new_hl | False | 91.8 | 78.8 | 83.0 | +13.0pp | 12.7pp | 49/104 |
+| S0-H11 | R-OP2 | overlap | new_hl | True | 8.2 | 21.2 | 17.0 | -13.0pp | 12.7pp | 49/104 |
+| S1-H11 | R-NEXIT-EARLY | dead | h11 | neither | 13.0 | 0.0 | 4.3 | +13.0pp | 9.7pp | 23/47 |
+| S1-H11 | R-NEXIT-EARLY | dead | h11 | node | 87.0 | 100.0 | 95.7 | -13.0pp | 9.7pp | 23/47 |
+| S0-H14 | R-OP2 | ny_only | dow | Mon | 29.7 | 16.8 | 21.3 | +12.9pp | 11.9pp | 64/119 |
+| S0-H16 | R-ARM15 | overlap | mtf | against-both | 2.0 | 14.9 | 8.3 | -12.9pp | 8.7pp | 49/47 |
+| S0-H16 | R-NOTRAIL | overlap | mtf | against-both | 2.0 | 14.9 | 8.3 | -12.9pp | 12.2pp | 49/47 |
+| S0-H9 | R-NEXIT-FULL | london | quadrant | narrow-loud | 12.9 | 0.0 | 5.7 | +12.9pp | 12.5pp | 31/39 |
+| S0-H19 | R-NEXIT-SENT | asia | new_hh | False | 69.7 | 82.5 | 76.0 | -12.8pp | 8.8pp | 122/120 |
+| S0-H19 | R-NEXIT-SENT | asia | new_hh | True | 30.3 | 17.5 | 24.0 | +12.8pp | 8.8pp | 122/120 |
+| S0-H9 | R-NEXIT-EARLY | london | mtf | against-both | 0.0 | 12.8 | 7.6 | -12.8pp | 11.9pp | 27/39 |
+| S0-H11 | R-NEXIT-FULL | dead | dow | Sun | 14.3 | 1.6 | 5.6 | +12.7pp | 8.3pp | 28/62 |
+| S0-H16 | R-OP2 | overlap | h11 | node | 16.1 | 3.4 | 7.8 | +12.7pp | 11.9pp | 31/59 |
+| S0-H18 | R-OP2 | london | vwap_band | at | 31.8 | 19.2 | 23.1 | +12.6pp | 10.8pp | 66/146 |
+| S1-H11 | R-NEXIT-FULL | overlap | dow | Thu | 6.6 | 19.0 | 11.7 | -12.5pp | 11.4pp | 61/42 |
+| S1-H2 | R-BE | london | mtf | against-both | 12.5 | 0.0 | 4.6 | +12.5pp | 10.5pp | 24/41 |
+| S0-H20 | R-NEXIT-FULL | london | retest_level | False | 89.8 | 77.4 | 82.2 | +12.4pp | 12.0pp | 59/93 |
+| S0-H20 | R-NEXIT-FULL | london | retest_level | True | 10.2 | 22.6 | 17.8 | -12.4pp | 12.0pp | 59/93 |
+| S0-H14 | R-NEXIT-EARLY | london | dow | Tue | 8.3 | 20.7 | 15.8 | -12.3pp | 10.8pp | 60/92 |
+| S0-H19 | R-NEXIT-SENT | ny_only | new_hl | False | 69.8 | 82.1 | 76.2 | -12.3pp | 11.9pp | 96/106 |
+| S0-H19 | R-NEXIT-SENT | ny_only | new_hl | True | 30.2 | 17.9 | 23.8 | +12.3pp | 11.9pp | 96/106 |
+| S0-H9 | R-NEXIT-FULL | ny_only | mtf | against-both | 2.4 | 14.7 | 10.1 | -12.3pp | 11.2pp | 41/68 |
+| S1-H2 | R-ARM15 | london | h11 | node | 18.9 | 6.7 | 11.3 | +12.3pp | 11.6pp | 37/60 |
+| S0-H11 | R-NEXIT-SENT | london | new_ll | False | 68.1 | 80.2 | 74.9 | -12.1pp | 11.2pp | 94/121 |
+| S0-H11 | R-NEXIT-SENT | london | new_ll | True | 31.9 | 19.8 | 25.1 | +12.1pp | 11.2pp | 94/121 |
+| S1-H11 | R-OP2 | london | vwap_signed | away | 63.1 | 51.0 | 55.1 | +12.1pp | 7.4pp | 187/367 |
+| S0-H18 | R-OP2 | overlap | mtf | counter-15M | 12.0 | 0.0 | 5.1 | +12.0pp | 11.1pp | 25/34 |
+| S0-H6 | R-SCALP-H6-REF | london | mtf | against-15M | 14.8 | 26.8 | 17.0 | -12.0pp | 11.1pp | 182/41 |
+| S1-H2 | R-OP2 | london | new_hl | False | 87.1 | 75.1 | 79.4 | +12.0pp | 11.4pp | 101/181 |
+| S1-H2 | R-OP2 | london | new_hl | True | 12.9 | 24.9 | 20.6 | -12.0pp | 11.4pp | 101/181 |
+| S0-H1 | R-H1-KNIFE | asia | h11 | node | 3.6 | 15.5 | 11.6 | -11.9pp | 11.4pp | 28/58 |
+| S0-H17 | R-OP2 | london | mtf | against-15M | 0.0 | 11.8 | 7.7 | -11.8pp | 11.5pp | 27/51 |
+| S0-H20 | R-NEXIT-EARLY | overlap | vwap_band | 1s | 11.8 | 0.0 | 4.7 | +11.8pp | 10.5pp | 17/26 |
+| S1-H11 | R-NEXIT-SENT | asia | quadrant | narrow-loud | 20.3 | 8.5 | 13.3 | +11.8pp | 9.6pp | 64/94 |
+| S0-H11 | R-NEXIT-SENT | london | quadrant | wide-loud | 19.1 | 7.4 | 12.6 | +11.7pp | 8.1pp | 94/121 |
+| S0-H14 | R-NEXIT-FULL | asia | mtf | no-15M-trend | 36.6 | 48.3 | 43.1 | -11.7pp | 11.2pp | 134/172 |
+| S0-H19 | R-OP2 | ny_only | new_hl | False | 66.2 | 77.8 | 74.9 | -11.7pp | 11.5pp | 65/194 |
+| S0-H19 | R-OP2 | ny_only | new_hl | True | 33.8 | 22.2 | 25.1 | +11.7pp | 11.5pp | 65/194 |
+| S0-H2 | R-NEXIT-SENT | ny_only | new_hh | False | 71.0 | 82.7 | 77.0 | -11.7pp | 9.1pp | 183/191 |
+| S0-H2 | R-NEXIT-SENT | ny_only | new_hh | True | 29.0 | 17.3 | 23.0 | +11.7pp | 9.1pp | 183/191 |
+| S1-H11 | R-NEXIT-FULL | ny_only | with_trend | False | 73.3 | 61.5 | 67.0 | +11.7pp | 10.5pp | 101/117 |
+| S1-H11 | R-NEXIT-FULL | ny_only | with_trend | True | 26.7 | 38.5 | 33.0 | -11.7pp | 10.5pp | 101/117 |
+| S1-H2 | R-NEXIT-EARLY | london | vwap_band | 2s | 41.7 | 30.1 | 35.7 | +11.7pp | 9.2pp | 151/163 |
+| S1-H2 | R-NEXIT-SENT | ny_only | new_hh | False | 70.7 | 82.4 | 77.0 | -11.7pp | 8.6pp | 140/165 |
+| S1-H2 | R-NEXIT-SENT | ny_only | new_hh | True | 29.3 | 17.6 | 23.0 | +11.7pp | 8.6pp | 140/165 |
+| S1-H2 | R-OP2 | ny_only | dow | Fri | 13.1 | 24.8 | 21.1 | -11.6pp | 9.4pp | 99/214 |
+| S1-H2 | R-OP2 | ny_only | dow | Thu | 36.4 | 24.8 | 28.4 | +11.6pp | 10.7pp | 99/214 |
+| S0-H11 | R-NEXIT-FULL | asia | dow | Thu | 34.4 | 23.0 | 27.5 | +11.5pp | 8.7pp | 151/235 |
+| S0-H20 | R-NEXIT-FULL | overlap | h11 | gap | 0.0 | 11.5 | 6.4 | -11.5pp | 10.7pp | 21/26 |
+| S0-H6 | R-NEXIT-SENT | london | vwap_signed | toward | 89.2 | 77.7 | 82.7 | +11.5pp | 10.5pp | 74/94 |
+| S0-H7 | R-ARM15 | london | h11 | gap | 2.0 | 13.6 | 8.3 | -11.5pp | 9.5pp | 49/59 |
+| S1-H2 | R-NEXIT-FULL | london | vwap_band | 2s | 41.4 | 29.9 | 35.5 | +11.5pp | 9.8pp | 157/164 |
+| S0-H14 | R-NEXIT-EARLY | london | dow | Thu | 1.7 | 13.0 | 8.6 | -11.4pp | 9.8pp | 60/92 |
+| S0-H7 | R-NEXIT-EARLY | london | vwap_band | beyond | 1.5 | 13.0 | 8.6 | -11.4pp | 8.8pp | 66/108 |
+| S0-H11 | R-NEXIT-EARLY | asia | new_hl | False | 63.3 | 74.6 | 70.6 | -11.3pp | 11.0pp | 109/197 |
+| S0-H11 | R-NEXIT-EARLY | asia | new_hl | True | 36.7 | 25.4 | 29.4 | +11.3pp | 11.0pp | 109/197 |
+| S0-H14 | R-NEXIT-FULL | london | dow | Thu | 2.4 | 13.5 | 8.3 | -11.2pp | 7.8pp | 84/96 |
+| S0-H7 | R-ARM15 | london | mtf | against-15M | 4.1 | 15.3 | 10.2 | -11.2pp | 10.8pp | 49/59 |
+| S0-H6 | R-NEXIT-FULL | london | dow | Wed | 10.4 | 21.4 | 16.4 | -11.1pp | 8.3pp | 106/126 |
+| S1-H11 | R-OP2 | london | vwap_signed | toward | 36.9 | 48.0 | 44.2 | -11.1pp | 7.2pp | 187/367 |
+| S1-H11 | R-NEXIT-FULL | london | new_hl | False | 71.0 | 82.0 | 76.4 | -11.0pp | 9.5pp | 176/172 |
+| S1-H11 | R-NEXIT-FULL | london | new_hl | True | 29.0 | 18.0 | 23.6 | +11.0pp | 9.5pp | 176/172 |
+| S0-H1 | R-H1-DELAY3 | london | h11 | node | 0.0 | 10.9 | 6.3 | -10.9pp | 10.7pp | 33/46 |
+| S0-H11 | R-NEXIT-EARLY | london | new_hh | False | 81.8 | 71.1 | 75.5 | +10.7pp | 9.1pp | 137/190 |
+| S0-H11 | R-NEXIT-EARLY | london | new_hh | True | 18.2 | 28.9 | 24.5 | -10.7pp | 9.1pp | 137/190 |
+| S0-H19 | R-NEXIT-EARLY | asia | new_hh | False | 68.0 | 78.8 | 75.4 | -10.7pp | 8.8pp | 122/273 |
+| S0-H19 | R-NEXIT-EARLY | asia | new_hh | True | 32.0 | 21.2 | 24.6 | +10.7pp | 8.8pp | 122/273 |
+| S0-H6 | R-OP2 | asia | quadrant | narrow-loud | 14.5 | 3.8 | 7.8 | +10.7pp | 8.6pp | 62/104 |
+| S1-H11 | R-NEXIT-FULL | dead | h11 | neither | 10.7 | 0.0 | 3.6 | +10.7pp | 7.7pp | 28/55 |
+| S1-H11 | R-NEXIT-FULL | dead | h11 | node | 89.3 | 100.0 | 96.4 | -10.7pp | 7.7pp | 28/55 |
+| S0-H11 | R-NEXIT-SENT | asia | mtf | counter-15M | 16.7 | 6.2 | 10.4 | +10.5pp | 10.2pp | 66/97 |
+| S0-H17 | R-NEXIT-FULL | asia | mtf | pullback | 12.5 | 2.0 | 6.1 | +10.5pp | 10.4pp | 32/50 |
+| S1-H11 | R-OP2 | ny_only | mtf | against-both | 3.9 | 14.4 | 10.7 | -10.4pp | 9.1pp | 76/139 |
+| S1-H11 | R-NEXIT-SENT | asia | mtf | against-15M | 7.8 | 18.1 | 13.9 | -10.3pp | 10.0pp | 64/94 |
+| S0-H11 | R-NEXIT-FULL | overlap | dow | Mon | 0.0 | 10.2 | 5.8 | -10.2pp | 9.4pp | 44/59 |
+| S0-H18 | R-OP2 | london | mtf | against-both | 13.6 | 3.4 | 6.6 | +10.2pp | 7.3pp | 66/146 |
+| S0-H6 | R-SCALP-H6 | london | mtf | pullback | 5.8 | 15.8 | 7.5 | -10.0pp | 9.1pp | 190/38 |
 
 ## Exit efficiency (captured vs available per exit reason per sentence; variants pooled, caveat above; rows n >= 25)
 
 | sentence | exit | n | captured med | available med | left-on-table med | cont 60m med |
 |---|---|---|---|---|---|---|
-| S0-H1 | eod | 292 | 50.95 | 94.5 | 37.0 | 10.8 |
-| S0-H1 | narrative | 1658 | -1.5 | 25.3 | 26.0 | 1.0 |
-| S0-H1 | stop | 1421 | -7.72 | 17.7 | 30.88 | 0.9 |
-| S0-H1 | stop_gap | 62 | -17.75 | 7.45 | 16.6 | 2.1 |
-| S0-H10 | eod | 213 | 58.9 | 113.1 | 39.0 | 5.4 |
-| S0-H10 | narrative | 1359 | -1.6 | 20.0 | 20.0 | 1.6 |
-| S0-H10 | stop | 1612 | -5.68 | 18.8 | 26.15 | 2.34 |
-| S0-H10 | stop_gap | 85 | -5.7 | 6.0 | 12.4 | 1.2 |
-| S0-H11 | eod | 224 | 41.2 | 91.4 | 39.75 | 4.9 |
-| S0-H11 | narrative | 2307 | -2.0 | 27.0 | 26.4 | -2.0 |
-| S0-H11 | stop | 1869 | -7.32 | 24.7 | 29.78 | 1.09 |
-| S0-H11 | stop_gap | 105 | -7.3 | 24.7 | 21.9 | -8.9 |
+| S0-H1 | eod | 308 | 51.1 | 92.5 | 32.1 | 6.8 |
+| S0-H1 | narrative | 1732 | -1.5 | 25.6 | 26.6 | 1.1 |
+| S0-H1 | stop | 1501 | -8.21 | 17.05 | 31.22 | 1.0 |
+| S0-H1 | stop_gap | 68 | -16.7 | 10.25 | 19.55 | 3.05 |
+| S0-H10 | eod | 238 | 61.1 | 112.75 | 38.9 | 3.7 |
+| S0-H10 | narrative | 1537 | -1.9 | 19.1 | 19.7 | 1.1 |
+| S0-H10 | stop | 1828 | -5.58 | 19.7 | 25.78 | 2.17 |
+| S0-H10 | stop_gap | 91 | -5.5 | 7.9 | 12.4 | 1.2 |
+| S0-H11 | eod | 253 | 36.3 | 86.5 | 31.2 | 2.7 |
+| S0-H11 | narrative | 2522 | -2.1 | 26.95 | 26.7 | -2.1 |
+| S0-H11 | stop | 2069 | -7.57 | 25.05 | 30.44 | 0.91 |
+| S0-H11 | stop_gap | 113 | -9.3 | 19.9 | 23.2 | -11.4 |
 | S0-H13 | eod | 32 | 32.0 | 64.05 | 28.4 | 14.95 |
-| S0-H13 | narrative | 72 | 0.8 | 29.0 | 28.4 | 2.8 |
-| S0-H13 | stop | 95 | -7.1 | 20.9 | 26.86 | -7.55 |
-| S0-H14 | eod | 214 | 67.75 | 110.25 | 36.4 | 2.9 |
-| S0-H14 | narrative | 1311 | -1.5 | 20.2 | 20.6 | 0.7 |
-| S0-H14 | stop | 1503 | -5.7 | 19.45 | 25.78 | 0.99 |
-| S0-H14 | stop_gap | 105 | -7.9 | 6.6 | 10.7 | -2.0 |
-| S0-H16 | eod | 388 | -0.8 | 37.7 | 27.9 | -1.9 |
-| S0-H16 | narrative | 154 | -0.1 | 42.1 | 37.6 | 2.5 |
-| S0-H16 | stop | 82 | -5.57 | 38.05 | 33.25 | 3.66 |
-| S0-H17 | eod | 122 | 57.75 | 107.7 | 38.9 | 10.8 |
-| S0-H17 | narrative | 850 | -0.85 | 26.3 | 24.65 | 1.9 |
-| S0-H17 | stop | 672 | -6.05 | 18.0 | 28.64 | 0.49 |
+| S0-H13 | narrative | 73 | 0.8 | 29.0 | 28.4 | 3.7 |
+| S0-H13 | stop | 101 | -4.31 | 23.4 | 26.44 | -8.9 |
+| S0-H14 | eod | 241 | 66.2 | 108.2 | 33.1 | 2.9 |
+| S0-H14 | narrative | 1503 | -1.7 | 20.0 | 20.0 | 0.4 |
+| S0-H14 | stop | 1734 | -5.68 | 19.3 | 25.08 | 0.71 |
+| S0-H14 | stop_gap | 115 | -6.8 | 8.5 | 11.2 | -1.8 |
+| S0-H16 | eod | 437 | 1.9 | 39.9 | 25.7 | 0.0 |
+| S0-H16 | narrative | 166 | -0.3 | 42.4 | 38.35 | 3.1 |
+| S0-H16 | stop | 88 | -5.02 | 39.8 | 31.6 | 3.66 |
+| S0-H17 | eod | 132 | 55.0 | 102.6 | 36.4 | 4.4 |
+| S0-H17 | narrative | 875 | -0.8 | 26.4 | 24.8 | 2.0 |
+| S0-H17 | stop | 703 | -6.13 | 18.0 | 28.06 | 0.3 |
 | S0-H17 | stop_gap | 36 | -11.05 | 4.4 | 14.95 | 1.2 |
-| S0-H18 | eod | 152 | 54.0 | 95.1 | 39.3 | 3.2 |
-| S0-H18 | narrative | 944 | -3.3 | 30.1 | 30.2 | -0.8 |
-| S0-H18 | stop | 773 | -8.94 | 22.6 | 30.69 | -0.86 |
-| S0-H18 | stop_gap | 37 | -12.2 | 29.9 | 27.9 | -8.9 |
-| S0-H19 | eod | 176 | 42.55 | 110.8 | 39.35 | -4.9 |
-| S0-H19 | narrative | 3298 | -1.5 | 28.1 | 28.7 | 0.2 |
-| S0-H19 | stop | 1437 | -6.49 | 22.0 | 29.05 | -0.8 |
-| S0-H19 | stop_gap | 73 | -6.2 | 17.2 | 33.4 | 2.0 |
-| S0-H2 | eod | 233 | 35.4 | 73.7 | 33.1 | 6.8 |
-| S0-H2 | narrative | 5536 | -1.4 | 26.4 | 27.3 | -0.6 |
-| S0-H2 | stop | 2166 | -6.79 | 22.2 | 27.93 | 0.76 |
-| S0-H2 | stop_gap | 134 | -4.85 | 18.7 | 21.95 | -0.05 |
-| S0-H20 | eod | 140 | 56.2 | 88.1 | 35.3 | 3.9 |
-| S0-H20 | narrative | 673 | -3.2 | 34.8 | 35.1 | -0.1 |
-| S0-H20 | stop | 625 | -11.29 | 27.5 | 40.14 | 4.54 |
-| S0-H20 | stop_gap | 48 | -11.75 | 34.65 | 39.1 | -3.55 |
-| S0-H3 | narrative | 218 | -0.8 | 18.9 | 19.6 | -2.35 |
-| S0-H3 | stop | 206 | -11.95 | 12.05 | 26.01 | 1.89 |
+| S0-H18 | eod | 170 | 50.55 | 87.6 | 31.1 | 0.0 |
+| S0-H18 | narrative | 1066 | -3.3 | 30.05 | 31.0 | -0.6 |
+| S0-H18 | stop | 856 | -8.89 | 24.7 | 30.98 | -0.49 |
+| S0-H18 | stop_gap | 42 | -11.8 | 28.35 | 27.45 | -15.5 |
+| S0-H19 | eod | 196 | 44.95 | 110.0 | 35.0 | -7.6 |
+| S0-H19 | narrative | 3657 | -1.5 | 28.5 | 29.0 | 0.1 |
+| S0-H19 | stop | 1592 | -6.87 | 22.4 | 29.62 | -0.87 |
+| S0-H19 | stop_gap | 81 | -6.7 | 16.2 | 32.5 | 2.0 |
+| S0-H2 | eod | 252 | 35.15 | 73.7 | 32.15 | 5.85 |
+| S0-H2 | narrative | 6046 | -1.5 | 27.05 | 27.9 | -0.35 |
+| S0-H2 | stop | 2349 | -6.98 | 22.4 | 28.21 | 0.91 |
+| S0-H2 | stop_gap | 144 | -4.7 | 22.65 | 22.7 | -0.05 |
+| S0-H20 | eod | 162 | 50.15 | 85.9 | 31.1 | -0.3 |
+| S0-H20 | narrative | 732 | -3.3 | 35.1 | 36.0 | 3.0 |
+| S0-H20 | stop | 691 | -12.5 | 27.0 | 40.72 | 4.54 |
+| S0-H20 | stop_gap | 52 | -11.75 | 34.65 | 39.1 | -3.55 |
+| S0-H3 | narrative | 231 | -0.8 | 18.2 | 19.1 | -3.4 |
+| S0-H3 | stop | 226 | -12.36 | 7.65 | 25.13 | 2.08 |
 | S0-H4 | narrative | 50 | -0.95 | 34.4 | 25.1 | -0.75 |
 | S0-H4 | stop | 66 | -3.41 | 35.86 | 26.57 | 5.17 |
-| S0-H6 | eod | 221 | 28.1 | 71.8 | 25.7 | -1.8 |
-| S0-H6 | narrative | 1038 | -1.8 | 32.8 | 32.6 | -3.4 |
-| S0-H6 | stop | 1384 | -14.14 | 17.41 | 34.34 | -8.06 |
-| S0-H6 | stop_gap | 53 | 5.5 | 25.5 | 25.3 | -15.1 |
-| S0-H6 | target | 675 | 14.21 | 49.6 | 34.31 | -6.37 |
-| S0-H7 | eod | 233 | 25.1 | 62.9 | 33.0 | 3.7 |
-| S0-H7 | narrative | 1062 | -2.4 | 26.9 | 28.9 | -1.7 |
-| S0-H7 | stop | 914 | -6.32 | 15.2 | 29.84 | -3.05 |
-| S0-H9 | eod | 138 | 62.9 | 131.5 | 37.0 | 11.05 |
-| S0-H9 | narrative | 725 | -1.9 | 20.6 | 23.4 | -1.7 |
-| S0-H9 | stop | 761 | -7.29 | 16.4 | 27.48 | 2.91 |
-| S0-H9 | stop_gap | 42 | -4.7 | 14.2 | 13.7 | -6.0 |
-| S1-H1 | narrative | 123 | 0.1 | 27.5 | 25.6 | 5.7 |
-| S1-H1 | stop | 127 | -7.82 | 14.0 | 37.52 | 2.56 |
-| S1-H11 | eod | 226 | 26.9 | 62.85 | 30.7 | -7.6 |
-| S1-H11 | narrative | 2331 | -0.9 | 27.8 | 27.0 | 3.5 |
-| S1-H11 | stop | 2104 | -7.33 | 23.1 | 28.53 | 0.09 |
-| S1-H11 | stop_gap | 137 | -7.6 | 20.5 | 23.1 | -2.0 |
-| S1-H2 | eod | 207 | 48.8 | 91.5 | 35.8 | 7.5 |
-| S1-H2 | narrative | 4278 | -1.35 | 26.5 | 26.6 | -0.85 |
-| S1-H2 | stop | 1862 | -7.11 | 22.2 | 28.2 | 1.04 |
-| S1-H2 | stop_gap | 115 | -6.1 | 16.4 | 23.1 | -0.9 |
-| S1-H9 | eod | 47 | 154.5 | 171.9 | 49.8 | 3.7 |
-| S1-H9 | narrative | 328 | -0.55 | 26.35 | 28.1 | -1.15 |
-| S1-H9 | stop | 260 | -13.59 | 11.05 | 28.09 | -0.47 |
+| S0-H6 | eod | 249 | 31.2 | 79.3 | 28.8 | -1.8 |
+| S0-H6 | narrative | 1126 | -1.7 | 33.25 | 33.7 | -3.7 |
+| S0-H6 | stop | 1526 | -13.87 | 19.45 | 34.73 | -7.78 |
+| S0-H6 | stop_gap | 62 | 8.95 | 32.1 | 26.6 | -12.95 |
+| S0-H6 | target | 751 | 14.0 | 50.2 | 35.11 | -6.74 |
+| S0-H7 | eod | 250 | 25.1 | 62.9 | 31.15 | 2.3 |
+| S0-H7 | narrative | 1143 | -2.3 | 26.5 | 28.3 | -2.0 |
+| S0-H7 | stop | 1010 | -6.34 | 15.5 | 30.48 | -1.64 |
+| S0-H9 | eod | 153 | 62.9 | 122.4 | 35.3 | 5.4 |
+| S0-H9 | narrative | 869 | -2.2 | 20.9 | 22.7 | -1.4 |
+| S0-H9 | stop | 897 | -7.44 | 16.1 | 28.17 | 2.91 |
+| S0-H9 | stop_gap | 47 | -4.5 | 6.6 | 13.7 | -8.0 |
+| S1-H1 | narrative | 126 | 0.25 | 29.0 | 27.5 | 6.35 |
+| S1-H1 | stop | 128 | -7.69 | 14.45 | 37.59 | 3.91 |
+| S1-H11 | eod | 241 | 38.0 | 67.8 | 30.2 | -7.8 |
+| S1-H11 | narrative | 2565 | -0.9 | 28.0 | 26.9 | 3.0 |
+| S1-H11 | stop | 2391 | -7.15 | 22.8 | 28.2 | 0.33 |
+| S1-H11 | stop_gap | 148 | -7.7 | 20.85 | 23.25 | -2.45 |
+| S1-H2 | eod | 223 | 48.8 | 91.5 | 37.0 | 7.5 |
+| S1-H2 | narrative | 4684 | -1.4 | 26.9 | 27.4 | -0.6 |
+| S1-H2 | stop | 2024 | -7.44 | 22.05 | 28.3 | 1.08 |
+| S1-H2 | stop_gap | 125 | -6.0 | 17.0 | 26.3 | -0.9 |
+| S1-H9 | eod | 53 | 140.7 | 171.9 | 49.8 | 3.7 |
+| S1-H9 | narrative | 373 | -0.7 | 28.0 | 27.8 | -0.6 |
+| S1-H9 | stop | 294 | -15.31 | 11.05 | 28.94 | 2.23 |
 
 ## MAE of eventual winners (R-NOTRAIL only — the unmanaged full-hold path; xATR at entry; stop-floor DESIGN INPUT, not a stop)
 
 | sentence | n | p50 | p75 | p90 |
 |---|---|---|---|---|
-| S0-H1 | 53 | 0.754 | 1.393 | 1.829 |
-| S0-H10 | 55 | 0.781 | 1.47 | 1.96 |
-| S0-H11 | 52 | 0.903 | 1.366 | 1.965 |
+| S0-H1 | 56 | 0.78 | 1.424 | 1.828 |
+| S0-H10 | 64 | 0.875 | 1.615 | 1.943 |
+| S0-H11 | 54 | 0.873 | 1.349 | 1.963 |
 | S0-H13 | °9 | 1.362 | 1.856 | 2.046 |
-| S0-H14 | 57 | 0.83 | 1.672 | 2.064 |
-| S0-H16 | 43 | 0.195 | 0.312 | 0.437 |
-| S0-H17 | 44 | 0.746 | 1.313 | 1.499 |
-| S0-H18 | 42 | 0.843 | 1.232 | 1.928 |
-| S0-H19 | 47 | 0.99 | 1.538 | 2.288 |
-| S0-H2 | 62 | 1.212 | 1.541 | 1.96 |
-| S0-H20 | 43 | 0.711 | 1.369 | 1.769 |
+| S0-H14 | 66 | 0.851 | 1.664 | 2.071 |
+| S0-H16 | 49 | 0.219 | 0.313 | 0.45 |
+| S0-H17 | 46 | 0.746 | 1.314 | 1.506 |
+| S0-H18 | 46 | 0.75 | 1.209 | 1.845 |
+| S0-H19 | 53 | 0.977 | 1.543 | 2.307 |
+| S0-H2 | 67 | 1.203 | 1.574 | 1.961 |
+| S0-H20 | 46 | 0.734 | 1.379 | 1.781 |
 | S0-H3 | °7 | 1.119 | 1.671 | 1.896 |
 | S0-H4 | °5 | 1.823 | 1.995 | 2.285 |
 | S0-H5 | °1 | 0.313 | 0.313 | 0.313 |
-| S0-H6 | 56 | 1.054 | 1.54 | 1.905 |
-| S0-H7 | 51 | 1.105 | 1.729 | 1.97 |
-| S0-H9 | 48 | 0.762 | 1.083 | 1.555 |
-| S1-H1 | °10 | 0.904 | 1.515 | 1.586 |
-| S1-H11 | 44 | 0.951 | 1.824 | 2.319 |
-| S1-H2 | 61 | 1.093 | 1.531 | 1.826 |
-| S1-H9 | °23 | 0.92 | 1.317 | 1.783 |
+| S0-H6 | 62 | 1.054 | 1.558 | 1.913 |
+| S0-H7 | 55 | 1.105 | 1.742 | 1.984 |
+| S0-H9 | 55 | 0.754 | 1.119 | 1.731 |
+| S1-H1 | °11 | 1.001 | 1.522 | 2.128 |
+| S1-H11 | 48 | 1.007 | 1.824 | 2.343 |
+| S1-H2 | 66 | 1.09 | 1.541 | 1.828 |
+| S1-H9 | 25 | 0.902 | 1.241 | 1.731 |
 
-## WATCH list (bright but sub-measurable: |split| >= 10pp, n >= 12, failing measurability; top 20 of 3082; n-to-measurable = rows still needed)
+## WATCH list (bright but sub-measurable: |split| >= 10pp, n >= 12, failing measurability; top 20 of 2999; n-to-measurable = rows still needed)
 
 | sentence | variant | session | feature | value | split | n w/l | n-to-measurable |
 |---|---|---|---|---|---|---|---|
-| S0-H14 | R-BE | dead | dow | Sun | +100.0pp | 1/23 | 9 |
-| S0-H9 | R-BE | dead | quadrant | wide-quiet | +100.0pp | 1/11 | 13 |
-| S0-H11 | R-BE | dead | mtf | with-15M-flat-1M | +93.8pp | 1/16 | 9 |
-| S0-H9 | R-BE | dead | mtf | against-15M | +90.9pp | 1/11 | 13 |
-| S0-H19 | R-BE | dead | new_hh | False | -87.5pp | 3/16 | 7 |
-| S0-H19 | R-BE | dead | new_hh | True | +87.5pp | 3/16 | 7 |
-| S1-H9 | R-BE | ny_only | dow | Thu | +85.7pp | 2/21 | 8 |
-| S0-H3 | R-BE | asia | h11 | gap | +84.6pp | 1/26 | 9 |
-| S0-H7 | R-NEXIT-EARLY | dead | dow | Wed | +83.3pp | 2/12 | 11 |
-| S0-H9 | R-BE | dead | dow | Wed | +81.8pp | 1/11 | 13 |
-| S0-H3 | R-BE | asia | mtf | against-15M | +80.8pp | 1/26 | 9 |
-| S0-H14 | R-BE | dead | retest_level | False | -78.3pp | 1/23 | 9 |
-| S0-H14 | R-BE | dead | retest_level | True | +78.3pp | 1/23 | 9 |
-| S0-H19 | R-BE | overlap | vwap_band | 1s | -77.8pp | 6/9 | 10 |
-| S1-H9 | R-BE | ny_only | mtf | against-15M | +76.2pp | 2/21 | 8 |
-| S1-H9 | R-BE | ny_only | retest_level | False | -76.2pp | 2/21 | 8 |
-| S1-H9 | R-BE | ny_only | retest_level | True | +76.2pp | 2/21 | 8 |
-| S0-H20 | R-BE | asia | dow | Fri | +75.9pp | 1/29 | 9 |
-| S0-H20 | R-BE | asia | mtf | with-both | +75.9pp | 1/29 | 9 |
-| S0-H9 | R-BE | asia | new_hl | False | -75.8pp | 3/33 | 7 |
+| S0-H13 | R-OP2 | london | new_ll | False | -100.0pp | 1/12 | 12 |
+| S0-H13 | R-OP2 | london | new_ll | True | +100.0pp | 1/12 | 12 |
+| S0-H14 | R-BE | dead | dow | Sun | +100.0pp | 1/24 | 9 |
+| S0-H9 | R-BE | dead | quadrant | wide-quiet | +100.0pp | 1/13 | 11 |
+| S0-H11 | R-BE | dead | mtf | with-15M-flat-1M | +94.4pp | 2/18 | 8 |
+| S1-H9 | R-BE | ny_only | dow | Thu | +87.0pp | 3/23 | 7 |
+| S0-H3 | R-BE | asia | h11 | gap | +86.2pp | 1/29 | 9 |
+| S0-H7 | R-NEXIT-EARLY | dead | dow | Wed | +84.6pp | 2/13 | 10 |
+| S0-H9 | R-BE | dead | mtf | against-15M | +84.6pp | 1/13 | 11 |
+| S0-H13 | R-OP2 | london | mtf | counter-15M | +83.3pp | 1/12 | 12 |
+| S0-H3 | R-BE | asia | mtf | against-15M | +79.3pp | 1/29 | 9 |
+| S0-H14 | R-BE | dead | retest_level | False | -79.2pp | 1/24 | 9 |
+| S0-H14 | R-BE | dead | retest_level | True | +79.2pp | 1/24 | 9 |
+| S0-H9 | R-BE | dead | dow | Wed | +76.9pp | 1/13 | 11 |
+| S0-H9 | R-BE | dead | new_hl | False | -76.9pp | 1/13 | 11 |
+| S0-H9 | R-BE | dead | new_hl | True | +76.9pp | 1/13 | 11 |
+| S0-H20 | R-BE | asia | dow | Fri | +76.7pp | 1/30 | 9 |
+| S0-H3 | R-BE | asia | new_lh | False | -75.9pp | 1/29 | 9 |
+| S0-H3 | R-BE | asia | new_lh | True | +75.9pp | 1/29 | 9 |
+| S0-H13 | R-OP2 | london | vwap_band | at | +75.0pp | 1/12 | 12 |

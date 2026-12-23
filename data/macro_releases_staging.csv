@@ -1707,18 +1707,20 @@ utc_time,currency,impact,name,forecast,previous
 2026-12-22T15:00:00Z,USD,Low,Richmond Manufacturing Index,4,3
 2026-12-22T21:30:00Z,USD,Low,API Weekly Statistical Bulletin,,
 2026-12-22T23:50:00Z,JPY,Low,Monetary Policy Meeting Minutes,,
+2026-12-23T07:00:00Z,EUR,Low,German Import Prices m/m,-0.4%,1.8%
+2026-12-23T07:02:00Z,CNY,Low,Foreign Direct Investment ytd/y,,-2.4%
 2026-12-23T09:00:00Z,CHF,Low,UBS Economic Expectations,,2.3
 2026-12-23T13:30:00Z,CAD,High,GDP m/m,0.2%,-0.3%
 2026-12-23T13:30:00Z,USD,Low,Core Durable Goods Orders m/m,0.4%,0.5%
 2026-12-23T13:30:00Z,USD,High,Core PCE Price Index m/m,0.2%,0.3%
-2026-12-23T13:30:00Z,USD,Low,Durable Goods Orders m/m,-0.5%,0.2%
+2026-12-23T13:30:00Z,USD,Low,Durable Goods Orders m/m,-0.7%,0.2%
 2026-12-23T13:30:00Z,USD,Medium,Final GDP Price Index q/q,1.9%,1.9%
 2026-12-23T13:30:00Z,USD,High,Final GDP q/q,4.3%,4.3%
 2026-12-23T13:30:00Z,USD,Low,Personal Income m/m,0.3%,0.7%
 2026-12-23T13:30:00Z,USD,Low,Personal Spending m/m,0.3%,0.3%
 2026-12-23T15:00:00Z,USD,Low,New Home Sales,655K,701K
-2026-12-23T15:30:00Z,USD,Low,Crude Oil Inventories,,-2.1M
-2026-12-23T17:00:00Z,USD,Low,Natural Gas Storage,,-55B
+2026-12-23T15:30:00Z,USD,Low,Crude Oil Inventories,-0.9M,-2.1M
+2026-12-23T17:00:00Z,USD,Low,Natural Gas Storage,-100B,-55B
 2026-12-23T18:30:00Z,CAD,Low,BOC Summary of Deliberations,,
 2026-12-23T23:50:00Z,JPY,Low,SPPI y/y,4.0%,4.2%
 2026-12-24T01:05:00Z,JPY,High,BOJ Gov Ueda Speaks,,

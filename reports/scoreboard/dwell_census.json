@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL organ #5 \u2014 dwell-time vocabulary; consumers price their own fields; never validation",
-  "engine_commit": "fdbdaa0a803450337d8b1d06d87894e8d331354e",
+  "engine_commit": "c03f4995186acf02f16f644965029e37e9ff936f",
   "results": [
     {
       "instrument": "uk100fut",
@@ -16,13 +16,13 @@
           "in_band_bar_share": 0.182
         },
         "session-extreme|forward": {
-          "episodes": 4492,
+          "episodes": 4961,
           "dwell_median": 2.0,
           "dwell_p75": 5.0,
           "dwell_p90": 10.0,
           "dwell_max": 108,
-          "bars_in_band": 20833,
-          "in_band_bar_share": 0.1957
+          "bars_in_band": 22695,
+          "in_band_bar_share": 0.1892
         },
         "h11-node|backtest": {
           "episodes": 241,
@@ -34,21 +34,26 @@
           "in_band_bar_share": 0.0969
         },
         "h11-node|forward": {
-          "episodes": 1925,
+          "episodes": 2105,
           "dwell_median": 2.0,
-          "dwell_p75": 5.0,
+          "dwell_p75": 6.0,
           "dwell_p90": 13.0,
           "dwell_max": 244,
-          "bars_in_band": 11952,
-          "in_band_bar_share": 0.1123
+          "bars_in_band": 13291,
+          "in_band_bar_share": 0.1108
         },
         "v3-zone-1d|backtest": {
           "episodes": 0,
           "in_band_bar_share": 0.0
         },
         "v3-zone-1d|forward": {
-          "episodes": 0,
-          "in_band_bar_share": 0.0
+          "episodes": 17,
+          "dwell_median": 6.0,
+          "dwell_p75": 18.0,
+          "dwell_p90": 625.4,
+          "dwell_max": 1360,
+          "bars_in_band": 2916,
+          "in_band_bar_share": 0.0243
         },
         "v3-zone-4h|backtest": {
           "episodes": 13,
@@ -60,13 +65,13 @@
           "in_band_bar_share": 0.0359
         },
         "v3-zone-4h|forward": {
-          "episodes": 29,
+          "episodes": 78,
           "dwell_median": 5.0,
-          "dwell_p75": 29.0,
-          "dwell_p90": 68.8,
+          "dwell_p75": 16.5,
+          "dwell_p90": 63.9,
           "dwell_max": 482,
-          "bars_in_band": 1106,
-          "in_band_bar_share": 0.0104
+          "bars_in_band": 1942,
+          "in_band_bar_share": 0.0162
         }
       }
     },
@@ -84,13 +89,13 @@
           "in_band_bar_share": 0.1746
         },
         "session-extreme|forward": {
-          "episodes": 4526,
+          "episodes": 5061,
           "dwell_median": 2.0,
           "dwell_p75": 5.0,
           "dwell_p90": 10.0,
           "dwell_max": 119,
-          "bars_in_band": 20663,
-          "in_band_bar_share": 0.1942
+          "bars_in_band": 22922,
+          "in_band_bar_share": 0.1915
         },
         "h11-node|backtest": {
           "episodes": 348,
@@ -102,13 +107,13 @@
           "in_band_bar_share": 0.085
         },
         "h11-node|forward": {
-          "episodes": 2659,
+          "episodes": 3031,
           "dwell_median": 2.0,
           "dwell_p75": 4.0,
           "dwell_p90": 9.0,
           "dwell_max": 428,
-          "bars_in_band": 12608,
-          "in_band_bar_share": 0.1185
+          "bars_in_band": 13915,
+          "in_band_bar_share": 0.1162
         },
         "v3-zone-1d|backtest": {
           "episodes": 0,
@@ -129,7 +134,7 @@
           "dwell_p90": 85.8,
           "dwell_max": 456,
           "bars_in_band": 5231,
-          "in_band_bar_share": 0.0492
+          "in_band_bar_share": 0.0437
         }
       }
     },
@@ -147,13 +152,13 @@
           "in_band_bar_share": 0.1912
         },
         "session-extreme|forward": {
-          "episodes": 4192,
+          "episodes": 4737,
           "dwell_median": 2.0,
           "dwell_p75": 5.0,
           "dwell_p90": 9.0,
           "dwell_max": 118,
-          "bars_in_band": 17503,
-          "in_band_bar_share": 0.1598
+          "bars_in_band": 19781,
+          "in_band_bar_share": 0.1605
         },
         "h11-node|backtest": {
           "episodes": 266,
@@ -165,13 +170,13 @@
           "in_band_bar_share": 0.034
         },
         "h11-node|forward": {
-          "episodes": 2974,
+          "episodes": 3593,
           "dwell_median": 1.0,
           "dwell_p75": 3.0,
           "dwell_p90": 5.0,
           "dwell_max": 114,
-          "bars_in_band": 8647,
-          "in_band_bar_share": 0.0789
+          "bars_in_band": 10190,
+          "in_band_bar_share": 0.0827
         },
         "v3-zone-1d|backtest": {
           "episodes": 0,
@@ -191,13 +196,13 @@
           "in_band_bar_share": 0.0787
         },
         "v3-zone-4h|forward": {
-          "episodes": 72,
+          "episodes": 76,
           "dwell_median": 4.0,
           "dwell_p75": 14.2,
-          "dwell_p90": 59.0,
+          "dwell_p90": 55.0,
           "dwell_max": 610,
-          "bars_in_band": 2192,
-          "in_band_bar_share": 0.02
+          "bars_in_band": 2254,
+          "in_band_bar_share": 0.0183
         }
       }
     },
@@ -215,13 +220,13 @@
           "in_band_bar_share": 0.1657
         },
         "session-extreme|forward": {
-          "episodes": 4591,
+          "episodes": 5073,
           "dwell_median": 2.0,
           "dwell_p75": 5.0,
           "dwell_p90": 10.0,
           "dwell_max": 116,
-          "bars_in_band": 20815,
-          "in_band_bar_share": 0.1901
+          "bars_in_band": 23045,
+          "in_band_bar_share": 0.187
         },
         "h11-node|backtest": {
           "episodes": 592,
@@ -233,13 +238,13 @@
           "in_band_bar_share": 0.0873
         },
         "h11-node|forward": {
-          "episodes": 3812,
+          "episodes": 4302,
           "dwell_median": 1.0,
           "dwell_p75": 3.0,
           "dwell_p90": 5.0,
           "dwell_max": 160,
-          "bars_in_band": 11621,
-          "in_band_bar_share": 0.1061
+          "bars_in_band": 13338,
+          "in_band_bar_share": 0.1082
         },
         "v3-zone-1d|backtest": {
           "episodes": 0,
@@ -265,7 +270,7 @@
           "dwell_p90": 53.2,
           "dwell_max": 753,
           "bars_in_band": 4823,
-          "in_band_bar_share": 0.044
+          "in_band_bar_share": 0.0391
         }
       }
     }

@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `fdbdaa0a8` — OBSERVATIONAL ORGAN (register 123; prereg_stress_organ). CONDITIONING DIMENSION ONLY — no sizing machinery (parked, register 125). PRICES ONLY from the register-40-parked feeds (the park concerned volume semantics — untouched, stated). State per UTC day: alarms = {rvol pctile >= 0.8, |corr| pctile >= 0.8, safe-haven co-fire} (both bars FLAGGED); stressed >= 2, mixed = 1, calm = 0; uncovered days excluded, never calm. Origin: the practitioner's stacking claim (uncorrelated alarms co-firing = regime shift), recorded. The matrix's stress dimension reads day_state(); the scalp split below wears a day-state permutation luck budget. MINT-ON-LIFT ONLY.
+Engine `c03f49951` — OBSERVATIONAL ORGAN (register 123; prereg_stress_organ). CONDITIONING DIMENSION ONLY — no sizing machinery (parked, register 125). PRICES ONLY from the register-40-parked feeds (the park concerned volume semantics — untouched, stated). State per UTC day: alarms = {rvol pctile >= 0.8, |corr| pctile >= 0.8, safe-haven co-fire} (both bars FLAGGED); stressed >= 2, mixed = 1, calm = 0; uncovered days excluded, never calm. Origin: the practitioner's stacking claim (uncorrelated alarms co-firing = regime shift), recorded. The matrix's stress dimension reads day_state(); the scalp split below wears a day-state permutation luck budget. MINT-ON-LIFT ONLY.
 
 State days: {'calm': 272, 'mixed': 229, 'stressed': 53} (of 554 covered).
 
@@ -31,18 +31,18 @@ State days: {'calm': 272, 'mixed': 229, 'stressed': 53} (of 554 covered).
 | leg | arm | window | calm n(d)/med | mixed n(d)/med | stressed n(d)/med | gap (best) | null p95 | clears |
 |---|---|---|---|---|---|---|---|---|
 | ger40fut | R-SCALP-H6 | backtest | 6(6)/+11.98 | 14(14)/+13.18 | 5(5)/+17.08 | — | 5.73 | no |
-| ger40fut | R-SCALP-H6 | forward | 222(222)/+12.00 | 163(163)/+11.16 | 17(17)/+14.00 | +2.84 (stressed) | 7.27 | no |
+| ger40fut | R-SCALP-H6 | forward | 237(237)/+12.11 | 189(189)/+11.30 | 20(20)/+13.96 | +2.66 (stressed) | 6.07 | no |
 | ger40fut | R-SCALP-H6-REF | backtest | 5(5)/+10.45 | 15(15)/+17.17 | 4(4)/+16.16 | — | 7.24 | no |
-| ger40fut | R-SCALP-H6-REF | forward | 222(222)/+11.35 | 158(158)/+11.11 | 16(16)/+13.61 | +2.50 (stressed) | 6.76 | no |
+| ger40fut | R-SCALP-H6-REF | forward | 237(237)/+11.39 | 182(182)/+11.72 | 19(19)/+13.62 | +2.23 (stressed) | 5.56 | no |
 | nas100fut | R-SCALP-H6 | backtest | 4(4)/-54.21 | 14(14)/+32.70 | 3(3)/+50.38 | — | 2.25 | no |
-| nas100fut | R-SCALP-H6 | forward | 199(199)/+18.75 | 135(135)/+18.87 | 17(17)/+16.51 | +2.36 (mixed) | 19.47 | no |
+| nas100fut | R-SCALP-H6 | forward | 216(216)/+19.39 | 149(149)/+20.19 | 18(18)/+16.51 | +3.68 (mixed) | 12.65 | no |
 | nas100fut | R-SCALP-H6-REF | backtest | 5(5)/+23.08 | 10(10)/+23.27 | 3(3)/+50.38 | — | — | no |
-| nas100fut | R-SCALP-H6-REF | forward | 196(196)/+18.97 | 135(135)/+18.87 | 16(16)/+16.07 | +2.90 (calm) | 15.5 | no |
+| nas100fut | R-SCALP-H6-REF | forward | 212(212)/+19.72 | 150(150)/+20.86 | 17(17)/+16.31 | +4.55 (mixed) | 17.08 | no |
 | uk100fut | R-SCALP-H6 | backtest | 10(10)/+4.99 | 27(27)/+4.09 | 8(8)/+6.49 | +0.90 (calm) | 3.0 | no |
-| uk100fut | R-SCALP-H6 | forward | 205(205)/+3.84 | 156(156)/+3.50 | 14(14)/+3.29 | +0.55 (calm) | 2.04 | no |
+| uk100fut | R-SCALP-H6 | forward | 218(218)/+3.84 | 180(180)/+3.65 | 17(17)/+2.99 | +0.85 (calm) | 1.31 | no |
 | uk100fut | R-SCALP-H6-REF | backtest | 10(10)/+4.85 | 26(26)/+4.32 | 7(7)/+6.67 | +0.53 (calm) | 2.31 | no |
-| uk100fut | R-SCALP-H6-REF | forward | 201(201)/+3.61 | 153(153)/+3.65 | 16(16)/+3.77 | +0.16 (stressed) | 2.35 | no |
+| uk100fut | R-SCALP-H6-REF | forward | 213(213)/+3.61 | 174(174)/+3.85 | 19(19)/+3.59 | +0.26 (mixed) | 1.65 | no |
 | us30fut | R-SCALP-H6 | backtest | 9(9)/-61.80 | 13(13)/+30.15 | 8(8)/+36.88 | — | 93.7 | no |
-| us30fut | R-SCALP-H6 | forward | 230(230)/+20.70 | 170(170)/+24.79 | 9(9)/+21.12 | +4.09 (mixed) | 15.04 | no |
+| us30fut | R-SCALP-H6 | forward | 242(242)/+21.34 | 198(198)/+25.52 | 15(15)/+28.65 | +7.31 (stressed) | 12.09 | no |
 | us30fut | R-SCALP-H6-REF | backtest | 11(11)/+11.42 | 14(14)/+17.82 | 8(8)/+34.78 | +6.40 (mixed) | 42.57 | no |
-| us30fut | R-SCALP-H6-REF | forward | 228(228)/+20.77 | 164(164)/+24.56 | 9(9)/+21.12 | +3.79 (mixed) | 13.52 | no |
+| us30fut | R-SCALP-H6-REF | forward | 241(241)/+21.57 | 191(191)/+25.00 | 14(14)/+27.15 | +5.58 (stressed) | 11.21 | no |
