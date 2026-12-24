@@ -540,23 +540,36 @@ _SLOT_TAGS = ("open15", "open30", "close15", "close30")
 # register 154 (operator ruling 2026-12-22, rule 1): an emission counts
 # toward a >= 6 clock only when the artifact's inputs contain tape
 # absent from its last COUNTED emission; same-tape re-runs do not count.
-# The tape stamp is the last day the journal an artifact read holds.
+# register 156 (operator ruling 2026-12-23, item 1): THE TAPE STAMP IS A
+# HASH OF THE SESSION DATES PRESENT IN THE INPUTS — the distinct UTC
+# open dates of the journal rows a forward reader may read (ex-lockbox,
+# outside any unspent sealed window) — not the journal's last open day.
+# The last-open-day key missed tape that arrives INSIDE the span: the
+# spend of 2026-12 put Dec 1-14 into every reader's inputs while the
+# last open day stayed 2026-12-18. A stamp reads "<sha12>:<n dates>".
 # Two families, because five artifacts read the PREVIOUS campaign's
 # journal until the campaign was reordered (register 154, rule 2):
 #   current — everything that read the campaign's own journal;
 #   lagged  — vol regime, vol pause, open pause, vol floor, stress organ.
 # From the reorder on the two stamps are the same by construction
 # (journal_io asserts every reader saw the final journal).
-# Emissions before stamps were recorded, from the committed artifacts
-# (journal last open day; each lagged copy's journal row count):
+# Emissions before the stamp existed are re-derived from the journal on
+# disk: (last open day the family's journal held, sealed windows already
+# spent on that day). None = STALE-JOURNAL, uncounted.
 TAPE_BACKFILL = {
     # lagged copies read the 2026-11-09 journal: STALE-JOURNAL, uncounted
-    "2026-11-17": {"current": "2026-11-13", "lagged": None},
+    "2026-11-17": {"current": ("2026-11-13", ("2026-09",)), "lagged": None},
     # lagged copies read the 2026-11-17 journal (tape through 11-13)
-    "2026-12-20": {"current": "2026-12-18", "lagged": "2026-11-13"},
+    "2026-12-20": {"current": ("2026-12-18", ("2026-09",)),
+                   "lagged": ("2026-11-13", ("2026-09",))},
     # a same-tape re-run for the current family; the lagged copies' first
-    # read of the December tape
-    "2026-12-22": {"current": "2026-12-18", "lagged": "2026-12-18"},
+    # read of the December tape (Dec 1-14 still sealed)
+    "2026-12-22": {"current": ("2026-12-18", ("2026-09",)),
+                   "lagged": ("2026-12-18", ("2026-09",))},
+    # the post-spend emission: the same last open day, ten more session
+    # dates in the inputs — it COUNTS (operator ruling 2026-12-23)
+    "2026-12-23": {"current": ("2026-12-18", ("2026-09", "2026-12")),
+                   "lagged": ("2026-12-18", ("2026-09", "2026-12"))},
 }
 LAGGED_SOURCES = ("vol", "stress")     # INSIGHTS key sources in the
 #                                        lagged family
@@ -567,50 +580,104 @@ def clock_family(key):
             else "current")
 
 
-def tape_of(line, family):
-    """An emission's tape stamp for a family (None = not countable)."""
-    t = line.get("tape") or TAPE_BACKFILL.get(line.get("date"))
-    return (t or {}).get(family)
+def sessions_stamp(dates):
+    """The tape stamp of a set of session dates: '<sha12>:<n>'."""
+    import hashlib
+    ds = sorted(set(dates))
+    return (hashlib.sha256("\n".join(ds).encode()).hexdigest()[:12]
+            + f":{len(ds)}")
 
 
-def emission_clock(ledger, family, since=None):
-    """Rule 1. Walk the emissions from `since` (default: the register-140
-    re-basing) in date order; one counts when its tape stamp is later
-    than the last counted emission's. -> [{date, tape, counted, why}]"""
+def input_dates(journal_dates, through=None, spent=None):
+    """The session dates a forward reader's inputs hold: the journal's
+    ex-lockbox open dates, up to `through`, outside every sealed window
+    not in `spent` (default: the ledger in force today)."""
+    import pandas as pd
+    from engine import store_loader as sl
+    spent = sl.SPENT_SEALED if spent is None else tuple(spent)
+    out = set()
+    for d in journal_dates:
+        if through is not None and d > through:
+            continue
+        t = pd.Timestamp(d, tz="UTC")
+        if (t >= sl.SEALED_SCHEDULE_START and t.month in sl.SEALED_MONTHS
+                and t.day <= sl.SEALED_DAYS and d[:7] not in spent):
+            continue
+        out.add(d)
+    return out
+
+
+_JOURNAL_DATES = None
+
+
+def journal_dates():
+    """Distinct ex-lockbox UTC open dates in the journal on disk."""
+    global _JOURNAL_DATES
+    if _JOURNAL_DATES is None:
+        from backtest.journal_io import open_journal
+        from engine.store_loader import in_lockbox_span
+        p = os.path.join(ROOT, "reports", "trades.csv")
+        keep = set()
+        for r in csv.DictReader(l for l in open_journal(p, __file__)
+                                if not l.startswith("#")):
+            d = r["open_ts"][:10]
+            if d not in keep and not in_lockbox_span(r["open_ts"]):
+                keep.add(d)
+        _JOURNAL_DATES = keep
+    return _JOURNAL_DATES
+
+
+def journal_tape():
+    """The emission's tape stamp: the session dates in today's inputs."""
+    ds = input_dates(journal_dates())
+    return sessions_stamp(ds) if ds else None
+
+
+def tape_of(line, family, dates_fn=None):
+    """An emission's tape stamp for a family (None = not countable).
+    A back-filled emission is re-derived from the journal on disk."""
+    bf = TAPE_BACKFILL.get(line.get("date"))
+    if bf is not None:
+        spec = bf.get(family)
+        if spec is None:
+            return None
+        through, spent = spec
+        ds = input_dates((dates_fn or journal_dates)(), through, spent)
+        return sessions_stamp(ds)
+    return (line.get("tape") or {}).get(family)
+
+
+def emission_clock(ledger, family, since=None, dates_fn=None):
+    """Rule 1, re-keyed at register 156. Walk the emissions from `since`
+    (default: the register-140 re-basing) in date order; one counts when
+    its tape stamp — the hash of the session dates in its inputs —
+    differs from the last counted emission's.
+    -> [{date, tape, counted, why}]"""
     since = since or REBASE[0]
     out, last = [], None
     for l in sorted(ledger, key=lambda x: x["date"]):
         if l["date"] < since:
             continue
-        t = tape_of(l, family)
+        t = tape_of(l, family, dates_fn)
         if t is None:
             out.append({"date": l["date"], "tape": None, "counted": False,
                         "why": "stale journal or no tape stamp"})
-        elif last is not None and t <= last:
+        elif last is not None and t == last:
             out.append({"date": l["date"], "tape": t, "counted": False,
-                        "why": "same tape as the last counted emission"})
+                        "why": "same session dates as the last counted "
+                               "emission"})
         else:
             out.append({"date": l["date"], "tape": t, "counted": True,
-                        "why": "new tape"})
+                        "why": "session dates absent from the last "
+                               "counted emission" if last else "first "
+                               "emission on the clock"})
             last = t
     return out
 
 
-def counted(ledger, family, since=None):
-    return sum(e["counted"] for e in emission_clock(ledger, family, since))
-
-
-def journal_tape():
-    """Last open day in the journal on disk (the emission's tape)."""
-    import csv
-    from backtest.journal_io import open_journal
-    p = os.path.join(ROOT, "reports", "trades.csv")
-    last = ""
-    for r in csv.DictReader(l for l in open_journal(p, __file__)
-                            if not l.startswith("#")):
-        if r["open_ts"][:10] > last:
-            last = r["open_ts"][:10]
-    return last or None
+def counted(ledger, family, since=None, dates_fn=None):
+    return sum(e["counted"]
+               for e in emission_clock(ledger, family, since, dates_fn))
 
 
 def slot_keyed(key):
@@ -702,10 +769,8 @@ def build(today, prev=None):
     for w in watch:
         w["age_weeks"] = age_weeks(d["first_seen"], w["key"], today)
     led = [l for l in load_ledger() if l.get("date") != today]
-    tape = TAPE_BACKFILL.get(today)
-    if tape is None:
-        jt = journal_tape()
-        tape = {"current": jt, "lagged": jt}
+    jt = journal_tape()
+    tape = {"current": jt, "lagged": jt}
     now = {"date": today, "tape": tape,
            "clearing": [c["key"] for c in clearing]}
     d["rebase"] = rebase_record(led + [now])
@@ -799,9 +864,15 @@ def _emit(art, head):
         L += ["- THE NATIVE EMISSION CLOCK (register 154, rule 1): an "
               "emission counts only when its inputs hold tape absent "
               "from the last counted emission; a same-tape re-run does "
-              f"not count. The house rule is {EMISSION_CLOCK}.", "",
-              "| family | counted | emission | tape through | counts? "
-              "| why |", "|---|---|---|---|---|---|"]
+              "not count. RE-KEYED at register 156 (operator ruling "
+              "2026-12-23): the tape stamp is a hash of the SESSION "
+              "DATES present in the inputs (sha12:count), not the "
+              "journal's last open day — so the first emission after a "
+              "sealed window is spent counts, its inputs holding the "
+              f"unsealed fortnight. The house rule is {EMISSION_CLOCK}.",
+              "",
+              "| family | counted | emission | session dates in inputs "
+              "(hash:count) | counts? | why |", "|---|---|---|---|---|---|"]
         names = {"current": "read the campaign's own journal",
                  "lagged": "vol regime, vol pause, open pause, vol floor, "
                            "stress organ"}

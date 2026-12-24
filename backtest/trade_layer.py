@@ -403,13 +403,16 @@ def emit(all_rows, all_grades):
             "close_price", "direction", "session", "points",
             "exit_reason", "duration_min", "atr_entry",
             "spread_x_atr"] + list(TAGS)
-    # register 155 (operator ruling 2026-12-22): the pessimistic stop
-    # fill rides beside the registered fill as a SIDE column — the close
-    # of the stop bar on a High-release minute; nothing reads it but
-    # backtest.stop_fill, and `points` is unchanged
-    from backtest.stop_fill import COLUMN as _SF_COL, annotate as _sf
+    # registers 155/156 (operator rulings 2026-12-22 and 2026-12-23):
+    # two SIDE columns ride beside the registered fill for a stop on a
+    # High-release minute — the stop bar's close and its adverse
+    # extreme; nothing reads them but backtest.stop_fill, and `points`
+    # is unchanged
+    from backtest.stop_fill import (COLUMN as _SF_COL,
+                                    COLUMN_WORST as _SF_WORST,
+                                    annotate as _sf)
     _sf(all_rows)
-    cols.append(_SF_COL)
+    cols += [_SF_COL, _SF_WORST]
     with open(TRADES_CSV, "w", newline="") as f:
         # register 116: the journal names its own reference — readers
         # skip '#' lines (every consumer filters comments)

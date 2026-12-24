@@ -122,30 +122,63 @@ def test_slot_keyed_clocks_restart_at_register_140():
     assert rebase_record([{"date": "2026-11-01", "clearing": []}]) is None
 
 
+def _weekdays(lo, hi):
+    import pandas as pd
+    return [str(d.date()) for d in pd.bdate_range(lo, hi)]
+
+
 def test_same_tape_reruns_do_not_count_register_154():
     """Rule 1 (operator ruling 2026-12-22): an emission counts toward a
     >= 6 clock only when its inputs hold tape absent from the last
-    counted emission. Both families read 2 of 6 on 2026-12-22."""
-    from backtest.insights import counted, emission_clock
+    counted emission. RE-KEYED by the ruling of 2026-12-23 (register
+    156): the stamp is a hash of the session dates in the inputs, so
+    the post-spend emission of 2026-12-23 counts — the journal's last
+    open day did not move, its inputs gained the unsealed fortnight.
+    All families read 3 of 6."""
+    from backtest.insights import counted, emission_clock, sessions_stamp
+    days = lambda: _weekdays("2026-10-01", "2026-12-18")   # noqa: E731
     led = [{"date": d} for d in ("2026-11-09", "2026-11-17", "2026-12-20",
-                                 "2026-12-22")]
-    cur = emission_clock(led, "current")
+                                 "2026-12-22", "2026-12-23")]
+    cur = emission_clock(led, "current", dates_fn=days)
     assert [(e["date"], e["counted"]) for e in cur] == [
-        ("2026-11-17", True), ("2026-12-20", True), ("2026-12-22", False)]
-    assert cur[-1]["why"].startswith("same tape")
-    lag = emission_clock(led, "lagged")
+        ("2026-11-17", True), ("2026-12-20", True), ("2026-12-22", False),
+        ("2026-12-23", True)]
+    assert cur[2]["why"].startswith("same session dates")
+    # the post-spend stamp holds exactly the ten sealed weekdays more
+    n = lambda e: int(e["tape"].split(":")[1])              # noqa: E731
+    assert n(cur[3]) - n(cur[2]) == len(_weekdays("2026-12-01",
+                                                  "2026-12-14"))
+    lag = emission_clock(led, "lagged", dates_fn=days)
     assert [(e["date"], e["counted"]) for e in lag] == [
-        ("2026-11-17", False), ("2026-12-20", True), ("2026-12-22", True)]
+        ("2026-11-17", False), ("2026-12-20", True), ("2026-12-22", True),
+        ("2026-12-23", True)]
     assert lag[0]["why"].startswith("stale journal")
-    assert counted(led, "current") == 2 and counted(led, "lagged") == 2
-    # a stamped later emission: a re-run does not count, new tape does
-    rerun = led + [{"date": "2026-12-23",
-                    "tape": {"current": "2026-12-18", "lagged": "2026-12-18"}}]
-    assert counted(rerun, "current") == 2 and counted(rerun, "lagged") == 2
+    assert counted(led, "current", dates_fn=days) == 3
+    assert counted(led, "lagged", dates_fn=days) == 3
+    # a stamped later emission: a re-run does not count, new dates do
+    same = cur[3]["tape"]
+    rerun = led + [{"date": "2026-12-24",
+                    "tape": {"current": same, "lagged": same}}]
+    assert counted(rerun, "current", dates_fn=days) == 3
+    assert counted(rerun, "lagged", dates_fn=days) == 3
+    more = sessions_stamp(_weekdays("2026-10-01", "2026-12-24"))
     fresh = rerun + [{"date": "2026-12-29",
-                      "tape": {"current": "2026-12-24",
-                               "lagged": "2026-12-24"}}]
-    assert counted(fresh, "current") == 3 and counted(fresh, "lagged") == 3
+                      "tape": {"current": more, "lagged": more}}]
+    assert counted(fresh, "current", dates_fn=days) == 4
+    assert counted(fresh, "lagged", dates_fn=days) == 4
+
+
+def test_the_stamp_is_the_session_dates_not_the_last_day_register_156():
+    from backtest.insights import input_dates, sessions_stamp
+    days = _weekdays("2026-11-20", "2026-12-18")
+    sealed = input_dates(days, spent=("2026-09",))
+    spent = input_dates(days, spent=("2026-09", "2026-12"))
+    assert max(sealed) == max(spent) == "2026-12-18"     # same last day
+    assert sorted(spent - sealed) == _weekdays("2026-12-01", "2026-12-14")
+    assert sessions_stamp(sealed) != sessions_stamp(spent)
+    assert sessions_stamp(reversed(days)) == sessions_stamp(days)
+    assert input_dates(days, through="2026-11-30", spent=()) \
+        == set(_weekdays("2026-11-20", "2026-11-30"))
 
 
 def test_clock_family_of_a_key():

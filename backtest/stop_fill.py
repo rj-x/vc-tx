@@ -1,24 +1,31 @@
-"""The stop-fill side column (register 155, operator ruling 2026-12-22,
-flag c).
+"""The stop-fill side columns (register 155, operator ruling 2026-12-22,
+flag c; renamed and bracketed by the ruling of 2026-12-23, register 156).
 
 THE OBSERVATION IT ANSWERS (register 154, Q-FUND Stage 2): the journal
 fills a stop AT ITS LEVEL inside a one-minute bar that travelled 5-7 ATR
 on a release. Whether that fill is obtainable is not ruled.
 
-THE COLUMN: `stop_fill_pessimistic` = the CLOSE of the stop bar, for any
+THE COLUMNS: `stop_fill_barclose` = the CLOSE of the stop bar, for any
 stop exit (`stop` or `stop_gap`) whose stop bar is a High-release minute
 — a bar whose open minute is the UTC minute of a High-impact row in the
 calendar (data/macro_releases.csv; any currency: calendar-defined, as
 ordered). Blank on every other row, on lockbox-span rows, and on days
-outside the calendar's coverage.
+outside the calendar's coverage. `stop_fill_worst` = the ADVERSE EXTREME
+of the same bar on the same rows — its low for a long, its high for a
+short. The register therefore carries a BRACKET [level, extreme]: the
+registered fill at the stop level is one end, the adverse extreme the
+worst the bar allowed, and the bar close lies inside it except where the
+bar came back through the level (the close is then the kinder fill — it
+is NOT uniformly pessimistic, which is why the column's first name was
+retired on 2026-12-23).
 
 THE STOP BAR: the journal's `close_ts` is the stop bar's CLOSE stamp
 (entry stamp + duration), so the stop bar opens one minute earlier.
 The page counts, for every `stop` exit it prices, whether the registered
 fill lies inside that bar's range — the check on this reading.
 
-A SIDE COLUMN ONLY. The registered fill (`close_price`, `points`) is
-unchanged until the next sitting; nothing reads the column but this
+SIDE COLUMNS ONLY. The registered fill (`close_price`, `points`) is
+unchanged until the next sitting; nothing reads the columns but this
 page. Descriptive: trades affected per arm x leg and the P&L delta
 beside the registered fill. Nothing proposes.
 
@@ -38,7 +45,8 @@ from engine.store_loader import (CLEAN_DIR, in_lockbox_span,
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "reports", "scoreboard")
 TRADES_CSV = os.path.join(ROOT, "reports", "trades.csv")
-COLUMN = "stop_fill_pessimistic"
+COLUMN = "stop_fill_barclose"
+COLUMN_WORST = "stop_fill_worst"
 STOP_REASONS = ("stop", "stop_gap")
 RELEASE_IMPACT = "High"
 MINUTE_NS = 60_000_000_000
@@ -81,7 +89,13 @@ class Bars:
         return self._by[instr].get(int(t_ns))
 
 
-def pessimistic(row, minutes, bars, covered):
+def adverse_extreme(direction, bar):
+    """The worst price the stop bar allowed: its low for a long, its
+    high for a short. bar = (high, low, close)."""
+    return bar[1] if int(direction) > 0 else bar[0]
+
+
+def barclose(row, minutes, bars, covered):
     """-> (fill, bar) or (None, None). The bar is (high, low, close)."""
     if row["exit_reason"] not in STOP_REASONS \
             or in_lockbox_span(row["open_ts"]):
@@ -104,22 +118,25 @@ def _calendar():
 
 
 def annotate(rows, minutes=None, bars=None, covered=None):
-    """Set COLUMN on every journal row (blank when it does not apply).
-    Called by the trade layer as it writes the journal."""
+    """Set COLUMN and COLUMN_WORST on every journal row (blank when
+    they do not apply). Called by the trade layer as it writes the
+    journal."""
     if minutes is None:
         minutes, covered, _span = _calendar()
     bars = bars or Bars()
     n = 0
     for r in rows:
-        fill, _bar = pessimistic(r, minutes, bars, covered)
+        fill, bar = barclose(r, minutes, bars, covered)
         r[COLUMN] = "" if fill is None else fill
+        r[COLUMN_WORST] = ("" if fill is None
+                           else adverse_extreme(r["direction"], bar))
         n += fill is not None
     return n
 
 
 def delta_pts(row, fill):
-    """P&L under the pessimistic fill minus P&L under the registered
-    fill, in points (negative = the pessimistic fill is worse)."""
+    """P&L under an alternative fill minus P&L under the registered
+    fill, in points (negative = the alternative fill is worse)."""
     return (float(fill) - float(row["close_price"])) * int(row["direction"])
 
 
@@ -141,21 +158,30 @@ def run(path=TRADES_CSV):
         c = cells.setdefault((w, r["variant"], r["instrument"]), {
             "rows": 0, "net": 0.0, "stops": 0, "affected": 0,
             "paths": set(), "reg": 0.0, "delta": 0.0, "better": 0,
+            "delta_worst": 0.0, "inside": 0,
             "by_reason": {k: 0 for k in STOP_REASONS}})
         c["rows"] += 1
         c["net"] += float(r["points"])
         if r["exit_reason"] not in STOP_REASONS:
             continue
         c["stops"] += 1
-        fill, bar = pessimistic(r, minutes, bars, covered)
+        fill, bar = barclose(r, minutes, bars, covered)
         if fill is None:
             continue
-        if COLUMN in r and r[COLUMN] not in ("", "None") \
-                and abs(float(r[COLUMN]) - fill) > 1e-9:
-            raise SystemExit(f"STOP-FILL COLUMN MISMATCH at {r['open_ts']} "
-                             f"{r['variant']} {r['instrument']}: journal "
-                             f"{r[COLUMN]} vs recomputed {fill}")
+        worst = adverse_extreme(r["direction"], bar)
+        for col, val in ((COLUMN, fill), (COLUMN_WORST, worst)):
+            if col in r and r[col] not in ("", "None") \
+                    and abs(float(r[col]) - val) > 1e-9:
+                raise SystemExit(
+                    f"STOP-FILL COLUMN MISMATCH ({col}) at {r['open_ts']} "
+                    f"{r['variant']} {r['instrument']}: journal "
+                    f"{r[col]} vs recomputed {val}")
         d = delta_pts(r, fill)
+        dw = delta_pts(r, worst)
+        c["delta_worst"] += dw
+        # the bracket check: the bar-close P&L lies between the
+        # worst-extreme P&L and the registered-level P&L
+        c["inside"] += dw - 1e-9 <= d <= 1e-9
         c["affected"] += 1
         c["paths"].add((r["open_ts"], r["direction"], r["points"]))
         c["reg"] += float(r["points"])
@@ -173,15 +199,21 @@ def run(path=TRADES_CSV):
                     "affected_distinct": len(c["paths"]),
                     "by_reason": c["by_reason"],
                     "registered_net_affected": round(c["reg"], 1),
-                    "pessimistic_net_affected": round(c["reg"] + c["delta"], 1),
+                    "barclose_net_affected": round(c["reg"] + c["delta"], 1),
                     "delta": round(c["delta"], 1),
-                    "net_pessimistic": round(c["net"] + c["delta"], 1),
+                    "net_barclose": round(c["net"] + c["delta"], 1),
+                    "worst_net_affected": round(c["reg"]
+                                                + c["delta_worst"], 1),
+                    "delta_worst": round(c["delta_worst"], 1),
+                    "net_worst": round(c["net"] + c["delta_worst"], 1),
+                    "barclose_inside_bracket": c["inside"],
                     "affected_better_at_close": c["better"]})
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
                           capture_output=True, text=True).stdout.strip()
     return {"engine_commit": head, "calendar_span": list(span),
             "release_minutes": len(minutes),
             "column_in_journal": column_in_journal,
+            "columns": [COLUMN, COLUMN_WORST],
             "stop_fill_in_bar": [int(in_bar), int(n_stop_checked)],
             "cells": out}
 
@@ -191,40 +223,52 @@ def _emit(art):
     with open(os.path.join(OUT, "stop_fill.json"), "w") as f:
         json.dump(art, f, indent=1)
     a, b = art["stop_fill_in_bar"]
-    L = ["# Stop fills on High-release minutes — the pessimistic side "
-         "column (GENERATED by backtest.stop_fill)", "",
+    L = ["# Stop fills on High-release minutes — the bar-close and "
+         "worst-extreme side columns (GENERATED by backtest.stop_fill)", "",
          "Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).", "",
          f"Engine `{art['engine_commit'][:9]}` — register 155 (operator "
-         "ruling 2026-12-22). DESCRIPTIVE SIDE COLUMN: "
-         f"`{COLUMN}` = the close of the stop bar, for a stop exit whose "
-         "stop bar opens on the minute of a High-impact calendar row (any "
-         "currency). THE REGISTERED FILL IS UNCHANGED until the next "
-         "sitting; nothing else reads the column. Ex-lockbox. Calendar "
+         "ruling 2026-12-22), renamed and bracketed at register 156 "
+         "(ruling of 2026-12-23). DESCRIPTIVE SIDE COLUMNS, for a stop "
+         "exit whose stop bar opens on the minute of a High-impact "
+         f"calendar row (any currency): `{COLUMN}` = the close of the "
+         f"stop bar; `{COLUMN_WORST}` = the bar's adverse extreme (low "
+         "for a long, high for a short). THE BRACKET is [registered "
+         "level, adverse extreme]; the bar close lies inside it except "
+         "where the bar came back through the stop level, where the "
+         "close is the kinder fill — so the close is NOT uniformly "
+         "pessimistic. THE REGISTERED FILL IS UNCHANGED until the next "
+         "sitting; nothing else reads the columns. Ex-lockbox. Calendar "
          f"coverage {art['calendar_span'][0]} to {art['calendar_span'][1]} "
          f"({art['release_minutes']} distinct High-release minutes); "
          "stops outside coverage are not priced. "
-         + ("The column is in the journal on disk and equals the "
+         + ("The columns are in the journal on disk and equal the "
             "recomputation here, row for row."
             if art["column_in_journal"] else
-            "The journal on disk predates the column; the values here are "
-            "computed by the same function the trade layer calls from the "
-            "next campaign on."), "",
+            "The journal on disk predates the columns' current names; "
+            "the values here are computed by the same function the trade "
+            "layer calls from the next campaign on."), "",
          f"Reading check: of {b} priced `stop` exits, {a} have their "
          "registered fill inside the stop bar's own range (the bar that "
          "opens one minute before the journal's close stamp).", "",
-         "Delta = P&L at the bar's close minus P&L at the registered "
-         "fill, in points; negative means the close is the worse fill. "
-         "\"Better at close\" counts affected trades the close would have "
-         "treated more kindly than the stop level (the bar came back).", ""]
+         "Deltas = P&L at the alternative fill minus P&L at the "
+         "registered fill, in points; negative means the alternative is "
+         "the worse fill. \"Better at close\" counts affected trades the "
+         "close would have treated more kindly than the stop level (the "
+         "bar came back). \"Close inside bracket\" counts affected "
+         "trades whose bar-close P&L lies between the worst-extreme P&L "
+         "and the registered P&L; the remainder are the better-at-close "
+         "trades and stop_gap exits filled beyond the level.", ""]
     for w in ("forward", "backtest"):
         rows = [c for c in art["cells"] if c["window"] == w]
         aff = [c for c in rows if c["affected"]]
         L += [f"## {w} window", "",
               "| arm | leg | trades | stop exits | affected (distinct) "
               "| stop / stop_gap | registered net, affected | at bar "
-              "close | delta | arm net registered | arm net pessimistic "
-              "| better at close |",
-              "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+              "close | delta, bar close | at worst extreme | delta, "
+              "worst | arm net registered | arm net at bar close | arm "
+              "net at worst | better at close | close inside bracket |",
+              "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"
+              "---|---|"]
         for c in aff:
             L.append(
                 f"| {c['variant']} | {c['instrument']} | {c['rows']} "
@@ -232,17 +276,26 @@ def _emit(art):
                 f"({c['affected_distinct']}) | {c['by_reason']['stop']} / "
                 f"{c['by_reason']['stop_gap']} "
                 f"| {c['registered_net_affected']:+.1f} "
-                f"| {c['pessimistic_net_affected']:+.1f} "
-                f"| {c['delta']:+.1f} | {c['net']:+.1f} "
-                f"| {c['net_pessimistic']:+.1f} "
-                f"| {c['affected_better_at_close']} |")
+                f"| {c['barclose_net_affected']:+.1f} "
+                f"| {c['delta']:+.1f} "
+                f"| {c['worst_net_affected']:+.1f} "
+                f"| {c['delta_worst']:+.1f} | {c['net']:+.1f} "
+                f"| {c['net_barclose']:+.1f} | {c['net_worst']:+.1f} "
+                f"| {c['affected_better_at_close']} "
+                f"| {c['barclose_inside_bracket']} |")
         tot = lambda k: sum(c[k] for c in rows)          # noqa: E731
         L += ["", f"Window total: {tot('affected')} affected of "
               f"{tot('stops')} stop exits in {tot('rows')} trades "
-              f"({len(aff)} of {len(rows)} arm x leg cells touched); "
-              f"delta {tot('delta'):+.1f} points on a registered net of "
-              f"{tot('net'):+.1f}. Co-fired paths repeat across sentences "
-              "(register 113); the distinct count is per cell.", ""]
+              f"({len(aff)} of {len(rows)} arm x leg cells touched). On a "
+              f"registered net of {tot('net'):+.1f}: bar-close delta "
+              f"{tot('delta'):+.1f} points, worst-extreme delta "
+              f"{tot('delta_worst'):+.1f} points — the bracket is "
+              f"[{tot('net'):+.1f}, {tot('net') + tot('delta_worst'):+.1f}] "
+              f"with the bar close at {tot('net') + tot('delta'):+.1f}; "
+              f"{tot('affected_better_at_close')} affected trades are "
+              "better at the close than at the level. Co-fired paths "
+              "repeat across sentences (register 113); the distinct "
+              "count is per cell.", ""]
     with open(os.path.join(OUT, "stop_fill.md"), "w") as f:
         f.write("\n".join(L) + "\n")
 
@@ -254,7 +307,8 @@ def main():
     print(f"stop fill -> reports/scoreboard/stop_fill.md (forward: "
           f"{sum(c['affected'] for c in fw)} affected of "
           f"{sum(c['stops'] for c in fw)} stop exits, delta "
-          f"{sum(c['delta'] for c in fw):+.1f} pts)")
+          f"{sum(c['delta'] for c in fw):+.1f} pts at bar close, "
+          f"{sum(c['delta_worst'] for c in fw):+.1f} at worst extreme)")
 
 
 if __name__ == "__main__":

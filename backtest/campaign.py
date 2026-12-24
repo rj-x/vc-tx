@@ -535,8 +535,8 @@ def main(slugs=(SLUG, "uk100")):
                 # journal readers below ran BEFORE the trade layer and
                 # so read the previous campaign's journal. They run
                 # after it now; journal_io asserts it at the end.
-                "backtest.stop_fill",           # register 155 (the
-                                                # pessimistic side column)
+                "backtest.stop_fill",           # registers 155/156 (the
+                                                # stop-fill side columns)
                 "backtest.stress_organ",        # register 123
                 "backtest.vol_regime",          # register 130 (before the
                                                 # WATCH page: clears graft)

@@ -1718,12 +1718,14 @@ utc_time,currency,impact,name,forecast,previous
 2026-12-23T13:30:00Z,USD,High,Final GDP q/q,4.3%,4.3%
 2026-12-23T13:30:00Z,USD,Low,Personal Income m/m,0.3%,0.7%
 2026-12-23T13:30:00Z,USD,Low,Personal Spending m/m,0.3%,0.3%
+2026-12-23T13:30:00Z,USD,Low,Unemployment Claims,190K,181K
 2026-12-23T15:00:00Z,USD,Low,New Home Sales,655K,701K
 2026-12-23T15:30:00Z,USD,Low,Crude Oil Inventories,-0.9M,-2.1M
 2026-12-23T17:00:00Z,USD,Low,Natural Gas Storage,-100B,-55B
 2026-12-23T18:30:00Z,CAD,Low,BOC Summary of Deliberations,,
 2026-12-23T23:50:00Z,JPY,Low,SPPI y/y,4.0%,4.2%
 2026-12-24T01:05:00Z,JPY,High,BOJ Gov Ueda Speaks,,
+2026-12-24T03:44:00Z,JPY,High,BOJ Gov Ueda Speaks,,
 2026-12-24T07:02:00Z,EUR,Holiday,German Bank Holiday,,
 2026-12-24T13:30:00Z,USD,Low,Unemployment Claims,190K,181K
 2026-12-24T20:00:00Z,NZD,Holiday,Bank Holiday,,
@@ -1733,6 +1735,7 @@ utc_time,currency,impact,name,forecast,previous
 2026-12-25T05:00:00Z,JPY,Low,Housing Starts y/y,0.5%,-10.0%
 2026-12-25T07:00:00Z,CHF,Holiday,Bank Holiday,,
 2026-12-25T07:01:00Z,EUR,Holiday,French Bank Holiday,,
+2026-12-25T07:02:00Z,CNY,Low,Foreign Direct Investment ytd/y,,-2.4%
 2026-12-25T07:02:00Z,EUR,Holiday,German Bank Holiday,,
 2026-12-25T07:03:00Z,EUR,Holiday,Italian Bank Holiday,,
 2026-12-25T08:00:00Z,GBP,Holiday,Bank Holiday,,

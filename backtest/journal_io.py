@@ -46,6 +46,12 @@ def _entry():
 
 def record(path, reader, reads_path=None):
     """Record that `reader` read `path` at its current content."""
+    if reads_path is None and os.path.abspath(path) not in {
+            os.path.join(ROOT, "reports", n) for n in JOURNAL_FILES}:
+        # register 156: a file that merely shares the journal's name (a
+        # test's temporary trades.csv) is not the journal — recording it
+        # at the real door printed a stale read that never happened
+        return
     reads_path = reads_path or READS
     reader = os.path.splitext(os.path.basename(reader))[0]
     # keyed on the RUNNING module as well as the file that opened the

@@ -66,6 +66,12 @@ SESSIONS = {
     "eurusd":    (8.0, 21.0),    # London + NY overlap, the liquid window
     "uk100fut":  (8.0, 16.5),    # UK 100 rolling future — trade only in FTSE cash hours
     "uk100sep26": (8.0, 16.5),   # UK 100 Sep-26 outright — roll-verification series
+    # March 2027 outrights (register 156) — roll-verification series, each
+    # on its rolling future's session
+    "uk100mar27":  (8.0, 16.5),
+    "ger40mar27":  (9.0, 17.5),
+    "nas100mar27": (9.5, 16.0),
+    "us30mar27":   (9.5, 16.0),
 }
 SESSION_TZ = {
     "us500": "America/New_York", "us30": "America/New_York",
@@ -73,6 +79,8 @@ SESSION_TZ = {
     "nas100": "America/New_York", "nas100fut": "America/New_York",
     "gold": "America/New_York", "goldvar": "America/New_York",
     "ger40": "Europe/Berlin", "ger40fut": "Europe/Berlin",
+    "ger40mar27": "Europe/Berlin",
+    "nas100mar27": "America/New_York", "us30mar27": "America/New_York",
 }
 # NOTE: 4h resampling stays anchored to London wall time (lwall); for US
 # instruments its cash-open anchor can drift 1h in DST-divergence weeks —

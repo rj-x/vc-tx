@@ -243,3 +243,77 @@ def test_h1_initiation_reads_the_slice_emission_or_says_it_cannot(tmp_path):
     assert got["legs"]["us30fut"] == {"hits": 6, "of": 20, "pct": 30.0,
                                       "base": 21.5, "lift": 8.5}
     assert sr.h1_initiation("2026-09", str(p)) is None      # no such slice
+
+
+def _jrow(open_ts, sid, pts, reason="stop", atr="12.5", var="R-OP2",
+          leg="uk100fut"):
+    return {"instrument": leg, "variant": var, "sentence_id": sid,
+            "open_ts": open_ts, "close_ts": open_ts[:11] + "23:00:00+00:00",
+            "direction": "1", "session": "london", "points": str(pts),
+            "exit_reason": reason, "atr_entry": atr}
+
+
+def test_every_exported_row_carries_the_fields_its_verdict_reads(tmp_path):
+    """Register 156 (operator ruling 2026-12-23, item 6): atr_pctl and
+    atr_pctl_tod on item-3 rows; exit_reason on item-6 rows; a row that
+    cannot be joined to its fields refuses the export."""
+    import csv
+    assert set(sr.VERDICT_FIELDS["rop2"]) >= {"atr_pctl", "atr_pctl_tod"}
+    assert "exit_reason" in sr.VERDICT_FIELDS["track"]
+    lo, hi = pd.Timestamp("2026-12-01", tz="UTC"), \
+        pd.Timestamp("2026-12-15", tz="UTC")
+    a = _jrow("2026-12-02 09:00:00+00:00", "S0-H6", -4.0)
+    b = _jrow("2026-12-02 09:00:00+00:00", "S0-H9", -4.0)   # co-fired path
+    t1 = _jrow("2026-11-20 08:30:00+00:00", "S0-H6", 3.0, "target",
+               var="R-SCALP-H6", leg="us30fut")
+    t2 = _jrow("2026-12-03 08:30:00+00:00", "S0-H6", -2.0, "stop",
+               var="R-SCALP-H6", leg="us30fut")
+    pk = lambda r: f"{r['open_ts']}|{r['direction']}|{r['points']}"  # noqa
+    journal = {("R-OP2", "uk100fut", pk(a)): [a, b],
+               ("R-SCALP-H6", "us30fut", pk(t1)): [t1],
+               ("R-SCALP-H6", "us30fut", pk(t2)): [t2]}
+    vol = [{"variant": "R-OP2", "instrument": "uk100fut", "path": pk(a),
+            "atr_pctl": 97.5, "atr_pctl_tod": 88.0}]
+    ctx = {"lo": lo, "hi": hi, "verdicts": [
+        {"item": 3, "key": "rop2", "variant": "R-OP2", "leg": "uk100fut",
+         "cell": "R-OP2 x uk100fut", "verdict": "CLEAR"},
+        {"item": 6, "key": "track", "variant": "R-SCALP-H6",
+         "leg": "us30fut", "cell": "R-SCALP-H6 x us30fut x london x none",
+         "verdict": "at floor, beats field null",
+         "rows": [{"path": pk(t1), "instrument": "us30fut",
+                   "variant": "R-SCALP-H6", "session": "london",
+                   "slot": "none", "in_slice": False},
+                  {"path": pk(t2), "instrument": "us30fut",
+                   "variant": "R-SCALP-H6", "session": "london",
+                   "slot": "none", "in_slice": True}]}]}
+    out = tmp_path / "rows.csv"
+    n = sr.export_rows(ctx, str(out), journal_fn=lambda w: journal,
+                       vol_rows=vol)
+    rows = list(csv.DictReader(open(out)))
+    assert n == len(rows) == 4
+    i3 = [r for r in rows if r["docket_item"] == "3"]
+    assert [r["sentence_id"] for r in i3] == ["S0-H6", "S0-H9"]
+    assert all(r["atr_pctl"] == "97.5" and r["atr_pctl_tod"] == "88.0"
+               and r["atr_entry"] == "12.5" for r in i3)
+    i6 = [r for r in rows if r["docket_item"] == "6"]
+    assert [r["exit_reason"] for r in i6] == ["target", "stop"]
+    assert all(r["close_ts"] and r["sentence_id"] and r["slot"] == "none"
+               for r in i6)
+    assert [r["in_slice"] for r in i6] == ["False", "True"]
+    # a track row with no journal row behind it refuses
+    ctx["verdicts"][1]["rows"].append(
+        {"path": "2026-12-04 08:30:00+00:00|1|9.9", "instrument": "us30fut",
+         "variant": "R-SCALP-H6", "session": "london", "slot": "none"})
+    with pytest.raises(SystemExit, match="no journal row"):
+        sr.export_rows(ctx, str(out), journal_fn=lambda w: journal,
+                       vol_rows=vol)
+    ctx["verdicts"][1]["rows"].pop()
+    # an item-3 row absent from the volatility frame refuses
+    with pytest.raises(SystemExit, match="volatility frame"):
+        sr.export_rows(ctx, str(out), journal_fn=lambda w: journal,
+                       vol_rows=[])
+    # an item-6 row whose journal row has no exit reason refuses
+    t2["exit_reason"] = ""
+    with pytest.raises(SystemExit, match="exit_reason"):
+        sr.export_rows(ctx, str(out), journal_fn=lambda w: journal,
+                       vol_rows=vol)

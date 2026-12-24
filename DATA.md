@@ -43,6 +43,10 @@ working directory.
 | `uk100fut` | 70152 | UK 100 Rolling Future | **Primary development instrument** |
 | `uk100` | 16645 | UK 100 cash CFD | Cross-check; deeper D1 volume (2020+) |
 | `uk100sep26` | 72516 | UK 100 Future, Sep-2026 outright | Roll verification (see below) |
+| `uk100mar27` | 72816 | UK 100 Future, Mar-2027 outright | Roll verification across the March 2027 roll (register 156; history starts 2026-12-14) |
+| `ger40mar27` | 72814 | DAX Future, Mar-2027 outright | as above |
+| `nas100mar27` | 72804 | NASDAQ 100 Future, Mar-2027 outright | as above |
+| `us30mar27` | 72802 | Dow Future, Mar-2027 outright | as above |
 | `ger40` | 17068 | DAX cash CFD | Pair cash leg; **VALIDATED 2026-08-26** (register 40 amendment) |
 | `ger40fut` | 70088 | DAX Rolling Future | Pair future leg (register 40); **VALIDATED 2026-08-26**: real futures volume (quantum 1, cash/fut ratio 1.72, 0.0% zero-vol in-cash); FOUR recurring windows — main pause 20:59→22:02Z, nightly 23:59→00:15Z, evening micro-pauses 19:59→20:05Z (present from 2026-08-18, dated) and 20:14→20:30Z; Fri close 19:59Z; Sun reopen with JITTER (22:06Z/22:42Z observed, recorded not averaged) — these seed the instrument watchdog/session calendar |
 | `nas100` | 20190 | NASDAQ 100 cash CFD (slug renamed from `ustech100`, register 40 — stores git-mv'd, history intact) | Pair cash leg; **VALIDATED 2026-08-25** (register 40 amendment) |
@@ -126,6 +130,55 @@ September roll, so how the rolling series (70152) hopped contracts on
 that roll is UNRECOVERABLE at 1M (retention). The requirement it leaves:
 register the next outright at least a month before each third-Friday
 expiry.
+
+**PLATFORM IDS CONFIRMED AND THE MARCH OUTRIGHTS REGISTERED, 2026-12-23
+(operator, from the platform's spread-bet market list; register 156).**
+The collector's ids match the list: rolling futures 70152 (`uk100fut`),
+70088 (`ger40fut`), 70433 (`nas100fut`), 70153 (`us30fut`); cash 16645 /
+17068 / 20190 / 17322. The collector calls
+`https://charts.finsatechnology.com/data/{timeframe}/{id}/{side}?l={n}`
+(plus `&m=<UTC stamp>` to page backwards), unauthenticated.
+**SCENARIO A CONFIRMED A SECOND TIME:** ids are contract-specific — the
+UK 100 outright moved from 72516 (Sep 2026) to 72816 (Mar 2027); 72516
+is still silent (checked 2026-12-24: minute feed empty; quarter and hour
+feeds end 2026-09-17 20:00Z; daily ends 2026-09-17) and its tripwire
+stays armed. Four March 2027 outrights are registered and synced on
+every timeframe and side: `uk100mar27` 72816, `ger40mar27` 72814,
+`nas100mar27` 72804, `us30mar27` 72802. Each one's history begins on
+**2026-12-14** (first bar 03:00–03:34Z, on every timeframe — the listing
+date, as with the September contract). They are roll-verification
+series only: nothing in the engine reads them. Keep them in the daily
+sync so both sides of the March roll are on file at 1M.
+
+**THE FEED'S PAGE CAP CHANGED, found 2026-12-24 (register 156).** Every
+id now returns at most **5,000 bars per response**; the sync of
+2026-12-20 received 10,000. The collector's stop rule was "a page
+shorter than 10,000 is the start of history", so against the new cap it
+would have stopped after ONE page on every feed — about 3.5 days of 1M
+bars per sync, silently. Fixed in `scripts/collect.py`: the cap is
+observed, not assumed (a page shorter than the fullest page seen ends
+the walk), and the first page says so loudly when it is not 10,000. No
+bars were lost: the store's last sync predates the change. This is the
+kind of change the queued "Feed resilience" order pins (response-shape
+pins; not built here).
+
+## Contingency — two routes to the same rows (operator, 2026-12-23; register 157)
+
+Trade Nation has given written permission to use the platform's data
+endpoints "as is": no support, and no guarantee that the legacy API
+remains or that the new one keeps its shape. The record is
+`docs/consent/2026-12-23_trade_nation_data_endpoints.md`.
+
+| route | address | access | notes |
+|---|---|---|---|
+| legacy charts feed ("finsa") | `charts.finsatechnology.com/data/...` | unauthenticated | the collector's route today |
+| platform API | `tradenation.com/platform/api/Chart/GetChartData` | session-authenticated | MaxTicks ≤ 1380 per request; PaginationOffset paging; bid / mid / ask |
+
+Both routes serve identical rows. Only the first is built. If the legacy
+feed is withdrawn or changes shape, the second is the fallback; it needs
+a session token the operator supplies outside the repository (no
+scripted login). The build is the queued "Feed resilience" order — see
+`docs/backlog_status.md`.
 
 ## Operational rules
 

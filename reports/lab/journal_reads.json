@@ -1,11 +1,11 @@
 {
- "__main__:dashboard|trades.csv": {
-  "at": "2026-12-23T20:46:47Z",
+ "-:insights|trades.csv": {
+  "at": "2026-12-24T10:14:50Z",
   "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
- "__main__:sealed_read|trades.csv": {
-  "at": "2026-12-23T20:46:46Z",
-  "sha256": "3d882f8b22b50649d5e409946f764b328c998c4c5d5b543de0e140213ee1690d"
+ "__main__:dashboard|trades.csv": {
+  "at": "2026-12-24T11:33:51Z",
+  "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
  "campaign:dashboard|trades.csv": {
   "at": "2026-12-23T16:48:12Z",
@@ -17,6 +17,10 @@
  },
  "circuit_breaker:circuit_breaker|trades.csv": {
   "at": "2026-12-23T16:35:04Z",
+  "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
+ },
+ "dashboard:dashboard|trades.csv": {
+  "at": "2026-12-24T11:31:46Z",
   "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
  "event_clock:event_clock|trades.csv": {
@@ -32,7 +36,7 @@
   "sha256": "bb03b049a273fa1551ee9f1b8b54b7056e3a28b88803eea46d8d5da1013ba367"
  },
  "insights:insights|trades.csv": {
-  "at": "2026-12-23T16:48:11Z",
+  "at": "2026-12-24T11:31:08Z",
   "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
  "intra_trade_census:intra_trade_census|trades.csv": {
@@ -49,6 +53,18 @@
  },
  "per_market_watch:per_market_watch|trades.csv": {
   "at": "2026-12-23T16:47:27Z",
+  "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
+ },
+ "row_review:per_market_watch|trades.csv": {
+  "at": "2026-12-24T10:37:42Z",
+  "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
+ },
+ "row_review:row_review|trades.csv": {
+  "at": "2026-12-24T10:36:49Z",
+  "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
+ },
+ "row_review:vol_regime|trades.csv": {
+  "at": "2026-12-24T10:37:03Z",
   "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
  "scalp_risk_grid:scalp_risk_grid|trades.csv": {
@@ -68,19 +84,19 @@
   "sha256": "bb03b049a273fa1551ee9f1b8b54b7056e3a28b88803eea46d8d5da1013ba367"
  },
  "sealed_read:per_market_watch|trades.csv": {
-  "at": "2026-12-23T18:53:50Z",
+  "at": "2026-12-24T10:54:33Z",
   "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
  "sealed_read:sealed_read|trades.csv": {
-  "at": "2026-12-23T18:59:38Z",
+  "at": "2026-12-24T11:00:58Z",
   "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
  "sealed_read:vol_regime|trades.csv": {
-  "at": "2026-12-23T18:25:41Z",
+  "at": "2026-12-24T11:01:02Z",
   "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
  "stop_fill:stop_fill|trades.csv": {
-  "at": "2026-12-23T14:24:47Z",
+  "at": "2026-12-24T10:44:33Z",
   "sha256": "1c810d55a57ed8ee26fbbe87f6b946b9d79777ebf6f00c4293c3b43bff8159b4"
  },
  "stress_organ:stress_organ|trades.csv": {

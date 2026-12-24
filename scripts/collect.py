@@ -2,8 +2,9 @@
 """
 Finsa FTSE 100 collector — banks the maximum history the feed will release.
 ===========================================================================
-The charts backend caps a single response at 10,000 BARS (not 10,000 minutes),
-and the `m` parameter anchors the END of the returned window. Walking `m`
+The charts backend caps a single response at a fixed number of BARS (10,000
+until 2026-12-20; 5,000 observed on 2026-12-24 — the collector pages on the
+cap it observes), and the `m` parameter anchors the END of the returned window. Walking `m`
 backwards therefore pages through history until the feed's per-timeframe
 retention floor is hit:
 
@@ -64,9 +65,18 @@ INSTRUMENTS = {
     "uk100sep26": "72516",  # UK 100 Future (Sep 2026) — outright contract, for roll verification.
                             # Contract-specific ID (history starts at its 2026-06-11 listing);
                             # expected to go quiet after expiry ~2026-09-18. See DATA.md.
+    # March 2027 outrights (operator, 2026-12-23, from the platform's
+    # spread-bet market list; register 156). Contract-specific ids
+    # (Sep 72516 -> Mar 72816: DATA.md scenario A). Synced on every
+    # timeframe from 2026-12-23 so they straddle the March roll.
+    "uk100mar27":  "72816",
+    "ger40mar27":  "72814",
+    "nas100mar27": "72804",
+    "us30mar27":   "72802",
 }
 INSTRUMENT = "16645"          # default: FTSE 100
-MAX_L = 10000                 # server-side cap per response
+MAX_L = 10000                 # bars REQUESTED per response; the server caps
+#                               lower when it chooses (5,000 seen 2026-12-24)
 COLS = ["time", "open", "high", "low", "close", "volume"]
 TFS = ["minute", "quarter", "hour", "day"]
 SIDES = ["mid", "bid", "ask"]
@@ -119,7 +129,7 @@ def collect_feed(tf, side, max_pages=40, sleep=0.25, verbose=True, instr=None):
     before it, so an off-by-one in the server's inclusivity cannot open a
     silent gap — any overlap is removed by the dedupe instead.
     """
-    pages, m, earliest = [], None, None
+    pages, m, earliest, cap = [], None, None, 0
     for page in range(max_pages):
         d = fetch_page(tf, side, MAX_L, m, instr=instr)
         if d is None or d.empty:
@@ -135,7 +145,17 @@ def collect_feed(tf, side, max_pages=40, sleep=0.25, verbose=True, instr=None):
         if verbose:
             print(f"      page {page + 1}: {len(d):>6,} bars  "
                   f"{d['time'].min()} -> {d['time'].max()}")
-        if len(d) < MAX_L:                 # short page == start of available history
+            if page == 0 and len(d) not in (MAX_L,) and len(d) >= 5000:
+                print(f"      !!! PAGE CAP: first page holds {len(d):,} bars, "
+                      f"not the {MAX_L:,} the collector was written for — "
+                      "paging continues on the observed cap")
+        # a page shorter than the fullest page seen == start of available
+        # history. The cap is OBSERVED, never assumed: the feed halved it
+        # from 10,000 to 5,000 between 2026-12-20 and 2026-12-24 (register
+        # 156), and a rule keyed on the old constant stopped after page 1.
+        if len(d) > cap:
+            cap = len(d)
+        elif len(d) < cap:
             break
         m = earliest
         time.sleep(sleep)

@@ -789,13 +789,43 @@ ROW_COLS = ("docket_item", "cell", "verdicts", "in_slice", "instrument",
             "session", "slot", "points", "exit_reason", "atr_entry",
             "atr_pctl", "atr_pctl_tod")
 EXPORTED = ("CLEAR", "near-miss", "below band min")
+# register 156 (operator ruling 2026-12-23, item 6): every exported row
+# carries the fields its verdict reads. The journal's own columns ride on
+# every row; the volatility percentiles ride on the rows of the items
+# whose verdict buckets or filters on them. A warm-up row's percentile
+# is legitimately empty (the field is None there); a row whose JOIN to
+# the journal or the volatility frame fails is a fault and refuses.
+JOURNAL_FIELDS = ("sentence_id", "close_ts", "exit_reason", "atr_entry",
+                  "session")
+VOL_FIELDS = ("atr_pctl", "atr_pctl_tod")
+VERDICT_FIELDS = {"rop2": ("atr_entry",) + VOL_FIELDS,
+                  "track": ("exit_reason", "session", "slot"),
+                  "q_bevol": ("exit_reason", "session") + VOL_FIELDS}
 
 
-def export_rows(ctx, path):
+def journal_index(wanted, path=TRADES_CSV):
+    """(variant, leg, path key) -> the journal's rows, in file order,
+    for the (variant, leg) pairs the export needs. Co-fired sentences
+    share a path key (register 113), hence a list."""
+    ix = {}
+    for r in csv.DictReader(l for l in open_journal(path, __file__)
+                            if not l.startswith("#")):
+        if (r["variant"], r["instrument"]) not in wanted \
+                or in_lockbox_span(r["open_ts"]):
+            continue
+        k = (r["variant"], r["instrument"],
+             f"{r['open_ts']}|{r['direction']}|{r['points']}")
+        ix.setdefault(k, []).append(r)
+    return ix
+
+
+def export_rows(ctx, path, journal_fn=None, vol_rows=None):
     """Rows for every clear, every near-miss and every below-band cell,
     plus the track cells at the floor and the Q-BEVOL instalment — the
-    row review reads these (rows-confirm). -> number of rows written."""
-    raw, groups, order = None, {}, []
+    row review reads these (rows-confirm). Every row is joined back to
+    the journal (its own columns) and, where the item's verdict reads
+    them, to the volatility frame. -> number of rows written."""
+    groups, order = {}, []
     for v in ctx["verdicts"]:
         if "rows" not in v and v["verdict"] not in EXPORTED:
             continue
@@ -805,29 +835,67 @@ def export_rows(ctx, path):
             groups[k] = {"v": v, "notes": []}
             order.append(k)
         groups[k]["notes"].append(f"{v['cell']}: {v['verdict']}")
+    wanted = {(k[1], k[2]) for k in order}
+    jix = (journal_fn or journal_index)(wanted) if wanted else {}
+    vix = {}
+    need_vol = any(set(VOL_FIELDS) & set(VERDICT_FIELDS.get(
+        groups[k]["v"].get("key"), ())) for k in order)
+    if need_vol:
+        for r in (vol_rows if vol_rows is not None else vr.journal_rows()):
+            vix.setdefault((r["variant"], r["instrument"], r["path"]), r)
     out = []
     for k in order:
         g, v = groups[k], groups[k]["v"]
         base = {"docket_item": v["item"], "verdicts": "; ".join(g["notes"]),
                 "cell": (v["cell"] if "rows" in v
                          else f"{v['variant']} x {v['leg']}")}
+        need = VERDICT_FIELDS.get(v.get("key"), ())
         if "rows" in v:
-            for r in v["rows"]:
-                ots, d, pts = (r["path"].split("|") + ["", ""])[:3]
-                out.append(dict(
-                    base, in_slice=r.get("in_slice"),
-                    instrument=r["instrument"], variant=r["variant"],
-                    open_ts=ots, direction=d, points=pts,
-                    session=r.get("session"), slot=r.get("slot"),
-                    atr_pctl=r.get("atr_pctl"),
-                    atr_pctl_tod=r.get("atr_pctl_tod")))
-            continue
-        if raw is None:
-            raw = raw_slice(ctx["lo"], ctx["hi"])
-        for r in raw.get((v["variant"], v["leg"]), []):
-            out.append(dict(base, in_slice=True,
-                            **{c: r.get(c) for c in ROW_COLS
-                               if c in r}))
+            src = [(f"{r['path']}", r.get("in_slice"), r) for r in v["rows"]]
+        else:
+            own_rows = sorted(
+                (r for (var, leg, _pk), rr in jix.items()
+                 if var == v["variant"] and leg == v["leg"] for r in rr
+                 if in_slice(r["open_ts"], ctx["lo"], ctx["hi"])),
+                key=lambda r: (r["sentence_id"], r["open_ts"]))
+            src = [(f"{r['open_ts']}|{r['direction']}|{r['points']}",
+                    True, None) for r in own_rows]
+        taken = {}
+        for pk, ins, own in src:
+            jk = (v["variant"], v["leg"], pk)
+            i = taken.get(jk, 0)
+            taken[jk] = i + 1
+            jr = jix.get(jk, [])
+            if i >= len(jr):
+                raise SystemExit(
+                    f"ROW EXPORT: {base['cell']} row {pk} has no journal "
+                    "row to join — the export refuses a row without the "
+                    "fields its verdict reads (register 156)")
+            j = jr[i]
+            row = dict(base, in_slice=ins,
+                       **{c: j.get(c) for c in ROW_COLS if c in j})
+            if own is not None:
+                for c in ("slot", "session", "atr_pctl", "atr_pctl_tod"):
+                    if own.get(c) is not None:
+                        row[c] = own[c]
+            if set(VOL_FIELDS) & set(need):
+                vrow = vix.get(jk)
+                if vrow is None and j.get("atr_entry") not in ("", "None",
+                                                               None):
+                    raise SystemExit(
+                        f"ROW EXPORT: {base['cell']} row {pk} is missing "
+                        "from the volatility frame (register 156)")
+                for c in VOL_FIELDS:
+                    if row.get(c) in (None, "") and vrow is not None:
+                        row[c] = vrow.get(c)
+            for c in need:
+                if c in VOL_FIELDS:
+                    continue            # None = warm-up, legitimately
+                if row.get(c) in (None, ""):
+                    raise SystemExit(
+                        f"ROW EXPORT: {base['cell']} row {pk} lacks "
+                        f"`{c}`, a field its verdict reads (register 156)")
+            out.append(row)
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=ROW_COLS, extrasaction="ignore")

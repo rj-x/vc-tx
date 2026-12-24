@@ -740,5 +740,233 @@
       "clamped": 0,
       "median_spread_cash": 4.0
     }
+  },
+  "uk100mar27": {
+    "cash_session_london": [
+      8.0,
+      16.5
+    ],
+    "1min": {
+      "bars": 11193,
+      "cash_bars": 4210,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.0
+    },
+    "stale_1min_days": 0.0,
+    "15min": {
+      "bars": 751,
+      "cash_bars": 280,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.0
+    },
+    "1h": {
+      "bars": 190,
+      "cash_bars": 74,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.0
+    },
+    "4h": {
+      "bars": 52,
+      "cash_bars": 25,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.0
+    },
+    "1d": {
+      "bars": 8,
+      "cash_bars": 8,
+      "sessions": 8,
+      "first": "2026-12-14",
+      "last": "2026-12-23",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 6.0
+    }
+  },
+  "ger40mar27": {
+    "cash_session_london": [
+      9.0,
+      17.5
+    ],
+    "1min": {
+      "bars": 10442,
+      "cash_bars": 4080,
+      "sessions": 9,
+      "first": "2026-12-14",
+      "last": "2026-12-23",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 3.0
+    },
+    "stale_1min_days": 0.6,
+    "15min": {
+      "bars": 699,
+      "cash_bars": 272,
+      "sessions": 9,
+      "first": "2026-12-14",
+      "last": "2026-12-23",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 3.0
+    },
+    "1h": {
+      "bars": 178,
+      "cash_bars": 72,
+      "sessions": 9,
+      "first": "2026-12-14",
+      "last": "2026-12-23",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 3.0
+    },
+    "4h": {
+      "bars": 47,
+      "cash_bars": 16,
+      "sessions": 9,
+      "first": "2026-12-14",
+      "last": "2026-12-23",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 3.0
+    },
+    "1d": {
+      "bars": 7,
+      "cash_bars": 7,
+      "sessions": 7,
+      "first": "2026-12-14",
+      "last": "2026-12-22",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 8.0
+    }
+  },
+  "nas100mar27": {
+    "cash_session_london": [
+      9.5,
+      16.0
+    ],
+    "1min": {
+      "bars": 11424,
+      "cash_bars": 3120,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 3.0
+    },
+    "stale_1min_days": 0.0,
+    "15min": {
+      "bars": 761,
+      "cash_bars": 208,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 3.0
+    },
+    "1h": {
+      "bars": 191,
+      "cash_bars": 48,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 3.0
+    },
+    "4h": {
+      "bars": 50,
+      "cash_bars": 8,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 3.25
+    },
+    "1d": {
+      "bars": 8,
+      "cash_bars": 8,
+      "sessions": 8,
+      "first": "2026-12-14",
+      "last": "2026-12-23",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.0
+    }
+  },
+  "us30mar27": {
+    "cash_session_london": [
+      9.5,
+      16.0
+    ],
+    "1min": {
+      "bars": 11427,
+      "cash_bars": 3120,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.0
+    },
+    "stale_1min_days": 0.0,
+    "15min": {
+      "bars": 762,
+      "cash_bars": 208,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.0
+    },
+    "1h": {
+      "bars": 191,
+      "cash_bars": 48,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.0
+    },
+    "4h": {
+      "bars": 50,
+      "cash_bars": 8,
+      "sessions": 10,
+      "first": "2026-12-14",
+      "last": "2026-12-24",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 4.75
+    },
+    "1d": {
+      "bars": 8,
+      "cash_bars": 8,
+      "sessions": 8,
+      "first": "2026-12-14",
+      "last": "2026-12-23",
+      "zero_vol_pct": 0.0,
+      "clamped": 0,
+      "median_spread_cash": 7.0
+    }
   }
 }

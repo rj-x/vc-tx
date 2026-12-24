@@ -275,14 +275,16 @@ The December 1–14 window is spent on the project's already-pending dockets; th
 | 2d auction units | no developing-VA definition | define it per §2d (three FLAGGED constants, organ #1 machinery) → a minted customer names it → register as a unit type | 2 (definition) / on mint (unit) |
 | 2e volume-time | neutral N | derivation study (§2e: all-bar, slot-stratified, strictly prior) → second reach column | 2 |
 | 5b multi-scale coherence | 5M/1H clock units | register the two unit types in the Wave-2 order, cap pre-budgeted; agreement field and nesting null as stated | 2 |
-| Hurst | observations per window | tick capture (Trade Nation consent pending) **or** multi-session daily-return variant | 3 |
+| Hurst | observations per window | tick capture (consent GRANTED 2026-12-23 — register 157, `docs/consent/`; the consent gate is gone, the BUILD gate stands: tick capture is BACKLOGGED, not built) **or** multi-session daily-return variant | 3 |
 | EMT reference-mean ladder | (e) must mint and emit once | register the ladder as a stratum of (e) in the order following its first emission | the order after (e)'s first emission |
 | 4c-calendar | event-day count | build the calendar file in Wave 1 so accrual begins; census opens at `EVENT_DAYS_MIN` | 1 (file) / ≈ mid-2027 (census) |
-| 3b lead-lag | exchange-side feed-skew bound | tick capture or provider statement; §12.12's two-leg probe narrows the constraint to delivery skew but does not clear it | 3 |
+| 3b lead-lag | exchange-side feed-skew bound | tick capture (consent GRANTED 2026-12-23 — register 157; the consent gate is gone, the BUILD gate stands) or provider statement; §12.12's two-leg probe narrows the constraint to delivery skew but does not clear it | 3 |
 | Rolling / swing / info-driven units (BACKLOGGED-gated, listed for completeness) | a minted customer naming them | rolling: customers (c)/(d) name it; swing and info-driven: no current customer names them — a future mint must, or they expire at their clocks | 2–3 |
 | Folk candle vocabulary | no mechanism sentence | operator writes one; fields already exist | any |
 
 A route that completes re-opens its item at the next session order; nothing re-opens by calendar.
+
+**Tick capture — tag changed 2026-12-23 (register 157):** BLOCKED-PENDING-CONSENT → `BACKLOGGED → Wave 3 [build gate]`. Trade Nation's written permission to use the platform's data endpoints "as is" is filed under `docs/consent/`. Nothing is built: the first build step is Phase 0 from the operator's live-chart HAR, queued behind the "Feed resilience" order (backlog). Hurst and 3b stay PARKED until that build exists; only the consent half of their gate is cleared.
 
 ---
 

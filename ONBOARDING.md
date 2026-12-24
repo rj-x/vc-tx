@@ -7,7 +7,7 @@ prose can carry, each citing its register entry. **On any conflict
 between this file and a repo doc or artifact, the repo wins — and the
 divergence is itself a finding: flag it and propose the edit.**
 
-**Register-current-through: 155** — the marker §7 maintains. The weekly
+**Register-current-through: 157** — the marker §7 maintains. The weekly
 campaign warns (`!! ONBOARDING STALENESS`) when this lags the register
 by more than 3 entries.
 
@@ -301,8 +301,12 @@ that moves):**
     `reports/sealed/sealed_read_2026_12.md`, from the committed
     generator `backtest/sealed_read.py` (register 152 — the September
     script was never committed). Nothing enacts from it before the row
-    review (rows in `reports/sitting/`). The next sealed window is
-    2027-03-01→14.
+    review (rows in `reports/sitting/`). The row-review DATA the
+    operator ordered on 2026-12-23 is laid out there too
+    (`dec_review_item3.md`, `dec_review_item6.md`,
+    `dec_review_items_2_4.md`, from `backtest/row_review.py`; register
+    156) — it changes no verdict; the sitting's rulings come in a later
+    order. The next sealed window is 2027-03-01→14.
 15. **The 51-day freeze and the re-entry (registers 139–146,
     2026-11-15 → 11-27).** No commit landed 2026-09-20 → 2026-11-15; syncs
     and campaigns ran uncommitted. The re-entry order repaired and
