@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL Scalp refinement program \u2014 a counted experiment family; v0 untouched; candidates through the front door only; never validation",
-  "engine_commit": "c03f4995186acf02f16f644965029e37e9ff936f",
+  "engine_commit": "3fe6b4bec9f9de601425439c3cb027baa96b7b07",
   "n_fires": 2681,
   "cell_budget": {
     "split_cells": 282,

@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL scalp risk-grid v1 \u2014 measurement only; v0 untouched; survivors propose jointly with the register-101 derivation via the front door; never validation",
-  "engine_commit": "c03f4995186acf02f16f644965029e37e9ff936f",
+  "engine_commit": "3fe6b4bec9f9de601425439c3cb027baa96b7b07",
   "stop_rungs": [
     1.0,
     1.5,

@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `c03f49951` — OBSERVATIONAL drift census — descriptive; grading-fairness first; never validation
+Engine `3fe6b4bec` — OBSERVATIONAL drift census — descriptive; grading-fairness first; never validation
 
 ## uk100fut (CANONICAL)
 

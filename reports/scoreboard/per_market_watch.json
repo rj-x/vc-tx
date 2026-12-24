@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL per-market config WATCH \u2014 a map of where specialization would go, never a settings page; cells graduate only via the register-105 track; never validation",
-  "engine_commit": "c03f4995186acf02f16f644965029e37e9ff936f",
+  "engine_commit": "3fe6b4bec9f9de601425439c3cb027baa96b7b07",
   "journal_rows_ex_lockbox": 253418,
   "field_dims": "variant x session x slot (stop axis: the variant's registered stop; not re-simulated)",
   "track": {

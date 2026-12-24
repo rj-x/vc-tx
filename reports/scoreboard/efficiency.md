@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `c03f49951` — OBSERVATIONAL ORGAN (register 122; prereg_organ_efficiency; register-16 family; the built half is the register-95 deceleration class). VOCABULARY, not a signal: efficiency ratio = |net move| / path length over the trailing 15 x 1M bars (eff15) and the UTC trading day to date (eff_sess, day convention FLAGGED). A SECOND LENS beside the 1M phase tracker, never a replacement. Customers: the capture study's efficiency-at-entry split (cut at the store's own median — parameter-free), the per-market track (future). Consumers price their own fields.
+Engine `3fe6b4bec` — OBSERVATIONAL ORGAN (register 122; prereg_organ_efficiency; register-16 family; the built half is the register-95 deceleration class). VOCABULARY, not a signal: efficiency ratio = |net move| / path length over the trailing 15 x 1M bars (eff15) and the UTC trading day to date (eff_sess, day convention FLAGGED). A SECOND LENS beside the 1M phase tracker, never a replacement. Customers: the capture study's efficiency-at-entry split (cut at the store's own median — parameter-free), the per-market track (future). Consumers price their own fields.
 
 ## uk100fut (153358 1M bars; eff15 store median 0.227)
 

@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../docs/GLOSSARY.md).
 
-Engine `c03f49951` — OBSERVATIONAL CENSUS, pre-registered (`prereg_q_fund`, register 153; operator, 2026-12-20). Existing journal, ex-lockbox, both windows, per variant x leg, distinct paths. Nothing here proposes; no registered stop changes; Stage 2 cells open only by operator ruling.
+Engine `3fe6b4bec` — OBSERVATIONAL CENSUS, pre-registered (`prereg_q_fund`, register 153; operator, 2026-12-20). Existing journal, ex-lockbox, both windows, per variant x leg, distinct paths. Nothing here proposes; no registered stop changes; Stage 2 cells open only by operator ruling.
 
 **Sizing.** Stake per point is set so a 1 x ATR(15M) adverse move (ATR at entry) costs the sizing percentage of a fixed fund (100,000, no compounding). So MAE in fund % = MAE in ATR x sizing, and a rung is reached at MAE >= rung / sizing ATR:
 

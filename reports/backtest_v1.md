@@ -136,7 +136,7 @@ Reconciliation (live-vs-settled): 0 entries checked, **0 flagged** — check ARM
 
 Run in the same campaign command; every artifact carries its own stamps, conventions (dual-convention grading, register 53; conditioned baselines, register 47), and sealed-window skips. Index + headlines (artifacts in reports/scoreboard/ unless noted):
 
-- **Signal scoreboard** (`hypothesis_performance.md|.json`, engine `c03f49951`): 4 instruments; home forward union coverage 81.7% (744/911).
+- **Signal scoreboard** (`hypothesis_performance.md|.json`, engine `3fe6b4bec`): 4 instruments; home forward union coverage 81.7% (744/911).
 - **Recipe performance** (`recipe_performance.md|.json`): set **recipe_set_v0.8**, 4 instruments; provenance printed per recipe.
 - **Forward migration** (`reports/forward/migration_forward_20260814_20261218.json`): 4306 forward chains; 11:46Z grade matched=False.
 - **Co-fire census** (`cofire.md|.json`): cross-family pairs; composites go through the front door only.

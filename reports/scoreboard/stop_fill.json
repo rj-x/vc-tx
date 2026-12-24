@@ -1,11 +1,11 @@
 {
- "engine_commit": "0b6fe5f89f11ce4d20ab8a6f9a259564ae2326b4",
+ "engine_commit": "3fe6b4bec9f9de601425439c3cb027baa96b7b07",
  "calendar_span": [
   "2026-07-14",
   "2026-12-23"
  ],
  "release_minutes": 120,
- "column_in_journal": false,
+ "column_in_journal": true,
  "columns": [
   "stop_fill_barclose",
   "stop_fill_worst"
