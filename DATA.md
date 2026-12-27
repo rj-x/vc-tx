@@ -164,7 +164,8 @@ pins; not built here).
 
 ## Contingency — two routes to the same rows (operator, 2026-12-23; register 157)
 
-Trade Nation has given written permission to use the platform's data
+Trade Nation has given VERBAL consent (by telephone, 2026-12-20; no
+written copy exists — corrected 2026-12-27, register 158) to use the platform's data
 endpoints "as is": no support, and no guarantee that the legacy API
 remains or that the new one keeps its shape. The record is
 `docs/consent/2026-12-23_trade_nation_data_endpoints.md`.

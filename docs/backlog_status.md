@@ -1,7 +1,7 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 157 (freshness-checked by the weekly
+table.** Register-current-through: 158 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
@@ -28,7 +28,6 @@ CHECK (an operator-side verification).
 | DECISION | After clause 3 | H17–H19 are tagged EXPIRED, measurement only: the rows keep emitting and the journal does not change (register 155, flag b). No successor principle is named; the Regime Program (docs/REGIME_PROGRAM_R0.md, to follow) is the pending proposal. | register 152; register 154; register 155 |
 | DECISION | Stop fills on release minutes | The journal fills a stop at its level inside a one-minute bar that travelled 5–7 ATR. Two side columns ride beside the registered fill on High-release stop minutes: `stop_fill_barclose` (the stop bar's close; renamed from `stop_fill_pessimistic` — it is not uniformly pessimistic) and `stop_fill_worst` (the bar's adverse extreme), a bracket [level, extreme]. reports/scoreboard/stop_fill.md prints both per arm × leg: forward, bar close +3,582.9 and worst extreme −21,921.0 on 604 affected trades; the close lies inside the bracket on 275 of them and is kinder than the level on 329. The registered fill is unchanged — the next sitting rules on the fill model. | register 154; register 155; register 156 |
 | DECISION | R-NOSTOP | Named in the register-154 note as the pre-registered arm the Q-FUND whole-arm table motivates (that table is post hoc, unregistered, not citable). To follow by operator registration; nothing is built. | register 154 note |
-| CHECK | Trade Nation consent — the verbatim text | The consent record (docs/consent/2026-12-23_trade_nation_data_endpoints.md) carries date, sender and scope as the operator's order stated them. The provider's message itself was not supplied to the repository; the file has a marked place for it. | register 157 |
 
 ## Hypotheses
 
@@ -130,7 +129,7 @@ CHECK (an operator-side verification).
 | March 2027 outrights (uk100mar27 72816, ger40mar27 72814, nas100mar27 72804, us30mar27 72802) | REGISTERED + SYNCED 2026-12-24 (register 156): ids from the operator's market list; contract-specific (scenario A confirmed, Sep 72516 → Mar 72816); every timeframe and side on file from each contract's first bar, 2026-12-14; roll-verification series only — the engine does not read them; they ride the daily sync across the March roll |
 | feed page cap (collector) | FOUND + FIXED 2026-12-24 (register 156): the charts feed now returns 5,000 bars per response (10,000 on 2026-12-20); the collector's short-page stop rule keyed on 10,000 and would have stopped after one page. The cap is now observed, not assumed. No bars lost. Response-shape PINS are not built — they are item (i) of the queued Feed resilience order |
 | Feed resilience (the NEXT order) | QUEUED 2026-12-23 by operator order, NOT STARTED (register 156): (i) response-shape pins on the finsa endpoint, failing the sync on any change; (ii) a second adapter behind the same collector port for the platform API — session token supplied by the operator outside the repo, hard failure on expiry, no scripted login; (iii) daily reconciliation of both routes on the trailing week, divergence or failure = alarm; (iv) route switch by config, finsa primary. Then tick-capture Phase 0 from the operator's live-chart HAR per docs/tickd_requirements_spec.md (that file is NOT in the repository yet), with browser-extension capture named as a candidate live adapter |
-| tick capture | BACKLOGGED 2026-12-23 (register 157: was BLOCKED-PENDING-CONSENT; Trade Nation's written permission is filed under docs/consent/). The consent gate is gone; the build gate stands — Phase 0 follows the Feed resilience order. Hurst and 3b lead-lag stay PARKED on that build (EXPLORATION_PROGRAM §10b) |
+| tick capture | BACKLOGGED 2026-12-23 (register 157: was BLOCKED-PENDING-CONSENT; Trade Nation's consent is recorded under docs/consent/ — VERBAL, by telephone, 2026-12-20; no written copy exists: corrected 2026-12-27, register 158). The consent gate is gone; the build gate stands — Phase 0 follows the Feed resilience order. Hurst and 3b lead-lag stay PARKED on that build (EXPLORATION_PROGRAM §10b) |
 | item 22 session-JSONL | parked-until-operator-restart-window (register 126/127: plain awaiting-build reworded — the behind-the-organ-start framing was stale; a live-loop restart is operator-supervised) |
 | scoreboard live attachment + calendar/suspension fixes | DEPLOYED 2026-08-19 12:38Z restart (attachment itself rides item 22's restart) |
 | thin-tape probe | awaiting-decision-evening (standalone ~50 min; runbook ready; in the Operator queue) |

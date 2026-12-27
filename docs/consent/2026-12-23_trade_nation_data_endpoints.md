@@ -1,21 +1,32 @@
-# Consent record — Trade Nation, platform data endpoints (2026-12-23)
+# Consent record — Trade Nation, platform data endpoints (2026-12-20)
 
-Terms: [GLOSSARY.md](../GLOSSARY.md). Register entry: 157
-(`audit/strategy_findings_and_risks.md`).
+Terms: [GLOSSARY.md](../GLOSSARY.md). Register entry: 157, corrected
+beneath on 2026-12-27 (`audit/strategy_findings_and_risks.md`).
+
+**Corrected 2026-12-27 (operator, Order 01 item 0).** The consent was
+VERBAL, given by telephone on 2026-12-20. No written copy exists. The
+first filing of this record (2026-12-24) said "written permission"
+dated 2026-12-23, following the wording of the order of that day; both
+were wrong and are corrected here. The file keeps its original name
+because register 157 cites it; 2026-12-23 in the name is the date of
+the order that recorded the consent, not the date it was given.
 
 | field | value |
 |---|---|
-| Date of consent | 2026-12-23 |
-| Sender | Trade Nation (the platform provider), in writing, to the operator |
+| Date of consent | 2026-12-20 |
+| Sender | Trade Nation (the platform provider), by telephone, to the operator |
 | Recipient | the operator |
-| Recorded by | operator order of 2026-12-23 (item 4d), filed the same order |
-| Form | written permission |
+| Recorded by | operator order of 2026-12-23 (item 4d), filed the same order; corrected by operator order of 2026-12-27 |
+| Form | verbal consent, by telephone; no written copy exists |
 
 ## Scope, as the operator recorded it in the order of 2026-12-23
 
 > Trade Nation has given written permission to use the platform's data
 > endpoints "as is", no support, no guarantee the legacy API remains or
 > the new one keeps its shape.
+
+The word "written" in that order is corrected by the operator's order
+of 2026-12-27: the permission was verbal. The scope is unchanged.
 
 Read clause by clause:
 
@@ -36,20 +47,18 @@ Both routes serve identical rows (operator, 2026-12-23).
 
 ## What this record is, and is not
 
-- **The verbatim text of the provider's message is NOT in this file.**
-  The order relayed the consent's scope in the operator's words (quoted
-  above); the message itself was not supplied to the repository. The
-  operator holds the original. To complete the filing, paste the
-  message below this line, with its date and sender as received, and
-  nothing else needs to change.
+- **There is no verbatim text.** The consent was spoken, not written;
+  no message, letter or recording exists to file. The scope above is
+  the operator's own record of the call, and it is the whole record.
 - No credential, session token or account detail belongs in this
   directory or anywhere in the repository. The platform API's session
   token is supplied by the operator outside the repo (order of
   2026-12-23, item 5).
 
-## Verbatim text (to be pasted by the operator)
+## Verbatim text
 
-_Not yet filed._
+None exists. The consent was verbal, by telephone, on 2026-12-20
+(operator, 2026-12-27). Nothing is to be pasted here.
 
 ## What the consent changed (register 157)
 
