@@ -1,0 +1,203 @@
+{
+ "_comment": "Programme Plan D0.1 (register 158): recorded per-day causes for a native cash session holding fewer 1M rows than its expected minutes. A record names a group (UK / DE / US / GOLD / FX) or one slug, the date, the row count it accepts (fewer than that is a new shortfall) and the cause. Add a record only after looking at the day; a shortfall inside the feed's retention window is re-synced first.",
+ "causes": [
+  {
+   "date": "2026-08-31",
+   "group": "UK",
+   "rows": 0,
+   "cause": "UK summer bank holiday: market closed"
+  },
+  {
+   "date": "2026-09-07",
+   "group": "US",
+   "rows": 210,
+   "cause": "US Labor Day: feed quoted a shortened holiday session"
+  },
+  {
+   "date": "2026-09-07",
+   "group": "GOLD",
+   "rows": 386,
+   "cause": "US Labor Day: feed quoted a shortened holiday session"
+  },
+  {
+   "date": "2026-09-07",
+   "group": "FX",
+   "rows": 757,
+   "cause": "US Labor Day: feed quoted a shortened holiday session"
+  },
+  {
+   "date": "2026-09-07",
+   "slug": "us500",
+   "rows": 209,
+   "cause": "US Labor Day: feed quoted a shortened holiday session"
+  },
+  {
+   "date": "2026-11-26",
+   "group": "US",
+   "rows": 210,
+   "cause": "US Thanksgiving: feed quoted a shortened holiday session"
+  },
+  {
+   "date": "2026-11-26",
+   "group": "GOLD",
+   "rows": 390,
+   "cause": "US Thanksgiving: feed quoted a shortened holiday session"
+  },
+  {
+   "date": "2026-11-26",
+   "group": "FX",
+   "rows": 772,
+   "cause": "US Thanksgiving: feed quoted a shortened holiday session"
+  },
+  {
+   "date": "2026-11-27",
+   "group": "US",
+   "rows": 225,
+   "cause": "US half-day after Thanksgiving: early close"
+  },
+  {
+   "date": "2026-11-27",
+   "group": "GOLD",
+   "rows": 405,
+   "cause": "US half-day after Thanksgiving: early close"
+  },
+  {
+   "date": "2026-12-24",
+   "group": "UK",
+   "rows": 289,
+   "cause": "Christmas Eve: London half-day, early close"
+  },
+  {
+   "date": "2026-12-24",
+   "group": "DE",
+   "rows": 0,
+   "cause": "Christmas Eve: Frankfurt closed"
+  },
+  {
+   "date": "2026-12-24",
+   "group": "US",
+   "rows": 224,
+   "cause": "Christmas Eve: early close"
+  },
+  {
+   "date": "2026-12-24",
+   "group": "GOLD",
+   "rows": 344,
+   "cause": "Christmas Eve: early close"
+  },
+  {
+   "date": "2026-12-24",
+   "group": "FX",
+   "rows": 659,
+   "cause": "Christmas Eve: early close"
+  },
+  {
+   "date": "2026-12-25",
+   "group": "UK",
+   "rows": 0,
+   "cause": "Christmas Day: market closed"
+  },
+  {
+   "date": "2026-12-25",
+   "group": "DE",
+   "rows": 0,
+   "cause": "Christmas Day: market closed"
+  },
+  {
+   "date": "2026-12-25",
+   "group": "US",
+   "rows": 0,
+   "cause": "Christmas Day: market closed"
+  },
+  {
+   "date": "2026-12-25",
+   "group": "GOLD",
+   "rows": 0,
+   "cause": "Christmas Day: market closed"
+  },
+  {
+   "date": "2026-12-25",
+   "group": "FX",
+   "rows": 0,
+   "cause": "Christmas Day: market closed"
+  },
+  {
+   "date": "2026-08-27",
+   "slug": "eurusd",
+   "rows": 779,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-09-21",
+   "slug": "eurusd",
+   "rows": 779,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-10-23",
+   "slug": "eurusd",
+   "rows": 779,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-11-09",
+   "slug": "eurusd",
+   "rows": 778,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-11-12",
+   "slug": "eurusd",
+   "rows": 779,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-09-10",
+   "slug": "ger40",
+   "rows": 508,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-11-09",
+   "slug": "gold",
+   "rows": 479,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-11-09",
+   "slug": "goldvar",
+   "rows": 479,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-09-18",
+   "slug": "uk100",
+   "rows": 508,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-10-13",
+   "slug": "uk100",
+   "rows": 509,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-09-18",
+   "slug": "uk100fut",
+   "rows": 506,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-08-13",
+   "slug": "us500",
+   "rows": 387,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-08-14",
+   "slug": "us500",
+   "rows": 388,
+   "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  }
+ ]
+}

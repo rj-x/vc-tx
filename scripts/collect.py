@@ -76,12 +76,17 @@ INSTRUMENTS = {
 }
 INSTRUMENT = "16645"          # default: FTSE 100
 MAX_L = 10000                 # bars REQUESTED per response; the server caps
-#                               lower when it chooses (5,000 seen 2026-12-24)
+#                               at feed_pins.PAGE_CAP (5,000 since 2026-12-24).
+#                               Asking for more than the cap is deliberate: a
+#                               RAISED cap then shows as an oversize page and
+#                               fails the shape pin (D0.3)
 COLS = ["time", "open", "high", "low", "close", "volume"]
 TFS = ["minute", "quarter", "hour", "day"]
 SIDES = ["mid", "bid", "ask"]
 
 from paths import ARCHIVED_CONTRACTS, DATA_DIR
+import feed_pins
+from feed_pins import ShapeError
 
 MANIFEST = os.path.join(DATA_DIR, "_manifest.json")
 
@@ -107,18 +112,22 @@ def fetch_page(tf, side, n=MAX_L, m=None, retries=3, timeout=60, instr=None):
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 payload = json.loads(r.read().decode())
             break
+        except json.JSONDecodeError as e:            # D0.3: not JSON at all
+            raise ShapeError(f"response is not JSON ({e}) [{url}]")
         except Exception as e:                       # transient network/5xx
             last_err = e
             if attempt == retries - 1:
                 raise
             time.sleep(2 ** attempt)
-    rows = [line.split(",") for line in payload.get("data", [])]
+    # D0.3 shape pins: a changed response raises ShapeError — it is never
+    # parsed, coerced or skipped (scripts/feed_pins.py)
+    rows = feed_pins.check_payload(payload, where=url)
     if not rows:
         return None
     df = pd.DataFrame(rows, columns=COLS)
     df["time"] = pd.to_datetime(df["time"], utc=True)
     for c in COLS[1:]:
-        df[c] = pd.to_numeric(df[c], errors="coerce")
+        df[c] = pd.to_numeric(df[c], errors="raise")
     return df.sort_values("time").reset_index(drop=True)
 
 
@@ -145,10 +154,6 @@ def collect_feed(tf, side, max_pages=40, sleep=0.25, verbose=True, instr=None):
         if verbose:
             print(f"      page {page + 1}: {len(d):>6,} bars  "
                   f"{d['time'].min()} -> {d['time'].max()}")
-            if page == 0 and len(d) not in (MAX_L,) and len(d) >= 5000:
-                print(f"      !!! PAGE CAP: first page holds {len(d):,} bars, "
-                      f"not the {MAX_L:,} the collector was written for — "
-                      "paging continues on the observed cap")
         # a page shorter than the fullest page seen == start of available
         # history. The cap is OBSERVED, never assumed: the feed halved it
         # from 10,000 to 5,000 between 2026-12-20 and 2026-12-24 (register
@@ -161,6 +166,9 @@ def collect_feed(tf, side, max_pages=40, sleep=0.25, verbose=True, instr=None):
         time.sleep(sleep)
     if not pages:
         return None
+    # D0.3 page-size pin: every page but the last is exactly the pinned cap
+    feed_pins.check_walk([len(p) for p in pages],
+                         where=f"{tf}/{instr or INSTRUMENT}/{side}")
     out = (pd.concat(pages, ignore_index=True)
              .drop_duplicates(subset="time", keep="first")
              .sort_values("time").reset_index(drop=True))
@@ -244,8 +252,31 @@ def cmd_sync(a):
     for slug in slugs:
         iid = INSTRUMENTS[slug]
         print(f"\n=== {slug} (id {iid}) -> {DATA_DIR} ===")
-        _sync_one(slug, iid, a, man)
+        try:
+            _sync_one(slug, iid, a, man)
+        except ShapeError as e:
+            # D0.3: the feed's shape changed. Halt; nothing from the
+            # offending response was merged.
+            print(f"\n!!! SHAPE PIN FAILED — sync halted on {slug}: {e}")
+            sys.exit(2)
     print("\nDone. `python3 collect.py status` for a summary.")
+    if not _completeness(slugs):
+        sys.exit(1)
+
+
+def _completeness(slugs=None, days=feed_pins.PIN_DAYS, whole_store=False):
+    """D0.1: print the completeness pin; False on an unexplained
+    shortfall."""
+    import store as _store
+    recs, bad = feed_pins.completeness(
+        slugs or list(INSTRUMENTS), load_store, _store.SESSIONS,
+        _store.SESSION_TZ, days=days, whole_store=whole_store)
+    return feed_pins.print_completeness(recs, bad, days=days)
+
+
+def cmd_completeness(a):
+    if not _completeness(days=a.days, whole_store=a.all):
+        sys.exit(1)
 
 
 def drop_recycled(slug, new, verbose=True):
@@ -278,6 +309,8 @@ def _sync_one(slug, iid, a, man):
             print(f"  {tf}/{side}:")
             try:
                 new = collect_feed(tf, side, sleep=a.sleep, instr=iid)
+            except ShapeError:
+                raise
             except Exception as e:
                 print(f"      FAILED — {e}\n")
                 continue
@@ -396,6 +429,13 @@ def main():
 
     p = sub.add_parser("validate", help="structural integrity checks")
     p.set_defaults(func=cmd_validate)
+
+    p = sub.add_parser("completeness",
+                       help="D0.1 pin: 1M rows vs expected session minutes")
+    p.add_argument("--days", type=int, default=feed_pins.PIN_DAYS)
+    p.add_argument("--all", action="store_true",
+                   help="judge every stored session, not the trailing days")
+    p.set_defaults(func=cmd_completeness)
 
     a = ap.parse_args()
     a.func(a)

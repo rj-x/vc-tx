@@ -21,6 +21,10 @@ echo "and appending to $LOG"
 
   # 1. pull new bars into data/ (all instruments — incl. uk100fut/uk100sep26 —
   #    all feeds, all sides)
+  #    Programme Plan D0 (register 158): the sync exits 2 when the feed's
+  #    response shape has changed (D0.3 — halted, nothing merged) and 1
+  #    when a cash session is short of its minutes with no recorded cause
+  #    (D0.1 — the completeness pin prints at the end of every sync).
   venv/bin/python scripts/collect.py sync --instr all
   SYNC_RC=$?
 

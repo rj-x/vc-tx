@@ -162,6 +162,108 @@ bars were lost: the store's last sync predates the change. This is the
 kind of change the queued "Feed resilience" order pins (response-shape
 pins; not built here).
 
+## Feed pins (Programme Plan D0.1 and D0.3; register 158; built 2026-12-27)
+
+Both live in `scripts/feed_pins.py` and run inside `collect.py sync`.
+
+**Shape pins (D0.3).** A response is checked before it is parsed: the
+payload is an object with exactly the keys `data` and `last_offset`;
+`data` is a list of strings; every row has exactly 6 comma-separated
+fields; the first parses as a timezone-aware timestamp; the other five
+as finite numbers; no page holds more than 5,000 rows; and in a
+backwards walk every page but the last holds exactly 5,000. Any
+departure raises `ShapeError`: the sync halts with exit code 2 and
+nothing from the offending response is merged. The collector no longer
+coerces an unparseable number to a blank. Test: `tests/test_feed_pins.py`
+(ten malformed fixtures in `tests/fixtures/D0/feed_payloads.json`).
+
+**Completeness pin (D0.1).** Per slug, per native cash session, per side
+(mid / bid / ask): 1M rows in the raw store against the session's
+expected minutes (510 for the UK and German sessions, 390 for the US
+ones). A weekday session short of its minutes needs a recorded cause in
+`data/_completeness_causes.json` (holiday, half-day, or "unrecoverable");
+a shortfall with no cause fails the sync with exit code 1. The pin
+prints the last ten ended weekday sessions at the end of every sync;
+`collect.py completeness --all` judges the whole store. The session in
+progress and each series' first stored day are not judged.
+
+**State on 2026-12-27.** The sync of that day paged every minute feed
+back to its retention floor (about 27,000 bars per feed) and added no
+row to any feed: the store already held everything the feed still
+serves. On the whole store, every full session of the eight traded
+series holds exactly its expected minutes on all three sides, except
+the days below, each now recorded:
+
+| date | series | rows | cause |
+|---|---|---|---|
+| 2026-08-31 | UK | 0 of 510 | summer bank holiday |
+| 2026-09-07 | US | 210 of 390 | Labor Day, shortened holiday session |
+| 2026-09-10 | ger40 | 508 of 510 | 2 minutes absent; unrecoverable |
+| 2026-09-18 | uk100 / uk100fut | 508 / 506 of 510 | 2 / 4 minutes absent; unrecoverable |
+| 2026-10-13 | uk100 | 509 of 510 | 1 minute absent; unrecoverable |
+| 2026-11-26 | US | 210 of 390 | Thanksgiving, shortened holiday session |
+| 2026-11-27 | US | 225 of 390 | half-day, early close |
+| 2026-12-24 | UK / DE / US | 289 of 510 / 0 / 224 of 390 | Christmas Eve: London half-day, Frankfurt closed, US early close |
+| 2026-12-25 | all | 0 | Christmas Day |
+
+"Unrecoverable" means the minutes were already outside the feed's
+30-day retention when the pin was built; why the feed lacked them is
+not known. The untraded series (`us500`, `gold`, `goldvar`, `eurusd`)
+are pinned the same way; their records are in the causes file.
+
+## The December 2026 roll (Programme Plan D0.2; run 2026-12-27)
+
+**All four rolling futures hopped to the March 2027 contract on the
+evening of 2026-12-16 (UTC).** Two independent readings agree on the
+minute.
+
+Detector: `scripts/roll_detect.py --from 2026-12-10 --to 2026-12-23`
+(basis = futures close − cash close on common 1M bars; a roll is a bar
+whose basis sits more than `ROLL_STEP` trailing SDs from the trailing
+median and stays there for the next 60 common bars). `ROLL_STEP` = 8
+and `BASIS_WINDOW` = 3,000 common bars are PROVISIONAL values chosen to
+run this item: the docket flags both and neither is registered.
+
+| leg | basis detector: roll declared | last pre-roll bar | basis before → after | step | outright: future = March contract from |
+|---|---|---|---|---|---|
+| uk100fut | not detectable | — | 6.9 → 27.9 at 21:30Z | +21.0 (12.6 SD; does not hold 60 bars) | 2026-12-16 21:30Z |
+| ger40fut | 2026-12-16 21:31Z | 21:14Z | 9.0 → 213.2 | +204.2 (51.8 SD) | 2026-12-16 21:30Z |
+| nas100fut | 2026-12-16 23:01Z | 21:59Z | 22.9 → 285.7 | +262.8 (71.7 SD) | 2026-12-16 23:00Z |
+| us30fut | 2026-12-16 23:01Z | 21:59Z | 27.7 → 399.0 | +371.3 (86.8 SD) | 2026-12-16 23:00Z |
+
+- **uk100fut is "not detectable" by the basis detector at the
+  provisional constants.** The step at 21:30Z is 12.6 trailing SDs, but
+  the overnight basis is noisy enough that it does not stay beyond the
+  threshold for 60 bars. The outright settles it: `uk100fut` minus
+  `uk100mar27` is −24.7 (median) on 3,779 common bars before 21:30Z and
+  0.0 on every bar from it. The constants were not tuned to make the
+  detector fire; D2 validates them.
+- The outrights give the same minute on the other three legs: the
+  rolling future minus the March outright is the calendar spread before
+  the hop (−217.3 / −273.0 / −395.0, medians) and zero from it.
+- The hop lands in each leg's daily pause: the first post-roll bar is
+  the reopening bar (21:30Z on the two European legs after the 21:15Z
+  pause; 23:00Z on the two US legs after the 22:00Z pause).
+
+**The March outrights in the store, 1M bars per UTC day**
+(`clean_finsa/*mar27_1min.csv`, after the 2026-12-27 build):
+
+| slug | 12-14 | 12-15 | 12-16 | 12-17 | 12-18 | 12-20 | 12-21 | 12-22 | 12-23 | 12-24 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| uk100mar27 | 1,146 | 1,360 | 1,360 | 1,358 | 1,258 | 55 | 1,358 | 1,360 | 1,359 | 738 |
+| ger40mar27 | 1,150 | 1,344 | 1,343 | 1,343 | 1,245 | 44 | 1,344 | 1,344 | 1,285 | 0 (closed) |
+| nas100mar27 | 1,185 | 1,380 | 1,380 | 1,380 | 1,290 | 59 | 1,380 | 1,380 | 1,380 | 1,094 |
+| us30mar27 | 1,188 | 1,380 | 1,380 | 1,380 | 1,290 | 59 | 1,380 | 1,380 | 1,380 | 1,094 |
+
+**NOT MASKED.** Nothing in the engine masks the hop. The journal on
+disk (tape through 2026-12-18) holds 128 trades open across it — 44 on
+uk100fut, 44 on ger40fut, 14 on nas100fut, 26 on us30fut — whose
+recorded points include the step (−203.5 / −5,774.7 / +10,385.6 /
++8,216.7; +12,624.1 in all). Every futures-side level, ATR and base
+that spans 2026-12-16 reads the step as price. By the plan this is an
+A4 finding (the roll mask at load, D2), filed for the A8 fix list; it
+is recorded here and in the backlog and not fixed.
+
 ## Contingency — two routes to the same rows (operator, 2026-12-23; register 157)
 
 Trade Nation has given VERBAL consent (by telephone, 2026-12-20; no
