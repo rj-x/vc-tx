@@ -1,0 +1,50 @@
+# Programme Plan — adversarial review, adjudication (P1)
+**2026-12-24. Object: `PROGRAMME_PLAN.md` v0.1. Three independent reviewers (briefs: sequencing/feasibility; statistics/rigour/audit design; implementation realism/ambiguity), 20 findings each, 60 raw → 25 canonical. Adjudicated by the project reviewer; dispositions applied in v0.2. Reviewer errors noted at the end. Home: `review/P1_ADJUDICATION.md` beside the plan.**
+
+| # | Canonical finding | Raw (Seq / Stat / Impl) | Disposition in v0.2 |
+|---|---|---|---|
+| 1 | Byte-identical parity unachievable under parallelism; no frozen golden; A's intended changes confused with B's non-changes; no per-fix attribution | S3, S4 / T2 / I3, I9 | **Accepted.** Parity defined (frozen fixture; integer/categorical/verdict/crossing byte-identical; floats at printed precision); parity pin vs behaviour pin named; RNG re-architected as a declared re-base before parallelising; baseline freeze → B parity → A fixes serially with expected-delta manifests → re-freeze; append-invariance pin |
+| 2 | Checkpoint/cache keys on inputs alone serve stale pre-fix outputs (journal-lag defect reborn) | S4 / T14 / I10, I14 | **Accepted.** Key = inputs + config + engine source tree + environment lock; invalidation pin; weekly forced full run |
+| 3 | Rule 2's "blocking" and "data-integrity" undefined — recreates the judgement call | — / — / I1 | **Accepted.** Exact tests written into §0 |
+| 4 | Live data-integrity faults scheduled a month out: feed completeness under the halved page cap; December→March hop in the store | S5 / T1 / I13 | **Accepted.** New item D0, first order, this week |
+| 5 | Stream F gate on the wrong object: review/registration needlessly gated; builds reading the journal insufficiently gated; D1 number-changing items outside A's single re-emission | S6, S8 / — / I8 | **Accepted.** Gates split: registration ungated; bar-only builds on fix list ruled; journal/B-RANDOM readers on re-emission; D1.§12.3/§12.6/§12.9 fold into A's order |
+| 6 | March milestone unfalsifiable; critical path does not fit; February over-subscribed | S1, S2, S16 / T11 / I20 | **Accepted.** R0 split R0a/R0b; March test restated as two claims; critical path dated; B-C and D5 after March |
+| 7 | Audit is five code-reading briefs; needs execution, fixtures, oracle tapes, clean-room re-derivation; dependency map is a prerequisite not a finding | S7, S18 / T3 / I7 | **Accepted.** A0 dependency map + fixture pack first; A6 synthetic/oracle tape; A7 clean-room re-derivation; CONFIRMED requires a reproducing artifact |
+| 8 | E1 rules on stop-dependent rows before the fill convention exists; E1/A2/E3 ordering loop | S11 / T4 / — | **Accepted.** E1 package prints the bracket per row and marks verdicts that flip inside it "not rulable before A1"; units question deferred to E3 at the fix-list sitting |
+| 9 | R2 as Wave 1's gate is near-tautological for hold shapes; ex-post label leaks into the floor; R0 premise formed on the same tape | — / T5, T15 / — | **Accepted.** R2 descriptive; Wave 1 gate = R3 ex-ante reader, day-matched; floors conditioned on prior-day label or R3 readers; R0 graded forward-only from registration; R0 defect list into the targeted-review brief |
+| 10 | ATR units as house standard is the wrong fix for register 130 | — / T8 / — | **Accepted.** E3 rewritten: nulls not units — statistic vs its own bucket's day-matched null; one unit per registration from the arm's sizing rule; the other printed, never overturning |
+| 11 | Status page: no source of truth, no completion test, state vocabulary mismatched, fields missing, closed rows vanish | S14 / T10 / I6 | **Accepted.** `status/ideas.yaml` as source of truth; state mapping from docket tags; emission defined; field list extended; archive section; completion test |
+| 12 | Multiplicity budgeted per artifact, never per programme; nightly looks uncounted | — / T6 / — | **Accepted.** Programme-level expected false crossings printed; blind nightly; persistence-since-first-crossing |
+| 13 | Pre-registration after seeing the data treated as a cleanser | — / T7 / — | **Accepted.** `registered_on` / `tape_seen_through` per row; grading n counts post-registration rows only |
+| 14 | B-RANDOM at 20 books; not stratified; consistency statistic gameable by bracket asymmetry; distinct days not a floor; selection null does not span arms | — / T9, T16 / — | **Accepted.** A3 scope extended; ≥200 books once B-B lands; stratified books; expectancy and worst-week terms; distinct-sessions floor; fire-level selection null |
+| 15 | Tape cannot support several statistics (worst week on 16 weeks; R2's 56 regressions; R5 calibration SE) | — / T11 / — | **Accepted.** MDE/power per row; R2 permuted-week null; R5 `CAL_TOL` derived from n; March relabelled |
+| 16 | Look-ahead classes A4 does not name | — / T12 / — | **Accepted.** Named in A4; property-based truncation pin |
+| 17 | Cost model: per-series economics wrong/unstated; no sensitivity; D3 constants un-inventable | S20 / T13 / I12 | **Accepted** (with "verify against the provider's terms" on the futures-funding claim). D3 per series type, schema + operator-supplied values; time-of-day spread table; cost multiplier bracket |
+| 18 | Hold arms' tail unpriceable on 5½ months; 15M history exists | — / T17 / — | **Accepted.** Tail-stress line from the 15M series beside 1M statistics |
+| 19 | B-0 semantics missing (dirty tree, inputs, clean exit, promotion, lock scope, failure, tape cutoff, emission counting, dev-slice span/seeds/leak) | S12, S13 / T20 / I4, I5, I10 | **Accepted.** B-0 fully specified; dev slice = spent September sealed span, frozen |
+| 20 | Operator load understated; gating items unflagged; fix-list sitting unscheduled with no slip rule | S9, S10 / — / — | **Accepted.** Operator calendar with gating flags; triage rule for the fix list |
+| 21 | No stable IDs or acceptance criteria; reporting cannot be verified; asynchrony unhandled | — / — / I2, I16 | **Accepted.** IDs and *Done when* on every item; reporting fields with commit/run id/test output/command; async-aware |
+| 22 | Who amends the plan is unstated | — / — / I17 | **Accepted.** Operator/reviewer only; Claude Code adds to `ideas.yaml` |
+| 23 | Fixes as a big bang with no attribution | S15 / T18 / — | **Accepted.** Serial fixes, each with manifest and dev-slice verification; one full re-emission; old/new per fix |
+| 24 | Unresolvable references; D1/D2 ownership; machine procurement; Rust RNG; clock fixtures | S19 / T19 / I11, I13, I15, I19 | **Accepted.** Paths/registers cited; D1/D2 split; procurement an E item; kernels contain no RNG; clock fixtures in A4 |
+| 25 | Unmeasurable targets | S17 / — / — | **Accepted.** Targets defined |
+
+**Rejected:** I18 — "seeds 60–79 may be a conflation with registers 60/61": the sealed-read package prints `B-RANDOM member books 60..79 (signal_points.BASELINE_SEEDS)` explicitly; both facts are true and independent.
+
+**Root causes (for the record):** (i) the plan reused the document-review method for a code object without execution; (ii) it stated engineering intents (parity, async, status page) without semantics; (iii) it carried two statistical assumptions from the drafting conversation (ATR units; R2 as gate) that a fresh reader rejected; (iv) it scheduled live data-integrity items as future work.
+
+---
+
+## Appendix V1 — verification pass on v0.2 (2026-12-24)
+
+One verifier, two tasks: disposition check of the 25 canonical findings; internal-consistency sweep. Result: 19 FULL, 6 PARTIAL (1, 6, 15, 19, 21, 24), 0 NOT; 34 consistency items (6 BLOCKER, 15 MAJOR, 13 MINOR). All applied in v0.3.
+
+**Blockers and what changed.** (1) Rule 2(ii) as worded halted every campaign (outcome columns read post-open bars) → restricted to reader/conditioning fields, ex-post labels exempt. (2) Rule 2(iv) forbade checkpoints → matched checkpoint outputs recorded in the manifest exempt. (3) Rule 2(iii) made the dev slice a fault and never released spent spans → "unspent" sealed span or lockbox; spent span is ordinary tape from its spend ruling. (4) Sealed-span ablation vacuous on the dev slice → runs on the full `P0` fixture. (5) Three emission definitions; March test undefined → rule 7: weekly Friday emissions, counting rule restated, `REBASE` = emission 0, A9 due 2027-02-12. (6) No parity reference after `REBASE` → `P1` frozen in A9; B-B on a `P0` branch, merges on `P1` parity.
+
+**Majors applied.** A0's prerequisite scope; D2 validation into the mid-Jan window and A4's brief; B-0.iii body/Done-when contradiction; 200-book floor timing vs `REBASE`; R0a review/registration moved to mid-Jan; E2 amends the docket's Wave-1 hold to R3 and carries 4d/S1-H15 gates; D0.1 covered by rule 2(i); rule 6 retroactivity and `open_ts > tape_seen_through` comparator; status page path under `reports/current/`; dev-slice warm-up from 2026-07-13 with lockbox masked; operator calendar completed (D3 values, D4 token, E2, H15 ratification, H8 sentence, F2 filings); E4/E5 dates reconciled; §12.13 marked gating; Done-when on B-C, C.2, C.3, D5, F1–F4; A8/A9 given IDs; spread table owned by D1.
+
+**Minors applied.** Queue semantics; `dev_cores` in config; cost bracket aligned; D1 excludes §12.11/§12.12; "per emission"; INSIGHTS archive and persistence restart; Feb-28 milestone row split from the window with a failure consequence; A0 fixture path; D0-first ordering within the week; MISSED recorded in the manifest index; F2 gates reduced; cross-leg parity full-fixture only.
+
+**Resolved differently from the suggestion.** Item 29 (slip rule): the verifier offered "reviewer's recommendation lands" or "unruled fill = worst extreme". v0.3 takes neither: an unruled convention keeps its current registered form and nothing lands by the reviewer's pick — the operator's standing instruction that the reviewer does not pre-empt rulings on variants.
+
+**Verifier claims not adopted as written.** None rejected; one narrowed — "any source change invalidates all checkpoints" is kept as the first pin, with graph-coarsened keys as a later item, per the verifier's own fix.

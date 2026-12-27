@@ -214,3 +214,6 @@ no future-dated entry.
 - SCHEDULED: scripts/calendar_daily.sh runs the fetch and automatic
   merge daily at 07:05 local (launchd, `local.vc-tx.calendar-daily`);
   log in logs/calendar/. The gate stays in scripts/sync_daily.sh.
+
+## 2026-12-27 — AUTO-MERGE (register 141): 1 High USD/GBP/EUR row(s) staged -> live
+- 2026-12-30T19:00:00Z USD FOMC Meeting Minutes
