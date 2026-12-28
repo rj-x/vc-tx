@@ -553,6 +553,7 @@ modules:
     - reports/paper/**
     - reports/scoreboard/*.json
     - reports/trades.csv
+    - reports/trades_enriched.csv
     outputs:
     - docs/parameter_registry.md
     - reports/DASHBOARD.md
