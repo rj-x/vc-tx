@@ -1,6 +1,6 @@
 {
   "STAMP": "OBSERVATIONAL circuit-breaker counterfactual \u2014 exposure control measured, never adopted; surviving rules propose as v1 arm components via the front door; never validation",
-  "engine_commit": "3fe6b4bec9f9de601425439c3cb027baa96b7b07",
+  "engine_commit": "7cc2a863662607c76e0de9d9db1b9e97e37e6e3c",
   "rules": [
     "halt@1stops",
     "halt@2stops",
@@ -75,8 +75,8 @@
     },
     "ger40fut|R-SCALP-H6|forward": {
       "halt@1stops": {
-        "days": 90,
-        "halt_days": 39,
+        "days": 93,
+        "halt_days": 42,
         "halt_dates": [
           "2026-08-17",
           "2026-08-18",
@@ -116,20 +116,23 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-15",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
         ],
-        "stops_dodged": 26,
-        "stops_dodged_pts": 2558.1,
-        "targets_forfeited": 117,
-        "targets_forfeited_pts": 1993.3,
-        "eod_forfeited": 9,
-        "eod_forfeited_pts": -456.0,
-        "rows_foregone": 152,
-        "net_delta": 1020.8
+        "stops_dodged": 29,
+        "stops_dodged_pts": 2821.7,
+        "targets_forfeited": 121,
+        "targets_forfeited_pts": 2048.2,
+        "eod_forfeited": 8,
+        "eod_forfeited_pts": -440.0,
+        "rows_foregone": 158,
+        "net_delta": 1213.5
       },
       "halt@2stops": {
-        "days": 90,
-        "halt_days": 13,
+        "days": 93,
+        "halt_days": 14,
         "halt_dates": [
           "2026-08-18",
           "2026-08-28",
@@ -143,19 +146,20 @@
           "2026-10-13",
           "2026-11-17",
           "2026-11-20",
-          "2026-12-11"
+          "2026-12-11",
+          "2026-12-22"
         ],
-        "stops_dodged": 8,
-        "stops_dodged_pts": 879.1,
-        "targets_forfeited": 38,
-        "targets_forfeited_pts": 710.1,
+        "stops_dodged": 9,
+        "stops_dodged_pts": 973.5,
+        "targets_forfeited": 39,
+        "targets_forfeited_pts": 727.0,
         "eod_forfeited": 3,
         "eod_forfeited_pts": -240.3,
-        "rows_foregone": 49,
-        "net_delta": 409.3
+        "rows_foregone": 51,
+        "net_delta": 486.8
       },
       "halt@3losers": {
-        "days": 90,
+        "days": 93,
         "halt_days": 2,
         "halt_dates": [
           "2026-09-09",
@@ -171,7 +175,7 @@
         "net_delta": 482.6
       },
       "halt@5losers": {
-        "days": 90,
+        "days": 93,
         "halt_days": 1,
         "halt_dates": [
           "2026-11-20"
@@ -244,8 +248,8 @@
     },
     "ger40fut|R-SCALP-H6-REF|forward": {
       "halt@1stops": {
-        "days": 90,
-        "halt_days": 41,
+        "days": 93,
+        "halt_days": 44,
         "halt_dates": [
           "2026-08-17",
           "2026-08-18",
@@ -287,20 +291,23 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
         ],
-        "stops_dodged": 23,
-        "stops_dodged_pts": 2281.5,
-        "targets_forfeited": 109,
-        "targets_forfeited_pts": 1917.0,
-        "eod_forfeited": 9,
-        "eod_forfeited_pts": -321.0,
-        "rows_foregone": 141,
-        "net_delta": 685.6
+        "stops_dodged": 26,
+        "stops_dodged_pts": 2527.1,
+        "targets_forfeited": 113,
+        "targets_forfeited_pts": 1969.6,
+        "eod_forfeited": 8,
+        "eod_forfeited_pts": -307.1,
+        "rows_foregone": 147,
+        "net_delta": 864.6
       },
       "halt@2stops": {
-        "days": 90,
-        "halt_days": 14,
+        "days": 93,
+        "halt_days": 15,
         "halt_dates": [
           "2026-08-18",
           "2026-08-19",
@@ -315,19 +322,20 @@
           "2026-10-26",
           "2026-10-29",
           "2026-11-17",
-          "2026-11-20"
+          "2026-11-20",
+          "2026-12-22"
         ],
         "stops_dodged": 7,
         "stops_dodged_pts": 789.2,
-        "targets_forfeited": 32,
-        "targets_forfeited_pts": 531.8,
+        "targets_forfeited": 33,
+        "targets_forfeited_pts": 548.9,
         "eod_forfeited": 3,
         "eod_forfeited_pts": -101.3,
-        "rows_foregone": 42,
-        "net_delta": 358.7
+        "rows_foregone": 43,
+        "net_delta": 341.7
       },
       "halt@3losers": {
-        "days": 90,
+        "days": 93,
         "halt_days": 1,
         "halt_dates": [
           "2026-11-20"
@@ -342,7 +350,7 @@
         "net_delta": 112.4
       },
       "halt@5losers": {
-        "days": 90,
+        "days": 93,
         "halt_days": 0,
         "halt_dates": [],
         "stops_dodged": 0,
@@ -413,8 +421,8 @@
     },
     "nas100fut|R-SCALP-H6|forward": {
       "halt@1stops": {
-        "days": 94,
-        "halt_days": 37,
+        "days": 97,
+        "halt_days": 38,
         "halt_dates": [
           "2026-08-18",
           "2026-08-19",
@@ -452,20 +460,21 @@
           "2026-11-25",
           "2026-11-27",
           "2026-12-09",
-          "2026-12-17"
+          "2026-12-17",
+          "2026-12-22"
         ],
-        "stops_dodged": 27,
-        "stops_dodged_pts": 4709.6,
-        "targets_forfeited": 96,
-        "targets_forfeited_pts": 3241.4,
+        "stops_dodged": 28,
+        "stops_dodged_pts": 4882.1,
+        "targets_forfeited": 101,
+        "targets_forfeited_pts": 3375.5,
         "eod_forfeited": 0,
         "eod_forfeited_pts": 0.0,
-        "rows_foregone": 123,
-        "net_delta": 1468.1
+        "rows_foregone": 129,
+        "net_delta": 1506.6
       },
       "halt@2stops": {
-        "days": 94,
-        "halt_days": 16,
+        "days": 97,
+        "halt_days": 17,
         "halt_dates": [
           "2026-08-18",
           "2026-08-24",
@@ -482,19 +491,20 @@
           "2026-11-09",
           "2026-11-20",
           "2026-11-27",
-          "2026-12-17"
+          "2026-12-17",
+          "2026-12-22"
         ],
         "stops_dodged": 9,
         "stops_dodged_pts": 2005.6,
-        "targets_forfeited": 30,
-        "targets_forfeited_pts": 1195.4,
+        "targets_forfeited": 32,
+        "targets_forfeited_pts": 1259.3,
         "eod_forfeited": 0,
         "eod_forfeited_pts": 0.0,
-        "rows_foregone": 39,
-        "net_delta": 810.2
+        "rows_foregone": 41,
+        "net_delta": 746.3
       },
       "halt@3losers": {
-        "days": 94,
+        "days": 97,
         "halt_days": 1,
         "halt_dates": [
           "2026-09-21"
@@ -509,7 +519,7 @@
         "net_delta": -14.3
       },
       "halt@5losers": {
-        "days": 94,
+        "days": 97,
         "halt_days": 0,
         "halt_dates": [],
         "stops_dodged": 0,
@@ -585,8 +595,8 @@
     },
     "nas100fut|R-SCALP-H6-REF|forward": {
       "halt@1stops": {
-        "days": 94,
-        "halt_days": 43,
+        "days": 97,
+        "halt_days": 44,
         "halt_dates": [
           "2026-08-18",
           "2026-08-19",
@@ -630,20 +640,21 @@
           "2026-11-30",
           "2026-12-09",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-22"
         ],
-        "stops_dodged": 26,
-        "stops_dodged_pts": 4869.9,
-        "targets_forfeited": 98,
-        "targets_forfeited_pts": 3303.5,
+        "stops_dodged": 27,
+        "stops_dodged_pts": 5052.9,
+        "targets_forfeited": 102,
+        "targets_forfeited_pts": 3404.7,
         "eod_forfeited": 1,
         "eod_forfeited_pts": -20.6,
-        "rows_foregone": 125,
-        "net_delta": 1586.9
+        "rows_foregone": 130,
+        "net_delta": 1668.8
       },
       "halt@2stops": {
-        "days": 94,
-        "halt_days": 12,
+        "days": 97,
+        "halt_days": 13,
         "halt_dates": [
           "2026-09-01",
           "2026-09-17",
@@ -656,19 +667,20 @@
           "2026-11-16",
           "2026-11-17",
           "2026-11-20",
-          "2026-11-25"
+          "2026-11-25",
+          "2026-12-22"
         ],
         "stops_dodged": 6,
         "stops_dodged_pts": 1175.0,
-        "targets_forfeited": 18,
-        "targets_forfeited_pts": 966.1,
+        "targets_forfeited": 19,
+        "targets_forfeited_pts": 990.8,
         "eod_forfeited": 0,
         "eod_forfeited_pts": 0.0,
-        "rows_foregone": 24,
-        "net_delta": 209.0
+        "rows_foregone": 25,
+        "net_delta": 184.3
       },
       "halt@3losers": {
-        "days": 94,
+        "days": 97,
         "halt_days": 1,
         "halt_dates": [
           "2026-09-21"
@@ -683,7 +695,7 @@
         "net_delta": 82.3
       },
       "halt@5losers": {
-        "days": 94,
+        "days": 97,
         "halt_days": 0,
         "halt_dates": [],
         "stops_dodged": 0,
@@ -758,8 +770,8 @@
     },
     "uk100fut|R-SCALP-H6|forward": {
       "halt@1stops": {
-        "days": 92,
-        "halt_days": 37,
+        "days": 96,
+        "halt_days": 38,
         "halt_dates": [
           "2026-08-20",
           "2026-08-21",
@@ -797,19 +809,20 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-15",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-22"
         ],
-        "stops_dodged": 12,
-        "stops_dodged_pts": 391.0,
-        "targets_forfeited": 121,
-        "targets_forfeited_pts": 667.9,
+        "stops_dodged": 13,
+        "stops_dodged_pts": 419.6,
+        "targets_forfeited": 124,
+        "targets_forfeited_pts": 677.7,
         "eod_forfeited": 2,
         "eod_forfeited_pts": -62.4,
-        "rows_foregone": 135,
-        "net_delta": -214.5
+        "rows_foregone": 139,
+        "net_delta": -195.7
       },
       "halt@2stops": {
-        "days": 92,
+        "days": 96,
         "halt_days": 7,
         "halt_dates": [
           "2026-08-25",
@@ -830,7 +843,7 @@
         "net_delta": 43.3
       },
       "halt@3losers": {
-        "days": 92,
+        "days": 96,
         "halt_days": 0,
         "halt_dates": [],
         "stops_dodged": 0,
@@ -843,7 +856,7 @@
         "net_delta": 0.0
       },
       "halt@5losers": {
-        "days": 92,
+        "days": 96,
         "halt_days": 0,
         "halt_dates": [],
         "stops_dodged": 0,
@@ -917,8 +930,8 @@
     },
     "uk100fut|R-SCALP-H6-REF|forward": {
       "halt@1stops": {
-        "days": 93,
-        "halt_days": 36,
+        "days": 97,
+        "halt_days": 37,
         "halt_dates": [
           "2026-08-18",
           "2026-08-20",
@@ -955,19 +968,20 @@
           "2026-12-11",
           "2026-12-15",
           "2026-12-16",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-22"
         ],
-        "stops_dodged": 21,
-        "stops_dodged_pts": 721.6,
+        "stops_dodged": 22,
+        "stops_dodged_pts": 754.6,
         "targets_forfeited": 107,
         "targets_forfeited_pts": 562.3,
         "eod_forfeited": 6,
         "eod_forfeited_pts": -165.2,
-        "rows_foregone": 134,
-        "net_delta": 324.6
+        "rows_foregone": 135,
+        "net_delta": 357.6
       },
       "halt@2stops": {
-        "days": 93,
+        "days": 97,
         "halt_days": 15,
         "halt_dates": [
           "2026-08-27",
@@ -996,7 +1010,7 @@
         "net_delta": -22.7
       },
       "halt@3losers": {
-        "days": 93,
+        "days": 97,
         "halt_days": 1,
         "halt_dates": [
           "2026-09-01"
@@ -1011,7 +1025,7 @@
         "net_delta": -7.2
       },
       "halt@5losers": {
-        "days": 93,
+        "days": 97,
         "halt_days": 0,
         "halt_dates": [],
         "stops_dodged": 0,
@@ -1089,8 +1103,8 @@
     },
     "us30fut|R-SCALP-H6|forward": {
       "halt@1stops": {
-        "days": 94,
-        "halt_days": 42,
+        "days": 98,
+        "halt_days": 43,
         "halt_dates": [
           "2026-08-18",
           "2026-08-21",
@@ -1133,19 +1147,20 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-15",
-          "2026-12-17"
+          "2026-12-17",
+          "2026-12-24"
         ],
         "stops_dodged": 32,
         "stops_dodged_pts": 5572.2,
-        "targets_forfeited": 151,
-        "targets_forfeited_pts": 5178.8,
+        "targets_forfeited": 153,
+        "targets_forfeited_pts": 5215.4,
         "eod_forfeited": 3,
         "eod_forfeited_pts": -532.2,
-        "rows_foregone": 186,
-        "net_delta": 925.6
+        "rows_foregone": 188,
+        "net_delta": 889.0
       },
       "halt@2stops": {
-        "days": 94,
+        "days": 98,
         "halt_days": 19,
         "halt_dates": [
           "2026-08-31",
@@ -1178,7 +1193,7 @@
         "net_delta": -66.5
       },
       "halt@3losers": {
-        "days": 94,
+        "days": 98,
         "halt_days": 1,
         "halt_dates": [
           "2026-09-10"
@@ -1193,7 +1208,7 @@
         "net_delta": 77.6
       },
       "halt@5losers": {
-        "days": 94,
+        "days": 98,
         "halt_days": 0,
         "halt_dates": [],
         "stops_dodged": 0,
@@ -1271,8 +1286,8 @@
     },
     "us30fut|R-SCALP-H6-REF|forward": {
       "halt@1stops": {
-        "days": 94,
-        "halt_days": 39,
+        "days": 98,
+        "halt_days": 40,
         "halt_dates": [
           "2026-08-18",
           "2026-08-21",
@@ -1312,19 +1327,20 @@
           "2026-12-09",
           "2026-12-10",
           "2026-12-11",
-          "2026-12-15"
+          "2026-12-15",
+          "2026-12-24"
         ],
         "stops_dodged": 26,
         "stops_dodged_pts": 5029.5,
-        "targets_forfeited": 130,
-        "targets_forfeited_pts": 4495.6,
+        "targets_forfeited": 133,
+        "targets_forfeited_pts": 4550.3,
         "eod_forfeited": 7,
         "eod_forfeited_pts": -744.2,
-        "rows_foregone": 163,
-        "net_delta": 1278.0
+        "rows_foregone": 166,
+        "net_delta": 1223.4
       },
       "halt@2stops": {
-        "days": 94,
+        "days": 98,
         "halt_days": 15,
         "halt_dates": [
           "2026-08-18",
@@ -1353,7 +1369,7 @@
         "net_delta": 483.1
       },
       "halt@3losers": {
-        "days": 94,
+        "days": 98,
         "halt_days": 2,
         "halt_dates": [
           "2026-09-09",
@@ -1369,7 +1385,7 @@
         "net_delta": 15.9
       },
       "halt@5losers": {
-        "days": 94,
+        "days": 98,
         "halt_days": 0,
         "halt_dates": [],
         "stops_dodged": 0,
@@ -1388,21 +1404,21 @@
       "R-SCALP-H6": {
         "backtest|halt@1stops": {
           "members": 20,
-          "median": 48.1,
-          "min": -172.5,
-          "max": 376.8
+          "median": 88.5,
+          "min": -160.8,
+          "max": 341.6
         },
         "backtest|halt@2stops": {
           "members": 20,
-          "median": 38.6,
-          "min": -178.3,
-          "max": 167.5
+          "median": 5.0,
+          "min": -173.4,
+          "max": 303.7
         },
         "backtest|halt@3losers": {
           "members": 20,
           "median": 0.0,
-          "min": -78.8,
-          "max": 83.8
+          "min": -45.6,
+          "max": 97.1
         },
         "backtest|halt@5losers": {
           "members": 20,
@@ -1412,47 +1428,47 @@
         },
         "forward|halt@1stops": {
           "members": 20,
-          "median": 1036.0,
-          "min": 440.5,
-          "max": 1469.1
+          "median": 1081.2,
+          "min": 695.0,
+          "max": 1580.3
         },
         "forward|halt@2stops": {
           "members": 20,
-          "median": 396.8,
-          "min": -5.7,
-          "max": 751.2
+          "median": 488.2,
+          "min": 82.9,
+          "max": 870.2
         },
         "forward|halt@3losers": {
           "members": 20,
-          "median": 9.6,
-          "min": -55.9,
-          "max": 140.6
+          "median": 13.9,
+          "min": -93.0,
+          "max": 113.3
         },
         "forward|halt@5losers": {
           "members": 20,
           "median": 0.0,
-          "min": -31.6,
+          "min": -7.3,
           "max": 0.0
         }
       },
       "R-SCALP-H6-REF": {
         "backtest|halt@1stops": {
           "members": 20,
-          "median": 48.1,
-          "min": -172.5,
-          "max": 376.8
+          "median": 88.5,
+          "min": -160.8,
+          "max": 341.6
         },
         "backtest|halt@2stops": {
           "members": 20,
-          "median": 38.6,
-          "min": -178.3,
-          "max": 167.5
+          "median": 5.0,
+          "min": -173.4,
+          "max": 303.7
         },
         "backtest|halt@3losers": {
           "members": 20,
           "median": 0.0,
-          "min": -78.8,
-          "max": 83.8
+          "min": -45.6,
+          "max": 97.1
         },
         "backtest|halt@5losers": {
           "members": 20,
@@ -1462,26 +1478,26 @@
         },
         "forward|halt@1stops": {
           "members": 20,
-          "median": 1036.0,
-          "min": 440.5,
-          "max": 1469.1
+          "median": 1081.2,
+          "min": 695.0,
+          "max": 1580.3
         },
         "forward|halt@2stops": {
           "members": 20,
-          "median": 396.8,
-          "min": -5.7,
-          "max": 751.2
+          "median": 488.2,
+          "min": 82.9,
+          "max": 870.2
         },
         "forward|halt@3losers": {
           "members": 20,
-          "median": 9.6,
-          "min": -55.9,
-          "max": 140.6
+          "median": 13.9,
+          "min": -93.0,
+          "max": 113.3
         },
         "forward|halt@5losers": {
           "members": 20,
           "median": 0.0,
-          "min": -31.6,
+          "min": -7.3,
           "max": 0.0
         }
       }
@@ -1490,21 +1506,21 @@
       "R-SCALP-H6": {
         "backtest|halt@1stops": {
           "members": 20,
-          "median": 165.6,
-          "min": -499.6,
-          "max": 748.6
+          "median": 54.7,
+          "min": -882.6,
+          "max": 737.8
         },
         "backtest|halt@2stops": {
           "members": 20,
-          "median": 31.4,
-          "min": -369.8,
-          "max": 547.4
+          "median": -3.1,
+          "min": -454.1,
+          "max": 420.4
         },
         "backtest|halt@3losers": {
           "members": 20,
           "median": 0.0,
-          "min": -100.0,
-          "max": 231.0
+          "min": -285.2,
+          "max": 133.9
         },
         "backtest|halt@5losers": {
           "members": 20,
@@ -1514,47 +1530,47 @@
         },
         "forward|halt@1stops": {
           "members": 20,
-          "median": 1352.0,
-          "min": -1430.1,
-          "max": 3558.6
+          "median": 1291.5,
+          "min": -173.1,
+          "max": 3870.2
         },
         "forward|halt@2stops": {
           "members": 20,
-          "median": 580.3,
-          "min": -426.7,
-          "max": 2029.0
+          "median": 639.8,
+          "min": -641.1,
+          "max": 3641.5
         },
         "forward|halt@3losers": {
           "members": 20,
-          "median": -26.9,
-          "min": -331.9,
-          "max": 383.0
+          "median": 47.4,
+          "min": -268.1,
+          "max": 822.6
         },
         "forward|halt@5losers": {
           "members": 20,
           "median": 0.0,
-          "min": 0.0,
-          "max": 248.6
+          "min": -49.3,
+          "max": 76.7
         }
       },
       "R-SCALP-H6-REF": {
         "backtest|halt@1stops": {
           "members": 20,
-          "median": 165.6,
-          "min": -499.6,
-          "max": 748.6
+          "median": 54.7,
+          "min": -882.6,
+          "max": 737.8
         },
         "backtest|halt@2stops": {
           "members": 20,
-          "median": 31.4,
-          "min": -369.8,
-          "max": 547.4
+          "median": -3.1,
+          "min": -454.1,
+          "max": 420.4
         },
         "backtest|halt@3losers": {
           "members": 20,
           "median": 0.0,
-          "min": -100.0,
-          "max": 231.0
+          "min": -285.2,
+          "max": 133.9
         },
         "backtest|halt@5losers": {
           "members": 20,
@@ -1564,27 +1580,27 @@
         },
         "forward|halt@1stops": {
           "members": 20,
-          "median": 1352.0,
-          "min": -1430.1,
-          "max": 3558.6
+          "median": 1291.5,
+          "min": -173.1,
+          "max": 3870.2
         },
         "forward|halt@2stops": {
           "members": 20,
-          "median": 580.3,
-          "min": -426.7,
-          "max": 2029.0
+          "median": 639.8,
+          "min": -641.1,
+          "max": 3641.5
         },
         "forward|halt@3losers": {
           "members": 20,
-          "median": -26.9,
-          "min": -331.9,
-          "max": 383.0
+          "median": 47.4,
+          "min": -268.1,
+          "max": 822.6
         },
         "forward|halt@5losers": {
           "members": 20,
           "median": 0.0,
-          "min": 0.0,
-          "max": 248.6
+          "min": -49.3,
+          "max": 76.7
         }
       }
     },
@@ -1592,21 +1608,21 @@
       "R-SCALP-H6": {
         "backtest|halt@1stops": {
           "members": 20,
-          "median": 660.1,
-          "min": -865.8,
-          "max": 1771.3
+          "median": 377.4,
+          "min": -736.2,
+          "max": 1083.6
         },
         "backtest|halt@2stops": {
           "members": 20,
-          "median": 38.5,
-          "min": -633.8,
-          "max": 1219.1
+          "median": 62.1,
+          "min": -666.5,
+          "max": 1059.4
         },
         "backtest|halt@3losers": {
           "members": 20,
           "median": 0.0,
-          "min": -271.8,
-          "max": 75.8
+          "min": -97.2,
+          "max": 122.6
         },
         "backtest|halt@5losers": {
           "members": 20,
@@ -1616,47 +1632,47 @@
         },
         "forward|halt@1stops": {
           "members": 20,
-          "median": 1645.6,
-          "min": -2322.7,
-          "max": 4964.1
+          "median": 2595.3,
+          "min": -1683.4,
+          "max": 5107.2
         },
         "forward|halt@2stops": {
           "members": 20,
-          "median": 807.6,
-          "min": -2927.2,
-          "max": 2958.1
+          "median": 1205.3,
+          "min": -1047.5,
+          "max": 3145.5
         },
         "forward|halt@3losers": {
           "members": 20,
-          "median": -25.0,
-          "min": -516.5,
-          "max": 1154.1
+          "median": 112.5,
+          "min": -191.7,
+          "max": 611.5
         },
         "forward|halt@5losers": {
           "members": 20,
           "median": 0.0,
-          "min": -23.6,
-          "max": 344.4
+          "min": -88.3,
+          "max": 49.8
         }
       },
       "R-SCALP-H6-REF": {
         "backtest|halt@1stops": {
           "members": 20,
-          "median": 660.1,
-          "min": -865.8,
-          "max": 1771.3
+          "median": 377.4,
+          "min": -736.2,
+          "max": 1083.6
         },
         "backtest|halt@2stops": {
           "members": 20,
-          "median": 38.5,
-          "min": -633.8,
-          "max": 1219.1
+          "median": 62.1,
+          "min": -666.5,
+          "max": 1059.4
         },
         "backtest|halt@3losers": {
           "members": 20,
           "median": 0.0,
-          "min": -271.8,
-          "max": 75.8
+          "min": -97.2,
+          "max": 122.6
         },
         "backtest|halt@5losers": {
           "members": 20,
@@ -1666,27 +1682,27 @@
         },
         "forward|halt@1stops": {
           "members": 20,
-          "median": 1645.6,
-          "min": -2322.7,
-          "max": 4964.1
+          "median": 2595.3,
+          "min": -1683.4,
+          "max": 5107.2
         },
         "forward|halt@2stops": {
           "members": 20,
-          "median": 807.6,
-          "min": -2927.2,
-          "max": 2958.1
+          "median": 1205.3,
+          "min": -1047.5,
+          "max": 3145.5
         },
         "forward|halt@3losers": {
           "members": 20,
-          "median": -25.0,
-          "min": -516.5,
-          "max": 1154.1
+          "median": 112.5,
+          "min": -191.7,
+          "max": 611.5
         },
         "forward|halt@5losers": {
           "members": 20,
           "median": 0.0,
-          "min": -23.6,
-          "max": 344.4
+          "min": -88.3,
+          "max": 49.8
         }
       }
     },
@@ -1694,21 +1710,21 @@
       "R-SCALP-H6": {
         "backtest|halt@1stops": {
           "members": 20,
-          "median": 141.5,
-          "min": -711.3,
-          "max": 1079.0
+          "median": 328.0,
+          "min": -569.4,
+          "max": 1776.3
         },
         "backtest|halt@2stops": {
           "members": 20,
-          "median": 123.8,
-          "min": -403.1,
-          "max": 561.9
+          "median": 11.1,
+          "min": -495.1,
+          "max": 1348.8
         },
         "backtest|halt@3losers": {
           "members": 20,
           "median": 0.0,
-          "min": -53.5,
-          "max": 201.0
+          "min": -300.3,
+          "max": 345.3
         },
         "backtest|halt@5losers": {
           "members": 20,
@@ -1718,47 +1734,47 @@
         },
         "forward|halt@1stops": {
           "members": 20,
-          "median": 3929.1,
-          "min": 656.0,
-          "max": 5930.4
+          "median": 4172.8,
+          "min": 1688.9,
+          "max": 7257.2
         },
         "forward|halt@2stops": {
           "members": 20,
-          "median": 1815.3,
-          "min": -1255.8,
-          "max": 3556.9
+          "median": 1844.5,
+          "min": 413.6,
+          "max": 4459.1
         },
         "forward|halt@3losers": {
           "members": 20,
-          "median": -29.7,
-          "min": -487.8,
-          "max": 930.4
+          "median": 12.4,
+          "min": -769.4,
+          "max": 705.1
         },
         "forward|halt@5losers": {
           "members": 20,
           "median": 0.0,
-          "min": -21.4,
-          "max": 0.0
+          "min": 0.0,
+          "max": 187.5
         }
       },
       "R-SCALP-H6-REF": {
         "backtest|halt@1stops": {
           "members": 20,
-          "median": 141.5,
-          "min": -711.3,
-          "max": 1079.0
+          "median": 328.0,
+          "min": -569.4,
+          "max": 1776.3
         },
         "backtest|halt@2stops": {
           "members": 20,
-          "median": 123.8,
-          "min": -403.1,
-          "max": 561.9
+          "median": 11.1,
+          "min": -495.1,
+          "max": 1348.8
         },
         "backtest|halt@3losers": {
           "members": 20,
           "median": 0.0,
-          "min": -53.5,
-          "max": 201.0
+          "min": -300.3,
+          "max": 345.3
         },
         "backtest|halt@5losers": {
           "members": 20,
@@ -1768,27 +1784,27 @@
         },
         "forward|halt@1stops": {
           "members": 20,
-          "median": 3929.1,
-          "min": 656.0,
-          "max": 5930.4
+          "median": 4172.8,
+          "min": 1688.9,
+          "max": 7257.2
         },
         "forward|halt@2stops": {
           "members": 20,
-          "median": 1815.3,
-          "min": -1255.8,
-          "max": 3556.9
+          "median": 1844.5,
+          "min": 413.6,
+          "max": 4459.1
         },
         "forward|halt@3losers": {
           "members": 20,
-          "median": -29.7,
-          "min": -487.8,
-          "max": 930.4
+          "median": 12.4,
+          "min": -769.4,
+          "max": 705.1
         },
         "forward|halt@5losers": {
           "members": 20,
           "median": 0.0,
-          "min": -21.4,
-          "max": 0.0
+          "min": 0.0,
+          "max": 187.5
         }
       }
     }

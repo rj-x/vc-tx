@@ -893,7 +893,13 @@ def cmd_adopt(a):
         src, dst = os.path.join(rd, rel), os.path.join(ROOT, rel)
         if os.path.isfile(src):
             os.makedirs(os.path.dirname(dst), exist_ok=True)
-            shutil.copy2(src, dst)
+            if rel.endswith(".md") and not rel.startswith("reports/"):
+                # a generated doc outside reports/ is a campaign INPUT
+                # (checkpoint key) and is pinned to its generator's exact
+                # output: it is adopted without the run stamp
+                open(dst, "w").write(strip_stamp(open(src).read()))
+            else:
+                shutil.copy2(src, dst)
             n += 1
     md = os.path.join(ROOT, "reports", "run_manifests")
     os.makedirs(md, exist_ok=True)

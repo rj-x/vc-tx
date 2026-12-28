@@ -73,3 +73,5 @@ world-clock partition applied to each instrument's own bars: 'london' is
 not the home session of the US pairs, and each section's chance rates are
 its own. The session-character notes above are FTSE-specific; read other
 instruments' session structure only after their validation evenings.
+
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->

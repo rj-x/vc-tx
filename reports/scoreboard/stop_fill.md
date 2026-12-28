@@ -2,9 +2,9 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `3fe6b4bec` — register 155 (operator ruling 2026-12-22), renamed and bracketed at register 156 (ruling of 2026-12-23). DESCRIPTIVE SIDE COLUMNS, for a stop exit whose stop bar opens on the minute of a High-impact calendar row (any currency): `stop_fill_barclose` = the close of the stop bar; `stop_fill_worst` = the bar's adverse extreme (low for a long, high for a short). THE BRACKET is [registered level, adverse extreme]; the bar close lies inside it except where the bar came back through the stop level, where the close is the kinder fill — so the close is NOT uniformly pessimistic. THE REGISTERED FILL IS UNCHANGED until the next sitting; nothing else reads the columns. Ex-lockbox. Calendar coverage 2026-07-14 to 2026-12-23 (120 distinct High-release minutes); stops outside coverage are not priced. The columns are in the journal on disk and equal the recomputation here, row for row.
+Engine `7cc2a8636` — register 155 (operator ruling 2026-12-22), renamed and bracketed at register 156 (ruling of 2026-12-23). DESCRIPTIVE SIDE COLUMNS, for a stop exit whose stop bar opens on the minute of a High-impact calendar row (any currency): `stop_fill_barclose` = the close of the stop bar; `stop_fill_worst` = the bar's adverse extreme (low for a long, high for a short). THE BRACKET is [registered level, adverse extreme]; the bar close lies inside it except where the bar came back through the stop level, where the close is the kinder fill — so the close is NOT uniformly pessimistic. THE REGISTERED FILL IS UNCHANGED until the next sitting; nothing else reads the columns. Ex-lockbox. Calendar coverage 2026-07-14 to 2026-12-30 (121 distinct High-release minutes); stops outside coverage are not priced. The columns are in the journal on disk and equal the recomputation here, row for row.
 
-Reading check: of 624 priced `stop` exits, 624 have their registered fill inside the stop bar's own range (the bar that opens one minute before the journal's close stamp).
+Reading check: of 625 priced `stop` exits, 625 have their registered fill inside the stop bar's own range (the bar that opens one minute before the journal's close stamp).
 
 Deltas = P&L at the alternative fill minus P&L at the registered fill, in points; negative means the alternative is the worse fill. "Better at close" counts affected trades the close would have treated more kindly than the stop level (the bar came back). "Close inside bracket" counts affected trades whose bar-close P&L lies between the worst-extreme P&L and the registered P&L; the remainder are the better-at-close trades and stop_gap exits filled beyond the level.
 
@@ -12,50 +12,50 @@ Deltas = P&L at the alternative fill minus P&L at the registered fill, in points
 
 | arm | leg | trades | stop exits | affected (distinct) | stop / stop_gap | registered net, affected | at bar close | delta, bar close | at worst extreme | delta, worst | arm net registered | arm net at bar close | arm net at worst | better at close | close inside bracket |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| R-ARM15 | ger40fut | 3719 | 3093 | 25 (23) | 21 / 4 | +491.6 | +869.1 | +377.4 | +214.4 | -277.3 | -677.2 | -299.8 | -954.5 | 25 | 0 |
-| R-ARM15 | nas100fut | 4037 | 3410 | 36 (31) | 36 / 0 | -1103.1 | -1460.6 | -357.5 | -2873.3 | -1770.2 | -3883.1 | -4240.6 | -5653.3 | 13 | 23 |
-| R-ARM15 | uk100fut | 3539 | 2979 | 28 (24) | 28 / 0 | -206.3 | -46.1 | +160.2 | -319.9 | -113.6 | -3914.7 | -3754.5 | -4028.3 | 23 | 5 |
-| R-ARM15 | us30fut | 4306 | 3591 | 45 (43) | 44 / 1 | -3412.3 | -2418.3 | +994.0 | -6475.6 | -3063.3 | +17967.2 | +18961.1 | +14903.8 | 18 | 27 |
-| R-BE | ger40fut | 2916 | 2057 | 14 (13) | 14 / 0 | -190.3 | +9.8 | +200.1 | -314.8 | -124.5 | +14955.1 | +15155.2 | +14830.6 | 14 | 0 |
-| R-BE | nas100fut | 3134 | 2261 | 29 (27) | 29 / 0 | -2226.5 | -2318.4 | -91.9 | -3122.1 | -895.6 | +22849.6 | +22757.7 | +21954.0 | 12 | 17 |
-| R-BE | uk100fut | 2893 | 2129 | 15 (15) | 15 / 0 | -213.3 | -214.9 | -1.6 | -328.4 | -115.1 | -4836.8 | -4838.4 | -4951.9 | 7 | 8 |
-| R-BE | us30fut | 3474 | 2520 | 38 (37) | 37 / 1 | -3103.6 | -2896.1 | +207.5 | -6106.3 | -3002.7 | +34460.9 | +34668.4 | +31458.2 | 13 | 25 |
-| R-H1-CONFIRM | ger40fut | 42 | 40 | 1 (1) | 1 / 0 | -7.3 | +9.6 | +16.9 | -14.1 | -6.8 | +83.7 | +100.6 | +76.9 | 1 | 0 |
-| R-H1-CONFIRM | us30fut | 62 | 58 | 1 (1) | 1 / 0 | -24.2 | -19.1 | +5.1 | -31.6 | -7.4 | -1579.6 | -1574.5 | -1587.0 | 1 | 0 |
-| R-H1-DELAY10 | ger40fut | 218 | 185 | 3 (3) | 2 / 1 | +194.6 | +228.1 | +33.5 | +166.6 | -28.0 | +786.5 | +819.9 | +758.4 | 3 | 0 |
-| R-H1-DELAY10 | nas100fut | 233 | 194 | 3 (3) | 3 / 0 | +174.5 | +235.5 | +61.0 | +83.0 | -91.5 | -1099.3 | -1038.3 | -1190.8 | 2 | 1 |
-| R-H1-DELAY10 | uk100fut | 216 | 190 | 1 (1) | 1 / 0 | +7.0 | +14.4 | +7.4 | +4.2 | -2.8 | +110.5 | +117.9 | +107.7 | 1 | 0 |
-| R-H1-DELAY10 | us30fut | 313 | 264 | 5 (5) | 5 / 0 | -260.1 | -259.9 | +0.2 | -592.9 | -332.8 | -3538.4 | -3538.2 | -3871.2 | 3 | 2 |
-| R-H1-DELAY3 | ger40fut | 227 | 198 | 3 (3) | 3 / 0 | +45.4 | +68.5 | +23.1 | +13.0 | -32.4 | +318.5 | +341.6 | +286.1 | 2 | 1 |
-| R-H1-DELAY3 | nas100fut | 236 | 198 | 3 (3) | 3 / 0 | +187.9 | +244.3 | +56.4 | +91.8 | -96.1 | +627.1 | +683.4 | +530.9 | 2 | 1 |
-| R-H1-DELAY3 | uk100fut | 216 | 188 | 1 (1) | 1 / 0 | +4.8 | +12.2 | +7.4 | +2.0 | -2.8 | +241.2 | +248.5 | +238.3 | 1 | 0 |
-| R-H1-DELAY3 | us30fut | 310 | 265 | 4 (4) | 4 / 0 | -153.5 | -220.8 | -67.3 | -541.3 | -387.8 | -1108.4 | -1175.7 | -1496.2 | 1 | 3 |
-| R-H1-KNIFE | nas100fut | 337 | 105 | 1 (1) | 1 / 0 | +12.1 | +60.0 | +47.9 | +0.3 | -11.8 | -525.9 | -478.0 | -537.7 | 1 | 0 |
-| R-H1-KNIFE | us30fut | 518 | 179 | 4 (4) | 4 / 0 | -175.5 | -243.9 | -68.4 | -489.5 | -314.0 | -4172.2 | -4240.6 | -4486.2 | 2 | 2 |
-| R-H1-OWNCURVE | uk100fut | 157 | 105 | 2 (2) | 2 / 0 | -46.1 | -45.3 | +0.8 | -65.5 | -19.4 | -789.1 | -788.3 | -808.5 | 1 | 1 |
-| R-H1-OWNCURVE | us30fut | 203 | 141 | 3 (3) | 3 / 0 | -336.0 | -393.2 | -57.2 | -496.3 | -160.3 | -2449.0 | -2506.2 | -2609.3 | 0 | 3 |
-| R-NEXIT-EARLY | ger40fut | 11953 | 793 | 10 (10) | 6 / 4 | -104.3 | +103.4 | +207.7 | -182.4 | -78.1 | -18897.4 | -18689.7 | -18975.5 | 10 | 0 |
-| R-NEXIT-EARLY | nas100fut | 12649 | 860 | 7 (7) | 7 / 0 | -440.5 | -374.4 | +66.1 | -675.3 | -234.8 | -15238.5 | -15172.5 | -15473.4 | 4 | 3 |
-| R-NEXIT-EARLY | uk100fut | 11605 | 760 | 5 (5) | 5 / 0 | +51.7 | +84.6 | +32.9 | +17.3 | -34.4 | -16439.9 | -16407.0 | -16474.3 | 3 | 2 |
-| R-NEXIT-EARLY | us30fut | 15042 | 803 | 13 (12) | 13 / 0 | -1068.7 | -321.9 | +746.7 | -1693.9 | -625.3 | -24975.8 | -24229.1 | -25601.1 | 8 | 5 |
-| R-NEXIT-FULL | ger40fut | 12870 | 215 | 4 (4) | 4 / 0 | -262.5 | -109.2 | +153.3 | -316.8 | -54.3 | -17856.3 | -17703.0 | -17910.6 | 4 | 0 |
-| R-NEXIT-FULL | nas100fut | 13825 | 200 | 4 (4) | 4 / 0 | -336.1 | -281.0 | +55.0 | -463.4 | -127.3 | -24020.2 | -23965.1 | -24147.5 | 2 | 2 |
-| R-NEXIT-FULL | us30fut | 16134 | 179 | 11 (10) | 11 / 0 | -1131.0 | -565.6 | +565.4 | -1622.5 | -491.5 | -36040.0 | -35474.6 | -36531.5 | 7 | 4 |
-| R-NEXIT-SENT | ger40fut | 7373 | 1729 | 15 (14) | 15 / 0 | +84.4 | +261.6 | +177.2 | -91.7 | -176.1 | -10507.0 | -10329.9 | -10683.2 | 15 | 0 |
-| R-NEXIT-SENT | nas100fut | 7843 | 1753 | 16 (16) | 16 / 0 | -886.3 | -946.2 | -59.9 | -1550.6 | -664.3 | +1853.0 | +1793.2 | +1188.8 | 6 | 10 |
-| R-NEXIT-SENT | uk100fut | 7149 | 1783 | 17 (15) | 17 / 0 | -58.4 | +44.8 | +103.2 | -117.7 | -59.3 | -11015.6 | -10912.4 | -11074.9 | 13 | 4 |
-| R-NEXIT-SENT | us30fut | 9186 | 1895 | 26 (25) | 26 / 0 | -2166.5 | -1576.6 | +589.9 | -3985.9 | -1819.4 | -37885.0 | -37295.1 | -39704.4 | 13 | 13 |
-| R-NOTRAIL | ger40fut | 2224 | 1184 | 4 (4) | 4 / 0 | -263.0 | -166.7 | +96.3 | -275.1 | -12.1 | +33717.3 | +33813.6 | +33705.2 | 4 | 0 |
-| R-NOTRAIL | nas100fut | 2355 | 1326 | 20 (18) | 20 / 0 | -2385.3 | -2308.7 | +76.6 | -2890.3 | -505.0 | +28688.5 | +28765.1 | +28183.5 | 7 | 13 |
-| R-NOTRAIL | uk100fut | 2141 | 1156 | 16 (15) | 16 / 0 | -513.8 | -493.2 | +20.5 | -617.4 | -103.7 | +555.1 | +575.6 | +451.4 | 8 | 8 |
-| R-NOTRAIL | us30fut | 2639 | 1578 | 33 (31) | 33 / 0 | -4339.2 | -4263.1 | +76.1 | -6364.7 | -2025.5 | +19940.4 | +20016.6 | +17915.0 | 17 | 16 |
-| R-OP2 | ger40fut | 11954 | 11886 | 28 (23) | 28 / 0 | -310.8 | -295.9 | +14.9 | -707.1 | -396.3 | -13663.2 | -13648.3 | -14059.5 | 16 | 12 |
-| R-OP2 | nas100fut | 12861 | 12816 | 33 (28) | 33 / 0 | -128.3 | -452.9 | -324.6 | -1234.4 | -1106.1 | -11272.0 | -11596.6 | -12378.1 | 16 | 17 |
-| R-OP2 | uk100fut | 11265 | 11183 | 26 (21) | 25 / 1 | -70.6 | -86.3 | -15.7 | -197.1 | -126.5 | -15099.3 | -15115.0 | -15225.8 | 8 | 18 |
-| R-OP2 | us30fut | 14431 | 14368 | 50 (43) | 46 / 4 | -278.0 | -852.3 | -574.3 | -2665.3 | -2387.3 | -13033.9 | -13608.2 | -15421.2 | 21 | 29 |
-| R-SCALP-H6 | nas100fut | 385 | 74 | 1 (1) | 1 / 0 | -121.7 | -101.1 | +20.6 | -159.2 | -37.5 | -3016.7 | -2996.1 | -3054.2 | 1 | 0 |
+| R-ARM15 | ger40fut | 3806 | 3170 | 25 (23) | 21 / 4 | +491.6 | +869.1 | +377.4 | +214.4 | -277.3 | -178.9 | +198.6 | -456.1 | 25 | 0 |
+| R-ARM15 | nas100fut | 4169 | 3518 | 36 (31) | 36 / 0 | -1103.1 | -1460.6 | -357.5 | -2873.3 | -1770.2 | -4983.2 | -5340.7 | -6753.4 | 13 | 23 |
+| R-ARM15 | uk100fut | 3657 | 3084 | 28 (24) | 28 / 0 | -206.3 | -46.1 | +160.2 | -319.9 | -113.6 | -4521.9 | -4361.7 | -4635.5 | 23 | 5 |
+| R-ARM15 | us30fut | 4444 | 3702 | 45 (43) | 44 / 1 | -3412.3 | -2418.3 | +994.0 | -6475.6 | -3063.3 | +15176.1 | +16170.1 | +12112.8 | 18 | 27 |
+| R-BE | ger40fut | 2983 | 2104 | 14 (13) | 14 / 0 | -190.3 | +9.8 | +200.1 | -314.8 | -124.5 | +16718.3 | +16918.4 | +16593.8 | 14 | 0 |
+| R-BE | nas100fut | 3243 | 2340 | 29 (27) | 29 / 0 | -2226.5 | -2318.4 | -91.9 | -3122.1 | -895.6 | +20938.1 | +20846.2 | +20042.5 | 12 | 17 |
+| R-BE | uk100fut | 2985 | 2202 | 15 (15) | 15 / 0 | -213.3 | -214.9 | -1.6 | -328.4 | -115.1 | -5301.5 | -5303.1 | -5416.6 | 7 | 8 |
+| R-BE | us30fut | 3573 | 2586 | 38 (37) | 37 / 1 | -3103.6 | -2896.1 | +207.5 | -6106.3 | -3002.7 | +34854.1 | +35061.6 | +31851.4 | 13 | 25 |
+| R-H1-CONFIRM | ger40fut | 43 | 41 | 1 (1) | 1 / 0 | -7.3 | +9.6 | +16.9 | -14.1 | -6.8 | +60.3 | +77.1 | +53.4 | 1 | 0 |
+| R-H1-CONFIRM | us30fut | 63 | 58 | 1 (1) | 1 / 0 | -24.2 | -19.1 | +5.1 | -31.6 | -7.4 | -1546.2 | -1541.1 | -1553.6 | 1 | 0 |
+| R-H1-DELAY10 | ger40fut | 219 | 186 | 3 (3) | 2 / 1 | +194.6 | +228.1 | +33.5 | +166.6 | -28.0 | +759.8 | +793.3 | +731.8 | 3 | 0 |
+| R-H1-DELAY10 | nas100fut | 235 | 195 | 3 (3) | 3 / 0 | +174.5 | +235.5 | +61.0 | +83.0 | -91.5 | -1182.4 | -1121.4 | -1273.9 | 2 | 1 |
+| R-H1-DELAY10 | uk100fut | 217 | 191 | 1 (1) | 1 / 0 | +7.0 | +14.4 | +7.4 | +4.2 | -2.8 | +94.5 | +101.9 | +91.7 | 1 | 0 |
+| R-H1-DELAY10 | us30fut | 315 | 265 | 5 (5) | 5 / 0 | -260.1 | -259.9 | +0.2 | -592.9 | -332.8 | -3591.0 | -3590.8 | -3923.8 | 3 | 2 |
+| R-H1-DELAY3 | ger40fut | 228 | 199 | 3 (3) | 3 / 0 | +45.4 | +68.5 | +23.1 | +13.0 | -32.4 | +292.6 | +315.6 | +260.1 | 2 | 1 |
+| R-H1-DELAY3 | nas100fut | 238 | 199 | 3 (3) | 3 / 0 | +187.9 | +244.3 | +56.4 | +91.8 | -96.1 | +557.4 | +613.8 | +461.3 | 2 | 1 |
+| R-H1-DELAY3 | uk100fut | 217 | 189 | 1 (1) | 1 / 0 | +4.8 | +12.2 | +7.4 | +2.0 | -2.8 | +225.2 | +232.6 | +222.4 | 1 | 0 |
+| R-H1-DELAY3 | us30fut | 312 | 266 | 4 (4) | 4 / 0 | -153.5 | -220.8 | -67.3 | -541.3 | -387.8 | -1175.3 | -1242.6 | -1563.1 | 1 | 3 |
+| R-H1-KNIFE | nas100fut | 339 | 105 | 1 (1) | 1 / 0 | +12.1 | +60.0 | +47.9 | +0.3 | -11.8 | -511.4 | -463.5 | -523.2 | 1 | 0 |
+| R-H1-KNIFE | us30fut | 520 | 180 | 4 (4) | 4 / 0 | -175.5 | -243.9 | -68.4 | -489.5 | -314.0 | -4185.5 | -4253.9 | -4499.5 | 2 | 2 |
+| R-H1-OWNCURVE | uk100fut | 158 | 106 | 2 (2) | 2 / 0 | -46.1 | -45.3 | +0.8 | -65.5 | -19.4 | -802.5 | -801.7 | -821.9 | 1 | 1 |
+| R-H1-OWNCURVE | us30fut | 205 | 142 | 3 (3) | 3 / 0 | -336.0 | -393.2 | -57.2 | -496.3 | -160.3 | -2513.1 | -2570.3 | -2673.4 | 0 | 3 |
+| R-NEXIT-EARLY | ger40fut | 12138 | 835 | 10 (10) | 6 / 4 | -104.3 | +103.4 | +207.7 | -182.4 | -78.1 | -18031.2 | -17823.5 | -18109.3 | 10 | 0 |
+| R-NEXIT-EARLY | nas100fut | 12920 | 913 | 7 (7) | 7 / 0 | -440.5 | -374.4 | +66.1 | -675.3 | -234.8 | -14617.5 | -14551.4 | -14852.3 | 4 | 3 |
+| R-NEXIT-EARLY | uk100fut | 11865 | 815 | 5 (5) | 5 / 0 | +51.7 | +84.6 | +32.9 | +17.3 | -34.4 | -17042.3 | -17009.4 | -17076.7 | 3 | 2 |
+| R-NEXIT-EARLY | us30fut | 15395 | 863 | 13 (12) | 13 / 0 | -1068.7 | -321.9 | +746.7 | -1693.9 | -625.3 | -27957.4 | -27210.7 | -28582.7 | 8 | 5 |
+| R-NEXIT-FULL | ger40fut | 13099 | 230 | 4 (4) | 4 / 0 | -262.5 | -109.2 | +153.3 | -316.8 | -54.3 | -17512.0 | -17358.7 | -17566.3 | 4 | 0 |
+| R-NEXIT-FULL | nas100fut | 14173 | 212 | 4 (4) | 4 / 0 | -336.1 | -281.0 | +55.0 | -463.4 | -127.3 | -24521.0 | -24466.0 | -24648.4 | 2 | 2 |
+| R-NEXIT-FULL | us30fut | 16589 | 192 | 11 (10) | 11 / 0 | -1131.0 | -565.6 | +565.4 | -1622.5 | -491.5 | -37747.3 | -37181.9 | -38238.8 | 7 | 4 |
+| R-NEXIT-SENT | ger40fut | 7479 | 1794 | 15 (14) | 15 / 0 | +84.4 | +261.6 | +177.2 | -91.7 | -176.1 | -10214.2 | -10037.0 | -10390.3 | 15 | 0 |
+| R-NEXIT-SENT | nas100fut | 7979 | 1860 | 16 (16) | 16 / 0 | -886.3 | -946.2 | -59.9 | -1550.6 | -664.3 | +679.2 | +619.4 | +15.0 | 6 | 10 |
+| R-NEXIT-SENT | uk100fut | 7294 | 1870 | 17 (15) | 17 / 0 | -58.4 | +44.8 | +103.2 | -117.7 | -59.3 | -11700.8 | -11597.6 | -11760.1 | 13 | 4 |
+| R-NEXIT-SENT | us30fut | 9332 | 1990 | 26 (25) | 26 / 0 | -2166.5 | -1576.6 | +589.9 | -3985.9 | -1819.4 | -39953.1 | -39363.2 | -41772.5 | 13 | 13 |
+| R-NOTRAIL | ger40fut | 2278 | 1217 | 4 (4) | 4 / 0 | -263.0 | -166.7 | +96.3 | -275.1 | -12.1 | +35363.0 | +35459.3 | +35350.9 | 4 | 0 |
+| R-NOTRAIL | nas100fut | 2436 | 1373 | 20 (18) | 20 / 0 | -2385.3 | -2308.7 | +76.6 | -2890.3 | -505.0 | +26052.3 | +26129.0 | +25547.4 | 7 | 13 |
+| R-NOTRAIL | uk100fut | 2209 | 1204 | 16 (15) | 16 / 0 | -513.8 | -493.2 | +20.5 | -617.4 | -103.7 | -20.6 | -0.0 | -124.2 | 8 | 8 |
+| R-NOTRAIL | us30fut | 2714 | 1615 | 33 (31) | 33 / 0 | -4339.2 | -4263.1 | +76.1 | -6364.7 | -2025.5 | +20615.5 | +20691.6 | +18590.0 | 17 | 16 |
+| R-OP2 | ger40fut | 12256 | 12184 | 28 (23) | 28 / 0 | -310.8 | -295.9 | +14.9 | -707.1 | -396.3 | -13700.0 | -13685.1 | -14096.3 | 16 | 12 |
+| R-OP2 | nas100fut | 13349 | 13301 | 34 (29) | 34 / 0 | -131.5 | -442.3 | -310.7 | -1255.7 | -1124.1 | -12324.0 | -12634.7 | -13448.1 | 17 | 17 |
+| R-OP2 | uk100fut | 11684 | 11598 | 27 (22) | 25 / 2 | -75.7 | -88.1 | -12.4 | -202.7 | -127.0 | -15663.8 | -15676.2 | -15790.8 | 9 | 18 |
+| R-OP2 | us30fut | 15033 | 14969 | 50 (43) | 46 / 4 | -278.0 | -852.3 | -574.3 | -2665.3 | -2387.3 | -15530.0 | -16104.4 | -17917.4 | 21 | 29 |
+| R-SCALP-H6 | nas100fut | 402 | 76 | 1 (1) | 1 / 0 | -121.7 | -101.1 | +20.6 | -159.2 | -37.5 | -3003.6 | -2983.0 | -3041.1 | 1 | 0 |
 
-Window total: 604 affected of 92057 stop exits in 233533 trades (42 of 56 arm x leg cells touched). On a registered net of -147328.9: bar-close delta +3582.9 points, worst-extreme delta -21921.0 points — the bracket is [-147328.9, -169249.9] with the bar close at -143746.0; 329 affected trades are better at the close than at the level. Co-fired paths repeat across sentences (register 113); the distinct count is per cell.
+Window total: 606 affected of 95348 stop exits in 239567 trades (42 of 56 arm x leg cells touched). On a registered net of -165857.6: bar-close delta +3600.1 points, worst-extreme delta -21939.5 points — the bracket is [-165857.6, -187797.1] with the bar close at -162257.5; 331 affected trades are better at the close than at the level. Co-fired paths repeat across sentences (register 113); the distinct count is per cell.
 
 ## backtest window
 
@@ -79,3 +79,4 @@ Window total: 604 affected of 92057 stop exits in 233533 trades (42 of 56 arm x 
 
 Window total: 36 affected of 7612 stop exits in 19885 trades (15 of 55 arm x leg cells touched). On a registered net of +12835.8: bar-close delta -516.6 points, worst-extreme delta -880.9 points — the bracket is [+12835.8, +11954.9] with the bar close at +12319.2; 10 affected trades are better at the close than at the level. Co-fired paths repeat across sentences (register 113); the distinct count is per cell.
 
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->

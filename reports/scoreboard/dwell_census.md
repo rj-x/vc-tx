@@ -2,56 +2,58 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `3fe6b4bec` — OBSERVATIONAL ORGAN (register 120; prereg_organ_dwell; register-16 family). VOCABULARY, not a signal: auction acceptance vs touch — dwell = consecutive in-band 1M closes per level-touch episode (day-broken). Level classes from existing conventions only: the pre-bar session extremes in the ratified retest band (0.25xATR15 — the retest-anchor object), the matrix's h11-node state, and the v3 anchor zones (register 111). Customers: H12's visit definition (future operator proposal), arrival-anatomy (e), the location family. Consumers price their own fields; distributions are the vocabulary's range, not findings.
+Engine `7cc2a8636` — OBSERVATIONAL ORGAN (register 120; prereg_organ_dwell; register-16 family). VOCABULARY, not a signal: auction acceptance vs touch — dwell = consecutive in-band 1M closes per level-touch episode (day-broken). Level classes from existing conventions only: the pre-bar session extremes in the ratified retest band (0.25xATR15 — the retest-anchor object), the matrix's h11-node state, and the v3 anchor zones (register 111). Customers: H12's visit definition (future operator proposal), arrival-anatomy (e), the location family. Consumers price their own fields; distributions are the vocabulary's range, not findings.
 
-## uk100fut (153358 1M bars)
+## uk100fut (158229 1M bars)
 
 | class | window | episodes | dwell med | p75 | p90 | max | in-band bar share |
 |---|---|---|---|---|---|---|---|
 | session-extreme | backtest | 785 | 3 | 6 | 12 | 57 | 18.2% |
-| session-extreme | forward | 4961 | 2 | 5 | 10 | 108 | 18.9% |
+| session-extreme | forward | 5241 | 2 | 5 | 10 | 108 | 19.1% |
 | h11-node | backtest | 241 | 3 | 7 | 18 | 199 | 9.7% |
-| h11-node | forward | 2105 | 2 | 6 | 13 | 244 | 11.1% |
+| h11-node | forward | 2113 | 2 | 5 | 13 | 244 | 10.7% |
 | v3-zone-1d | backtest | 0 | — | — | — | — | 0 |
-| v3-zone-1d | forward | 17 | 6 | 18 | 625.4 | 1360 | 2.4% |
+| v3-zone-1d | forward | 17 | 6 | 18 | 625.4 | 1360 | 2.3% |
 | v3-zone-4h | backtest | 13 | 8 | 24 | 184.6 | 366 | 3.6% |
 | v3-zone-4h | forward | 78 | 5 | 16.5 | 63.9 | 482 | 1.6% |
 
-## ger40fut (146004 1M bars)
+## ger40fut (150022 1M bars)
 
 | class | window | episodes | dwell med | p75 | p90 | max | in-band bar share |
 |---|---|---|---|---|---|---|---|
 | session-extreme | backtest | 582 | 2 | 5 | 9 | 71 | 17.5% |
-| session-extreme | forward | 5061 | 2 | 5 | 10 | 119 | 19.1% |
+| session-extreme | forward | 5266 | 2 | 5 | 10 | 119 | 19.2% |
 | h11-node | backtest | 348 | 2 | 4 | 7 | 50 | 8.5% |
-| h11-node | forward | 3031 | 2 | 4 | 9 | 428 | 11.6% |
+| h11-node | forward | 3031 | 2 | 4 | 9 | 428 | 11.2% |
 | v3-zone-1d | backtest | 0 | — | — | — | — | 0 |
 | v3-zone-1d | forward | 0 | — | — | — | — | 0 |
 | v3-zone-4h | backtest | 0 | — | — | — | — | 0 |
-| v3-zone-4h | forward | 160 | 4 | 24.5 | 85.8 | 456 | 4.4% |
+| v3-zone-4h | forward | 160 | 4 | 24.5 | 85.8 | 456 | 4.2% |
 
-## nas100fut (150428 1M bars)
+## nas100fut (155722 1M bars)
 
 | class | window | episodes | dwell med | p75 | p90 | max | in-band bar share |
 |---|---|---|---|---|---|---|---|
 | session-extreme | backtest | 610 | 2 | 6 | 12 | 49 | 19.1% |
-| session-extreme | forward | 4737 | 2 | 5 | 9 | 118 | 16.1% |
+| session-extreme | forward | 4955 | 2 | 5 | 9 | 118 | 16.0% |
 | h11-node | backtest | 266 | 1 | 2 | 4 | 23 | 3.4% |
-| h11-node | forward | 3593 | 1 | 3 | 5 | 114 | 8.3% |
+| h11-node | forward | 3792 | 1 | 3 | 5 | 114 | 8.3% |
 | v3-zone-1d | backtest | 0 | — | — | — | — | 0 |
 | v3-zone-1d | forward | 0 | — | — | — | — | 0 |
 | v3-zone-4h | backtest | 17 | 7 | 118 | 135 | 499 | 7.9% |
-| v3-zone-4h | forward | 76 | 4 | 14.2 | 55 | 610 | 1.8% |
+| v3-zone-4h | forward | 80 | 3.5 | 13.2 | 51 | 610 | 1.8% |
 
-## us30fut (150374 1M bars)
+## us30fut (155668 1M bars)
 
 | class | window | episodes | dwell med | p75 | p90 | max | in-band bar share |
 |---|---|---|---|---|---|---|---|
 | session-extreme | backtest | 633 | 2 | 4 | 8 | 52 | 16.6% |
-| session-extreme | forward | 5073 | 2 | 5 | 10 | 116 | 18.7% |
+| session-extreme | forward | 5278 | 2 | 5 | 10 | 116 | 18.6% |
 | h11-node | backtest | 592 | 1 | 2 | 5 | 32 | 8.7% |
-| h11-node | forward | 4302 | 1 | 3 | 5 | 160 | 10.8% |
+| h11-node | forward | 4545 | 1 | 3 | 6 | 160 | 11.1% |
 | v3-zone-1d | backtest | 0 | — | — | — | — | 0 |
 | v3-zone-1d | forward | 0 | — | — | — | — | 0 |
 | v3-zone-4h | backtest | 13 | 2 | 6 | 43.2 | 526 | 4.0% |
-| v3-zone-4h | forward | 162 | 4 | 16.2 | 53.2 | 753 | 3.9% |
+| v3-zone-4h | forward | 162 | 4 | 16.2 | 53.2 | 753 | 3.8% |
+
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->

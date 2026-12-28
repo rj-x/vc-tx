@@ -477,3 +477,5 @@ No forward returns here by design (event study's job). Timestamps in both conven
 | 2026-07-31T11:21:00+00:00 | UPTHRUST_1min_OBSERVATIONAL | 10935.1 | cash | signal_swing_level -0.5pts/-0.03ATR | uk100_full_2r |
 | 2026-07-31T14:20:00+00:00 | UPTHRUST_1min_OBSERVATIONAL | 10839.2 | cash | prior_session_low -9.3pts/-0.52ATR | uk100_full_2r |
 | 2026-07-31T15:29:00+00:00 | SPRING_1min_OBSERVATIONAL | 10865.4 | cash | signal_swing_level 1.4pts/0.07ATR | uk100_full_2r |
+
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->

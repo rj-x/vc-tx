@@ -1,0 +1,501 @@
+{
+ "artifacts_written": 129,
+ "checkpoint_key": "0088bc2e823dfdfd0c61c467f258830576964ec894a7eb687892b9b560f95edc",
+ "commit": "8d465be1180653d2e33c9c871f23eec2b5fbd5d5",
+ "ended": "2026-12-28T21:40:05Z",
+ "environment_lock": "bc5ea7e8b6f23a73f72d65b5f66ada4851444a73786de04c863c7aeb4a7829a1",
+ "force_full": false,
+ "inputs": {
+  "audit/strategy_findings_and_risks.md": "714875684c6654589ff46fb349c014dba5e807a3",
+  "clean_finsa/_report.json": "9bfc26f41fec5ba8fdf785dd276413ccb9fc3767",
+  "clean_finsa/eurusd_15min.csv": "d4ac96e7a01703e6a770318707386354b98ce247",
+  "clean_finsa/eurusd_1d.csv": "b7ad942b73c91646cc823cb2b11c67016d0c5b7a",
+  "clean_finsa/eurusd_1h.csv": "2109bf72460635f9a1ffee3f4907a831bab9f294",
+  "clean_finsa/eurusd_1min.csv": "6530ba325fbe3bf2eb908c700fcfccffb8a9f579",
+  "clean_finsa/eurusd_4h.csv": "21bf662395362cf545a6e30591ebc5eca283c625",
+  "clean_finsa/ger40_15min.csv": "6f5e93db675537389bf326b9605f8bfedef78e93",
+  "clean_finsa/ger40_1d.csv": "40bbeddf04fa73c2f6e7796f73a6ea9b42e6fcc3",
+  "clean_finsa/ger40_1h.csv": "65deea0dca82c4d97a3efbed0eb498ccad5ed030",
+  "clean_finsa/ger40_1min.csv": "83211817b758eb9ebec46851f1280e6222a3caa3",
+  "clean_finsa/ger40_4h.csv": "4f0b2d21d5811dd41a4af37a3d3eca4450cef1aa",
+  "clean_finsa/ger40fut_15min.csv": "3428d72fe36c990a9b39fdb559dce1da5a56f5dc",
+  "clean_finsa/ger40fut_1d.csv": "e426583df54b02e14e057feb2e1a438f7e32c2ea",
+  "clean_finsa/ger40fut_1h.csv": "361653fec929f6c4363f518197c2724838f6c7f0",
+  "clean_finsa/ger40fut_1min.csv": "e2c7e91317e96bf6518fded7c068ee37708ef3c3",
+  "clean_finsa/ger40fut_4h.csv": "4aa33ce00e7263d359d2ca4fe5a4aba346d68afc",
+  "clean_finsa/ger40mar27_15min.csv": "831e75e43ca7f10305515adb37127196e66adc5f",
+  "clean_finsa/ger40mar27_1d.csv": "8ff8c1e675efd2a9d546e4b24eca9993b3b1afdb",
+  "clean_finsa/ger40mar27_1h.csv": "9c1854d9d094cbb3c275b80fac946387e030c96a",
+  "clean_finsa/ger40mar27_1min.csv": "52bc3112e63726e5acef9365da12ee82b7782b4a",
+  "clean_finsa/ger40mar27_4h.csv": "e4b59901805b148ba361366b940e79e36735fb94",
+  "clean_finsa/gold_15min.csv": "84c8e5f9adcdcd4a272e77eb8f2b9f2cb1cdba92",
+  "clean_finsa/gold_1d.csv": "fbcca6d91e11c41fa388eb22667551057762b215",
+  "clean_finsa/gold_1h.csv": "a217df246002457b93eaec6613c6723bb63cf747",
+  "clean_finsa/gold_1min.csv": "995247bcb4d151d746859fe0757575c662a29383",
+  "clean_finsa/gold_4h.csv": "61119229d71f563e9b2279f6203f158003972e9e",
+  "clean_finsa/goldvar_15min.csv": "aba3276e31eff8149c306131c073596b4ce91332",
+  "clean_finsa/goldvar_1d.csv": "10e2772fcd2c2f6b20f0d984ce3f733f1b6a36ce",
+  "clean_finsa/goldvar_1h.csv": "da610549cf37b729ac9f9cd166729247f2d2d50b",
+  "clean_finsa/goldvar_1min.csv": "9cc93c87d724e0856b9cafb91c24fcd058a11682",
+  "clean_finsa/goldvar_4h.csv": "eec625dcc8a3c828df7d295bbecb0d4e4f4951ff",
+  "clean_finsa/nas100_15min.csv": "ed30dc75ea12002fa8e31f1c616b48a4a43b779b",
+  "clean_finsa/nas100_1d.csv": "3017a479917aa5ba4c0552a6bf817eb3fa65984f",
+  "clean_finsa/nas100_1h.csv": "53bcba39755372449563340b37c4d1ef6c725055",
+  "clean_finsa/nas100_1min.csv": "37108cadc4488dc60b1574292210164024c7d3cf",
+  "clean_finsa/nas100_4h.csv": "4c57ec055d202e2650446b96db76a493886f2d08",
+  "clean_finsa/nas100fut_15min.csv": "b0415c94da3aa3951bf722de0f0c28ac8265937d",
+  "clean_finsa/nas100fut_1d.csv": "b5f3fa3a2710bfa4d27105f097611bc06f439eb5",
+  "clean_finsa/nas100fut_1h.csv": "9e1afcfe693f3da74051086744326beb78b429e3",
+  "clean_finsa/nas100fut_1min.csv": "462729a8b9d9e74d579b8a88211c457884fb1803",
+  "clean_finsa/nas100fut_4h.csv": "161d434c513f730821b7130d0dc60820c87e70cb",
+  "clean_finsa/nas100mar27_15min.csv": "2c42f292b6b7c93295b092b65f99b69c53e6f8b3",
+  "clean_finsa/nas100mar27_1d.csv": "29f11d2a66b6ffaac8927e0632f01c4b9e903093",
+  "clean_finsa/nas100mar27_1h.csv": "db740774a53600d7addd9930388debdc5c7e52b2",
+  "clean_finsa/nas100mar27_1min.csv": "740e48d2f1e6aaaf0eaf12fe7f584fbd84bef967",
+  "clean_finsa/nas100mar27_4h.csv": "73ddfe6df3113509af470b412f46bd83d3305437",
+  "clean_finsa/uk100_15min.csv": "8726920f159a831c621ac0aae571cd3095b0d7ef",
+  "clean_finsa/uk100_1d.csv": "6cc9ec86f172e43515773c034c4175a8a6f9eae4",
+  "clean_finsa/uk100_1h.csv": "c9cdcb29aad7a124095758304932f9cd6c3e8bab",
+  "clean_finsa/uk100_1min.csv": "143cb49881fd3bc59059541d47b8cf33f24729f4",
+  "clean_finsa/uk100_4h.csv": "dcbe3ebdff7663ef6022c1d12c899d04aaf82eb0",
+  "clean_finsa/uk100fut_15min.csv": "f47a871a9c5071835a31e3c2cf824ddf1777da31",
+  "clean_finsa/uk100fut_1d.csv": "b96f415749becebd4553590e68560b0b6df8142a",
+  "clean_finsa/uk100fut_1h.csv": "9b9a3f99ebeb4ac7421079712e28c5cbc3979f5a",
+  "clean_finsa/uk100fut_1min.csv": "47ee3bb3065da3b6a1f0bafb448b7868be0aacfd",
+  "clean_finsa/uk100fut_4h.csv": "fc0d4f035016b4692c1ebd97f78b2ec134836078",
+  "clean_finsa/uk100mar27_15min.csv": "f7eb0994b0c1a37814d438badf4fea2992014183",
+  "clean_finsa/uk100mar27_1d.csv": "7253e0293eb02c014cb93fdbb8e22361f67169b6",
+  "clean_finsa/uk100mar27_1h.csv": "1270ccdc3e52ee24997edd1375fc2637aa029f23",
+  "clean_finsa/uk100mar27_1min.csv": "de2134b1edab8893b66726388a1bcf154d54f39e",
+  "clean_finsa/uk100mar27_4h.csv": "9b68413e0050215c5bd9fecb81a221ba15dcec4b",
+  "clean_finsa/uk100sep26_15min.csv": "be0c60d0da6bcad4383dfbb95781dd99ded2c2ee",
+  "clean_finsa/uk100sep26_1d.csv": "5aa46b96119b9cef997b4a63c373eaac7cbc035b",
+  "clean_finsa/uk100sep26_1h.csv": "a22efb936663edef868ecdaca0d70bb7a1efbabe",
+  "clean_finsa/uk100sep26_1min.csv": "f79aabaa7ba36bbb4bb32b4db19613c796dca518",
+  "clean_finsa/uk100sep26_4h.csv": "3978242fefc453fbd3a8233f844fd510c1554bd8",
+  "clean_finsa/us30_15min.csv": "caf8a7988bf90e1cdd550842926d65b2c42e9783",
+  "clean_finsa/us30_1d.csv": "f3a5b3ee0f736f7d0cc5f1639045f6277c412558",
+  "clean_finsa/us30_1h.csv": "01cf5b39b17da8831786325de19f1a989d2ca90a",
+  "clean_finsa/us30_1min.csv": "6a2f3b13e9a8ea9bc95b835dbf1cdff732427713",
+  "clean_finsa/us30_4h.csv": "5f0a7e1db62de34da1b7bb82fb8a52f98647962c",
+  "clean_finsa/us30fut_15min.csv": "c8d9d8709d07aa5c5193dedd7b6161f73ce574e1",
+  "clean_finsa/us30fut_1d.csv": "4489f430a9c0d555ec6a5cbb213bd75a3833f511",
+  "clean_finsa/us30fut_1h.csv": "340cfe10131ab3001d891689b4c0065c25dd5f74",
+  "clean_finsa/us30fut_1min.csv": "ebcad7f176cb7f209aaf17215ffe3c560c9b0fdb",
+  "clean_finsa/us30fut_4h.csv": "de09b6cbd1430b17c940a15e2fae85f27b674f62",
+  "clean_finsa/us30mar27_15min.csv": "3a77a10b79c000492d0cf9517850590cc629c6ff",
+  "clean_finsa/us30mar27_1d.csv": "8619851f35f445e5b7c5310e1639252e7a7622cd",
+  "clean_finsa/us30mar27_1h.csv": "35de1a27d2404078fbc9356ce0e75ae00dd8fbb2",
+  "clean_finsa/us30mar27_1min.csv": "9db5e97e4cf0ab49cdcd66c1a25092903537f873",
+  "clean_finsa/us30mar27_4h.csv": "fffc026857fdb6105a59b287c319504cf942c0f6",
+  "clean_finsa/us500_15min.csv": "69e3e02928b8331f388a50b9677962e8e9236ad8",
+  "clean_finsa/us500_1d.csv": "234ae3d4c17da55906df5c61599c4369be2c64cf",
+  "clean_finsa/us500_1h.csv": "cb6dc0ae768f5e31797e9f1cb75c24840a1776fc",
+  "clean_finsa/us500_1min.csv": "3d60fccb2b8d7d2168463aa48d73bb4a9e8c9156",
+  "clean_finsa/us500_4h.csv": "cd107a26e7b1813552510813a6a9d8412fdff3d0",
+  "config.yaml": "c81e70705676a8122993e14a74424abefd9c6f5a",
+  "data/macro_releases.csv": "99ec13f8f643805c201251d1f83f186bd452c9e1",
+  "data/macro_releases_log.md": "063a79971509170c4f69cdfeb38266b15ba27714",
+  "data/macro_releases_staging.csv": "05bb85f80c911596fa48871555898a29203752cb",
+  "definitions/frozen_v1.yaml": "18f16c1cd21acaed4546b60eae2b6ee50d3a77fe",
+  "definitions/lab_strict_off.yaml": "5edab3bb41edabe3807218bc6af25dd9169fd810",
+  "docs/VARIANTS.md": "0428719695ef0a9dcade275ff70c3930197e55ba",
+  "docs/parameter_registry.md": "aa6c9f56d9b53b8e6d08767ce5127d425d56b2e1",
+  "lockbox.json": "cda2e9cb7c9ae4655c85316a40e75875c44fad58",
+  "status/ideas.yaml": "500bf6250d8b3438bad5ce0be9d66c274c8d5d47"
+ },
+ "kind": "production",
+ "manifest_hash": "ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973",
+ "modules": {
+  "backtest.aggregation_decay": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.bar_persistence": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.02,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.capture_study": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.circuit_breaker": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.cofire": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.conditioning_matrix": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.drift_census": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.dwell_census": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.efficiency": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.event_clock": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.excursion_geometry": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.forward_migration": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.fund_stop_census": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.gap_census": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.h6_refinement": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.insights": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.intra_trade_census": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.journal_survey": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.narrative_survey": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.open_pause": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.per_market_watch": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.recipes": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.scalp_risk_grid": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.scalp_tp_ladder": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.scoreboard": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.02,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.signal_points": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.signed_volume": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.stop_fill": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.stress_organ": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.trade_forensics": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.12,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.trade_layer": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.04,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.underwater_census": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.variants_doc": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.vol_floor": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.vol_pause": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.vol_regime": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.vwap_census": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.zone_anatomy": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.zone_census": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "backtest.zone_census_v3": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.01,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "campaign.close": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "campaign.stage0": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.03,
+   "state": "DONE",
+   "undeclared_reads": []
+  },
+  "status.step": {
+   "cached_from": "20261228T092001Z-044e314",
+   "computed_in": "20261228T092001Z-044e314",
+   "exit": 0,
+   "seconds": 0.0,
+   "state": "DONE",
+   "undeclared_reads": []
+  }
+ },
+ "pins": {
+  "graph_check": {
+   "pass": true,
+   "undeclared_reads": {}
+  },
+  "no_dev_files": {
+   "files": [],
+   "pass": true
+  },
+  "no_foreign_reads": {
+   "foreign_reads": {},
+   "pass": true
+  },
+  "tape_cutoff": {
+   "moved": "",
+   "pass": true
+  }
+ },
+ "promoted_at": "2026-12-28T21:40:05Z",
+ "queued_request": null,
+ "run_id": "20261228T214002Z-40758b0",
+ "skipped": {},
+ "source_tree_hash": "cbf0dcd05386e0403399225fcf5df628ae3907b93cda0e827660e57d6de981fd",
+ "started": "2026-12-28T21:40:04Z",
+ "state": "PROMOTED",
+ "tape_cutoff": {
+  "eurusd": "2026-12-24 18:59:00+00:00",
+  "ger40": "2026-12-23 21:59:00+00:00",
+  "ger40fut": "2026-12-23 21:59:00+00:00",
+  "ger40mar27": "2026-12-23 21:59:00+00:00",
+  "gold": "2026-12-24 18:44:00+00:00",
+  "goldvar": "2026-12-24 18:44:00+00:00",
+  "nas100": "2026-12-24 18:14:00+00:00",
+  "nas100fut": "2026-12-24 18:14:00+00:00",
+  "nas100mar27": "2026-12-24 18:14:00+00:00",
+  "uk100": "2026-12-24 12:49:00+00:00",
+  "uk100fut": "2026-12-24 12:49:00+00:00",
+  "uk100mar27": "2026-12-24 12:49:00+00:00",
+  "uk100sep26": "2026-09-17 20:00:00+00:00",
+  "us30": "2026-12-24 18:14:00+00:00",
+  "us30fut": "2026-12-24 18:14:00+00:00",
+  "us30mar27": "2026-12-24 18:14:00+00:00",
+  "us500": "2026-12-24 18:14:00+00:00"
+ },
+ "tree_hash": "40758b08cb2142d6410801058639ac652f5d12ef",
+ "tree_state": "committed"
+}

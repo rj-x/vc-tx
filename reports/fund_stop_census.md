@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../docs/GLOSSARY.md).
 
-Engine `3fe6b4bec` — OBSERVATIONAL CENSUS, pre-registered (`prereg_q_fund`, register 153; operator, 2026-12-20). Existing journal, ex-lockbox, both windows, per variant x leg, distinct paths. Nothing here proposes; no registered stop changes; Stage 2 cells open only by operator ruling.
+Engine `7cc2a8636` — OBSERVATIONAL CENSUS, pre-registered (`prereg_q_fund`, register 153; operator, 2026-12-20). Existing journal, ex-lockbox, both windows, per variant x leg, distinct paths. Nothing here proposes; no registered stop changes; Stage 2 cells open only by operator ruling.
 
 **Sizing.** Stake per point is set so a 1 x ATR(15M) adverse move (ATR at entry) costs the sizing percentage of a fixed fund (100,000, no compounding). So MAE in fund % = MAE in ATR x sizing, and a rung is reached at MAE >= rung / sizing ATR:
 
@@ -29,12 +29,12 @@ Each rung cell: trades whose MAE reached the rung, and the share of those that e
 | uk100fut | 2% | 25% | 0 of 28 | 0 | 0 | — |
 | uk100fut | 2% | 50% | 0 of 28 | 0 | 0 | — |
 | uk100fut | 2% | 75% | 0 of 28 | 0 | 0 | — |
-| uk100fut | 5% | 20% | 19 of 28 | 2 | 76 | 4% |
+| uk100fut | 5% | 20% | 19 of 28 | 3 | 80 | 4% |
 | uk100fut | 5% | 25% | 16 of 28 | 1 | 46 | 7% |
 | uk100fut | 5% | 50% | 0 of 28 | 0 | 0 | — |
 | uk100fut | 5% | 75% | 0 of 28 | 0 | 0 | — |
-| uk100fut | 10% | 20% | 28 of 28 | 21 | 5653 | 6% |
-| uk100fut | 10% | 25% | 28 of 28 | 20 | 4391 | 0% |
+| uk100fut | 10% | 20% | 28 of 28 | 21 | 5857 | 6% |
+| uk100fut | 10% | 25% | 28 of 28 | 20 | 4561 | 0% |
 | uk100fut | 10% | 50% | 16 of 28 | 1 | 46 | 7% |
 | uk100fut | 10% | 75% | 3 of 28 | 0 | 4 | 0% |
 | ger40fut | 1% | 20% | 0 of 28 | 0 | 0 | — |
@@ -49,8 +49,8 @@ Each rung cell: trades whose MAE reached the rung, and the share of those that e
 | ger40fut | 5% | 25% | 10 of 28 | 1 | 36 | 0% |
 | ger40fut | 5% | 50% | 0 of 28 | 0 | 0 | — |
 | ger40fut | 5% | 75% | 0 of 28 | 0 | 0 | — |
-| ger40fut | 10% | 20% | 28 of 28 | 18 | 5203 | 6% |
-| ger40fut | 10% | 25% | 26 of 28 | 18 | 4236 | 0% |
+| ger40fut | 10% | 20% | 28 of 28 | 18 | 5354 | 6% |
+| ger40fut | 10% | 25% | 26 of 28 | 18 | 4363 | 0% |
 | ger40fut | 10% | 50% | 10 of 28 | 1 | 36 | 0% |
 | ger40fut | 10% | 75% | 0 of 28 | 0 | 0 | — |
 | nas100fut | 1% | 20% | 0 of 27 | 0 | 0 | — |
@@ -65,8 +65,8 @@ Each rung cell: trades whose MAE reached the rung, and the share of those that e
 | nas100fut | 5% | 25% | 4 of 27 | 0 | 13 | 0% |
 | nas100fut | 5% | 50% | 0 of 27 | 0 | 0 | — |
 | nas100fut | 5% | 75% | 0 of 27 | 0 | 0 | — |
-| nas100fut | 10% | 20% | 27 of 27 | 19 | 5466 | 7% |
-| nas100fut | 10% | 25% | 26 of 27 | 16 | 4400 | 0% |
+| nas100fut | 10% | 20% | 27 of 27 | 19 | 5636 | 6% |
+| nas100fut | 10% | 25% | 26 of 27 | 16 | 4543 | 0% |
 | nas100fut | 10% | 50% | 4 of 27 | 0 | 13 | 0% |
 | nas100fut | 10% | 75% | 0 of 27 | 0 | 0 | — |
 | us30fut | 1% | 20% | 0 of 28 | 0 | 0 | — |
@@ -77,12 +77,12 @@ Each rung cell: trades whose MAE reached the rung, and the share of those that e
 | us30fut | 2% | 25% | 0 of 28 | 0 | 0 | — |
 | us30fut | 2% | 50% | 0 of 28 | 0 | 0 | — |
 | us30fut | 2% | 75% | 0 of 28 | 0 | 0 | — |
-| us30fut | 5% | 20% | 15 of 28 | 4 | 110 | 2% |
+| us30fut | 5% | 20% | 15 of 28 | 4 | 111 | 2% |
 | us30fut | 5% | 25% | 8 of 28 | 1 | 40 | 2% |
 | us30fut | 5% | 50% | 0 of 28 | 0 | 0 | — |
 | us30fut | 5% | 75% | 0 of 28 | 0 | 0 | — |
-| us30fut | 10% | 20% | 27 of 28 | 19 | 6302 | 4% |
-| us30fut | 10% | 25% | 27 of 28 | 18 | 5129 | 0% |
+| us30fut | 10% | 20% | 27 of 28 | 19 | 6470 | 4% |
+| us30fut | 10% | 25% | 27 of 28 | 18 | 5251 | 0% |
 | us30fut | 10% | 50% | 8 of 28 | 1 | 40 | 2% |
 | us30fut | 10% | 75% | 0 of 28 | 0 | 0 | — |
 
@@ -94,114 +94,114 @@ Each rung cell: trades whose MAE reached the rung, and the share of those that e
 | R-ARM15 | backtest | 479 (428) | 0.404 | 1.214 / 6.574 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-ARM15 | backtest | 479 (428) | 0.404 | 1.214 / 6.574 | 5% | 3 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-ARM15 | backtest | 479 (428) | 0.404 | 1.214 / 6.574 | 10% | 150 (6% won) | 115 (0% won) | 1 (0% won) | UNMEASURABLE |
-| R-ARM15 | forward | 3539 (3165) | 0.415 | 1.119 / 7.941 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 3539 (3165) | 0.415 | 1.119 / 7.941 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 3539 (3165) | 0.415 | 1.119 / 7.941 | 5% | 9 (0% won) | 7 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 3539 (3165) | 0.415 | 1.119 / 7.941 | 10% | 1040 (7% won) | 835 (0% won) | 7 (0% won) | 1 (0% won) |
+| R-ARM15 | forward | 3657 (3279) | 0.411 | 1.136 / 7.941 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 3657 (3279) | 0.411 | 1.136 / 7.941 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 3657 (3279) | 0.411 | 1.136 / 7.941 | 5% | 10 (0% won) | 7 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 3657 (3279) | 0.411 | 1.136 / 7.941 | 10% | 1081 (7% won) | 871 (0% won) | 7 (0% won) | 1 (0% won) |
 | R-BE | backtest | 397 (357) | 0.218 | 1.443 / 6.574 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 397 (357) | 0.218 | 1.443 / 6.574 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 397 (357) | 0.218 | 1.443 / 6.574 | 5% | 2 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 397 (357) | 0.218 | 1.443 / 6.574 | 10% | 143 (4% won) | 117 (0% won) | 1 (0% won) | UNMEASURABLE |
-| R-BE | forward | 2893 (2602) | 0.198 | 1.316 / 7.941 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 2893 (2602) | 0.198 | 1.316 / 7.941 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 2893 (2602) | 0.198 | 1.316 / 7.941 | 5% | 12 (0% won) | 9 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 2893 (2602) | 0.198 | 1.316 / 7.941 | 10% | 1018 (4% won) | 855 (0% won) | 9 (0% won) | 1 (0% won) |
+| R-BE | forward | 2985 (2689) | 0.197 | 1.331 / 7.941 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 2985 (2689) | 0.197 | 1.331 / 7.941 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 2985 (2689) | 0.197 | 1.331 / 7.941 | 5% | 13 (0% won) | 9 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 2985 (2689) | 0.197 | 1.331 / 7.941 | 10% | 1058 (4% won) | 887 (0% won) | 9 (0% won) | 1 (0% won) |
 | R-H1-CONFIRM | backtest | 8 (8) | 0.125 | 2.587 / 3.547 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 8 (8) | 0.125 | 2.587 / 3.547 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 8 (8) | 0.125 | 2.587 / 3.547 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 8 (8) | 0.125 | 2.587 / 3.547 | 10% | 6 (0% won) | 6 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 47 (47) | 0.319 | 1.384 / 4.05 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 47 (47) | 0.319 | 1.384 / 4.05 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 47 (47) | 0.319 | 1.384 / 4.05 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 47 (47) | 0.319 | 1.384 / 4.05 | 10% | 18 (0% won) | 17 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 48 (48) | 0.312 | 1.393 / 4.05 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 48 (48) | 0.312 | 1.393 / 4.05 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 48 (48) | 0.312 | 1.393 / 4.05 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 48 (48) | 0.312 | 1.393 / 4.05 | 10% | 19 (0% won) | 18 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 28 (28) | 0.571 | 1.298 / 3.547 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 28 (28) | 0.571 | 1.298 / 3.547 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 28 (28) | 0.571 | 1.298 / 3.547 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 28 (28) | 0.571 | 1.298 / 3.547 | 10% | 8 (38% won) | 5 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 216 (216) | 0.417 | 1.097 / 5.494 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 216 (216) | 0.417 | 1.097 / 5.494 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 216 (216) | 0.417 | 1.097 / 5.494 | 5% | 2 (50% won) | 1 (100% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 216 (216) | 0.417 | 1.097 / 5.494 | 10% | 67 (6% won) | 63 (2% won) | 1 (100% won) | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 217 (217) | 0.415 | 1.099 / 5.494 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 217 (217) | 0.415 | 1.099 / 5.494 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 217 (217) | 0.415 | 1.099 / 5.494 | 5% | 2 (50% won) | 1 (100% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 217 (217) | 0.415 | 1.099 / 5.494 | 10% | 68 (6% won) | 64 (2% won) | 1 (100% won) | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 29 (29) | 0.517 | 0.769 / 2.778 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 29 (29) | 0.517 | 0.769 / 2.778 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 29 (29) | 0.517 | 0.769 / 2.778 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 29 (29) | 0.517 | 0.769 / 2.778 | 10% | 6 (33% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 216 (216) | 0.449 | 1.156 / 6.616 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 216 (216) | 0.449 | 1.156 / 6.616 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 216 (216) | 0.449 | 1.156 / 6.616 | 5% | 1 (100% won) | 1 (100% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 216 (216) | 0.449 | 1.156 / 6.616 | 10% | 74 (8% won) | 62 (2% won) | 1 (100% won) | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 217 (217) | 0.447 | 1.165 / 6.616 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 217 (217) | 0.447 | 1.165 / 6.616 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 217 (217) | 0.447 | 1.165 / 6.616 | 5% | 1 (100% won) | 1 (100% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 217 (217) | 0.447 | 1.165 / 6.616 | 10% | 75 (8% won) | 63 (2% won) | 1 (100% won) | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 44 (44) | 0.364 | 0.399 / 2.573 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 44 (44) | 0.364 | 0.399 / 2.573 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 44 (44) | 0.364 | 0.399 / 2.573 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 44 (44) | 0.364 | 0.399 / 2.573 | 10% | 2 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 375 (375) | 0.344 | 0.52 / 3.513 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 375 (375) | 0.344 | 0.52 / 3.513 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 375 (375) | 0.344 | 0.52 / 3.513 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 375 (375) | 0.344 | 0.52 / 3.513 | 10% | 25 (4% won) | 10 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 376 (376) | 0.343 | 0.523 / 3.513 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 376 (376) | 0.343 | 0.523 / 3.513 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 376 (376) | 0.343 | 0.523 / 3.513 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 376 (376) | 0.343 | 0.523 / 3.513 | 10% | 26 (4% won) | 10 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 19 (19) | 0.368 | 2.078 / 2.862 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 19 (19) | 0.368 | 2.078 / 2.862 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 19 (19) | 0.368 | 2.078 / 2.862 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 19 (19) | 0.368 | 2.078 / 2.862 | 10% | 11 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 157 (157) | 0.268 | 2.086 / 5.708 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 157 (157) | 0.268 | 2.086 / 5.708 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 157 (157) | 0.268 | 2.086 / 5.708 | 5% | 2 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 157 (157) | 0.268 | 2.086 / 5.708 | 10% | 107 (1% won) | 12 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 158 (158) | 0.266 | 2.087 / 5.708 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 158 (158) | 0.266 | 2.087 / 5.708 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 158 (158) | 0.266 | 2.087 / 5.708 | 5% | 2 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 158 (158) | 0.266 | 2.087 / 5.708 | 10% | 108 (1% won) | 12 (0% won) | 1 (0% won) | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1399 (1171) | 0.323 | 0.208 / 5.341 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1399 (1171) | 0.323 | 0.208 / 5.341 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1399 (1171) | 0.323 | 0.208 / 5.341 | 5% | 3 (0% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1399 (1171) | 0.323 | 0.208 / 5.341 | 10% | 34 (3% won) | 16 (0% won) | 3 (0% won) | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 11605 (9447) | 0.304 | 0.192 / 6.333 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 11605 (9447) | 0.304 | 0.192 / 6.333 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 11605 (9447) | 0.304 | 0.192 / 6.333 | 5% | 2 (50% won) | 1 (100% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 11605 (9447) | 0.304 | 0.192 / 6.333 | 10% | 194 (2% won) | 101 (1% won) | 1 (100% won) | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 11865 (9701) | 0.303 | 0.196 / 6.333 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 11865 (9701) | 0.303 | 0.196 / 6.333 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 11865 (9701) | 0.303 | 0.196 / 6.333 | 5% | 2 (50% won) | 1 (100% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 11865 (9701) | 0.303 | 0.196 / 6.333 | 10% | 204 (2% won) | 108 (1% won) | 1 (100% won) | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1500 (1262) | 0.349 | 0.207 / 5.341 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1500 (1262) | 0.349 | 0.207 / 5.341 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1500 (1262) | 0.349 | 0.207 / 5.341 | 5% | 2 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1500 (1262) | 0.349 | 0.207 / 5.341 | 10% | 32 (3% won) | 15 (0% won) | 2 (0% won) | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 12271 (10045) | 0.326 | 0.191 / 4.254 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 12271 (10045) | 0.326 | 0.191 / 4.254 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 12271 (10045) | 0.326 | 0.191 / 4.254 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 12271 (10045) | 0.326 | 0.191 / 4.254 | 10% | 190 (4% won) | 102 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 12590 (10358) | 0.327 | 0.195 / 4.254 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 12590 (10358) | 0.327 | 0.195 / 4.254 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 12590 (10358) | 0.327 | 0.195 / 4.254 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 12590 (10358) | 0.327 | 0.195 / 4.254 | 10% | 204 (3% won) | 112 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 878 (735) | 0.404 | 0.616 / 6.574 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 878 (735) | 0.404 | 0.616 / 6.574 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 878 (735) | 0.404 | 0.616 / 6.574 | 5% | 5 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 878 (735) | 0.404 | 0.616 / 6.574 | 10% | 132 (2% won) | 97 (0% won) | 2 (0% won) | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7149 (5822) | 0.429 | 0.53 / 7.024 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7149 (5822) | 0.429 | 0.53 / 7.024 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7149 (5822) | 0.429 | 0.53 / 7.024 | 5% | 5 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7149 (5822) | 0.429 | 0.53 / 7.024 | 10% | 858 (6% won) | 627 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7294 (5962) | 0.426 | 0.54 / 7.024 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7294 (5962) | 0.426 | 0.54 / 7.024 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7294 (5962) | 0.426 | 0.54 / 7.024 | 5% | 6 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7294 (5962) | 0.426 | 0.54 / 7.024 | 10% | 892 (6% won) | 657 (0% won) | 1 (0% won) | UNMEASURABLE |
 | R-NOTRAIL | backtest | 302 (274) | 0.336 | 2.518 / 4.187 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 302 (274) | 0.336 | 2.518 / 4.187 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 302 (274) | 0.336 | 2.518 / 4.187 | 5% | 2 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 302 (274) | 0.336 | 2.518 / 4.187 | 10% | 175 (7% won) | 154 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2141 (1936) | 0.351 | 2.51 / 8.364 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2141 (1936) | 0.351 | 2.51 / 8.364 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2141 (1936) | 0.351 | 2.51 / 8.364 | 5% | 20 (0% won) | 12 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2141 (1936) | 0.351 | 2.51 / 8.364 | 10% | 1177 (6% won) | 1038 (0% won) | 12 (0% won) | 2 (0% won) |
+| R-NOTRAIL | forward | 2209 (2000) | 0.347 | 2.512 / 8.364 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2209 (2000) | 0.347 | 2.512 / 8.364 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2209 (2000) | 0.347 | 2.512 / 8.364 | 5% | 21 (0% won) | 12 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2209 (2000) | 0.347 | 2.512 / 8.364 | 10% | 1228 (6% won) | 1082 (0% won) | 12 (0% won) | 2 (0% won) |
 | R-OP2 | backtest | 1396 (1205) | 0.275 | 0.266 / 2.876 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 1396 (1205) | 0.275 | 0.266 / 2.876 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 1396 (1205) | 0.275 | 0.266 / 2.876 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 1396 (1205) | 0.275 | 0.266 / 2.876 | 10% | 4 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 11265 (9585) | 0.26 | 0.266 / 7.024 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 11265 (9585) | 0.26 | 0.266 / 7.024 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 11265 (9585) | 0.26 | 0.266 / 7.024 | 5% | 2 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 11265 (9585) | 0.26 | 0.266 / 7.024 | 10% | 23 (0% won) | 12 (0% won) | 2 (0% won) | UNMEASURABLE |
+| R-OP2 | forward | 11684 (9995) | 0.26 | 0.266 / 7.024 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 11684 (9995) | 0.26 | 0.266 / 7.024 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 11684 (9995) | 0.26 | 0.266 / 7.024 | 5% | 2 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 11684 (9995) | 0.26 | 0.266 / 7.024 | 10% | 26 (0% won) | 14 (0% won) | 2 (0% won) | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 45 (45) | 0.844 | 0.584 / 2.866 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 45 (45) | 0.844 | 0.584 / 2.866 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 45 (45) | 0.844 | 0.584 / 2.866 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 45 (45) | 0.844 | 0.584 / 2.866 | 10% | 7 (29% won) | 5 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 418 (418) | 0.849 | 0.422 / 7.024 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 418 (418) | 0.849 | 0.422 / 7.024 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 418 (418) | 0.849 | 0.422 / 7.024 | 5% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 418 (418) | 0.849 | 0.422 / 7.024 | 10% | 68 (15% won) | 55 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-SCALP-H6 | forward | 433 (433) | 0.848 | 0.44 / 7.024 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 433 (433) | 0.848 | 0.44 / 7.024 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 433 (433) | 0.848 | 0.44 / 7.024 | 5% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 433 (433) | 0.848 | 0.44 / 7.024 | 10% | 71 (14% won) | 58 (0% won) | 1 (0% won) | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 43 (43) | 0.837 | 0.777 / 2.645 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 43 (43) | 0.837 | 0.777 / 2.645 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 43 (43) | 0.837 | 0.777 / 2.645 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 43 (43) | 0.837 | 0.777 / 2.645 | 10% | 8 (38% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 410 (410) | 0.824 | 0.481 / 6.913 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 410 (410) | 0.824 | 0.481 / 6.913 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 410 (410) | 0.824 | 0.481 / 6.913 | 5% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 410 (410) | 0.824 | 0.481 / 6.913 | 10% | 76 (13% won) | 63 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 425 (425) | 0.824 | 0.493 / 6.913 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 425 (425) | 0.824 | 0.493 / 6.913 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 425 (425) | 0.824 | 0.493 / 6.913 | 5% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 425 (425) | 0.824 | 0.493 / 6.913 | 10% | 79 (13% won) | 66 (0% won) | 1 (0% won) | UNMEASURABLE |
 
 ## ger40fut
 
@@ -211,114 +211,114 @@ Each rung cell: trades whose MAE reached the rung, and the share of those that e
 | R-ARM15 | backtest | 275 (248) | 0.484 | 1.006 / 4.229 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-ARM15 | backtest | 275 (248) | 0.484 | 1.006 / 4.229 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-ARM15 | backtest | 275 (248) | 0.484 | 1.006 / 4.229 | 10% | 70 (11% won) | 58 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 3719 (3357) | 0.429 | 1.137 / 5.85 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 3719 (3357) | 0.429 | 1.137 / 5.85 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 3719 (3357) | 0.429 | 1.137 / 5.85 | 5% | 15 (7% won) | 7 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 3719 (3357) | 0.429 | 1.137 / 5.85 | 10% | 1063 (7% won) | 872 (0% won) | 7 (0% won) | UNMEASURABLE |
+| R-ARM15 | forward | 3806 (3442) | 0.428 | 1.141 / 5.85 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 3806 (3442) | 0.428 | 1.141 / 5.85 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 3806 (3442) | 0.428 | 1.141 / 5.85 | 5% | 15 (7% won) | 7 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 3806 (3442) | 0.428 | 1.141 / 5.85 | 10% | 1092 (7% won) | 896 (0% won) | 7 (0% won) | UNMEASURABLE |
 | R-BE | backtest | 222 (200) | 0.185 | 1.149 / 3.384 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 222 (200) | 0.185 | 1.149 / 3.384 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 222 (200) | 0.185 | 1.149 / 3.384 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 222 (200) | 0.185 | 1.149 / 3.384 | 10% | 70 (3% won) | 60 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 2916 (2659) | 0.226 | 1.287 / 5.85 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 2916 (2659) | 0.226 | 1.287 / 5.85 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 2916 (2659) | 0.226 | 1.287 / 5.85 | 5% | 12 (0% won) | 7 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 2916 (2659) | 0.226 | 1.287 / 5.85 | 10% | 997 (3% won) | 858 (0% won) | 7 (0% won) | UNMEASURABLE |
+| R-BE | forward | 2983 (2724) | 0.227 | 1.287 / 5.85 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 2983 (2724) | 0.227 | 1.287 / 5.85 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 2983 (2724) | 0.227 | 1.287 / 5.85 | 5% | 12 (0% won) | 7 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 2983 (2724) | 0.227 | 1.287 / 5.85 | 10% | 1024 (3% won) | 882 (0% won) | 7 (0% won) | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 6 (6) | 0.5 | 1.476 / 2.964 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 6 (6) | 0.5 | 1.476 / 2.964 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 6 (6) | 0.5 | 1.476 / 2.964 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 6 (6) | 0.5 | 1.476 / 2.964 | 10% | 3 (0% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 42 (42) | 0.548 | 1.099 / 2.757 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 42 (42) | 0.548 | 1.099 / 2.757 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 42 (42) | 0.548 | 1.099 / 2.757 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 42 (42) | 0.548 | 1.099 / 2.757 | 10% | 12 (8% won) | 10 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 43 (43) | 0.535 | 1.117 / 2.757 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 43 (43) | 0.535 | 1.117 / 2.757 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 43 (43) | 0.535 | 1.117 / 2.757 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 43 (43) | 0.535 | 1.117 / 2.757 | 10% | 12 (8% won) | 10 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 12 (12) | 0.417 | 1.468 / 2.755 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 12 (12) | 0.417 | 1.468 / 2.755 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 12 (12) | 0.417 | 1.468 / 2.755 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 12 (12) | 0.417 | 1.468 / 2.755 | 10% | 3 (0% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 218 (218) | 0.482 | 1.063 / 4.876 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 218 (218) | 0.482 | 1.063 / 4.876 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 218 (218) | 0.482 | 1.063 / 4.876 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 218 (218) | 0.482 | 1.063 / 4.876 | 10% | 64 (9% won) | 52 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 219 (219) | 0.479 | 1.074 / 4.876 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 219 (219) | 0.479 | 1.074 / 4.876 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 219 (219) | 0.479 | 1.074 / 4.876 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 219 (219) | 0.479 | 1.074 / 4.876 | 10% | 64 (9% won) | 52 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 14 (14) | 0.571 | 1.008 / 2.921 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 14 (14) | 0.571 | 1.008 / 2.921 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 14 (14) | 0.571 | 1.008 / 2.921 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 14 (14) | 0.571 | 1.008 / 2.921 | 10% | 3 (0% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 227 (227) | 0.436 | 1.025 / 5.199 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 227 (227) | 0.436 | 1.025 / 5.199 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 227 (227) | 0.436 | 1.025 / 5.199 | 5% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 227 (227) | 0.436 | 1.025 / 5.199 | 10% | 64 (0% won) | 60 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 228 (228) | 0.434 | 1.031 / 5.199 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 228 (228) | 0.434 | 1.031 / 5.199 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 228 (228) | 0.434 | 1.031 / 5.199 | 5% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 228 (228) | 0.434 | 1.031 / 5.199 | 10% | 64 (0% won) | 60 (0% won) | 1 (0% won) | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 22 (22) | 0.455 | 0.641 / 2.429 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 22 (22) | 0.455 | 0.641 / 2.429 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 22 (22) | 0.455 | 0.641 / 2.429 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 22 (22) | 0.455 | 0.641 / 2.429 | 10% | 2 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 351 (351) | 0.39 | 0.48 / 2.959 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 351 (351) | 0.39 | 0.48 / 2.959 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 351 (351) | 0.39 | 0.48 / 2.959 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 351 (351) | 0.39 | 0.48 / 2.959 | 10% | 24 (4% won) | 17 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 352 (352) | 0.389 | 0.481 / 2.959 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 352 (352) | 0.389 | 0.481 / 2.959 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 352 (352) | 0.389 | 0.481 / 2.959 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 352 (352) | 0.389 | 0.481 / 2.959 | 10% | 24 (4% won) | 17 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 6 (6) | 0.5 | 2.84 / 3.07 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 6 (6) | 0.5 | 2.84 / 3.07 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 6 (6) | 0.5 | 2.84 / 3.07 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 6 (6) | 0.5 | 2.84 / 3.07 | 10% | 4 (25% won) | 4 (25% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 139 (139) | 0.367 | 2.973 / 5.564 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 139 (139) | 0.367 | 2.973 / 5.564 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 139 (139) | 0.367 | 2.973 / 5.564 | 5% | 2 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 139 (139) | 0.367 | 2.973 / 5.564 | 10% | 90 (8% won) | 82 (4% won) | 1 (0% won) | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 140 (140) | 0.364 | 2.973 / 5.564 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 140 (140) | 0.364 | 2.973 / 5.564 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 140 (140) | 0.364 | 2.973 / 5.564 | 5% | 2 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 140 (140) | 0.364 | 2.973 / 5.564 | 10% | 91 (8% won) | 83 (4% won) | 1 (0% won) | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 870 (716) | 0.416 | 0.19 / 2.503 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 870 (716) | 0.416 | 0.19 / 2.503 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 870 (716) | 0.416 | 0.19 / 2.503 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 870 (716) | 0.416 | 0.19 / 2.503 | 10% | 5 (20% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 11953 (9842) | 0.396 | 0.192 / 5.646 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 11953 (9842) | 0.396 | 0.192 / 5.646 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 11953 (9842) | 0.396 | 0.192 / 5.646 | 5% | 6 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 11953 (9842) | 0.396 | 0.192 / 5.646 | 10% | 166 (2% won) | 96 (0% won) | 2 (0% won) | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 12138 (10020) | 0.396 | 0.194 / 5.646 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 12138 (10020) | 0.396 | 0.194 / 5.646 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 12138 (10020) | 0.396 | 0.194 / 5.646 | 5% | 6 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 12138 (10020) | 0.396 | 0.194 / 5.646 | 10% | 174 (2% won) | 102 (0% won) | 2 (0% won) | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 951 (786) | 0.439 | 0.19 / 2.67 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 951 (786) | 0.439 | 0.19 / 2.67 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 951 (786) | 0.439 | 0.19 / 2.67 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 951 (786) | 0.439 | 0.19 / 2.67 | 10% | 7 (14% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 12870 (10701) | 0.416 | 0.193 / 5.646 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 12870 (10701) | 0.416 | 0.193 / 5.646 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 12870 (10701) | 0.416 | 0.193 / 5.646 | 5% | 5 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 12870 (10701) | 0.416 | 0.193 / 5.646 | 10% | 187 (3% won) | 106 (0% won) | 2 (0% won) | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 13099 (10922) | 0.417 | 0.195 / 5.646 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 13099 (10922) | 0.417 | 0.195 / 5.646 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 13099 (10922) | 0.417 | 0.195 / 5.646 | 5% | 5 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 13099 (10922) | 0.417 | 0.195 / 5.646 | 10% | 199 (3% won) | 115 (0% won) | 2 (0% won) | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 509 (418) | 0.469 | 0.487 / 4.229 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 509 (418) | 0.469 | 0.487 / 4.229 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 509 (418) | 0.469 | 0.487 / 4.229 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 509 (418) | 0.469 | 0.487 / 4.229 | 10% | 62 (6% won) | 38 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7373 (6100) | 0.459 | 0.538 / 5.646 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7373 (6100) | 0.459 | 0.538 / 5.646 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7373 (6100) | 0.459 | 0.538 / 5.646 | 5% | 11 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7373 (6100) | 0.459 | 0.538 / 5.646 | 10% | 818 (6% won) | 588 (0% won) | 4 (0% won) | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7479 (6202) | 0.459 | 0.542 / 5.646 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7479 (6202) | 0.459 | 0.542 / 5.646 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7479 (6202) | 0.459 | 0.542 / 5.646 | 5% | 11 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7479 (6202) | 0.459 | 0.542 / 5.646 | 10% | 844 (6% won) | 606 (0% won) | 4 (0% won) | UNMEASURABLE |
 | R-NOTRAIL | backtest | 159 (145) | 0.331 | 2.537 / 4.481 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 159 (145) | 0.331 | 2.537 / 4.481 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 159 (145) | 0.331 | 2.537 / 4.481 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 159 (145) | 0.331 | 2.537 / 4.481 | 10% | 96 (8% won) | 87 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2224 (2026) | 0.375 | 2.512 / 6.722 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2224 (2026) | 0.375 | 2.512 / 6.722 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2224 (2026) | 0.375 | 2.512 / 6.722 | 5% | 21 (0% won) | 10 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2224 (2026) | 0.375 | 2.512 / 6.722 | 10% | 1184 (6% won) | 1076 (0% won) | 10 (0% won) | UNMEASURABLE |
+| R-NOTRAIL | forward | 2278 (2078) | 0.374 | 2.512 / 6.722 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2278 (2078) | 0.374 | 2.512 / 6.722 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2278 (2078) | 0.374 | 2.512 / 6.722 | 5% | 21 (0% won) | 10 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2278 (2078) | 0.374 | 2.512 / 6.722 | 10% | 1219 (5% won) | 1108 (0% won) | 10 (0% won) | UNMEASURABLE |
 | R-OP2 | backtest | 812 (692) | 0.325 | 0.269 / 2.36 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 812 (692) | 0.325 | 0.269 / 2.36 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 812 (692) | 0.325 | 0.269 / 2.36 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 812 (692) | 0.325 | 0.269 / 2.36 | 10% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 11954 (10340) | 0.308 | 0.271 / 5.58 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 11954 (10340) | 0.308 | 0.271 / 5.58 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 11954 (10340) | 0.308 | 0.271 / 5.58 | 5% | 3 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 11954 (10340) | 0.308 | 0.271 / 5.58 | 10% | 24 (0% won) | 12 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-OP2 | forward | 12256 (10634) | 0.309 | 0.271 / 5.58 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 12256 (10634) | 0.309 | 0.271 / 5.58 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 12256 (10634) | 0.309 | 0.271 / 5.58 | 5% | 3 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 12256 (10634) | 0.309 | 0.271 / 5.58 | 10% | 25 (0% won) | 13 (0% won) | 1 (0% won) | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 25 (25) | 0.84 | 0.57 / 2.554 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 25 (25) | 0.84 | 0.57 / 2.554 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 25 (25) | 0.84 | 0.57 / 2.554 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 25 (25) | 0.84 | 0.57 / 2.554 | 10% | 5 (20% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 447 (447) | 0.812 | 0.475 / 3.718 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 447 (447) | 0.812 | 0.475 / 3.718 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 447 (447) | 0.812 | 0.475 / 3.718 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 447 (447) | 0.812 | 0.475 / 3.718 | 10% | 86 (14% won) | 71 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 460 (460) | 0.807 | 0.478 / 3.718 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 460 (460) | 0.807 | 0.478 / 3.718 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 460 (460) | 0.807 | 0.478 / 3.718 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 460 (460) | 0.807 | 0.478 / 3.718 | 10% | 92 (13% won) | 77 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 24 (24) | 0.917 | 0.51 / 2.602 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 24 (24) | 0.917 | 0.51 / 2.602 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 24 (24) | 0.917 | 0.51 / 2.602 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 24 (24) | 0.917 | 0.51 / 2.602 | 10% | 3 (33% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 439 (439) | 0.806 | 0.5 / 5.333 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 439 (439) | 0.806 | 0.5 / 5.333 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 439 (439) | 0.806 | 0.5 / 5.333 | 5% | 3 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 439 (439) | 0.806 | 0.5 / 5.333 | 10% | 90 (18% won) | 71 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 452 (452) | 0.801 | 0.502 / 5.333 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 452 (452) | 0.801 | 0.502 / 5.333 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 452 (452) | 0.801 | 0.502 / 5.333 | 5% | 3 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 452 (452) | 0.801 | 0.502 / 5.333 | 10% | 96 (17% won) | 77 (0% won) | 1 (0% won) | UNMEASURABLE |
 
 ## nas100fut
 
@@ -328,110 +328,110 @@ Each rung cell: trades whose MAE reached the rung, and the share of those that e
 | R-ARM15 | backtest | 290 (259) | 0.452 | 0.986 / 4.158 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-ARM15 | backtest | 290 (259) | 0.452 | 0.986 / 4.158 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-ARM15 | backtest | 290 (259) | 0.452 | 0.986 / 4.158 | 10% | 71 (14% won) | 54 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 4037 (3618) | 0.436 | 1.103 / 6.706 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 4037 (3618) | 0.436 | 1.103 / 6.706 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 4037 (3618) | 0.436 | 1.103 / 6.706 | 5% | 17 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 4037 (3618) | 0.436 | 1.103 / 6.706 | 10% | 1135 (8% won) | 920 (0% won) | 4 (0% won) | UNMEASURABLE |
+| R-ARM15 | forward | 4169 (3747) | 0.436 | 1.105 / 6.706 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 4169 (3747) | 0.436 | 1.105 / 6.706 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 4169 (3747) | 0.436 | 1.105 / 6.706 | 5% | 17 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 4169 (3747) | 0.436 | 1.105 / 6.706 | 10% | 1169 (8% won) | 949 (0% won) | 4 (0% won) | UNMEASURABLE |
 | R-BE | backtest | 205 (180) | 0.217 | 0.95 / 4.158 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 205 (180) | 0.217 | 0.95 / 4.158 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 205 (180) | 0.217 | 0.95 / 4.158 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 205 (180) | 0.217 | 0.95 / 4.158 | 10% | 57 (7% won) | 48 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 3134 (2822) | 0.197 | 1.281 / 6.706 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 3134 (2822) | 0.197 | 1.281 / 6.706 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 3134 (2822) | 0.197 | 1.281 / 6.706 | 5% | 13 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 3134 (2822) | 0.197 | 1.281 / 6.706 | 10% | 1077 (3% won) | 902 (0% won) | 4 (0% won) | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 21 (21) | 0.524 | 0.953 / 2.692 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 21 (21) | 0.524 | 0.953 / 2.692 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 21 (21) | 0.524 | 0.953 / 2.692 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 21 (21) | 0.524 | 0.953 / 2.692 | 10% | 4 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 3243 (2928) | 0.197 | 1.277 / 6.706 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 3243 (2928) | 0.197 | 1.277 / 6.706 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 3243 (2928) | 0.197 | 1.277 / 6.706 | 5% | 13 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 3243 (2928) | 0.197 | 1.277 / 6.706 | 10% | 1110 (3% won) | 933 (0% won) | 4 (0% won) | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 23 (23) | 0.478 | 1.04 / 2.692 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 23 (23) | 0.478 | 1.04 / 2.692 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 23 (23) | 0.478 | 1.04 / 2.692 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 23 (23) | 0.478 | 1.04 / 2.692 | 10% | 4 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 15 (15) | 0.333 | 1.193 / 2.713 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 15 (15) | 0.333 | 1.193 / 2.713 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 15 (15) | 0.333 | 1.193 / 2.713 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 15 (15) | 0.333 | 1.193 / 2.713 | 10% | 4 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 233 (233) | 0.412 | 1.06 / 4.041 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 233 (233) | 0.412 | 1.06 / 4.041 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 233 (233) | 0.412 | 1.06 / 4.041 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 233 (233) | 0.412 | 1.06 / 4.041 | 10% | 83 (10% won) | 68 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 235 (235) | 0.409 | 1.06 / 4.041 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 235 (235) | 0.409 | 1.06 / 4.041 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 235 (235) | 0.409 | 1.06 / 4.041 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 235 (235) | 0.409 | 1.06 / 4.041 | 10% | 83 (10% won) | 68 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 13 (13) | 0.308 | 1.327 / 2.77 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 13 (13) | 0.308 | 1.327 / 2.77 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 13 (13) | 0.308 | 1.327 / 2.77 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 13 (13) | 0.308 | 1.327 / 2.77 | 10% | 4 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 236 (236) | 0.441 | 1.082 / 4.376 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 236 (236) | 0.441 | 1.082 / 4.376 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 236 (236) | 0.441 | 1.082 / 4.376 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 236 (236) | 0.441 | 1.082 / 4.376 | 10% | 74 (4% won) | 64 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 238 (238) | 0.437 | 1.082 / 4.376 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 238 (238) | 0.437 | 1.082 / 4.376 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 238 (238) | 0.437 | 1.082 / 4.376 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 238 (238) | 0.437 | 1.082 / 4.376 | 10% | 74 (4% won) | 64 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 21 (21) | 0.429 | 0.704 / 2.51 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 21 (21) | 0.429 | 0.704 / 2.51 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 21 (21) | 0.429 | 0.704 / 2.51 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 21 (21) | 0.429 | 0.704 / 2.51 | 10% | 2 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 337 (337) | 0.418 | 0.512 / 3.991 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 337 (337) | 0.418 | 0.512 / 3.991 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 337 (337) | 0.418 | 0.512 / 3.991 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 337 (337) | 0.418 | 0.512 / 3.991 | 10% | 25 (0% won) | 16 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 339 (339) | 0.419 | 0.504 / 3.991 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 339 (339) | 0.419 | 0.504 / 3.991 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 339 (339) | 0.419 | 0.504 / 3.991 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 339 (339) | 0.419 | 0.504 / 3.991 | 10% | 25 (0% won) | 16 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 7 (7) | 0.286 | 3.193 / 3.284 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 7 (7) | 0.286 | 3.193 / 3.284 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 7 (7) | 0.286 | 3.193 / 3.284 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 7 (7) | 0.286 | 3.193 / 3.284 | 10% | 5 (20% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 135 (135) | 0.378 | 3.14 / 4.376 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 135 (135) | 0.378 | 3.14 / 4.376 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 135 (135) | 0.378 | 3.14 / 4.376 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 135 (135) | 0.378 | 3.14 / 4.376 | 10% | 84 (10% won) | 77 (4% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 137 (137) | 0.38 | 3.139 / 4.376 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 137 (137) | 0.38 | 3.139 / 4.376 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 137 (137) | 0.38 | 3.139 / 4.376 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 137 (137) | 0.38 | 3.139 / 4.376 | 10% | 84 (10% won) | 77 (4% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1055 (851) | 0.456 | 0.173 / 2.82 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1055 (851) | 0.456 | 0.173 / 2.82 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1055 (851) | 0.456 | 0.173 / 2.82 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1055 (851) | 0.456 | 0.173 / 2.82 | 10% | 12 (8% won) | 6 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 12649 (10515) | 0.418 | 0.212 / 4.072 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 12649 (10515) | 0.418 | 0.212 / 4.072 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 12649 (10515) | 0.418 | 0.212 / 4.072 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 12649 (10515) | 0.418 | 0.212 / 4.072 | 10% | 154 (4% won) | 81 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 12920 (10783) | 0.418 | 0.215 / 4.072 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 12920 (10783) | 0.418 | 0.215 / 4.072 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 12920 (10783) | 0.418 | 0.215 / 4.072 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 12920 (10783) | 0.418 | 0.215 / 4.072 | 10% | 162 (4% won) | 83 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1125 (912) | 0.473 | 0.173 / 2.82 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1125 (912) | 0.473 | 0.173 / 2.82 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1125 (912) | 0.473 | 0.173 / 2.82 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1125 (912) | 0.473 | 0.173 / 2.82 | 10% | 11 (9% won) | 6 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 13825 (11585) | 0.44 | 0.211 / 4.072 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 13825 (11585) | 0.44 | 0.211 / 4.072 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 13825 (11585) | 0.44 | 0.211 / 4.072 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 13825 (11585) | 0.44 | 0.211 / 4.072 | 10% | 161 (6% won) | 81 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 14173 (11929) | 0.44 | 0.215 / 4.072 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 14173 (11929) | 0.44 | 0.215 / 4.072 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 14173 (11929) | 0.44 | 0.215 / 4.072 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 14173 (11929) | 0.44 | 0.215 / 4.072 | 10% | 171 (5% won) | 85 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 658 (534) | 0.498 | 0.432 / 4.158 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 658 (534) | 0.498 | 0.432 / 4.158 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 658 (534) | 0.498 | 0.432 / 4.158 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 658 (534) | 0.498 | 0.432 / 4.158 | 10% | 46 (11% won) | 29 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7843 (6443) | 0.468 | 0.527 / 6.706 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7843 (6443) | 0.468 | 0.527 / 6.706 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7843 (6443) | 0.468 | 0.527 / 6.706 | 5% | 10 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 7843 (6443) | 0.468 | 0.527 / 6.706 | 10% | 847 (7% won) | 592 (0% won) | 2 (0% won) | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7979 (6575) | 0.467 | 0.534 / 6.706 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7979 (6575) | 0.467 | 0.534 / 6.706 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7979 (6575) | 0.467 | 0.534 / 6.706 | 5% | 10 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 7979 (6575) | 0.467 | 0.534 / 6.706 | 10% | 880 (7% won) | 620 (0% won) | 2 (0% won) | UNMEASURABLE |
 | R-NOTRAIL | backtest | 153 (135) | 0.341 | 2.53 / 4.158 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 153 (135) | 0.341 | 2.53 / 4.158 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 153 (135) | 0.341 | 2.53 / 4.158 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 153 (135) | 0.341 | 2.53 / 4.158 | 10% | 85 (8% won) | 78 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2355 (2134) | 0.333 | 2.518 / 6.706 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2355 (2134) | 0.333 | 2.518 / 6.706 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2355 (2134) | 0.333 | 2.518 / 6.706 | 5% | 13 (0% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2355 (2134) | 0.333 | 2.518 / 6.706 | 10% | 1317 (6% won) | 1190 (0% won) | 3 (0% won) | UNMEASURABLE |
+| R-NOTRAIL | forward | 2436 (2212) | 0.332 | 2.518 / 6.706 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2436 (2212) | 0.332 | 2.518 / 6.706 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2436 (2212) | 0.332 | 2.518 / 6.706 | 5% | 13 (0% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2436 (2212) | 0.332 | 2.518 / 6.706 | 10% | 1365 (6% won) | 1235 (0% won) | 3 (0% won) | UNMEASURABLE |
 | R-OP2 | backtest | 950 (810) | 0.301 | 0.279 / 2.307 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 950 (810) | 0.301 | 0.279 / 2.307 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 950 (810) | 0.301 | 0.279 / 2.307 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 950 (810) | 0.301 | 0.279 / 2.307 | 10% | 2 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 12861 (11233) | 0.311 | 0.284 / 4.331 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 12861 (11233) | 0.311 | 0.284 / 4.331 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 12861 (11233) | 0.311 | 0.284 / 4.331 | 5% | 2 (100% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 12861 (11233) | 0.311 | 0.284 / 4.331 | 10% | 15 (13% won) | 8 (25% won) | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 13349 (11711) | 0.311 | 0.284 / 4.331 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 13349 (11711) | 0.311 | 0.284 / 4.331 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 13349 (11711) | 0.311 | 0.284 / 4.331 | 5% | 2 (100% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 13349 (11711) | 0.311 | 0.284 / 4.331 | 10% | 15 (13% won) | 8 (25% won) | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 21 (21) | 0.857 | 0.386 / 2.833 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 21 (21) | 0.857 | 0.386 / 2.833 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 21 (21) | 0.857 | 0.386 / 2.833 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 21 (21) | 0.857 | 0.386 / 2.833 | 10% | 4 (25% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 385 (385) | 0.797 | 0.576 / 3.283 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 385 (385) | 0.797 | 0.576 / 3.283 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 385 (385) | 0.797 | 0.576 / 3.283 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 385 (385) | 0.797 | 0.576 / 3.283 | 10% | 88 (15% won) | 74 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 402 (402) | 0.799 | 0.568 / 3.283 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 402 (402) | 0.799 | 0.568 / 3.283 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 402 (402) | 0.799 | 0.568 / 3.283 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 402 (402) | 0.799 | 0.568 / 3.283 | 10% | 90 (14% won) | 76 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 18 (18) | 0.667 | 0.53 / 2.844 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 18 (18) | 0.667 | 0.53 / 2.844 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 18 (18) | 0.667 | 0.53 / 2.844 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 18 (18) | 0.667 | 0.53 / 2.844 | 10% | 6 (0% won) | 6 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 381 (381) | 0.787 | 0.516 / 3.403 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 381 (381) | 0.787 | 0.516 / 3.403 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 381 (381) | 0.787 | 0.516 / 3.403 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 381 (381) | 0.787 | 0.516 / 3.403 | 10% | 93 (15% won) | 79 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 397 (397) | 0.788 | 0.514 / 3.403 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 397 (397) | 0.788 | 0.514 / 3.403 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 397 (397) | 0.788 | 0.514 / 3.403 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 397 (397) | 0.788 | 0.514 / 3.403 | 10% | 95 (15% won) | 81 (0% won) | UNMEASURABLE | UNMEASURABLE |
 
 ## us30fut
 
@@ -441,113 +441,115 @@ Each rung cell: trades whose MAE reached the rung, and the share of those that e
 | R-ARM15 | backtest | 291 (258) | 0.5 | 0.923 / 4.581 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-ARM15 | backtest | 291 (258) | 0.5 | 0.923 / 4.581 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-ARM15 | backtest | 291 (258) | 0.5 | 0.923 / 4.581 | 10% | 73 (6% won) | 61 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 4306 (3884) | 0.412 | 1.166 / 6.728 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 4306 (3884) | 0.412 | 1.166 / 6.728 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 4306 (3884) | 0.412 | 1.166 / 6.728 | 5% | 22 (0% won) | 8 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-ARM15 | forward | 4306 (3884) | 0.412 | 1.166 / 6.728 | 10% | 1257 (6% won) | 1043 (0% won) | 8 (0% won) | UNMEASURABLE |
+| R-ARM15 | forward | 4444 (4020) | 0.409 | 1.165 / 6.728 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 4444 (4020) | 0.409 | 1.165 / 6.728 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 4444 (4020) | 0.409 | 1.165 / 6.728 | 5% | 22 (0% won) | 8 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-ARM15 | forward | 4444 (4020) | 0.409 | 1.165 / 6.728 | 10% | 1296 (6% won) | 1069 (0% won) | 8 (0% won) | UNMEASURABLE |
 | R-BE | backtest | 223 (201) | 0.204 | 1.124 / 4.581 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 223 (201) | 0.204 | 1.124 / 4.581 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 223 (201) | 0.204 | 1.124 / 4.581 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-BE | backtest | 223 (201) | 0.204 | 1.124 / 4.581 | 10% | 82 (1% won) | 71 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 3474 (3164) | 0.197 | 1.276 / 6.785 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 3474 (3164) | 0.197 | 1.276 / 6.785 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 3474 (3164) | 0.197 | 1.276 / 6.785 | 5% | 18 (0% won) | 8 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-BE | forward | 3474 (3164) | 0.197 | 1.276 / 6.785 | 10% | 1197 (1% won) | 1046 (0% won) | 8 (0% won) | UNMEASURABLE |
+| R-BE | forward | 3573 (3262) | 0.199 | 1.274 / 6.785 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 3573 (3262) | 0.199 | 1.274 / 6.785 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 3573 (3262) | 0.199 | 1.274 / 6.785 | 5% | 18 (0% won) | 8 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-BE | forward | 3573 (3262) | 0.199 | 1.274 / 6.785 | 10% | 1231 (2% won) | 1073 (0% won) | 8 (0% won) | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 2 (2) | 0.5 | 1.506 / 2.593 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 2 (2) | 0.5 | 1.506 / 2.593 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 2 (2) | 0.5 | 1.506 / 2.593 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-CONFIRM | backtest | 2 (2) | 0.5 | 1.506 / 2.593 | 10% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 62 (62) | 0.387 | 1.353 / 4.07 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 62 (62) | 0.387 | 1.353 / 4.07 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 62 (62) | 0.387 | 1.353 / 4.07 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-CONFIRM | forward | 62 (62) | 0.387 | 1.353 / 4.07 | 10% | 24 (0% won) | 23 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 63 (63) | 0.397 | 1.347 / 4.07 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 63 (63) | 0.397 | 1.347 / 4.07 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 63 (63) | 0.397 | 1.347 / 4.07 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-CONFIRM | forward | 63 (63) | 0.397 | 1.347 / 4.07 | 10% | 24 (0% won) | 23 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 15 (15) | 0.467 | 1.205 / 2.766 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 15 (15) | 0.467 | 1.205 / 2.766 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 15 (15) | 0.467 | 1.205 / 2.766 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY10 | backtest | 15 (15) | 0.467 | 1.205 / 2.766 | 10% | 4 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 313 (313) | 0.383 | 1.412 / 4.617 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 313 (313) | 0.383 | 1.412 / 4.617 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 313 (313) | 0.383 | 1.412 / 4.617 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY10 | forward | 313 (313) | 0.383 | 1.412 / 4.617 | 10% | 111 (4% won) | 97 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 315 (315) | 0.384 | 1.412 / 4.617 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 315 (315) | 0.384 | 1.412 / 4.617 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 315 (315) | 0.384 | 1.412 / 4.617 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY10 | forward | 315 (315) | 0.384 | 1.412 / 4.617 | 10% | 112 (4% won) | 98 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 15 (15) | 0.4 | 1.041 / 2.93 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 15 (15) | 0.4 | 1.041 / 2.93 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 15 (15) | 0.4 | 1.041 / 2.93 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-DELAY3 | backtest | 15 (15) | 0.4 | 1.041 / 2.93 | 10% | 4 (0% won) | 4 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 310 (310) | 0.413 | 1.23 / 6.141 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 310 (310) | 0.413 | 1.23 / 6.141 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 310 (310) | 0.413 | 1.23 / 6.141 | 5% | 3 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-DELAY3 | forward | 310 (310) | 0.413 | 1.23 / 6.141 | 10% | 103 (12% won) | 86 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 312 (312) | 0.41 | 1.23 / 6.141 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 312 (312) | 0.41 | 1.23 / 6.141 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 312 (312) | 0.41 | 1.23 / 6.141 | 5% | 3 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-DELAY3 | forward | 312 (312) | 0.41 | 1.23 / 6.141 | 10% | 104 (12% won) | 86 (0% won) | 1 (0% won) | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 28 (28) | 0.429 | 0.587 / 1.898 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 28 (28) | 0.429 | 0.587 / 1.898 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 28 (28) | 0.429 | 0.587 / 1.898 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-KNIFE | backtest | 28 (28) | 0.429 | 0.587 / 1.898 | 10% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 518 (518) | 0.369 | 0.537 / 6.728 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 518 (518) | 0.369 | 0.537 / 6.728 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 518 (518) | 0.369 | 0.537 / 6.728 | 5% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-KNIFE | forward | 518 (518) | 0.369 | 0.537 / 6.728 | 10% | 40 (0% won) | 23 (0% won) | 1 (0% won) | UNMEASURABLE |
+| R-H1-KNIFE | forward | 520 (520) | 0.367 | 0.536 / 6.728 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 520 (520) | 0.367 | 0.536 / 6.728 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 520 (520) | 0.367 | 0.536 / 6.728 | 5% | 1 (0% won) | 1 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-KNIFE | forward | 520 (520) | 0.367 | 0.536 / 6.728 | 10% | 40 (0% won) | 23 (0% won) | 1 (0% won) | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 10 (10) | 0.3 | 2.332 / 2.928 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 10 (10) | 0.3 | 2.332 / 2.928 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 10 (10) | 0.3 | 2.332 / 2.928 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-H1-OWNCURVE | backtest | 10 (10) | 0.3 | 2.332 / 2.928 | 10% | 7 (0% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 203 (203) | 0.241 | 2.286 / 4.076 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 203 (203) | 0.241 | 2.286 / 4.076 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 203 (203) | 0.241 | 2.286 / 4.076 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-H1-OWNCURVE | forward | 203 (203) | 0.241 | 2.286 / 4.076 | 10% | 146 (1% won) | 39 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 205 (205) | 0.244 | 2.286 / 4.076 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 205 (205) | 0.244 | 2.286 / 4.076 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 205 (205) | 0.244 | 2.286 / 4.076 | 5% | 1 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-H1-OWNCURVE | forward | 205 (205) | 0.244 | 2.286 / 4.076 | 10% | 147 (1% won) | 39 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1139 (922) | 0.399 | 0.176 / 3.452 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1139 (922) | 0.399 | 0.176 / 3.452 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1139 (922) | 0.399 | 0.176 / 3.452 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-EARLY | backtest | 1139 (922) | 0.399 | 0.176 / 3.452 | 10% | 8 (0% won) | 3 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 15042 (12441) | 0.397 | 0.182 / 4.697 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 15042 (12441) | 0.397 | 0.182 / 4.697 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 15042 (12441) | 0.397 | 0.182 / 4.697 | 5% | 4 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-EARLY | forward | 15042 (12441) | 0.397 | 0.182 / 4.697 | 10% | 159 (2% won) | 79 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 15395 (12785) | 0.396 | 0.186 / 4.697 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 15395 (12785) | 0.396 | 0.186 / 4.697 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 15395 (12785) | 0.396 | 0.186 / 4.697 | 5% | 4 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-EARLY | forward | 15395 (12785) | 0.396 | 0.186 / 4.697 | 10% | 165 (2% won) | 82 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1198 (980) | 0.411 | 0.179 / 3.452 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1198 (980) | 0.411 | 0.179 / 3.452 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1198 (980) | 0.411 | 0.179 / 3.452 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-FULL | backtest | 1198 (980) | 0.411 | 0.179 / 3.452 | 10% | 9 (0% won) | 5 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 16134 (13445) | 0.415 | 0.184 / 5.26 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 16134 (13445) | 0.415 | 0.184 / 5.26 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 16134 (13445) | 0.415 | 0.184 / 5.26 | 5% | 3 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-FULL | forward | 16134 (13445) | 0.415 | 0.184 / 5.26 | 10% | 172 (2% won) | 89 (0% won) | 2 (0% won) | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 16589 (13891) | 0.415 | 0.188 / 5.26 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 16589 (13891) | 0.415 | 0.188 / 5.26 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 16589 (13891) | 0.415 | 0.188 / 5.26 | 5% | 3 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-FULL | forward | 16589 (13891) | 0.415 | 0.188 / 5.26 | 10% | 178 (2% won) | 93 (0% won) | 2 (0% won) | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 681 (547) | 0.468 | 0.479 / 3.824 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 681 (547) | 0.468 | 0.479 / 3.824 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 681 (547) | 0.468 | 0.479 / 3.824 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NEXIT-SENT | backtest | 681 (547) | 0.468 | 0.479 / 3.824 | 10% | 51 (4% won) | 33 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 9186 (7513) | 0.458 | 0.491 / 6.728 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 9186 (7513) | 0.458 | 0.491 / 6.728 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 9186 (7513) | 0.458 | 0.491 / 6.728 | 5% | 16 (0% won) | 6 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NEXIT-SENT | forward | 9186 (7513) | 0.458 | 0.491 / 6.728 | 10% | 931 (3% won) | 681 (0% won) | 6 (0% won) | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 9332 (7657) | 0.456 | 0.496 / 6.728 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 9332 (7657) | 0.456 | 0.496 / 6.728 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 9332 (7657) | 0.456 | 0.496 / 6.728 | 5% | 16 (0% won) | 6 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NEXIT-SENT | forward | 9332 (7657) | 0.456 | 0.496 / 6.728 | 10% | 968 (3% won) | 703 (0% won) | 6 (0% won) | UNMEASURABLE |
 | R-NOTRAIL | backtest | 185 (164) | 0.299 | 2.527 / 4.581 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 185 (164) | 0.299 | 2.527 / 4.581 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 185 (164) | 0.299 | 2.527 / 4.581 | 5% | 2 (0% won) | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-NOTRAIL | backtest | 185 (164) | 0.299 | 2.527 / 4.581 | 10% | 107 (8% won) | 95 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2639 (2414) | 0.3 | 2.529 / 6.892 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2639 (2414) | 0.3 | 2.529 / 6.892 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2639 (2414) | 0.3 | 2.529 / 6.892 | 5% | 33 (0% won) | 12 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-NOTRAIL | forward | 2639 (2414) | 0.3 | 2.529 / 6.892 | 10% | 1564 (5% won) | 1446 (0% won) | 12 (0% won) | UNMEASURABLE |
+| R-NOTRAIL | forward | 2714 (2488) | 0.303 | 2.529 / 6.892 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2714 (2488) | 0.303 | 2.529 / 6.892 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2714 (2488) | 0.303 | 2.529 / 6.892 | 5% | 34 (0% won) | 12 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-NOTRAIL | forward | 2714 (2488) | 0.303 | 2.529 / 6.892 | 10% | 1603 (5% won) | 1483 (0% won) | 12 (0% won) | UNMEASURABLE |
 | R-OP2 | backtest | 1028 (862) | 0.325 | 0.272 / 3.452 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 1028 (862) | 0.325 | 0.272 / 3.452 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 1028 (862) | 0.325 | 0.272 / 3.452 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-OP2 | backtest | 1028 (862) | 0.325 | 0.272 / 3.452 | 10% | 2 (0% won) | 2 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 14431 (12562) | 0.31 | 0.272 / 5.26 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 14431 (12562) | 0.31 | 0.272 / 5.26 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 14431 (12562) | 0.31 | 0.272 / 5.26 | 5% | 3 (67% won) | 2 (50% won) | UNMEASURABLE | UNMEASURABLE |
-| R-OP2 | forward | 14431 (12562) | 0.31 | 0.272 / 5.26 | 10% | 34 (18% won) | 24 (21% won) | 2 (50% won) | UNMEASURABLE |
+| R-OP2 | forward | 15033 (13150) | 0.308 | 0.273 / 5.26 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 15033 (13150) | 0.308 | 0.273 / 5.26 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 15033 (13150) | 0.308 | 0.273 / 5.26 | 5% | 3 (67% won) | 2 (50% won) | UNMEASURABLE | UNMEASURABLE |
+| R-OP2 | forward | 15033 (13150) | 0.308 | 0.273 / 5.26 | 10% | 36 (17% won) | 24 (21% won) | 2 (50% won) | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 31 (31) | 0.677 | 0.687 / 3.333 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 31 (31) | 0.677 | 0.687 / 3.333 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 31 (31) | 0.677 | 0.687 / 3.333 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6 | backtest | 31 (31) | 0.677 | 0.687 / 3.333 | 10% | 9 (0% won) | 8 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 459 (459) | 0.813 | 0.526 / 3.362 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 459 (459) | 0.813 | 0.526 / 3.362 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 459 (459) | 0.813 | 0.526 / 3.362 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6 | forward | 459 (459) | 0.813 | 0.526 / 3.362 | 10% | 103 (19% won) | 82 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 475 (475) | 0.817 | 0.535 / 3.362 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 475 (475) | 0.817 | 0.535 / 3.362 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 475 (475) | 0.817 | 0.535 / 3.362 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6 | forward | 475 (475) | 0.817 | 0.535 / 3.362 | 10% | 104 (19% won) | 83 (0% won) | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 34 (34) | 0.676 | 0.816 / 3.07 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 34 (34) | 0.676 | 0.816 / 3.07 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 34 (34) | 0.676 | 0.816 / 3.07 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
 | R-SCALP-H6-REF | backtest | 34 (34) | 0.676 | 0.816 / 3.07 | 10% | 10 (0% won) | 9 (0% won) | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 450 (450) | 0.827 | 0.526 / 3.906 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 450 (450) | 0.827 | 0.526 / 3.906 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 450 (450) | 0.827 | 0.526 / 3.906 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
-| R-SCALP-H6-REF | forward | 450 (450) | 0.827 | 0.526 / 3.906 | 10% | 94 (22% won) | 72 (0% won) | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 466 (466) | 0.83 | 0.514 / 3.906 | 1% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 466 (466) | 0.83 | 0.514 / 3.906 | 2% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 466 (466) | 0.83 | 0.514 / 3.906 | 5% | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE | UNMEASURABLE |
+| R-SCALP-H6-REF | forward | 466 (466) | 0.83 | 0.514 / 3.906 | 10% | 95 (22% won) | 73 (0% won) | UNMEASURABLE | UNMEASURABLE |
 
 Rows excluded for a missing MAE or ATR: 0.
+
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->

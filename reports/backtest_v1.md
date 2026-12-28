@@ -92,7 +92,7 @@ Feeds no thresholds or rules before walk-forward; full table in `uk100fut_extend
 
 ## Macro tagging (±15 min; calendar validated on load)
 
-Calendar: 117 releases (validated).
+Calendar: 118 releases (validated).
 
 | Event type | outside | near_GBP |
 |---|---|---|
@@ -136,9 +136,9 @@ Reconciliation (live-vs-settled): 0 entries checked, **0 flagged** — check ARM
 
 Run in the same campaign command; every artifact carries its own stamps, conventions (dual-convention grading, register 53; conditioned baselines, register 47), and sealed-window skips. Index + headlines (artifacts in reports/scoreboard/ unless noted):
 
-- **Signal scoreboard** (`hypothesis_performance.md|.json`, engine `3fe6b4bec`): 4 instruments; home forward union coverage 81.7% (744/911).
+- **Signal scoreboard** (`hypothesis_performance.md|.json`, engine `7cc2a8636`): 4 instruments; home forward union coverage 81.2% (761/937).
 - **Recipe performance** (`recipe_performance.md|.json`): set **recipe_set_v0.8**, 4 instruments; provenance printed per recipe.
-- **Forward migration** (`reports/forward/migration_forward_20260814_20261218.json`): 4306 forward chains; 11:46Z grade matched=False.
+- **Forward migration** (`reports/forward/migration_forward_20260814_20261224.json`): 4732 forward chains; 11:46Z grade matched=False.
 - **Co-fire census** (`cofire.md|.json`): cross-family pairs; composites go through the front door only.
 - **Conditioning matrix** (`conditioning_matrix.md|.json`): state-conditioned cells, episode-start hits; survivors are sitting material.
 - **VWAP census** (`vwap_census.md|.json`): re-cut conventions (episode-start hits, decile-matched + phase-conditioned bases); nothing survives at home as of the re-cut.
@@ -149,3 +149,4 @@ Run in the same campaign command; every artifact carries its own stamps, convent
 
 Daily manual sync (`scripts/sync_daily.sh`); weekly campaign (`venv/bin/python -m backtest.campaign` — regenerates this report); lockbox and thresholds untouched. Next formal checkpoint: first powered drift-adjusted label readout or walk-forward feasibility, whichever first.
 
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->

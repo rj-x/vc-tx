@@ -2,95 +2,95 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_zone_census + AMENDMENT_zone_census_v2_ladder, registers 95/96). The operator's instinct — significant reversals, relatively recent, 'not last year' — gets its mechanical values FROM THE TABLE: every rung is an existing convention or the source's own structure (reversal multiple in ['1.5', '3']xATR(H4) — the registered multiple and its double; extreme = the [1, 3, 5]-session high/low when formed; freshness bins from the same session ladder). v1 (x1.5, any) is the loosest rung and the NULL ANCHOR. STATISTIC SHAPE (74-B): per-rung pooled in-zone initiation vs the ZONE-CONDITIONED base (density-vs-lift curve); freshness = the same lift by age bin and touch number, signals pooled per instrument (a zone property, not a signal claim); per-signal cells per rung in the JSON. Cells n<10 unmeasurable. Band = the ratified retest band (0.25xATR15). MINT-ON-LIFT ONLY, front door; no pooling across instruments.
+Engine `7cc2a8636` — OBSERVATIONAL, pre-registered (prereg_zone_census + AMENDMENT_zone_census_v2_ladder, registers 95/96). The operator's instinct — significant reversals, relatively recent, 'not last year' — gets its mechanical values FROM THE TABLE: every rung is an existing convention or the source's own structure (reversal multiple in ['1.5', '3']xATR(H4) — the registered multiple and its double; extreme = the [1, 3, 5]-session high/low when formed; freshness bins from the same session ladder). v1 (x1.5, any) is the loosest rung and the NULL ANCHOR. STATISTIC SHAPE (74-B): per-rung pooled in-zone initiation vs the ZONE-CONDITIONED base (density-vs-lift curve); freshness = the same lift by age bin and touch number, signals pooled per instrument (a zone property, not a signal claim); per-signal cells per rung in the JSON. Cells n<10 unmeasurable. Band = the ratified retest band (0.25xATR15). MINT-ON-LIFT ONLY, front door; no pooling across instruments.
 
-## uk100fut — H4 store 3692 bars (2024-08-11 → 2026-12-18)
+## uk100fut — H4 store 3715 bars (2024-08-11 → 2026-12-24)
 
 ### Density vs lift (the ladder; pooled in-zone initiation vs zone-conditioned base, per window)
 
 | rung | zones | active-at-once | in-zone bars % | bt in n | bt in % | bt base % | bt lift | fwd in n | fwd in % | fwd base % | fwd lift |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| x1.5/any | 678 | 145 | 18.4 | 424 | 20.8 | 25.3 | -4.5pp | 3743 | 18.6 | 22.1 | -3.5pp |
-| x1.5/1s | 672 | 145 | 18.4 | 424 | 20.8 | 25.3 | -4.5pp | 3743 | 18.6 | 22.1 | -3.5pp |
-| x1.5/3s | 345 | 68 | 9.1 | 222 | 13.1 | 22.3 | -9.2pp | 1944 | 18.2 | 22.6 | -4.4pp |
-| x1.5/5s | 226 | 40 | 7.1 | 220 | 13.2 | 22.1 | -8.9pp | 1507 | 17.7 | 23.0 | -5.3pp |
-| x3/any | 282 | 90 | 11.5 | 214 | 22.4 | 24.9 | -2.5pp | 2740 | 19.0 | 21.0 | -2.0pp |
-| x3/1s | 279 | 90 | 11.5 | 214 | 22.4 | 24.9 | -2.5pp | 2740 | 19.0 | 21.0 | -2.0pp |
-| x3/3s | 145 | 45 | 5.5 | 206 | 21.4 | 23.8 | -2.4pp | 1156 | 18.2 | 21.2 | -3.0pp |
-| x3/5s | 102 | 32 | 4.6 | 204 | 21.6 | 23.5 | -1.9pp | 907 | 18.5 | 22.0 | -3.5pp |
+| x1.5/any | 680 | 145 | 18.3 | 424 | 20.8 | 25.5 | -4.7pp | 3916 | 18.8 | 21.8 | -3.0pp |
+| x1.5/1s | 674 | 145 | 18.2 | 424 | 20.8 | 25.5 | -4.7pp | 3868 | 18.6 | 21.7 | -3.1pp |
+| x1.5/3s | 346 | 68 | 9.2 | 222 | 13.1 | 22.5 | -9.4pp | 2069 | 18.0 | 21.9 | -3.9pp |
+| x1.5/5s | 227 | 40 | 7.2 | 220 | 13.2 | 22.2 | -9.0pp | 1619 | 17.6 | 22.2 | -4.6pp |
+| x3/any | 283 | 90 | 11.5 | 214 | 22.4 | 25.1 | -2.7pp | 2849 | 19.9 | 20.9 | -1.0pp |
+| x3/1s | 280 | 90 | 11.4 | 214 | 22.4 | 25.1 | -2.7pp | 2801 | 19.6 | 20.8 | -1.2pp |
+| x3/3s | 146 | 45 | 5.5 | 206 | 21.4 | 24.0 | -2.6pp | 1217 | 19.1 | 20.7 | -1.6pp |
+| x3/5s | 103 | 32 | 4.6 | 204 | 21.6 | 23.7 | -2.1pp | 955 | 19.6 | 21.5 | -1.9pp |
 
 ### Freshness at rung x1.5/any (in-zone fires; signals pooled; lift vs the in-zone base)
 
 | split | window | bin | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| age (sessions) | backtest | <=1 | 55 | 29.1 | 25.3 | +3.8pp |
-| age (sessions) | backtest | <=3 | 66 | 18.2 | 25.3 | -7.1pp |
-| age (sessions) | backtest | <=5 | 46 | 23.9 | 25.3 | -1.4pp |
-| age (sessions) | backtest | >5 | 257 | 19.1 | 25.3 | -6.2pp |
-| age (sessions) | forward | <=1 | 426 | 11.5 | 22.1 | -10.6pp |
-| age (sessions) | forward | <=3 | 228 | 22.8 | 22.1 | +0.7pp |
-| age (sessions) | forward | <=5 | 231 | 20.8 | 22.1 | -1.3pp |
-| age (sessions) | forward | >5 | 2858 | 19.1 | 22.1 | -3.0pp |
-| touch # | backtest | <=1 | °7 | 14.3 | 25.3 | -11.0pp |
-| touch # | backtest | <=2 | 17 | 23.5 | 25.3 | -1.8pp |
-| touch # | backtest | <=3 | 13 | 0.0 | 25.3 | -25.3pp |
-| touch # | backtest | >3 | 387 | 21.4 | 25.3 | -3.9pp |
-| touch # | forward | <=1 | 111 | 9.0 | 22.1 | -13.1pp |
-| touch # | forward | <=2 | 68 | 14.7 | 22.1 | -7.4pp |
-| touch # | forward | <=3 | 55 | 27.3 | 22.1 | +5.2pp |
-| touch # | forward | >3 | 3509 | 18.8 | 22.1 | -3.3pp |
+| age (sessions) | backtest | <=1 | 55 | 29.1 | 25.5 | +3.6pp |
+| age (sessions) | backtest | <=3 | 66 | 18.2 | 25.5 | -7.3pp |
+| age (sessions) | backtest | <=5 | 46 | 23.9 | 25.5 | -1.6pp |
+| age (sessions) | backtest | >5 | 257 | 19.1 | 25.5 | -6.4pp |
+| age (sessions) | forward | <=1 | 426 | 11.5 | 21.8 | -10.3pp |
+| age (sessions) | forward | <=3 | 248 | 23.8 | 21.8 | +2.0pp |
+| age (sessions) | forward | <=5 | 272 | 21.3 | 21.8 | -0.5pp |
+| age (sessions) | forward | >5 | 2970 | 19.3 | 21.8 | -2.5pp |
+| touch # | backtest | <=1 | °7 | 14.3 | 25.5 | -11.2pp |
+| touch # | backtest | <=2 | 17 | 23.5 | 25.5 | -2.0pp |
+| touch # | backtest | <=3 | 13 | 0.0 | 25.5 | -25.5pp |
+| touch # | backtest | >3 | 387 | 21.4 | 25.5 | -4.1pp |
+| touch # | forward | <=1 | 120 | 15.8 | 21.8 | -6.0pp |
+| touch # | forward | <=2 | 69 | 14.5 | 21.8 | -7.3pp |
+| touch # | forward | <=3 | 55 | 27.3 | 21.8 | +5.5pp |
+| touch # | forward | >3 | 3672 | 18.9 | 21.8 | -2.9pp |
 
 ### Freshness at rung x3/5s (in-zone fires; signals pooled; lift vs the in-zone base)
 
 | split | window | bin | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| age (sessions) | backtest | <=1 | °3 | 0.0 | 23.5 | -23.5pp |
-| age (sessions) | backtest | <=3 | 45 | 13.3 | 23.5 | -10.2pp |
-| age (sessions) | backtest | >5 | 156 | 24.4 | 23.5 | +0.9pp |
-| age (sessions) | forward | <=1 | °3 | 33.3 | 22.0 | +11.3pp |
-| age (sessions) | forward | <=3 | °2 | 0.0 | 22.0 | -22.0pp |
-| age (sessions) | forward | >5 | 902 | 18.5 | 22.0 | -3.5pp |
-| touch # | backtest | <=1 | °6 | 33.3 | 23.5 | +9.8pp |
-| touch # | backtest | <=2 | °4 | 25.0 | 23.5 | +1.5pp |
-| touch # | backtest | <=3 | °4 | 50.0 | 23.5 | +26.5pp |
-| touch # | backtest | >3 | 190 | 20.5 | 23.5 | -3.0pp |
-| touch # | forward | <=1 | 11 | 9.1 | 22.0 | -12.9pp |
-| touch # | forward | <=2 | 11 | 63.6 | 22.0 | +41.6pp |
-| touch # | forward | <=3 | °7 | 57.1 | 22.0 | +35.1pp |
-| touch # | forward | >3 | 878 | 17.8 | 22.0 | -4.2pp |
+| age (sessions) | backtest | <=1 | °3 | 0.0 | 23.7 | -23.7pp |
+| age (sessions) | backtest | <=3 | 45 | 13.3 | 23.7 | -10.4pp |
+| age (sessions) | backtest | >5 | 156 | 24.4 | 23.7 | +0.7pp |
+| age (sessions) | forward | <=1 | °3 | 33.3 | 21.5 | +11.8pp |
+| age (sessions) | forward | <=3 | °2 | 0.0 | 21.5 | -21.5pp |
+| age (sessions) | forward | >5 | 950 | 19.6 | 21.5 | -1.9pp |
+| touch # | backtest | <=1 | °6 | 33.3 | 23.7 | +9.6pp |
+| touch # | backtest | <=2 | °4 | 25.0 | 23.7 | +1.3pp |
+| touch # | backtest | <=3 | °4 | 50.0 | 23.7 | +26.3pp |
+| touch # | backtest | >3 | 190 | 20.5 | 23.7 | -3.2pp |
+| touch # | forward | <=1 | 11 | 9.1 | 21.5 | -12.4pp |
+| touch # | forward | <=2 | 11 | 63.6 | 21.5 | +42.1pp |
+| touch # | forward | <=3 | °7 | 57.1 | 21.5 | +35.6pp |
+| touch # | forward | >3 | 926 | 18.9 | 21.5 | -2.6pp |
 
 ### Location family at the null anchor x1.5/any (measurable cells; all rungs in the JSON)
 
 | signal | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| S0-H11 | backtest | in | 58 | 19.0 | 25.3 | -6.3pp |
-| S0-H11 | backtest | out | 258 | 24.0 | 23.3 | +0.7pp |
-| S0-H11 | forward | in | 380 | 15.3 | 22.1 | -6.8pp |
-| S0-H11 | forward | out | 1166 | 16.0 | 21.1 | -5.1pp |
-| S0-H13 | forward | out | 39 | 25.6 | 21.1 | +4.5pp |
-| S0-H6 | backtest | in | 15 | 0.0 | 25.3 | -25.3pp |
+| S0-H11 | backtest | in | 58 | 19.0 | 25.5 | -6.5pp |
+| S0-H11 | backtest | out | 258 | 23.3 | 23.3 | +0.0pp |
+| S0-H11 | forward | in | 407 | 15.2 | 21.8 | -6.6pp |
+| S0-H11 | forward | out | 1267 | 15.7 | 20.8 | -5.1pp |
+| S0-H13 | forward | out | 40 | 25.0 | 20.8 | +4.2pp |
+| S0-H6 | backtest | in | 15 | 0.0 | 25.5 | -25.5pp |
 | S0-H6 | backtest | out | 44 | 20.5 | 23.3 | -2.8pp |
-| S0-H6 | forward | in | 109 | 8.3 | 22.1 | -13.8pp |
-| S0-H6 | forward | out | 471 | 14.6 | 21.1 | -6.5pp |
-| S1-H11 | backtest | in | 12 | 0.0 | 25.3 | -25.3pp |
+| S0-H6 | forward | in | 111 | 9.0 | 21.8 | -12.8pp |
+| S0-H6 | forward | out | 493 | 14.8 | 20.8 | -6.0pp |
+| S1-H11 | backtest | in | 12 | 0.0 | 25.5 | -25.5pp |
 | S1-H11 | backtest | out | 143 | 19.6 | 23.3 | -3.7pp |
-| S1-H11 | forward | in | 203 | 12.3 | 22.1 | -9.8pp |
-| S1-H11 | forward | out | 1884 | 16.7 | 21.1 | -4.4pp |
+| S1-H11 | forward | in | 203 | 12.3 | 21.8 | -9.5pp |
+| S1-H11 | forward | out | 1892 | 16.4 | 20.8 | -4.4pp |
 
-## ger40fut — H4 store 3560 bars (2024-08-19 → 2026-12-18)
+## ger40fut — H4 store 3578 bars (2024-08-19 → 2026-12-23)
 
 ### Density vs lift (the ladder; pooled in-zone initiation vs zone-conditioned base, per window)
 
 | rung | zones | active-at-once | in-zone bars % | bt in n | bt in % | bt base % | bt lift | fwd in n | fwd in % | fwd base % | fwd lift |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| x1.5/any | 630 | 94 | 10.9 | 104 | 13.5 | 20.5 | -7.0pp | 2769 | 17.3 | 18.8 | -1.5pp |
-| x1.5/1s | 623 | 94 | 10.9 | 104 | 13.5 | 20.5 | -7.0pp | 2769 | 17.3 | 18.8 | -1.5pp |
-| x1.5/3s | 317 | 49 | 5.4 | 89 | 13.5 | 19.1 | -5.6pp | 1493 | 18.4 | 19.2 | -0.8pp |
-| x1.5/5s | 238 | 39 | 4.3 | 88 | 13.6 | 19.6 | -6.0pp | 1220 | 19.1 | 18.9 | +0.2pp |
-| x3/any | 288 | 70 | 8.7 | 28 | 21.4 | 23.3 | -1.9pp | 2462 | 17.3 | 19.5 | -2.2pp |
-| x3/1s | 285 | 70 | 8.7 | 28 | 21.4 | 23.3 | -1.9pp | 2462 | 17.3 | 19.5 | -2.2pp |
-| x3/3s | 140 | 33 | 3.1 | 14 | 28.6 | 53.6 | -25.0pp | 953 | 15.8 | 19.2 | -3.4pp |
-| x3/5s | 106 | 26 | 2.6 | 14 | 28.6 | 53.6 | -25.0pp | 870 | 15.1 | 19.1 | -4.0pp |
+| x1.5/any | 630 | 94 | 10.9 | 104 | 13.5 | 20.5 | -7.0pp | 2839 | 16.8 | 18.7 | -1.9pp |
+| x1.5/1s | 623 | 94 | 10.9 | 104 | 13.5 | 20.5 | -7.0pp | 2839 | 16.8 | 18.7 | -1.9pp |
+| x1.5/3s | 317 | 49 | 5.4 | 89 | 13.5 | 19.2 | -5.7pp | 1547 | 17.6 | 19.1 | -1.5pp |
+| x1.5/5s | 238 | 39 | 4.3 | 88 | 13.6 | 19.6 | -6.0pp | 1250 | 18.6 | 18.9 | -0.3pp |
+| x3/any | 288 | 70 | 8.6 | 28 | 21.4 | 23.3 | -1.9pp | 2513 | 16.9 | 19.6 | -2.7pp |
+| x3/1s | 285 | 70 | 8.6 | 28 | 21.4 | 23.3 | -1.9pp | 2513 | 16.9 | 19.6 | -2.7pp |
+| x3/3s | 140 | 33 | 3.1 | 14 | 28.6 | 53.6 | -25.0pp | 971 | 15.4 | 19.2 | -3.8pp |
+| x3/5s | 106 | 26 | 2.6 | 14 | 28.6 | 53.6 | -25.0pp | 888 | 14.6 | 19.1 | -4.5pp |
 
 ### Freshness at rung x1.5/any (in-zone fires; signals pooled; lift vs the in-zone base)
 
@@ -99,18 +99,18 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_zone_census + AMEND
 | age (sessions) | backtest | <=1 | 74 | 16.2 | 20.5 | -4.3pp |
 | age (sessions) | backtest | <=3 | 14 | 14.3 | 20.5 | -6.2pp |
 | age (sessions) | backtest | >5 | 16 | 0.0 | 20.5 | -20.5pp |
-| age (sessions) | forward | <=1 | 573 | 19.5 | 18.8 | +0.7pp |
-| age (sessions) | forward | <=3 | 269 | 12.3 | 18.8 | -6.5pp |
-| age (sessions) | forward | <=5 | 443 | 13.3 | 18.8 | -5.5pp |
-| age (sessions) | forward | >5 | 1484 | 18.6 | 18.8 | -0.2pp |
+| age (sessions) | forward | <=1 | 573 | 19.2 | 18.7 | +0.5pp |
+| age (sessions) | forward | <=3 | 269 | 12.3 | 18.7 | -6.4pp |
+| age (sessions) | forward | <=5 | 443 | 13.3 | 18.7 | -5.4pp |
+| age (sessions) | forward | >5 | 1554 | 17.8 | 18.7 | -0.9pp |
 | touch # | backtest | <=1 | °3 | 33.3 | 20.5 | +12.8pp |
 | touch # | backtest | <=2 | 10 | 0.0 | 20.5 | -20.5pp |
 | touch # | backtest | <=3 | °7 | 57.1 | 20.5 | +36.6pp |
 | touch # | backtest | >3 | 84 | 10.7 | 20.5 | -9.8pp |
-| touch # | forward | <=1 | 112 | 15.2 | 18.8 | -3.6pp |
-| touch # | forward | <=2 | 104 | 9.6 | 18.8 | -9.2pp |
-| touch # | forward | <=3 | 80 | 18.8 | 18.8 | +0.0pp |
-| touch # | forward | >3 | 2473 | 17.7 | 18.8 | -1.1pp |
+| touch # | forward | <=1 | 112 | 15.2 | 18.7 | -3.5pp |
+| touch # | forward | <=2 | 104 | 9.6 | 18.7 | -9.1pp |
+| touch # | forward | <=3 | 80 | 18.8 | 18.7 | +0.1pp |
+| touch # | forward | >3 | 2543 | 17.1 | 18.7 | -1.6pp |
 
 ### Freshness at rung x3/5s (in-zone fires; signals pooled; lift vs the in-zone base)
 
@@ -119,16 +119,16 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_zone_census + AMEND
 | age (sessions) | backtest | <=1 | °6 | 66.7 | 53.6 | +13.1pp |
 | age (sessions) | backtest | <=3 | °5 | 0.0 | 53.6 | -53.6pp |
 | age (sessions) | backtest | <=5 | °3 | 0.0 | 53.6 | -53.6pp |
-| age (sessions) | forward | <=1 | 102 | 18.6 | 19.1 | -0.5pp |
+| age (sessions) | forward | <=1 | 102 | 16.7 | 19.1 | -2.4pp |
 | age (sessions) | forward | <=3 | 79 | 1.3 | 19.1 | -17.8pp |
 | age (sessions) | forward | <=5 | 56 | 14.3 | 19.1 | -4.8pp |
-| age (sessions) | forward | >5 | 633 | 16.3 | 19.1 | -2.8pp |
+| age (sessions) | forward | >5 | 651 | 16.0 | 19.1 | -3.1pp |
 | touch # | backtest | <=3 | °6 | 66.7 | 53.6 | +13.1pp |
 | touch # | backtest | >3 | °8 | 0.0 | 53.6 | -53.6pp |
 | touch # | forward | <=1 | 26 | 0.0 | 19.1 | -19.1pp |
 | touch # | forward | <=2 | 22 | 9.1 | 19.1 | -10.0pp |
 | touch # | forward | <=3 | 30 | 10.0 | 19.1 | -9.1pp |
-| touch # | forward | >3 | 792 | 15.9 | 19.1 | -3.2pp |
+| touch # | forward | >3 | 810 | 15.4 | 19.1 | -3.7pp |
 
 ### Location family at the null anchor x1.5/any (measurable cells; all rungs in the JSON)
 
@@ -136,30 +136,30 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_zone_census + AMEND
 |---|---|---|---|---|---|---|
 | S0-H11 | backtest | in | 24 | 20.8 | 20.5 | +0.3pp |
 | S0-H11 | backtest | out | 50 | 22.0 | 21.1 | +0.9pp |
-| S0-H11 | forward | in | 469 | 19.0 | 18.8 | +0.2pp |
-| S0-H11 | forward | out | 2374 | 19.5 | 20.5 | -1.0pp |
-| S0-H13 | forward | out | 23 | 13.0 | 20.5 | -7.5pp |
+| S0-H11 | forward | in | 476 | 18.9 | 18.7 | +0.2pp |
+| S0-H11 | forward | out | 2419 | 19.5 | 20.4 | -0.9pp |
+| S0-H13 | forward | out | 23 | 13.0 | 20.4 | -7.4pp |
 | S0-H6 | backtest | out | 35 | 2.9 | 21.1 | -18.2pp |
-| S0-H6 | forward | in | 87 | 8.0 | 18.8 | -10.8pp |
-| S0-H6 | forward | out | 581 | 15.1 | 20.5 | -5.4pp |
-| S1-H11 | backtest | out | 301 | 22.3 | 21.1 | +1.2pp |
-| S1-H11 | forward | in | 212 | 11.8 | 18.8 | -7.0pp |
-| S1-H11 | forward | out | 2787 | 16.7 | 20.5 | -3.8pp |
+| S0-H6 | forward | in | 88 | 8.0 | 18.7 | -10.7pp |
+| S0-H6 | forward | out | 600 | 15.7 | 20.4 | -4.7pp |
+| S1-H11 | backtest | out | 301 | 21.9 | 21.1 | +0.8pp |
+| S1-H11 | forward | in | 212 | 11.8 | 18.7 | -6.9pp |
+| S1-H11 | forward | out | 2787 | 16.8 | 20.4 | -3.6pp |
 
-## nas100fut — H4 store 3607 bars (2024-08-19 → 2026-12-18)
+## nas100fut — H4 store 3630 bars (2024-08-19 → 2026-12-24)
 
 ### Density vs lift (the ladder; pooled in-zone initiation vs zone-conditioned base, per window)
 
 | rung | zones | active-at-once | in-zone bars % | bt in n | bt in % | bt base % | bt lift | fwd in n | fwd in % | fwd base % | fwd lift |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| x1.5/any | 655 | 104 | 12.6 | 150 | 26.0 | 18.8 | +7.2pp | 3344 | 18.5 | 22.6 | -4.1pp |
-| x1.5/1s | 650 | 104 | 12.6 | 150 | 26.0 | 18.8 | +7.2pp | 3344 | 18.5 | 22.6 | -4.1pp |
-| x1.5/3s | 329 | 52 | 7.2 | 54 | 18.5 | 17.4 | +1.1pp | 2011 | 18.2 | 22.7 | -4.5pp |
-| x1.5/5s | 240 | 41 | 5.4 | 35 | 28.6 | 20.0 | +8.6pp | 1425 | 16.9 | 21.3 | -4.4pp |
-| x3/any | 347 | 73 | 11.5 | 109 | 5.5 | 20.8 | -15.3pp | 2996 | 17.6 | 20.7 | -3.1pp |
-| x3/1s | 343 | 73 | 11.5 | 109 | 5.5 | 20.8 | -15.3pp | 2996 | 17.6 | 20.7 | -3.1pp |
-| x3/3s | 178 | 35 | 6.6 | 32 | 0.0 | 20.9 | -20.9pp | 1804 | 16.0 | 20.2 | -4.2pp |
-| x3/5s | 128 | 25 | 4.3 | °5 | 0.0 | 21.6 | -21.6pp | 1297 | 16.0 | 18.6 | -2.6pp |
+| x1.5/any | 657 | 104 | 12.4 | 150 | 26.0 | 18.8 | +7.2pp | 3408 | 18.1 | 22.6 | -4.5pp |
+| x1.5/1s | 652 | 104 | 12.4 | 150 | 26.0 | 18.8 | +7.2pp | 3408 | 18.1 | 22.6 | -4.5pp |
+| x1.5/3s | 331 | 52 | 7.2 | 54 | 18.5 | 17.5 | +1.0pp | 2075 | 18.3 | 22.9 | -4.6pp |
+| x1.5/5s | 241 | 41 | 5.3 | 35 | 28.6 | 20.1 | +8.5pp | 1461 | 16.9 | 21.7 | -4.8pp |
+| x3/any | 347 | 73 | 11.3 | 109 | 5.5 | 20.9 | -15.4pp | 3037 | 17.3 | 20.6 | -3.3pp |
+| x3/1s | 343 | 73 | 11.3 | 109 | 5.5 | 20.9 | -15.4pp | 3037 | 17.3 | 20.6 | -3.3pp |
+| x3/3s | 178 | 35 | 6.7 | 32 | 0.0 | 20.9 | -20.9pp | 1845 | 16.0 | 20.2 | -4.2pp |
+| x3/5s | 128 | 25 | 4.3 | °5 | 0.0 | 21.6 | -21.6pp | 1310 | 15.8 | 18.5 | -2.7pp |
 
 ### Freshness at rung x1.5/any (in-zone fires; signals pooled; lift vs the in-zone base)
 
@@ -169,84 +169,84 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_zone_census + AMEND
 | age (sessions) | backtest | <=3 | °1 | 0.0 | 18.8 | -18.8pp |
 | age (sessions) | backtest | <=5 | 23 | 4.3 | 18.8 | -14.5pp |
 | age (sessions) | backtest | >5 | 77 | 33.8 | 18.8 | +15.0pp |
-| age (sessions) | forward | <=1 | 626 | 21.1 | 22.6 | -1.5pp |
-| age (sessions) | forward | <=3 | 287 | 19.9 | 22.6 | -2.7pp |
+| age (sessions) | forward | <=1 | 626 | 20.1 | 22.6 | -2.5pp |
+| age (sessions) | forward | <=3 | 323 | 19.5 | 22.6 | -3.1pp |
 | age (sessions) | forward | <=5 | 468 | 20.3 | 22.6 | -2.3pp |
-| age (sessions) | forward | >5 | 1963 | 17.0 | 22.6 | -5.6pp |
+| age (sessions) | forward | >5 | 1991 | 16.7 | 22.6 | -5.9pp |
 | touch # | backtest | <=1 | °5 | 0.0 | 18.8 | -18.8pp |
 | touch # | backtest | <=2 | °2 | 0.0 | 18.8 | -18.8pp |
 | touch # | backtest | <=3 | °2 | 0.0 | 18.8 | -18.8pp |
 | touch # | backtest | >3 | 141 | 27.7 | 18.8 | +8.9pp |
-| touch # | forward | <=1 | 113 | 5.3 | 22.6 | -17.3pp |
-| touch # | forward | <=2 | 131 | 16.0 | 22.6 | -6.6pp |
-| touch # | forward | <=3 | 96 | 13.5 | 22.6 | -9.1pp |
-| touch # | forward | >3 | 3004 | 19.2 | 22.6 | -3.4pp |
+| touch # | forward | <=1 | 114 | 4.4 | 22.6 | -18.2pp |
+| touch # | forward | <=2 | 134 | 12.7 | 22.6 | -9.9pp |
+| touch # | forward | <=3 | 98 | 12.2 | 22.6 | -10.4pp |
+| touch # | forward | >3 | 3062 | 19.0 | 22.6 | -3.6pp |
 
 ### Freshness at rung x3/5s (in-zone fires; signals pooled; lift vs the in-zone base)
 
 | split | window | bin | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
 | age (sessions) | backtest | >5 | °5 | 0.0 | 21.6 | -21.6pp |
-| age (sessions) | forward | <=1 | 64 | 26.6 | 18.6 | +8.0pp |
-| age (sessions) | forward | <=3 | 18 | 33.3 | 18.6 | +14.7pp |
-| age (sessions) | forward | <=5 | 24 | 16.7 | 18.6 | -1.9pp |
-| age (sessions) | forward | >5 | 1191 | 15.1 | 18.6 | -3.5pp |
+| age (sessions) | forward | <=1 | 64 | 26.6 | 18.5 | +8.1pp |
+| age (sessions) | forward | <=3 | 18 | 33.3 | 18.5 | +14.8pp |
+| age (sessions) | forward | <=5 | 24 | 16.7 | 18.5 | -1.8pp |
+| age (sessions) | forward | >5 | 1204 | 15.0 | 18.5 | -3.5pp |
 | touch # | backtest | >3 | °5 | 0.0 | 21.6 | -21.6pp |
-| touch # | forward | <=1 | 26 | 7.7 | 18.6 | -10.9pp |
-| touch # | forward | <=2 | 16 | 25.0 | 18.6 | +6.4pp |
-| touch # | forward | <=3 | 20 | 35.0 | 18.6 | +16.4pp |
-| touch # | forward | >3 | 1235 | 15.7 | 18.6 | -2.9pp |
+| touch # | forward | <=1 | 26 | 7.7 | 18.5 | -10.8pp |
+| touch # | forward | <=2 | 16 | 25.0 | 18.5 | +6.5pp |
+| touch # | forward | <=3 | 20 | 35.0 | 18.5 | +16.5pp |
+| touch # | forward | >3 | 1248 | 15.5 | 18.5 | -3.0pp |
 
 ### Location family at the null anchor x1.5/any (measurable cells; all rungs in the JSON)
 
 | signal | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| S0-H11 | backtest | out | 254 | 18.1 | 22.2 | -4.1pp |
-| S0-H11 | forward | in | 578 | 21.3 | 22.6 | -1.3pp |
-| S0-H11 | forward | out | 3686 | 16.8 | 21.4 | -4.6pp |
-| S0-H13 | forward | out | 19 | 15.8 | 21.4 | -5.6pp |
-| S0-H6 | backtest | out | 27 | 18.5 | 22.2 | -3.7pp |
-| S0-H6 | forward | in | 72 | 11.1 | 22.6 | -11.5pp |
-| S0-H6 | forward | out | 487 | 18.3 | 21.4 | -3.1pp |
-| S1-H11 | backtest | out | 171 | 14.0 | 22.2 | -8.2pp |
+| S0-H11 | backtest | out | 254 | 18.1 | 22.0 | -3.9pp |
+| S0-H11 | forward | in | 587 | 22.0 | 22.6 | -0.6pp |
+| S0-H11 | forward | out | 3747 | 16.7 | 21.2 | -4.5pp |
+| S0-H13 | forward | out | 19 | 15.8 | 21.2 | -5.4pp |
+| S0-H6 | backtest | out | 27 | 18.5 | 22.0 | -3.5pp |
+| S0-H6 | forward | in | 75 | 13.3 | 22.6 | -9.3pp |
+| S0-H6 | forward | out | 508 | 18.7 | 21.2 | -2.5pp |
+| S1-H11 | backtest | out | 171 | 14.0 | 22.0 | -8.0pp |
 | S1-H11 | forward | in | 377 | 16.4 | 22.6 | -6.2pp |
-| S1-H11 | forward | out | 3211 | 19.0 | 21.4 | -2.4pp |
+| S1-H11 | forward | out | 3410 | 18.5 | 21.2 | -2.7pp |
 
-## us30fut — H4 store 3607 bars (2024-08-19 → 2026-12-18)
+## us30fut — H4 store 3630 bars (2024-08-19 → 2026-12-24)
 
 ### Density vs lift (the ladder; pooled in-zone initiation vs zone-conditioned base, per window)
 
 | rung | zones | active-at-once | in-zone bars % | bt in n | bt in % | bt base % | bt lift | fwd in n | fwd in % | fwd base % | fwd lift |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| x1.5/any | 700 | 109 | 14.2 | 339 | 13.3 | 21.0 | -7.7pp | 4500 | 18.3 | 20.1 | -1.8pp |
-| x1.5/1s | 696 | 108 | 14.2 | 339 | 13.3 | 21.0 | -7.7pp | 4500 | 18.3 | 20.1 | -1.8pp |
-| x1.5/3s | 350 | 50 | 6.5 | 142 | 5.6 | 19.4 | -13.8pp | 2296 | 19.6 | 22.4 | -2.8pp |
-| x1.5/5s | 251 | 31 | 5.4 | 125 | 4.0 | 19.3 | -15.3pp | 1925 | 20.2 | 23.0 | -2.8pp |
-| x3/any | 335 | 78 | 12.2 | 388 | 11.6 | 16.1 | -4.5pp | 4007 | 17.2 | 19.4 | -2.2pp |
-| x3/1s | 334 | 77 | 12.2 | 388 | 11.6 | 16.1 | -4.5pp | 4007 | 17.2 | 19.4 | -2.2pp |
-| x3/3s | 172 | 41 | 5.3 | 77 | 10.4 | 14.1 | -3.7pp | 2189 | 18.4 | 20.9 | -2.5pp |
-| x3/5s | 128 | 30 | 4.5 | 44 | 6.8 | 9.7 | -2.9pp | 1977 | 18.9 | 21.1 | -2.2pp |
+| x1.5/any | 701 | 109 | 13.7 | 339 | 13.3 | 20.9 | -7.6pp | 4507 | 18.3 | 20.1 | -1.8pp |
+| x1.5/1s | 697 | 108 | 13.7 | 339 | 13.3 | 20.9 | -7.6pp | 4507 | 18.3 | 20.1 | -1.8pp |
+| x1.5/3s | 351 | 50 | 6.3 | 142 | 5.6 | 19.5 | -13.9pp | 2298 | 19.6 | 22.3 | -2.7pp |
+| x1.5/5s | 252 | 31 | 5.2 | 125 | 4.0 | 19.3 | -15.3pp | 1927 | 20.1 | 22.9 | -2.8pp |
+| x3/any | 335 | 78 | 11.8 | 388 | 11.6 | 16.0 | -4.4pp | 4020 | 17.0 | 19.3 | -2.3pp |
+| x3/1s | 334 | 77 | 11.8 | 388 | 11.6 | 16.0 | -4.4pp | 4020 | 17.0 | 19.3 | -2.3pp |
+| x3/3s | 172 | 41 | 5.1 | 77 | 10.4 | 14.1 | -3.7pp | 2189 | 18.2 | 20.9 | -2.7pp |
+| x3/5s | 128 | 30 | 4.4 | 44 | 6.8 | 9.7 | -2.9pp | 1977 | 18.7 | 21.1 | -2.4pp |
 
 ### Freshness at rung x1.5/any (in-zone fires; signals pooled; lift vs the in-zone base)
 
 | split | window | bin | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| age (sessions) | backtest | <=1 | 65 | 3.1 | 21.0 | -17.9pp |
-| age (sessions) | backtest | <=3 | 49 | 18.4 | 21.0 | -2.6pp |
-| age (sessions) | backtest | <=5 | °1 | 0.0 | 21.0 | -21.0pp |
-| age (sessions) | backtest | >5 | 224 | 15.2 | 21.0 | -5.8pp |
-| age (sessions) | forward | <=1 | 765 | 17.3 | 20.1 | -2.8pp |
-| age (sessions) | forward | <=3 | 635 | 19.4 | 20.1 | -0.7pp |
+| age (sessions) | backtest | <=1 | 65 | 3.1 | 20.9 | -17.8pp |
+| age (sessions) | backtest | <=3 | 49 | 18.4 | 20.9 | -2.5pp |
+| age (sessions) | backtest | <=5 | °1 | 0.0 | 20.9 | -20.9pp |
+| age (sessions) | backtest | >5 | 224 | 15.2 | 20.9 | -5.7pp |
+| age (sessions) | forward | <=1 | 767 | 17.6 | 20.1 | -2.5pp |
+| age (sessions) | forward | <=3 | 635 | 18.9 | 20.1 | -1.2pp |
 | age (sessions) | forward | <=5 | 387 | 8.5 | 20.1 | -11.6pp |
-| age (sessions) | forward | >5 | 2713 | 19.8 | 20.1 | -0.3pp |
-| touch # | backtest | <=1 | 28 | 7.1 | 21.0 | -13.9pp |
-| touch # | backtest | <=2 | °4 | 0.0 | 21.0 | -21.0pp |
-| touch # | backtest | <=3 | °7 | 0.0 | 21.0 | -21.0pp |
-| touch # | backtest | >3 | 300 | 14.3 | 21.0 | -6.7pp |
-| touch # | forward | <=1 | 177 | 17.5 | 20.1 | -2.6pp |
-| touch # | forward | <=2 | 130 | 15.4 | 20.1 | -4.7pp |
-| touch # | forward | <=3 | 80 | 20.0 | 20.1 | -0.1pp |
-| touch # | forward | >3 | 4113 | 18.4 | 20.1 | -1.7pp |
+| age (sessions) | forward | >5 | 2718 | 19.7 | 20.1 | -0.4pp |
+| touch # | backtest | <=1 | 28 | 7.1 | 20.9 | -13.8pp |
+| touch # | backtest | <=2 | °4 | 0.0 | 20.9 | -20.9pp |
+| touch # | backtest | <=3 | °7 | 0.0 | 20.9 | -20.9pp |
+| touch # | backtest | >3 | 300 | 14.3 | 20.9 | -6.6pp |
+| touch # | forward | <=1 | 178 | 18.0 | 20.1 | -2.1pp |
+| touch # | forward | <=2 | 130 | 16.2 | 20.1 | -3.9pp |
+| touch # | forward | <=3 | 82 | 23.2 | 20.1 | +3.1pp |
+| touch # | forward | >3 | 4117 | 18.3 | 20.1 | -1.8pp |
 
 ### Freshness at rung x3/5s (in-zone fires; signals pooled; lift vs the in-zone base)
 
@@ -258,7 +258,7 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_zone_census + AMEND
 | age (sessions) | forward | <=1 | 89 | 31.5 | 21.1 | +10.4pp |
 | age (sessions) | forward | <=3 | 96 | 39.6 | 21.1 | +18.5pp |
 | age (sessions) | forward | <=5 | 52 | 23.1 | 21.1 | +2.0pp |
-| age (sessions) | forward | >5 | 1740 | 17.0 | 21.1 | -4.1pp |
+| age (sessions) | forward | >5 | 1740 | 16.8 | 21.1 | -4.3pp |
 | touch # | backtest | <=1 | 10 | 0.0 | 9.7 | -9.7pp |
 | touch # | backtest | <=2 | °1 | 0.0 | 9.7 | -9.7pp |
 | touch # | backtest | <=3 | °1 | 0.0 | 9.7 | -9.7pp |
@@ -266,20 +266,22 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_zone_census + AMEND
 | touch # | forward | <=1 | 49 | 28.6 | 21.1 | +7.5pp |
 | touch # | forward | <=2 | 35 | 17.1 | 21.1 | -4.0pp |
 | touch # | forward | <=3 | 20 | 45.0 | 21.1 | +23.9pp |
-| touch # | forward | >3 | 1873 | 18.4 | 21.1 | -2.7pp |
+| touch # | forward | >3 | 1873 | 18.2 | 21.1 | -2.9pp |
 
 ### Location family at the null anchor x1.5/any (measurable cells; all rungs in the JSON)
 
 | signal | window | zone | n | init % | base % | lift |
 |---|---|---|---|---|---|---|
-| S0-H11 | backtest | in | 46 | 8.7 | 21.0 | -12.3pp |
-| S0-H11 | backtest | out | 367 | 20.7 | 20.2 | +0.5pp |
-| S0-H11 | forward | in | 710 | 18.3 | 20.1 | -1.8pp |
-| S0-H11 | forward | out | 3138 | 17.3 | 21.3 | -4.0pp |
-| S0-H13 | forward | out | 27 | 7.4 | 21.3 | -13.9pp |
+| S0-H11 | backtest | in | 46 | 8.7 | 20.9 | -12.2pp |
+| S0-H11 | backtest | out | 367 | 21.0 | 20.2 | +0.8pp |
+| S0-H11 | forward | in | 711 | 18.7 | 20.1 | -1.4pp |
+| S0-H11 | forward | out | 3295 | 17.4 | 21.4 | -4.0pp |
+| S0-H13 | forward | out | 29 | 10.3 | 21.4 | -11.1pp |
 | S0-H6 | backtest | out | 48 | 6.2 | 20.2 | -14.0pp |
-| S0-H6 | forward | in | 117 | 15.4 | 20.1 | -4.7pp |
-| S0-H6 | forward | out | 581 | 15.0 | 21.3 | -6.3pp |
+| S0-H6 | forward | in | 118 | 15.3 | 20.1 | -4.8pp |
+| S0-H6 | forward | out | 603 | 15.8 | 21.4 | -5.6pp |
 | S1-H11 | backtest | out | 188 | 25.0 | 20.2 | +4.8pp |
 | S1-H11 | forward | in | 503 | 13.3 | 20.1 | -6.8pp |
-| S1-H11 | forward | out | 3766 | 17.8 | 21.3 | -3.5pp |
+| S1-H11 | forward | out | 4007 | 17.8 | 21.4 | -3.6pp |
+
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->

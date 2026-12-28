@@ -2,34 +2,34 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_aggregation_decay, register 121; the register-27/35 pre-sketch as scoped; prerequisite register 28 cited). VOCABULARY: CASCADE (label arrival at successive rungs), never migration chains — different objects (register 27). NESTING CAVEAT: higher-TF labels are compositions of lower-TF bars, not independent confirmations; NEVER pool across TFs. (a) onset time-to-arrival per rung vs the k-lag ARITHMETIC FLOOR (the registered null control — no permutation null; arrival tracking the floor = the expected null, the reviewer's split prior on record); (b) per-event rv survival across rungs (cut = 1.5x the rung's OWN tod baseline; rv from every rung pipe's FeatureEngine, independent of label qualification — the line-44 mandate), by lead and outcome. Six-rung ladder (registered; the dense-rung idea stays unbuilt, stated). Counts and distributions; the census decides, not the priors. The chain hypothesis is the customer.
+Engine `7cc2a8636` — OBSERVATIONAL, pre-registered (prereg_aggregation_decay, register 121; the register-27/35 pre-sketch as scoped; prerequisite register 28 cited). VOCABULARY: CASCADE (label arrival at successive rungs), never migration chains — different objects (register 27). NESTING CAVEAT: higher-TF labels are compositions of lower-TF bars, not independent confirmations; NEVER pool across TFs. (a) onset time-to-arrival per rung vs the k-lag ARITHMETIC FLOOR (the registered null control — no permutation null; arrival tracking the floor = the expected null, the reviewer's split prior on record); (b) per-event rv survival across rungs (cut = 1.5x the rung's OWN tod baseline; rv from every rung pipe's FeatureEngine, independent of label qualification — the line-44 mandate), by lead and outcome. Six-rung ladder (registered; the dense-rung idea stays unbuilt, stated). Counts and distributions; the census decides, not the priors. The chain hypothesis is the customer.
 
-## uk100fut (5903 1M trend onsets; 0 events with unmeasured 1M rv excluded — counted, per register 44's conflation lesson)
+## uk100fut (6068 1M trend onsets; 0 events with unmeasured 1M rv excluded — counted, per register 44's conflation lesson)
 
 ### (a) Time-to-arrival per rung (same-direction structural label within 60 min; floor = the rung's first close)
 
 | window | lead | rung | n | arrived | arrival med/p90 (min) | k-lag floor med/p90 |
 |---|---|---|---|---|---|---|
 | backtest | false-lead | 15min | 644 | 176 | 22.5/51.0 | 8.0/14.0 |
-| backtest | false-lead | 1h | 644 | 40 | 24.5/50.0 | 32.0/55.0 |
+| backtest | false-lead | 1h | 644 | 40 | 24.5/50.0 | 31.5/55.0 |
 | backtest | false-lead | 30min | 644 | 97 | 26.0/49.4 | 15.0/26.0 |
-| backtest | false-lead | 3min | 644 | 411 | 11.0/37.0 | 2.0/3.0 |
-| backtest | false-lead | 5min | 644 | 350 | 16.5/47.0 | 3.0/5.0 |
+| backtest | false-lead | 3min | 644 | 410 | 11.0/37.1 | 2.0/3.0 |
+| backtest | false-lead | 5min | 644 | 349 | 17.0/47.0 | 3.0/5.0 |
 | backtest | true-lead | 15min | 185 | 44 | 28.5/51.7 | 8.0/14.0 |
 | backtest | true-lead | 1h | 185 | 14 | 29.0/52.7 | 28.0/54.0 |
 | backtest | true-lead | 30min | 185 | 12 | 33.5/50.7 | 16.0/26.6 |
-| backtest | true-lead | 3min | 185 | 131 | 14.0/41.0 | 2.0/3.0 |
-| backtest | true-lead | 5min | 185 | 108 | 19.5/45.3 | 3.0/5.0 |
-| forward | false-lead | 15min | 3783 | 1526 | 25.0/52.0 | 8.0/14.0 |
-| forward | false-lead | 1h | 3783 | 489 | 29.0/54.0 | 31.0/54.0 |
-| forward | false-lead | 30min | 3783 | 931 | 26.0/54.0 | 16.0/27.0 |
-| forward | false-lead | 3min | 3783 | 3352 | 12.0/41.0 | 2.0/3.0 |
-| forward | false-lead | 5min | 3783 | 2878 | 17.0/46.0 | 3.0/5.0 |
-| forward | true-lead | 15min | 842 | 321 | 28.0/54.0 | 8.0/13.0 |
-| forward | true-lead | 1h | 842 | 89 | 28.0/55.2 | 31.5/55.0 |
-| forward | true-lead | 30min | 842 | 167 | 31.0/56.0 | 16.0/26.0 |
-| forward | true-lead | 3min | 842 | 742 | 14.0/44.0 | 2.0/3.0 |
-| forward | true-lead | 5min | 842 | 642 | 19.0/48.9 | 3.0/5.0 |
+| backtest | true-lead | 3min | 185 | 132 | 14.0/40.9 | 2.0/3.0 |
+| backtest | true-lead | 5min | 185 | 109 | 19.0/45.2 | 3.0/5.0 |
+| forward | false-lead | 15min | 3931 | 1608 | 25.0/52.0 | 8.0/14.0 |
+| forward | false-lead | 1h | 3931 | 511 | 29.0/54.0 | 31.0/54.0 |
+| forward | false-lead | 30min | 3931 | 977 | 26.0/54.0 | 16.0/27.0 |
+| forward | false-lead | 3min | 3931 | 3487 | 12.0/41.0 | 2.0/3.0 |
+| forward | false-lead | 5min | 3931 | 3000 | 17.0/46.0 | 3.0/5.0 |
+| forward | true-lead | 15min | 859 | 337 | 27.0/54.0 | 8.0/13.0 |
+| forward | true-lead | 1h | 859 | 92 | 27.5/54.9 | 32.0/55.0 |
+| forward | true-lead | 30min | 859 | 174 | 30.5/55.7 | 16.0/27.0 |
+| forward | true-lead | 3min | 859 | 764 | 13.0/44.0 | 2.0/3.0 |
+| forward | true-lead | 5min | 859 | 658 | 17.0/48.0 | 3.0/5.0 |
 
 ### (b) Per-event effort decay (consecutive rungs carrying rv >= the cut; outcome = 60-min drift in the event direction)
 
@@ -37,39 +37,39 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_aggregation_decay, 
 |---|---|---|---|---|---|
 | backtest | climax | false-lead | {1: 10, 2: 14, 3: 6, 4: 4, 5: 13} | med -0.5 (n24) | med 7.8 (n23) |
 | backtest | climax | true-lead | {1: 12, 2: 7, 4: 1, 5: 2} | med 1.1 (n19) | med 3.5 (n3) |
-| backtest | rv-anomaly | false-lead | {1: 725, 2: 209, 3: 326, 4: 173, 5: 347} | med 0.9 (n934) | med 1.4 (n846) |
-| backtest | rv-anomaly | true-lead | {1: 194, 2: 91, 3: 66, 4: 41, 5: 95} | med -4.2 (n285) | med -3.6 (n202) |
-| forward | climax | false-lead | {1: 171, 2: 92, 3: 68, 4: 34, 5: 162} | med -0.3 (n263) | med 2.1 (n264) |
-| forward | climax | true-lead | {1: 48, 2: 28, 3: 18, 4: 6, 5: 39} | med -1.9 (n76) | med -1.9 (n63) |
-| forward | rv-anomaly | false-lead | {1: 6160, 2: 1719, 3: 2420, 4: 1609, 5: 6461} | med 0.5 (n7879) | med 1.4 (n10490) |
-| forward | rv-anomaly | true-lead | {1: 1443, 2: 418, 3: 448, 4: 260, 5: 1277} | med -2.4 (n1861) | med -3.8 (n1985) |
+| backtest | rv-anomaly | false-lead | {1: 725, 2: 209, 3: 325, 4: 173, 5: 347} | med 0.8 (n934) | med 1.5 (n845) |
+| backtest | rv-anomaly | true-lead | {1: 194, 2: 91, 3: 67, 4: 41, 5: 95} | med -4.2 (n285) | med -3.7 (n203) |
+| forward | climax | false-lead | {1: 172, 2: 93, 3: 68, 4: 34, 5: 161} | med -0.5 (n265) | med 2.2 (n263) |
+| forward | climax | true-lead | {1: 48, 2: 27, 3: 18, 4: 6, 5: 40} | med -1.9 (n75) | med -2.3 (n64) |
+| forward | rv-anomaly | false-lead | {1: 6225, 2: 1735, 3: 2424, 4: 1610, 5: 6466} | med 0.4 (n7960) | med 1.4 (n10500) |
+| forward | rv-anomaly | true-lead | {1: 1433, 2: 408, 3: 447, 4: 259, 5: 1272} | med -2.3 (n1841) | med -3.8 (n1978) |
 
-## ger40fut (6394 1M trend onsets; 0 events with unmeasured 1M rv excluded — counted, per register 44's conflation lesson)
+## ger40fut (6560 1M trend onsets; 0 events with unmeasured 1M rv excluded — counted, per register 44's conflation lesson)
 
 ### (a) Time-to-arrival per rung (same-direction structural label within 60 min; floor = the rung's first close)
 
 | window | lead | rung | n | arrived | arrival med/p90 (min) | k-lag floor med/p90 |
 |---|---|---|---|---|---|---|
-| backtest | false-lead | 15min | 522 | 127 | 26.0/52.0 | 8.0/14.0 |
-| backtest | false-lead | 1h | 522 | 37 | 24.0/57.4 | 30.0/55.0 |
-| backtest | false-lead | 30min | 522 | 75 | 26.0/55.0 | 16.0/27.0 |
-| backtest | false-lead | 3min | 522 | 257 | 12.0/39.0 | 2.0/3.0 |
-| backtest | false-lead | 5min | 522 | 221 | 15.0/45.0 | 3.0/5.0 |
-| backtest | true-lead | 15min | 119 | 25 | 21.0/50.6 | 9.0/15.0 |
-| backtest | true-lead | 1h | 119 | 6 | 23.0/46.0 | 31.0/52.2 |
-| backtest | true-lead | 30min | 119 | 12 | 44.0/53.6 | 14.0/27.0 |
-| backtest | true-lead | 3min | 119 | 61 | 13.0/46.0 | 2.0/3.0 |
-| backtest | true-lead | 5min | 119 | 53 | 18.0/49.2 | 3.0/5.0 |
-| forward | false-lead | 15min | 4291 | 1740 | 24.0/52.0 | 8.0/14.0 |
-| forward | false-lead | 1h | 4291 | 501 | 30.0/53.0 | 29.0/54.0 |
-| forward | false-lead | 30min | 4291 | 1032 | 25.0/53.0 | 15.0/27.0 |
-| forward | false-lead | 3min | 4291 | 3796 | 12.0/41.0 | 2.0/3.0 |
-| forward | false-lead | 5min | 4291 | 3186 | 16.0/47.0 | 3.0/5.0 |
-| forward | true-lead | 15min | 977 | 376 | 30.0/54.0 | 8.0/14.0 |
-| forward | true-lead | 1h | 977 | 90 | 32.0/53.1 | 31.0/55.0 |
-| forward | true-lead | 30min | 977 | 196 | 29.5/54.0 | 16.0/27.0 |
-| forward | true-lead | 3min | 977 | 873 | 14.0/45.0 | 2.0/3.0 |
-| forward | true-lead | 5min | 977 | 746 | 20.0/50.0 | 3.0/5.0 |
+| backtest | false-lead | 15min | 523 | 128 | 26.5/52.0 | 8.0/14.0 |
+| backtest | false-lead | 1h | 523 | 37 | 24.0/57.4 | 30.0/55.0 |
+| backtest | false-lead | 30min | 523 | 76 | 26.0/55.0 | 16.0/27.0 |
+| backtest | false-lead | 3min | 523 | 258 | 12.0/37.3 | 2.0/3.0 |
+| backtest | false-lead | 5min | 523 | 222 | 15.0/44.9 | 3.0/5.0 |
+| backtest | true-lead | 15min | 118 | 24 | 20.0/49.8 | 9.0/15.0 |
+| backtest | true-lead | 1h | 118 | 6 | 23.0/46.0 | 31.0/52.3 |
+| backtest | true-lead | 30min | 118 | 11 | 43.0/54.0 | 14.0/27.0 |
+| backtest | true-lead | 3min | 118 | 60 | 16.5/46.5 | 2.0/3.0 |
+| backtest | true-lead | 5min | 118 | 52 | 18.5/49.7 | 3.0/5.0 |
+| forward | false-lead | 15min | 4436 | 1807 | 24.0/52.0 | 8.0/14.0 |
+| forward | false-lead | 1h | 4436 | 516 | 30.0/53.5 | 30.0/54.0 |
+| forward | false-lead | 30min | 4436 | 1065 | 25.0/53.0 | 15.0/27.0 |
+| forward | false-lead | 3min | 4436 | 3931 | 12.0/40.0 | 2.0/3.0 |
+| forward | false-lead | 5min | 4436 | 3302 | 16.0/47.0 | 3.0/5.0 |
+| forward | true-lead | 15min | 998 | 388 | 30.0/54.0 | 8.0/14.0 |
+| forward | true-lead | 1h | 998 | 92 | 31.5/53.9 | 31.0/55.0 |
+| forward | true-lead | 30min | 998 | 202 | 28.5/54.0 | 16.0/27.0 |
+| forward | true-lead | 3min | 998 | 891 | 14.0/45.0 | 2.0/3.0 |
+| forward | true-lead | 5min | 998 | 761 | 20.0/49.0 | 3.0/5.0 |
 
 ### (b) Per-event effort decay (consecutive rungs carrying rv >= the cut; outcome = 60-min drift in the event direction)
 
@@ -77,54 +77,54 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_aggregation_decay, 
 |---|---|---|---|---|---|
 | backtest | climax | false-lead | {1: 7, 2: 11, 3: 2, 4: 7, 5: 13} | med -30.6 (n18) | med 43.2 (n22) |
 | backtest | climax | true-lead | {1: 2, 3: 3, 5: 4} | med -12.5 (n2) | med -42.9 (n7) |
-| backtest | rv-anomaly | false-lead | {1: 445, 2: 161, 3: 187, 4: 158, 5: 281} | med 5.6 (n606) | med 4.6 (n626) |
-| backtest | rv-anomaly | true-lead | {1: 95, 2: 32, 3: 43, 4: 23, 5: 48} | med -20.3 (n127) | med -10.7 (n114) |
-| forward | climax | false-lead | {1: 157, 2: 78, 3: 84, 4: 41, 5: 133} | med 2.2 (n235) | med 5.8 (n258) |
-| forward | climax | true-lead | {1: 50, 2: 36, 3: 20, 4: 13, 5: 23} | med -6.0 (n86) | med -1.4 (n56) |
-| forward | rv-anomaly | false-lead | {1: 5441, 2: 1932, 3: 2650, 4: 1796, 5: 5986} | med 2.2 (n7373) | med 1.9 (n10432) |
-| forward | rv-anomaly | true-lead | {1: 1273, 2: 419, 3: 503, 4: 354, 5: 1192} | med -7.7 (n1692) | med -6.3 (n2049) |
+| backtest | rv-anomaly | false-lead | {1: 443, 2: 161, 3: 186, 4: 158, 5: 280} | med 5.6 (n604) | med 4.8 (n624) |
+| backtest | rv-anomaly | true-lead | {1: 97, 2: 32, 3: 44, 4: 23, 5: 49} | med -20.0 (n129) | med -12.0 (n116) |
+| forward | climax | false-lead | {1: 158, 2: 79, 3: 84, 4: 42, 5: 133} | med 1.7 (n237) | med 5.7 (n259) |
+| forward | climax | true-lead | {1: 50, 2: 35, 3: 20, 4: 12, 5: 23} | med -5.7 (n85) | med 0.9 (n55) |
+| forward | rv-anomaly | false-lead | {1: 5531, 2: 1963, 3: 2682, 4: 1812, 5: 5981} | med 2.3 (n7494) | med 1.9 (n10475) |
+| forward | rv-anomaly | true-lead | {1: 1291, 2: 432, 3: 498, 4: 349, 5: 1199} | med -8.2 (n1723) | med -6.3 (n2046) |
 
-## nas100fut (6966 1M trend onsets; 0 events with unmeasured 1M rv excluded — counted, per register 44's conflation lesson)
+## nas100fut (7219 1M trend onsets; 0 events with unmeasured 1M rv excluded — counted, per register 44's conflation lesson)
 
 ### (a) Time-to-arrival per rung (same-direction structural label within 60 min; floor = the rung's first close)
 
 | window | lead | rung | n | arrived | arrival med/p90 (min) | k-lag floor med/p90 |
 |---|---|---|---|---|---|---|
-| backtest | false-lead | 15min | 544 | 137 | 21.0/49.4 | 9.0/14.0 |
-| backtest | false-lead | 1h | 544 | 54 | 30.5/51.7 | 31.0/55.7 |
-| backtest | false-lead | 30min | 544 | 96 | 25.0/50.0 | 15.0/27.0 |
-| backtest | false-lead | 3min | 544 | 273 | 12.0/37.0 | 2.0/3.0 |
-| backtest | false-lead | 5min | 544 | 243 | 14.0/44.0 | 3.0/5.0 |
-| backtest | true-lead | 15min | 126 | 28 | 25.0/55.3 | 7.5/14.0 |
-| backtest | true-lead | 1h | 126 | 8 | 27.5/53.9 | 33.0/55.0 |
-| backtest | true-lead | 30min | 126 | 20 | 38.0/56.2 | 14.0/26.0 |
-| backtest | true-lead | 3min | 126 | 60 | 14.5/35.0 | 2.0/3.0 |
-| backtest | true-lead | 5min | 126 | 55 | 21.0/48.6 | 3.0/5.0 |
-| forward | false-lead | 15min | 4615 | 1968 | 24.0/51.0 | 8.0/14.0 |
-| forward | false-lead | 1h | 4615 | 607 | 30.0/53.0 | 31.0/54.0 |
-| forward | false-lead | 30min | 4615 | 1231 | 26.0/53.0 | 15.0/27.0 |
-| forward | false-lead | 3min | 4615 | 4092 | 11.0/40.0 | 2.0/3.0 |
-| forward | false-lead | 5min | 4615 | 3518 | 15.0/44.0 | 3.0/5.0 |
-| forward | true-lead | 15min | 1124 | 437 | 26.0/54.0 | 8.0/14.0 |
-| forward | true-lead | 1h | 1124 | 133 | 29.0/54.0 | 31.0/55.0 |
-| forward | true-lead | 30min | 1124 | 261 | 26.0/54.0 | 16.0/27.0 |
-| forward | true-lead | 3min | 1124 | 1002 | 13.0/43.0 | 2.0/3.0 |
-| forward | true-lead | 5min | 1124 | 854 | 19.0/48.0 | 3.0/5.0 |
+| backtest | false-lead | 15min | 547 | 137 | 21.0/49.4 | 9.0/14.0 |
+| backtest | false-lead | 1h | 547 | 54 | 30.5/51.7 | 31.0/55.4 |
+| backtest | false-lead | 30min | 547 | 96 | 25.0/50.0 | 15.0/27.0 |
+| backtest | false-lead | 3min | 547 | 275 | 12.0/37.0 | 2.0/3.0 |
+| backtest | false-lead | 5min | 547 | 245 | 14.0/44.0 | 3.0/5.0 |
+| backtest | true-lead | 15min | 123 | 28 | 25.0/55.3 | 8.0/14.0 |
+| backtest | true-lead | 1h | 123 | 8 | 27.5/53.9 | 33.0/55.0 |
+| backtest | true-lead | 30min | 123 | 20 | 38.0/56.2 | 14.0/26.0 |
+| backtest | true-lead | 3min | 123 | 58 | 16.0/35.0 | 2.0/3.0 |
+| backtest | true-lead | 5min | 123 | 53 | 21.0/48.8 | 3.0/5.0 |
+| forward | false-lead | 15min | 4828 | 2103 | 23.0/51.0 | 8.0/14.0 |
+| forward | false-lead | 1h | 4828 | 661 | 30.0/53.0 | 31.0/54.0 |
+| forward | false-lead | 30min | 4828 | 1301 | 26.0/53.0 | 15.0/27.0 |
+| forward | false-lead | 3min | 4828 | 4294 | 11.0/40.0 | 2.0/3.0 |
+| forward | false-lead | 5min | 4828 | 3702 | 15.0/44.0 | 3.0/5.0 |
+| forward | true-lead | 15min | 1164 | 477 | 26.0/54.0 | 8.0/14.0 |
+| forward | true-lead | 1h | 1164 | 144 | 30.0/54.0 | 31.0/55.0 |
+| forward | true-lead | 30min | 1164 | 287 | 26.0/54.0 | 16.0/27.0 |
+| forward | true-lead | 3min | 1164 | 1046 | 13.0/42.0 | 2.0/3.0 |
+| forward | true-lead | 5min | 1164 | 899 | 18.0/47.0 | 3.0/5.0 |
 
 ### (b) Per-event effort decay (consecutive rungs carrying rv >= the cut; outcome = 60-min drift in the event direction)
 
 | window | class | lead | survival depths {rungs: n} | shallow (<3) outcome | deep (>=3) outcome |
 |---|---|---|---|---|---|
-| backtest | climax | false-lead | {1: 3, 2: 5, 3: 5, 4: 1, 5: 11} | med -16.1 (n8) | med 140.8 (n17) |
-| backtest | climax | true-lead | {1: 4, 2: 1, 3: 1, 5: 3} | med -79.8 (n5) | med -84.3 (n4) |
-| backtest | rv-anomaly | false-lead | {1: 481, 2: 178, 3: 219, 4: 180, 5: 509} | med 6.0 (n659) | med 3.4 (n908) |
-| backtest | rv-anomaly | true-lead | {1: 93, 2: 29, 3: 24, 4: 37, 5: 154} | med -25.8 (n122) | med -16.5 (n215) |
-| forward | climax | false-lead | {1: 125, 2: 75, 3: 71, 4: 42, 5: 151} | med 11.8 (n200) | med 27.6 (n264) |
-| forward | climax | true-lead | {1: 26, 2: 17, 3: 24, 4: 16, 5: 42} | med -17.4 (n43) | med -1.4 (n82) |
-| forward | rv-anomaly | false-lead | {1: 4432, 2: 1673, 3: 2638, 4: 1710, 5: 7451} | med 8.1 (n6105) | med 4.6 (n11799) |
-| forward | rv-anomaly | true-lead | {1: 1076, 2: 334, 3: 517, 4: 312, 5: 1444} | med -22.4 (n1410) | med -17.9 (n2273) |
+| backtest | climax | false-lead | {1: 4, 2: 5, 3: 6, 4: 1, 5: 11} | med -45.7 (n9) | med 134.6 (n18) |
+| backtest | climax | true-lead | {1: 3, 2: 1, 5: 3} | med -67.9 (n4) | med -55.7 (n3) |
+| backtest | rv-anomaly | false-lead | {1: 483, 2: 180, 3: 220, 4: 180, 5: 509} | med 6.0 (n663) | med 3.2 (n909) |
+| backtest | rv-anomaly | true-lead | {1: 91, 2: 27, 3: 23, 4: 37, 5: 154} | med -25.8 (n118) | med -16.3 (n214) |
+| forward | climax | false-lead | {1: 127, 2: 75, 3: 72, 4: 43, 5: 151} | med 11.8 (n202) | med 27.6 (n266) |
+| forward | climax | true-lead | {1: 26, 2: 17, 3: 23, 4: 16, 5: 42} | med -17.4 (n43) | med -1.0 (n81) |
+| forward | rv-anomaly | false-lead | {1: 4458, 2: 1682, 3: 2644, 4: 1711, 5: 7458} | med 8.0 (n6140) | med 4.4 (n11813) |
+| forward | rv-anomaly | true-lead | {1: 1073, 2: 331, 3: 512, 4: 312, 5: 1437} | med -22.2 (n1404) | med -17.6 (n2261) |
 
-## us30fut (6418 1M trend onsets; 0 events with unmeasured 1M rv excluded — counted, per register 44's conflation lesson)
+## us30fut (6634 1M trend onsets; 0 events with unmeasured 1M rv excluded — counted, per register 44's conflation lesson)
 
 ### (a) Time-to-arrival per rung (same-direction structural label within 60 min; floor = the rung's first close)
 
@@ -140,16 +140,16 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_aggregation_decay, 
 | backtest | true-lead | 30min | 119 | 15 | 26.0/57.8 | 16.0/27.2 |
 | backtest | true-lead | 3min | 119 | 55 | 14.0/46.6 | 2.0/3.0 |
 | backtest | true-lead | 5min | 119 | 45 | 24.0/49.6 | 3.0/5.0 |
-| forward | false-lead | 15min | 4297 | 1922 | 23.0/51.0 | 8.0/14.0 |
-| forward | false-lead | 1h | 4297 | 609 | 29.0/53.0 | 31.0/55.0 |
-| forward | false-lead | 30min | 4297 | 1176 | 26.0/53.5 | 16.0/27.0 |
-| forward | false-lead | 3min | 4297 | 3909 | 11.0/39.0 | 2.0/3.0 |
-| forward | false-lead | 5min | 4297 | 3394 | 15.0/46.0 | 3.0/5.0 |
-| forward | true-lead | 15min | 984 | 422 | 28.0/53.9 | 8.0/14.0 |
-| forward | true-lead | 1h | 984 | 145 | 26.0/53.0 | 31.0/55.0 |
-| forward | true-lead | 30min | 984 | 252 | 30.0/54.9 | 16.0/27.0 |
-| forward | true-lead | 3min | 984 | 903 | 12.0/43.0 | 2.0/3.0 |
-| forward | true-lead | 5min | 984 | 772 | 18.0/45.0 | 3.0/5.0 |
+| forward | false-lead | 15min | 4460 | 2030 | 23.0/51.0 | 8.0/14.0 |
+| forward | false-lead | 1h | 4460 | 649 | 28.0/52.0 | 31.0/55.0 |
+| forward | false-lead | 30min | 4460 | 1242 | 26.0/54.0 | 15.0/27.0 |
+| forward | false-lead | 3min | 4460 | 4068 | 11.0/39.0 | 2.0/3.0 |
+| forward | false-lead | 5min | 4460 | 3550 | 15.0/45.0 | 3.0/5.0 |
+| forward | true-lead | 15min | 1037 | 466 | 26.0/53.5 | 8.0/14.0 |
+| forward | true-lead | 1h | 1037 | 160 | 27.0/55.0 | 31.0/55.0 |
+| forward | true-lead | 30min | 1037 | 287 | 28.0/54.0 | 16.0/27.0 |
+| forward | true-lead | 3min | 1037 | 955 | 12.0/42.0 | 2.0/3.0 |
+| forward | true-lead | 5min | 1037 | 822 | 16.5/45.0 | 3.0/5.0 |
 
 ### (b) Per-event effort decay (consecutive rungs carrying rv >= the cut; outcome = 60-min drift in the event direction)
 
@@ -157,9 +157,11 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_aggregation_decay, 
 |---|---|---|---|---|---|
 | backtest | climax | false-lead | {1: 7, 2: 7, 3: 1, 4: 3, 5: 20} | med -14.8 (n14) | med 5.5 (n24) |
 | backtest | climax | true-lead | {1: 3, 2: 1, 3: 1, 4: 2, 5: 4} | med -12.8 (n4) | med -62.5 (n7) |
-| backtest | rv-anomaly | false-lead | {1: 368, 2: 148, 3: 231, 4: 169, 5: 790} | med 3.5 (n516) | med 4.0 (n1190) |
-| backtest | rv-anomaly | true-lead | {1: 83, 2: 22, 3: 28, 4: 2, 5: 154} | med -3.0 (n105) | med -23.5 (n184) |
-| forward | climax | false-lead | {1: 197, 2: 125, 3: 111, 4: 53, 5: 247} | med 4.7 (n322) | med 11.1 (n411) |
-| forward | climax | true-lead | {1: 62, 2: 33, 3: 33, 4: 17, 5: 86} | med -10.0 (n95) | med -7.0 (n136) |
-| forward | rv-anomaly | false-lead | {1: 5552, 2: 2017, 3: 2777, 4: 2209, 5: 9040} | med 5.0 (n7569) | med 5.0 (n14026) |
-| forward | rv-anomaly | true-lead | {1: 1206, 2: 443, 3: 512, 4: 345, 5: 1868} | med -13.5 (n1649) | med -20.0 (n2725) |
+| backtest | rv-anomaly | false-lead | {1: 366, 2: 148, 3: 231, 4: 169, 5: 790} | med 4.5 (n514) | med 4.0 (n1190) |
+| backtest | rv-anomaly | true-lead | {1: 85, 2: 22, 3: 28, 4: 2, 5: 154} | med -7.5 (n107) | med -23.5 (n184) |
+| forward | climax | false-lead | {1: 198, 2: 126, 3: 111, 4: 54, 5: 249} | med 4.7 (n324) | med 11.5 (n414) |
+| forward | climax | true-lead | {1: 62, 2: 33, 3: 33, 4: 17, 5: 84} | med -10.0 (n95) | med -9.0 (n134) |
+| forward | rv-anomaly | false-lead | {1: 5577, 2: 2030, 3: 2783, 4: 2213, 5: 9071} | med 5.0 (n7607) | med 5.0 (n14067) |
+| forward | rv-anomaly | true-lead | {1: 1208, 2: 438, 3: 512, 4: 343, 5: 1837} | med -13.5 (n1646) | med -20.0 (n2692) |
+
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->

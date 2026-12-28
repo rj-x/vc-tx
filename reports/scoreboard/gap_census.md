@@ -2,7 +2,7 @@
 
 Terms: [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
-Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, register 67). **MEASUREMENT: the gap-fill folk strategy is explicitly NOT being registered (ORB-adjacent family, parked precedent register 51) — mint-on-lift only, front door.** Native calendars; fill = trade back to the prior close, capped at the next pause; persistence = sign(gap) × (close@+h − open), pts, at the standard horizons {5/10/20/30} min (null 0); each bucketed row reads against the ALL base row of its own open-context. Abs-gap/ATR buckets (0.25, 1.0) are IMPLEMENTER-PROPOSED, flagged for ratification. Micro-gaps: consecutive-bar gaps beyond the measured spread — INTERPRETATION CLAUSE: liquidity-vacuum fingerprint, the bar-scale cousin of H11's gap-traversal. ° = n<20.
+Engine `7cc2a8636` — OBSERVATIONAL, pre-registered (prereg_gap_census, register 67). **MEASUREMENT: the gap-fill folk strategy is explicitly NOT being registered (ORB-adjacent family, parked precedent register 51) — mint-on-lift only, front door.** Native calendars; fill = trade back to the prior close, capped at the next pause; persistence = sign(gap) × (close@+h − open), pts, at the standard horizons {5/10/20/30} min (null 0); each bucketed row reads against the ALL base row of its own open-context. Abs-gap/ATR buckets (0.25, 1.0) are IMPLEMENTER-PROPOSED, flagged for ratification. Micro-gaps: consecutive-bar gaps beyond the measured spread — INTERPRETATION CLAUSE: liquidity-vacuum fingerprint, the bar-scale cousin of H11's gap-traversal. ° = n<20.
 
 ## uk100fut (CANONICAL; spread 1.3 pts)
 
@@ -13,10 +13,10 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 | backtest | ALL (base row) | °3 | 3.232 | 100.0 | 66.7 | 268.5 | +1.1/+1.7/+2.2/+1.5 |
 | backtest | <0.25 | °1 | 0.111 | 100.0 | 100.0 | 5.0 | -1.7/-3.7/-4.9/-2.4 |
 | backtest | >=1 | °2 | 3.904 | 100.0 | 50.0 | 532.0 | +2.5/+4.0/+2.9/+3.8 |
-| forward | ALL (base row) | °18 | 1.433 | 66.7 | 83.3 | 108.0 | -0.2/+0.3/+1.1/+1.8 |
+| forward | ALL (base row) | °19 | 1.312 | 68.4 | 84.2 | 112.5 | -0.5/+0.2/+0.7/+1.4 |
 | forward | 0.25-1 | °7 | 0.538 | 71.4 | 85.7 | 113.0 | +0.0/+0.2/+1.7/+2.1 |
 | forward | <0.25 | °1 | 0.118 | 100.0 | 100.0 | 0.0 | +8.3/+11.8/+17.7/+19.2 |
-| forward | >=1 | °10 | 2.325 | 60.0 | 80.0 | 114.0 | -2.2/-0.1/+0.1/+1.0 |
+| forward | >=1 | °11 | 1.942 | 63.6 | 81.8 | 117.0 | -4.0/-0.5/-0.4/+0.6 |
 
 ### uk100fut — daily-pause gaps (register-40 measured pauses)
 
@@ -26,9 +26,9 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 | backtest | 0.25-1 | °15 | 0.431 | 60.0 | 73.3 | 18.0 | +0.3/-1.0/-1.7/-2.0 |
 | backtest | <0.25 | °10 | 0.161 | 60.0 | 100.0 | 9.0 | +0.9/+1.2/-0.9/+0.8 |
 | backtest | >=1 | °1 | 1.002 | 0.0 | 100.0 | 117.0 | -0.4/-0.9/-1.1/+1.9 |
-| forward | ALL (base row) | 140 | 0.303 | 55.0 | 80.0 | 9.0 | +0.0/+0.0/-0.1/-0.1 |
-| forward | 0.25-1 | 69 | 0.528 | 63.8 | 81.2 | 21.0 | +0.2/-0.3/-0.5/-0.5 |
-| forward | <0.25 | 58 | 0.108 | 43.1 | 81.0 | 1.0 | +0.0/+0.0/+0.0/-0.1 |
+| forward | ALL (base row) | 146 | 0.303 | 54.8 | 80.8 | 9.0 | +0.0/+0.0/-0.1/-0.2 |
+| forward | 0.25-1 | 73 | 0.528 | 64.4 | 82.2 | 21.0 | +0.2/+0.0/-0.5/-0.5 |
+| forward | <0.25 | 60 | 0.105 | 41.7 | 81.7 | 1.0 | +0.0/+0.0/+0.0/-0.1 |
 | forward | >=1 | °13 | 1.564 | 61.5 | 69.2 | 127.0 | -1.8/-0.2/-0.7/+0.2 |
 
 ### uk100fut — cash-open seam (H16's 30-min window construction, shared)
@@ -36,14 +36,14 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 | window | n | med abs seam/ATR | up % | continuation mean/med (pts) |
 |---|---|---|---|---|
 | backtest | °15 | 2.36 | 40.0 | -11.48/-8.2 |
-| forward | 89 | 3.548 | 56.2 | 2.05/2.0 |
+| forward | 93 | 3.609 | 57.0 | 1.76/1.5 |
 
 ### uk100fut — intrasession 1M micro-gaps (beyond measured spread)
 
 | window | n | per-1000 bars | med abs gap/ATR | session share % | persist @5/10/20/30 (med pts) |
 |---|---|---|---|---|---|
-| backtest | 85 | 0.55 | 0.122 | asia 37.6, dead 5.9, london 38.8, ny_only 11.8, overlap 5.9 | -1.7/-2.3/-3.3/-3.0 |
-| forward | 286 | 1.86 | 0.228 | asia 64.0, dead 3.5, london 13.6, ny_only 9.1, overlap 9.8 | +0.0/+0.0/+0.5/+0.4 |
+| backtest | 85 | 0.54 | 0.122 | asia 37.6, dead 5.9, london 38.8, ny_only 11.8, overlap 5.9 | -1.7/-2.3/-3.3/-3.0 |
+| forward | 298 | 1.88 | 0.236 | asia 64.4, dead 3.7, london 13.8, ny_only 8.7, overlap 9.4 | +0.0/+0.0/+0.3/+0.3 |
 
 ## ger40fut (CANONICAL; spread 1.5 pts)
 
@@ -53,7 +53,8 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 |---|---|---|---|---|---|---|---|
 | backtest | ALL (base row) | °2 | 6.661 | 100.0 | 0.0 | None | -7.2/-2.2/-10.9/-6.8 |
 | backtest | >=1 | °2 | 6.661 | 100.0 | 0.0 | None | -7.2/-2.2/-10.9/-6.8 |
-| forward | ALL (base row) | °18 | 1.932 | 77.8 | 22.2 | 13.0 | +2.9/+6.3/+4.8/+4.2 |
+| forward | ALL (base row) | °19 | 1.838 | 78.9 | 21.1 | 13.0 | +0.9/+4.2/+3.4/+3.3 |
+| forward | 0.25-1 | °1 | 0.907 | 100.0 | 0.0 | None | -4.3/-0.7/+0.8/+3.3 |
 | forward | <0.25 | °1 | 0.027 | 100.0 | 100.0 | 3.0 | -1.2/-0.6/-2.4/-3.2 |
 | forward | >=1 | °17 | 2.026 | 76.5 | 17.6 | 23.0 | +4.8/+8.4/+6.1/+6.7 |
 
@@ -65,24 +66,24 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 | backtest | 0.25-1 | °17 | 0.443 | 41.2 | 52.9 | 4.0 | +2.4/+2.7/-1.6/-5.8 |
 | backtest | <0.25 | °13 | 0.097 | 30.8 | 92.3 | 0.0 | -0.9/+0.6/+4.6/+9.4 |
 | backtest | >=1 | °6 | 1.816 | 16.7 | 66.7 | 189.0 | +8.4/+6.7/+16.4/+28.6 |
-| forward | ALL (base row) | 254 | 0.423 | 53.9 | 69.3 | 5.0 | -0.3/-0.1/+0.1/+0.2 |
-| forward | 0.25-1 | 123 | 0.472 | 61.8 | 63.4 | 10.5 | -0.1/-0.1/+2.1/+1.6 |
-| forward | <0.25 | 79 | 0.117 | 50.6 | 79.7 | 0.0 | -0.6/+0.0/-0.2/-0.9 |
-| forward | >=1 | 52 | 1.515 | 40.4 | 67.3 | 25.0 | -1.9/-0.6/-4.7/+1.7 |
+| forward | ALL (base row) | 262 | 0.419 | 53.4 | 69.5 | 5.0 | -0.5/-0.1/+0.1/+0.4 |
+| forward | 0.25-1 | 126 | 0.477 | 61.9 | 63.5 | 10.5 | -0.1/-0.1/+2.4/+1.6 |
+| forward | <0.25 | 83 | 0.117 | 49.4 | 79.5 | 0.0 | -0.6/+0.0/-0.2/-1.0 |
+| forward | >=1 | 53 | 1.517 | 39.6 | 67.9 | 36.5 | -1.9/-0.6/-4.8/+1.1 |
 
 ### ger40fut — cash-open seam (H16's 30-min window construction, shared)
 
 | window | n | med abs seam/ATR | up % | continuation mean/med (pts) |
 |---|---|---|---|---|
 | backtest | °10 | 2.117 | 60.0 | 40.46/43.95 |
-| forward | 90 | 3.37 | 55.6 | 4.54/7.8 |
+| forward | 93 | 3.392 | 57.0 | 4.66/9.0 |
 
 ### ger40fut — intrasession 1M micro-gaps (beyond measured spread)
 
 | window | n | per-1000 bars | med abs gap/ATR | session share % | persist @5/10/20/30 (med pts) |
 |---|---|---|---|---|---|
-| backtest | 257 | 1.76 | 0.079 | asia 93.0, dead 2.3, london 3.9, ny_only 0.8 | -1.5/-1.2/-1.1/-0.9 |
-| forward | 427 | 2.92 | 0.104 | asia 71.7, dead 12.4, london 10.5, ny_only 3.7, overlap 1.6 | -0.2/-0.4/-0.3/+0.6 |
+| backtest | 257 | 1.71 | 0.079 | asia 93.0, dead 2.3, london 3.9, ny_only 0.8 | -1.5/-1.2/-1.1/-0.9 |
+| forward | 435 | 2.9 | 0.104 | asia 70.8, dead 12.9, london 10.8, ny_only 3.7, overlap 1.8 | -0.3/-0.6/-0.7/+0.6 |
 
 ## nas100fut (CANONICAL; spread 1.8 pts)
 
@@ -92,8 +93,8 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 |---|---|---|---|---|---|---|---|
 | backtest | ALL (base row) | °2 | 4.298 | 100.0 | 100.0 | 945.0 | -11.0/-20.8/+4.2/-1.6 |
 | backtest | >=1 | °2 | 4.298 | 100.0 | 100.0 | 945.0 | -11.0/-20.8/+4.2/-1.6 |
-| forward | ALL (base row) | °18 | 1.175 | 72.2 | 72.2 | 56.0 | -8.8/-16.7/+16.2/+13.1 |
-| forward | 0.25-1 | °8 | 0.526 | 87.5 | 87.5 | 2.0 | -17.8/-23.4/+24.2/+46.6 |
+| forward | ALL (base row) | °19 | 1.162 | 68.4 | 73.7 | 33.5 | -11.6/-22.1/+13.0/+11.2 |
+| forward | 0.25-1 | °9 | 0.367 | 77.8 | 88.9 | 1.0 | -36.0/-24.6/+21.2/+45.4 |
 | forward | >=1 | °10 | 1.832 | 60.0 | 60.0 | 118.5 | -8.8/-8.8/+7.8/-3.0 |
 
 ### nas100fut — daily-pause gaps (register-40 measured pauses)
@@ -104,9 +105,9 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 | backtest | 0.25-1 | °3 | 0.561 | 33.3 | 66.7 | 1.5 | -18.9/-20.1/-4.9/-42.1 |
 | backtest | <0.25 | °5 | 0.145 | 60.0 | 100.0 | 0.0 | -19.4/-34.3/-52.9/-34.6 |
 | backtest | >=1 | °1 | 1.129 | 0.0 | 100.0 | 136.0 | +41.1/+40.8/+23.5/+31.3 |
-| forward | ALL (base row) | 73 | 0.292 | 64.4 | 93.2 | 3.0 | +2.8/+2.4/+2.6/-7.2 |
-| forward | 0.25-1 | 30 | 0.403 | 66.7 | 90.0 | 4.0 | -8.3/-14.8/-12.9/-21.3 |
-| forward | <0.25 | 35 | 0.133 | 60.0 | 100.0 | 0.0 | +5.1/+6.2/+2.6/-1.3 |
+| forward | ALL (base row) | 76 | 0.294 | 64.5 | 93.4 | 3.0 | +1.8/+3.4/+2.6/-7.6 |
+| forward | 0.25-1 | 32 | 0.405 | 65.6 | 90.6 | 3.0 | -11.6/-14.8/-12.9/-21.3 |
+| forward | <0.25 | 36 | 0.131 | 61.1 | 100.0 | 0.0 | +6.5/+8.5/+2.8/-1.8 |
 | forward | >=1 | °8 | 2.13 | 75.0 | 75.0 | 169.5 | +13.7/+27.6/+37.0/+10.7 |
 
 ### nas100fut — cash-open seam (H16's 30-min window construction, shared)
@@ -114,14 +115,14 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 | window | n | med abs seam/ATR | up % | continuation mean/med (pts) |
 |---|---|---|---|---|
 | backtest | °10 | 5.723 | 40.0 | 8.29/-20.9 |
-| forward | 90 | 3.678 | 52.2 | -5.33/-5.4 |
+| forward | 94 | 3.55 | 52.1 | -6.74/-5.4 |
 
 ### nas100fut — intrasession 1M micro-gaps (beyond measured spread)
 
 | window | n | per-1000 bars | med abs gap/ATR | session share % | persist @5/10/20/30 (med pts) |
 |---|---|---|---|---|---|
-| backtest | °10 | 0.07 | 0.053 | dead 40.0, london 30.0, ny_only 10.0, overlap 20.0 | -1.0/+17.4/+10.6/+15.5 |
-| forward | 111 | 0.74 | 0.055 | asia 9.0, dead 22.5, london 21.6, ny_only 13.5, overlap 33.3 | -3.7/+0.5/+7.8/+11.5 |
+| backtest | °10 | 0.06 | 0.053 | dead 40.0, london 30.0, ny_only 10.0, overlap 20.0 | -1.0/+17.4/+10.6/+15.5 |
+| forward | 116 | 0.74 | 0.055 | asia 8.6, dead 24.1, london 21.6, ny_only 12.9, overlap 32.8 | -3.4/+2.3/+9.2/+10.4 |
 
 ## us30fut (CANONICAL; spread 2.6 pts)
 
@@ -131,8 +132,8 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 |---|---|---|---|---|---|---|---|
 | backtest | ALL (base row) | °2 | 4.627 | 100.0 | 0.0 | None | -31.8/-35.0/-35.2/-44.2 |
 | backtest | >=1 | °2 | 4.627 | 100.0 | 0.0 | None | -31.8/-35.0/-35.2/-44.2 |
-| forward | ALL (base row) | °18 | 1.099 | 55.6 | 72.2 | 11.0 | -1.0/-4.2/-10.4/+1.9 |
-| forward | 0.25-1 | °6 | 0.667 | 50.0 | 100.0 | 1.0 | -12.2/-17.5/-41.8/-60.0 |
+| forward | ALL (base row) | °19 | 1.018 | 57.9 | 73.7 | 35.5 | +6.5/+1.4/-8.9/-3.4 |
+| forward | 0.25-1 | °7 | 0.532 | 57.1 | 100.0 | 2.0 | -10.0/-11.5/-30.9/-31.4 |
 | forward | <0.25 | °2 | 0.11 | 50.0 | 100.0 | 0.0 | -6.8/-2.8/-0.9/-3.2 |
 | forward | >=1 | °10 | 1.422 | 60.0 | 50.0 | 688.0 | +9.7/+2.7/-8.0/+10.1 |
 
@@ -143,9 +144,9 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 | backtest | ALL (base row) | °9 | 0.242 | 33.3 | 100.0 | 0.0 | +0.0/+0.0/+0.0/+1.4 |
 | backtest | 0.25-1 | °4 | 0.482 | 0.0 | 100.0 | 1.5 | -5.2/+3.2/+7.7/+5.4 |
 | backtest | <0.25 | °5 | 0.131 | 60.0 | 100.0 | 0.0 | +0.0/+0.0/+0.0/+0.0 |
-| forward | ALL (base row) | 72 | 0.21 | 59.7 | 97.2 | 0.0 | -10.1/-11.0/-12.1/-11.7 |
-| forward | 0.25-1 | 25 | 0.381 | 64.0 | 100.0 | 0.0 | -12.0/-8.8/-20.5/-22.3 |
-| forward | <0.25 | 42 | 0.142 | 57.1 | 100.0 | 0.0 | -8.2/-12.2/-11.3/-9.9 |
+| forward | ALL (base row) | 75 | 0.211 | 60.0 | 97.3 | 0.0 | -9.7/-10.9/-11.6/-11.4 |
+| forward | 0.25-1 | 27 | 0.399 | 63.0 | 100.0 | 0.0 | -12.0/-8.8/-20.5/-22.3 |
+| forward | <0.25 | 43 | 0.14 | 58.1 | 100.0 | 0.0 | -6.8/-11.7/-11.0/-9.3 |
 | forward | >=1 | °5 | 2.777 | 60.0 | 60.0 | 3.0 | -25.9/-16.9/-6.0/-26.0 |
 
 ### us30fut — cash-open seam (H16's 30-min window construction, shared)
@@ -153,11 +154,13 @@ Engine `3fe6b4bec` — OBSERVATIONAL, pre-registered (prereg_gap_census, registe
 | window | n | med abs seam/ATR | up % | continuation mean/med (pts) |
 |---|---|---|---|---|
 | backtest | °10 | 5.704 | 70.0 | -76.06/-86.0 |
-| forward | 90 | 2.891 | 48.9 | -26.51/-7.5 |
+| forward | 94 | 2.891 | 51.1 | -24.83/-7.5 |
 
 ### us30fut — intrasession 1M micro-gaps (beyond measured spread)
 
 | window | n | per-1000 bars | med abs gap/ATR | session share % | persist @5/10/20/30 (med pts) |
 |---|---|---|---|---|---|
-| backtest | 41 | 0.27 | 0.065 | asia 7.3, dead 43.9, london 22.0, ny_only 7.3, overlap 19.5 | +5.6/+2.1/+4.0/+6.1 |
-| forward | 220 | 1.46 | 0.071 | asia 13.2, dead 45.0, london 18.6, ny_only 1.4, overlap 21.8 | -1.6/-2.2/-7.0/-6.8 |
+| backtest | 41 | 0.26 | 0.065 | asia 7.3, dead 43.9, london 22.0, ny_only 7.3, overlap 19.5 | +5.6/+2.1/+4.0/+6.1 |
+| forward | 224 | 1.44 | 0.071 | asia 12.9, dead 45.1, london 19.2, ny_only 1.3, overlap 21.4 | -1.6/-2.0/-7.0/-6.8 |
+
+<!-- run: 20261228T214002Z-40758b0 tree_hash: 40758b08cb2142d6410801058639ac652f5d12ef manifest_hash: ed2b31965adff5b38cdb9b9accfb0e27216f90afc80462a9bd57f0d31a1f2973 -->
