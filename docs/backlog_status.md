@@ -193,6 +193,7 @@ Unordered findings from Order 01 on. Each is recorded here and in its landing re
 | 2026-12-28 | backtest/vol_floor.py reads nas100fut on a us30fut dev run: its Q-BEVOL legs are written in the module, not taken from the leg list | recorded; dev-slice output only |
 | 2026-12-28 | Three dev-slice limits: module 0 and forward_migration are home-leg (uk100fut) by construction and are skipped on a dev run; the report, dashboard and parameter registry are not produced; the scored span is enforced through the sealed mask, so a reader that ignores that mask would score the whole tape (none was seen to: the dev journal opens 2026-09-01 to 09-14 only) | recorded |
 | 2026-12-28 | The register's main series has no entry 71 (70 is followed by 72) | recorded; nothing cites 71 |
+| 2026-12-28 | reports/scoreboard/insights.json and reports/lab/insights_ledger.jsonl are written in an order that changes from run to run (set iteration): two runs on the same tree and tape hold the same entries but different bytes. Found by the dev-slice parity check, which compares after canonical sort | recorded; an RNG-free ordering fix belongs with B-A's parity harness |
 | 2026-12-28 | Next gates and holders on the 146 backlog-derived records of status/ideas.yaml were read off the backlog's status text, and nine group assignments were judgement calls (marked `group_ambiguous`) | for the operator and reviewer to correct in the file |
 
 ## Exploration Program (docs/EXPLORATION_PROGRAM.md v2.8, filed 2026-12-27 — registers 150, 159; tags are its §11 closure table)

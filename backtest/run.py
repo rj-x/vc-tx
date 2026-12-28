@@ -574,6 +574,14 @@ def work(run_id, kind, opts):
         m["dev_grade_stamped"] = len(forms)
         m["grade"] = dev_slice.GRADE
     stamp_artifacts(wt, m, written)
+    if kind == "production" and ctx["force_full"]:
+        pins["weekly_parity"] = weekly_parity(run_id, m["checkpoint_key"])
+        if not pins["weekly_parity"]["pass"]:
+            json.dump(m, open(os.path.join(wt, "manifest.json"), "w"),
+                      indent=1, sort_keys=True)
+            mark_failed(run_id, kind, "pin(s) failed: ['weekly_parity']",
+                        module=None)
+            return 1
     m.update(state="COMPLETE", ended=_now())
     if kind == "production":
         promote(run_id)
@@ -668,6 +676,7 @@ def supervise(run_id, kind, opts):
 def launch(kind, opts, wait_for=False):
     run_id, manifest = prepare(kind, opts)
     index_append({"run_id": run_id, "kind": kind, "state": "RUNNING",
+                  "force_full": bool(opts.get("force_full")),
                   "started": manifest["started"],
                   "tree_hash": manifest["tree_hash"],
                   "tree_state": manifest["tree_state"],
@@ -695,9 +704,47 @@ def launch(kind, opts, wait_for=False):
 
 # ---- commands ---------------------------------------------------------------
 
+FULL_EVERY_DAYS = 7      # B-0.iii: a forced full production run weekly
+
+
+def full_run_due(now=None):
+    """True when no production run in the last FULL_EVERY_DAYS days was a
+    forced full run that reached promotion."""
+    now = now or time.time()
+    for rid, r in index_latest().items():
+        if r.get("kind") != "production" or r.get("state") != "PROMOTED" \
+                or not r.get("force_full"):
+            continue
+        try:
+            t = time.mktime(time.strptime(rid[:16], "%Y%m%dT%H%M%SZ"))
+        except ValueError:
+            continue
+        if now - (t - time.timezone) < FULL_EVERY_DAYS * 86400:
+            return False
+    return True
+
+
+def weekly_parity(run_id, key):
+    """A forced full run is parity-checked against the latest promoted
+    INCREMENTAL run of the same key (the incremental chain)."""
+    for rid, r in reversed(list(index_latest().items())):
+        if rid != run_id and r.get("kind") == "production" \
+                and r.get("key") == key and r.get("state") == "PROMOTED" \
+                and not r.get("force_full"):
+            diffs, n, order_only = parity(rid, run_id)
+            return {"pass": not diffs, "against": rid, "artifacts": n,
+                    "differ": diffs[:20],
+                    "equal_after_canonical_sort": order_only}
+    return {"pass": True, "against": None,
+            "note": "no promoted incremental run with this key to compare"}
+
+
 def cmd_start(a):
     reconcile()
-    opts = {"force_full": a.force_full}
+    opts = {"force_full": a.force_full or full_run_due()}
+    if opts["force_full"] and not a.force_full:
+        print(f"no forced full production run promoted in the last "
+              f"{FULL_EVERY_DAYS} days: this run is a FORCED FULL run")
     tree, commit, dirty = tree_state()
     if dirty:
         raise SystemExit(
@@ -740,16 +787,65 @@ def cmd_status(a):
               f"{r.get('tree_state', '')}{extra}")
 
 
+def canonical(obj):
+    """Canonical form for parity (plan rule 4: fields identical AFTER
+    CANONICAL SORT): dict keys sorted; a list sorted by its members'
+    canonical text. Order that only reflects set or hash iteration is
+    not a difference; a changed value is."""
+    if isinstance(obj, dict):
+        return {k: canonical(obj[k]) for k in sorted(obj, key=str)}
+    if isinstance(obj, list):
+        return sorted((canonical(x) for x in obj),
+                      key=lambda x: json.dumps(x, sort_keys=True,
+                                               default=str))
+    return obj
+
+
+WALL_CLOCK_KEYS = ("at",)        # reports/lab/journal_reads.json: when a
+#                                  reader read the journal, not what it read
+
+
+def artifact_digest(path, rel):
+    """What parity compares for one artifact: markdown without the run
+    stamp; JSON and JSON-lines in canonical form (the journal-door ledger
+    without its wall-clock stamps); CSV as sorted lines; else bytes."""
+    try:
+        if rel.endswith(".md"):
+            return _sha(strip_stamp(open(path).read()))
+        if rel.endswith(".json"):
+            d = json.load(open(path))
+            if rel.endswith("journal_reads.json") and isinstance(d, dict):
+                d = {k: {a: b for a, b in v.items()
+                         if a not in WALL_CLOCK_KEYS}
+                     if isinstance(v, dict) else v for k, v in d.items()}
+            return _sha(json.dumps(canonical(d), sort_keys=True,
+                                   default=str))
+        if rel.endswith(".jsonl"):
+            return _sha("\n".join(sorted(
+                json.dumps(canonical(json.loads(l)), sort_keys=True,
+                           default=str)
+                for l in open(path) if l.strip())))
+        if rel.endswith(".csv"):
+            return _sha("\n".join(sorted(open(path).read().splitlines())))
+    except (ValueError, UnicodeDecodeError):
+        pass
+    return sha_file(path)
+
+
 def artifacts_of(rid):
+    """{artifact: (canonical digest, byte digest)} for a finished run. A
+    dev run is read from its pristine checkpoint copies (before the
+    grade stamp)."""
     rd = run_dir(rid)
     st = json.load(open(os.path.join(rd, "reports", "RUN_STAMP.json")))
     out = {}
     for rel in st["artifacts"]:
-        p = os.path.join(rd, rel)
-        if rel.endswith(".md"):
-            out[rel] = _sha(strip_stamp(open(p).read()))
-        else:
-            out[rel] = sha_file(p)
+        p = os.path.join(rd, "_run", "ckpt", rel)
+        if not os.path.exists(p):
+            p = os.path.join(rd, rel)
+        raw = _sha(strip_stamp(open(p).read())) if rel.endswith(".md") \
+            else sha_file(p)
+        out[rel] = (artifact_digest(p, rel), raw)
     return out
 
 
@@ -757,23 +853,29 @@ def parity(a_id, b_id, ignore=()):
     """Artifact parity of two runs: same files, same content (the run
     stamp line aside). Returns the list of differences."""
     A, B = artifacts_of(a_id), artifacts_of(b_id)
-    diffs = []
+    diffs, order_only = [], []
     for rel in sorted(set(A) | set(B)):
         if any(rel.startswith(i) for i in ignore):
             continue
         if rel not in A or rel not in B:
             diffs.append((rel, "only in " + (a_id if rel in A else b_id)))
-        elif A[rel] != B[rel]:
+        elif A[rel][0] != B[rel][0]:
             diffs.append((rel, "content differs"))
-    return diffs, len(set(A) | set(B))
+        elif A[rel][1] != B[rel][1]:
+            order_only.append(rel)
+    return diffs, len(set(A) | set(B)), order_only
 
 
 def cmd_parity(a):
-    diffs, n = parity(a.run_a, a.run_b)
+    diffs, n, order_only = parity(a.run_a, a.run_b)
     for rel, why in diffs:
         print(f"  DIFF {rel}: {why}")
+    for rel in order_only:
+        print(f"  same after canonical sort, bytes differ: {rel}")
     print(f"parity {a.run_a} vs {a.run_b}: {n} artifacts, "
-          f"{len(diffs)} differ — {'FAIL' if diffs else 'PASS'}")
+          f"{len(diffs)} differ — {'FAIL' if diffs else 'PASS'}"
+          + (f" ({len(order_only)} equal only after canonical sort)"
+             if order_only else ""))
     sys.exit(1 if diffs else 0)
 
 

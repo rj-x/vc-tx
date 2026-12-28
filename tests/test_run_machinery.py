@@ -252,3 +252,58 @@ def test_the_tracer_records_reads_and_writes(tmp_path):
         reads, writes = R.read_trace(str(trace), str(tmp_path))
     assert "in.txt" in reads
     assert {"out.txt", "final.txt"} <= writes
+
+
+# ---- B-0.iii: parity of a forced full run against the incremental chain ----
+
+def _fake_run(repo, rid, files, force_full=False, key="K"):
+    rd = repo / "runs" / rid
+    listed = {}
+    for rel, body in files.items():
+        p = rd / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(body)
+        listed[rel] = "x"
+    (rd / "reports").mkdir(parents=True, exist_ok=True)
+    (rd / "reports" / "RUN_STAMP.json").write_text(
+        json.dumps({"artifacts": listed}))
+    R.index_append({"run_id": rid, "kind": "production", "key": key,
+                    "state": "PROMOTED", "force_full": force_full})
+
+
+def test_parity_is_after_canonical_sort_and_catches_a_changed_value(repo):
+    a = {"reports/a.json": json.dumps({"k": [3, 1, 2], "z": {"b": 1, "a": 2}}),
+         "reports/b.md": "# p\n\n" + R.STAMP_OPEN + "A tree_hash: t "
+                         "manifest_hash: m -->\n",
+         "reports/c.csv": "h\n1\n2\n",
+         "reports/lab/journal_reads.json": json.dumps(
+             {"r|trades.csv": {"sha256": "s", "at": "T1"}})}
+    b = {"reports/a.json": json.dumps({"z": {"a": 2, "b": 1}, "k": [1, 2, 3]}),
+         "reports/b.md": "# p\n\n" + R.STAMP_OPEN + "B tree_hash: t "
+                         "manifest_hash: m -->\n",
+         "reports/c.csv": "h\n2\n1\n",
+         "reports/lab/journal_reads.json": json.dumps(
+             {"r|trades.csv": {"sha256": "s", "at": "T2"}})}
+    _fake_run(repo, "INC", a)
+    _fake_run(repo, "FULL", b, force_full=True)
+    diffs, n, order_only = R.parity("INC", "FULL")
+    assert diffs == [] and n == 4
+    assert "reports/a.json" in order_only
+    w = R.weekly_parity("FULL", "K")
+    assert w["pass"] and w["against"] == "INC"
+    c = dict(b)
+    c["reports/a.json"] = json.dumps({"k": [1, 2, 4], "z": {"a": 2, "b": 1}})
+    _fake_run(repo, "FULL2", c, force_full=True)
+    diffs, _, _ = R.parity("INC", "FULL2")
+    assert diffs == [("reports/a.json", "content differs")]
+    assert not R.weekly_parity("FULL2", "K")["pass"]
+
+
+def test_a_forced_full_run_is_due_weekly(repo):
+    import time
+    assert R.full_run_due()                       # none on record
+    rid = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime()) + "-abc1234"
+    R.index_append({"run_id": rid, "kind": "production",
+                    "state": "PROMOTED", "force_full": True})
+    assert not R.full_run_due()
+    assert R.full_run_due(now=time.time() + 8 * 86400)
