@@ -154,6 +154,7 @@ AUTHORITY = {
     "sealed_read.py:JOURNAL_FIELDS": "register 156 (operator ruling 2026-12-23, item 6): the journal's own columns every exported row carries — not a parameter",
     "sealed_read.py:VOL_FIELDS": "register 156 (item 6): the two volatility percentiles the order names (atr_pctl, atr_pctl_tod) — not a parameter",
     "sealed_read.py:VERDICT_FIELDS": "register 156 (item 6): the fields each item's verdict reads, as ordered (atr_pctl and atr_pctl_tod on item-3 rows; exit_reason on item-6 rows); the Q-BEVOL and slot/session entries are the implementer's reading of 'every row carries the fields its verdict reads', stated",
+    "run.py:FULL_EVERY_DAYS": "Programme Plan B-0.iii (register 159): 'a weekly forced full run is parity-checked against the incremental chain' — seven days, the plan's own cadence",
     "last_hour_cut.py:LAST_MIN": "operator order 01 item 6 (2026-12-27; register 159): 'the final 60 minutes of each native cash session' — operator-stated; a read-only cut, not registered",
     "last_hour_cut.py:NATIVE": "operator order 01 item 6 (register 159): each leg's native cash session in its own zone — restates scripts/store.py SESSIONS / SESSION_TZ, no new value",
     "row_review.py:TAPES": "register 156 (operator ruling 2026-12-23, item 7a): 'the December slice, the September slice and the honest-clock tape' — the two spent slices' dates and the whole forward window (implementer reading of 'honest-clock tape', stated in the module)",
