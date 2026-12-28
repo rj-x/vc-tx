@@ -43,6 +43,7 @@ instrument). Twin-run pinned
 (tests/test_aggregation_decay.py). Weekly under Part C.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import json
 import os
@@ -335,8 +336,8 @@ def _emit(art, head):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="*",
-                    default=["uk100fut", "ger40fut", "nas100fut",
-                             "us30fut"])
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut",
+                             "us30fut"]))
     a = ap.parse_args()
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
                           capture_output=True, text=True).stdout.strip()

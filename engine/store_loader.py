@@ -21,6 +21,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from engine import dev_slice as _dev_slice
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLEAN_DIR = os.path.join(ROOT, "clean_finsa")
 LOCKBOX_PATH = os.path.join(ROOT, "lockbox.json")
@@ -95,11 +97,16 @@ SEALED_DAYS = 14
 SPENT_SEALED = ("2026-09", "2026-12")
 
 
-def is_sealed(ts):
+def is_sealed(ts, _calendar_only=False):
     """True iff ts falls inside a standing sealed window that has not
     been spent (register 138: spending is a registered ruling)."""
     t = pd.Timestamp(ts)
     t = t.tz_localize("UTC") if t.tzinfo is None else t.tz_convert("UTC")
+    # Programme Plan B-0.ii: on a dev run the mask also drops everything
+    # outside the scored span (engine/dev_slice.py). Production: no-op.
+    _span = None if _calendar_only else _dev_slice.scored_span()
+    if _span is not None and not (_span[0] <= t < _span[1]):
+        return True
     if f"{t.year}-{t.month:02d}" in SPENT_SEALED:
         return False
     return bool(t >= SEALED_SCHEDULE_START and t.month in SEALED_MONTHS
@@ -120,12 +127,18 @@ def sealed_mask(ts_ns):
     m = ((ix >= SEALED_SCHEDULE_START) & ix.month.isin(SEALED_MONTHS)
          & (ix.day <= SEALED_DAYS))
     spent = pd.Index(ix.strftime("%Y-%m")).isin(SPENT_SEALED)
-    return np.asarray(m & ~spent)
+    out = np.asarray(m & ~spent)
+    _span = _dev_slice.scored_span()            # dev run only (B-0.ii)
+    if _span is not None:
+        out = out | np.asarray((ix < _span[0]) | (ix >= _span[1]))
+    return out
 
 
 def refuse_if_sealed(ts, what="read"):
-    """Fence: explicitly targeting a sealed span is refused outright."""
-    if is_sealed(ts):
+    """Fence: explicitly targeting a sealed span is refused outright.
+    Judged on the CALENDAR definition: a dev run's scored span (which
+    widens is_sealed) is not a sealed window and is never refused."""
+    if is_sealed(ts, _calendar_only=True):
         raise SystemExit(f"SEALED WINDOW: {what} targets {pd.Timestamp(ts)} "
                          f"inside a standing sealed window (first two weeks "
                          f"of each quarter from {SEALED_SCHEDULE_START.date()}"

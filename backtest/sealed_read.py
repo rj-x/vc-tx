@@ -55,6 +55,7 @@ Definitions, each from the September page's own section header:
 Nothing here grades, routes or enacts (rows-confirm).
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -77,7 +78,7 @@ import backtest.vol_floor as vf                                  # noqa: E402
 import backtest.vol_regime as vr                                 # noqa: E402
 
 TRADES_CSV = os.path.join(ROOT, "reports", "trades.csv")
-LEGS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+LEGS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 SCALP_ARMS = vr.SCALP_ARMS
 COMPOSITES = tuple("S0-H" + str(n) for n in (17, 18, 19))
 H1_PREFIX = "R-H1-"

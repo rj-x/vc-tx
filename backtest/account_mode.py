@@ -60,6 +60,7 @@ filename layout); default 1M — the only scale register 83's read found
 accessible at small pots (implementer choice, stated).
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -85,8 +86,8 @@ OUT = os.path.join(ROOT, "reports", "scoreboard")
 CURVES_DIR = os.path.join(ROOT, "reports", "account_curves")
 LEADERBOARD_CSV = os.path.join(CURVES_DIR, "_LEADERBOARD.csv")
 
-CANONICAL_INSTRUMENTS = ("uk100fut", "ger40fut", "nas100fut",
-                         "us30fut")
+CANONICAL_INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut",
+                         "us30fut"))
 SCOPE_SHORT = {"uk100fut": "uk100", "ger40fut": "ger40",
                "nas100fut": "nas", "us30fut": "us30"}
 EXEC_TF_DEFAULT = "1M"       # register 86: the one scale register 83's

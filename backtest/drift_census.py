@@ -4,6 +4,7 @@ grading-fairness first (do per-direction base rates need session-drift
 awareness beyond the current session split?), drift hypothesis second —
 front door only. PROVISIONAL stamps off-home; counts everywhere."""
 
+from engine import dev_slice as _ds
 import argparse
 import json
 import os
@@ -87,7 +88,7 @@ def run_instrument(instr):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="*",
-                    default=["uk100fut", "ger40fut", "nas100fut", "us30fut"])
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut", "us30fut"]))
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,

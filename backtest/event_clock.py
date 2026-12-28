@@ -44,6 +44,7 @@ untouched; twin-run pinned (tests/test_event_clock.py); weekly under
 Part C.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -100,8 +101,8 @@ MIN_SIDE_N = 10
 SPLIT_MIN_PP = 10.0
 CAND_MIN_LEGS = 3
 NULL_SHUFFLES = 100
-NULL_SEEDS = tuple(range(NULL_SHUFFLES))
-INSTRUMENTS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
+INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 
 
 def load_calendar(path=CALENDAR):

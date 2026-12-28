@@ -3,6 +3,8 @@
 
 **Filing note, 2026-11-28 (operator + reviewer): filed as a standing docket. Wave 1 is HELD pending the Regime Program's R2 finding (`docs/REGIME_PROGRAM_R0.md`, to follow). Wave 0 verifications (§12) may proceed; nothing in Wave 1 builds until the hold is lifted by a sitting. §0.1's time taxonomy is now the register-140 native-zone slot definition; where the two differ, register 140 wins.**
 
+**Amendment, 2026-12-27 (operator order 01, item 5; Programme Plan E2; register 159). Three changes, made here so the docket reads as amended; nothing else in v2.8 is altered.** (1) **The Wave-1 hold is restated: Wave 1 is HELD pending R3 (plan F1)** — an ex-ante regime reader clearing on ≥ 3 legs, day-matched — or until a sitting decouples it. This supersedes "HELD pending R2" in the version line and in the filing note above; R2 is descriptive and does not gate Wave 1. (2) **§10's "Earliest first emission" dates are struck**: no item of this docket carries a calendar date for its first emission; sequencing is the Programme Plan's (`docs/PROGRAMME_PLAN.md`, stream F4). (3) **Own gates, restated for the backlog:** 4d volume nodes and customer (f) are gated on §12.13 (volume provenance); S1-H15 is gated on H15 parameter ratification; both gates stand in addition to the hold. The v2.7 labels `4c-audit` and `4c-calendar` remain aliases of 4c and 4e.
+
 ---
 
 ## 0. Rules of the road
@@ -269,10 +271,10 @@ v1.0 → v1.3: 44 single-author findings; seven later overturned by the panel (#
 | Wave | Items | Earliest first emission | Window that can grade a mint |
 |---|---|---|---|
 | **0** | §12 verifications; **thin-tape probe evening** (runbook ready; gates ORGAN SCREEN session scope); `store.py` NY fix; roll/contract audit + per-leg table; backlog refresh; DATA.md update; SCREEN-grade enforcement; sitting rulings (clause-3; R-OP2 — register 105 item 4 / sealed-read package; **H15 param ratification**; gate only §1.5 mints and §6) | — | — |
-| **1** | Organ #7 clock unit + ORGAN SCREEN; CLV-split; 4a (after pins) and 4b; 4d (after §12.13); then S1-H15 (after H15 param ratification) | late Oct 2026 (US legs after the NY fix) | **March 2027** |
-| **2** | Rolling + swing units (on mint; screen re-budget in the order); non-confirmation; variance ratio | Dec 2026 – Jan 2027 | March / June 2027 |
-| **3** | Information-driven units (forward-only; on a mint naming the unit type) | 2027 | June 2027 |
-| **4** | Motif discovery | 2027 | after its forward-zone exam |
+| **1** | Organ #7 clock unit + ORGAN SCREEN; CLV-split; 4a (after pins) and 4b; 4d (after §12.13); then S1-H15 (after H15 param ratification) | ~~late Oct 2026 (US legs after the NY fix)~~ struck 2026-12-27 | **March 2027** |
+| **2** | Rolling + swing units (on mint; screen re-budget in the order); non-confirmation; variance ratio | ~~Dec 2026 – Jan 2027~~ struck 2026-12-27 | March / June 2027 |
+| **3** | Information-driven units (forward-only; on a mint naming the unit type) | ~~2027~~ struck 2026-12-27 | June 2027 |
+| **4** | Motif discovery | ~~2027~~ struck 2026-12-27 | after its forward-zone exam |
 
 The December 1–14 window is spent on the project's already-pending dockets; this program contributes SCREEN-grade texture only, stated "not graded" in the spend ruling.
 

@@ -41,6 +41,7 @@ no pooling. Twin-run pinned (tests/test_zone_census.py). Weekly under
 Part C.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -527,8 +528,8 @@ def _emit(results, head):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="*",
-                    default=["uk100fut", "ger40fut", "nas100fut",
-                             "us30fut"])
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut",
+                             "us30fut"]))
     ap.add_argument("--from-json", action="store_true",
                     help="re-emit the md from the stored JSON (header/"
                          "layout refresh; no replay)")

@@ -57,14 +57,20 @@ def record(path, reader, reads_path=None):
     # keyed on the RUNNING module as well as the file that opened the
     # journal: vol_floor reads through vol_regime's function, and its
     # read must not overwrite (or be hidden by) vol_regime's own
-    d = _load(reads_path)
-    d[f"{_entry()}:{reader}|{os.path.basename(path)}"] = {
-        "sha256": sha256_of(path),
-        "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
-    tmp = reads_path + ".tmp"
-    with open(tmp, "w") as f:
-        json.dump(d, f, indent=1, sort_keys=True)
-    os.replace(tmp, reads_path)
+    # read-modify-replace under an exclusive lock: a dev run executes
+    # readers in parallel (Programme Plan B-0.ii) and an unlocked update
+    # would lose a reader's record
+    import fcntl
+    with open(reads_path + ".lock", "w") as _lk:
+        fcntl.flock(_lk, fcntl.LOCK_EX)
+        d = _load(reads_path)
+        d[f"{_entry()}:{reader}|{os.path.basename(path)}"] = {
+            "sha256": sha256_of(path),
+            "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+        tmp = reads_path + f".{os.getpid()}.tmp"
+        with open(tmp, "w") as f:
+            json.dump(d, f, indent=1, sort_keys=True)
+        os.replace(tmp, reads_path)
 
 
 def open_journal(path, reader, reads_path=None):

@@ -30,6 +30,7 @@ TAINTED-RERUNNABLE and re-verified on the excluded cut at the ruling
 (outcome in register 85). Row counts reconcile in the header.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -53,7 +54,7 @@ BASE_JSON = os.path.join(OUT, "journal_baselines.json")
 
 MIN_CELL_N = 25
 NULL_SHUFFLES = 100
-NULL_SEEDS = tuple(range(NULL_SHUFFLES))
+NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
 
 
 def build_cells(rows):

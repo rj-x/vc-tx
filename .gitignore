@@ -9,3 +9,11 @@ __pycache__/
 logs/calendar/.last_run.txt
 logs/calendar/launchd.out
 logs/calendar/launchd.err
+
+# Programme Plan B-0 (register 158): detached campaign runs and the
+# promoted-run symlink. A run is a git worktree; its record that travels
+# with the repo is reports/run_manifests/.
+runs/
+reports/current
+reports/.current.tmp
+reports/lab/journal_reads.json.lock

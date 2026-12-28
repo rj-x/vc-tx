@@ -28,6 +28,7 @@ EXTENSION — measurement only; v0 (the registered scalp arm) UNTOUCHED.
     (tests/test_scalp_risk_grid.py). Weekly under Part C.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import copy
 import csv
@@ -60,7 +61,7 @@ COOLDOWN_MIN = (15, 30, 60, 120, 180, 240)   # order-stated
 CAND_MIN_LEGS = 3                      # the >= 3-of-4 rule
 STOP_REASONS = ("stop", "stop_gap")
 REACH_REASONS = ("target", "target_gap")
-INSTRUMENTS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 
 
 def with_stop(recipe, rung):

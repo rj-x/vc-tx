@@ -68,6 +68,7 @@ percentile against that best-of-field distribution. Listed, never
 rules; a mechanism sentence is still the operator's pen.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -93,13 +94,13 @@ CENSUS_MIN_N = 25               # register 108: a census clear is
                                 # measurable at n >= 25 (the census's
                                 # own CENSUS_MIN_N, mirrored)
 
-INSTRUMENTS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 SLOT_ORDER = ("open15", "close15", "news15")   # precedence; else "none"
 MIN_CELL_N = 10                 # the matrix convention
 WEEK_MIN_N = 3                  # a week measurable at >= 3 rows (RATIFIED 08-29)
 TAIL_CARRY_SHARE = 0.25         # one WIN > 25% of gross winning points
 NULL_SHUFFLES = 100
-NULL_SEEDS = tuple(range(NULL_SHUFFLES))
+NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
 TOP_K = 5                       # rows printed per statistic per market
 POOLED_Q_MIN_N = 30             # the pooled-question forward floor
 TRACK_N_MULT = 1.5              # item 2c: >= 1.5x the pooled minimum

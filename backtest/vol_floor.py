@@ -44,6 +44,7 @@ under the IDENTICAL filter and management. No recipe or gate changes;
 the cell never grades itself (rows-confirm).
 """
 
+from engine import dev_slice as _ds
 import argparse
 import json
 import os
@@ -346,7 +347,7 @@ def run():
             cells["|".join(key) + f"|{form}|{x}"] = \
                 gate_cell(rr, form, x)
     floors = {}
-    for instr in ("uk100fut", "ger40fut", "nas100fut", "us30fut"):
+    for instr in _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut")):
         print(f"# vol_floor floors: {instr} ...", file=sys.stderr)
         floors[instr] = scalp_floor_bands(instr)
     art = {"floor_x": list(FLOOR_X), "joint_x": JOINT_X,

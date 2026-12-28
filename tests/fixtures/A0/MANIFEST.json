@@ -1,0 +1,31 @@
+{
+ "built_by": "tests/fixtures/A0/build_fixtures.py",
+ "engine_commit": "56198eb5bf06c43f1011cef3113084ab7aa152a2",
+ "fixtures": {
+  "brandom_book_us30fut_seed60.csv": {
+   "rows": 1215,
+   "sha256": "fe2d58957b3ba66cbaeeb51cb24d212eee237c88c9c5a767b60478d7171bcfbd",
+   "what": "B-RANDOM member book: seed 60, us30fut, replayed under R-SCALP-H6; every trade ex-lockbox, on the store as it stood"
+  },
+  "conditioning_matrix_rows.csv.gz": {
+   "rows": 101521,
+   "sha256": "e6b21a4e4f789b1a687e6f77bbce9a846a8487aad859759c292001146d0b2da3",
+   "source_sha256": "fac552bf7bcce1376d9910ea87d085b3ce40c642ea3d2c11661a5e122b507bad",
+   "what": "reports/scoreboard/conditioning_matrix_rows.csv, gzipped"
+  },
+  "row_export_us30fut_2026W50.csv": {
+   "rows": 905,
+   "sha256": "359c6ee427d72ee635f4ea92f6d296201d45cfe979d4514200a60ba99732c53a",
+   "what": "sealed-read row export, us30fut, opens 2026-12-07 to 2026-12-14 exclusive"
+  },
+  "stop_trades_forward.csv": {
+   "rows": 604,
+   "sha256": "65c9b8352123c6e10effe6c02e748cac705c6b4b8bf504fa7d7fbf35cec186ff",
+   "what": "forward stop exits priced by the stop-fill side columns, with the 1M bar of each stop minute (bar_* columns)"
+  }
+ },
+ "journal_sha256": "b88ea5e2e27af3f9e32c67645d513cb70ce6b05e2225ed10c3d80ddc7c648d58",
+ "store_last_1m_bar": {
+  "us30fut": "2026-12-24 18:13:00+00:00"
+ }
+}

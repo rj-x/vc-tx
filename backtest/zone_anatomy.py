@@ -49,6 +49,7 @@ Ex-lockbox by window construction; sealed bars excluded; twin-run
 pinned (tests/test_zone_anatomy.py). Weekly under Part C with v3.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import json
 import os
@@ -540,8 +541,8 @@ def run_all(instrs):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="*",
-                    default=["uk100fut", "ger40fut", "nas100fut",
-                             "us30fut"])
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut",
+                             "us30fut"]))
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,

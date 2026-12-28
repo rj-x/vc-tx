@@ -26,6 +26,7 @@ never needed".
     venv/bin/python -m backtest.fund_stop_census
 """
 
+from engine import dev_slice as _ds
 import csv
 import json
 import os
@@ -43,7 +44,7 @@ TRIAL_LOG = os.path.join(ROOT, "reports", "lab", "trial_log.jsonl")
 OUT_MD = os.path.join(ROOT, "reports", "fund_stop_census.md")
 OUT_JSON = os.path.join(ROOT, "reports", "fund_stop_census.json")
 PREREG = "prereg_q_fund"            # register 153: the census's licence
-LEGS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+LEGS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 FUND_NOTIONAL = 100_000             # FLAGGED: cancels out of every fund %
 SIZE_GRID = (1, 2, 5, 10)           # SIZE_ATR_PCT grid, % of fund per ATR
 LADDER = (20, 25, 50, 75)           # fund-% rungs: a set, not a search

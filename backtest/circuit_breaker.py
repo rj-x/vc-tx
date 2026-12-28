@@ -22,6 +22,7 @@ alongside the price-stop — one ratification package, front door;
 nothing registers here. Twin-run pinned (tests/test_circuit_breaker.py).
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -50,7 +51,7 @@ HALT_K = (1, 2)              # order-stated: full-stop exits per day
 HALT_N = (3, 5)              # order-stated: consecutive losers per day
 STOP_REASONS = ("stop", "stop_gap")
 REACH_REASONS = ("target", "target_gap")
-INSTRUMENTS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 
 
 def rules():

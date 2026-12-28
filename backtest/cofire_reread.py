@@ -19,6 +19,7 @@ STATISTIC SHAPE (74-B): cross-window consistency (field count vs
 null). No pair mints from this read — results to the sitting.
 """
 
+from engine import dev_slice as _ds
 import json
 import os
 import subprocess
@@ -34,7 +35,7 @@ CONS_MIN_N = 15
 CONS_MIN_LIFT_PP = 3.0
 CONS_PCTL = 95.0
 NULL_SHUFFLES = 100
-NULL_SEEDS = tuple(range(NULL_SHUFFLES))
+NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
 
 
 def collect_cells(art):

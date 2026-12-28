@@ -1,0 +1,859 @@
+"""Detached, checkpointed campaign runs (Programme Plan B-0; register 158).
+
+  python -m backtest.run start [--force-full]   production campaign, detached
+  python -m backtest.run dev [--sequential] [--wait] [--seed-graph]
+                                                dev slice (config.dev_slice)
+  python -m backtest.run status                 runs and their states
+  python -m backtest.run parity RUN_A RUN_B     artifact parity of two runs
+  python -m backtest.run adopt RUN_ID           copy a PROMOTED run's reports
+                                                into this tree, for commit
+  python -m backtest.run prune [--keep N]       remove old run worktrees
+
+B-0.i — A RUN is a git worktree at runs/<id>/ (dev: runs/dev/<id>/) checked
+out at the tree it runs, so every module reads and writes inside the run and
+the store it sees cannot move: the TAPE CUTOFF is pinned by construction and
+re-checked at the end. Production runs only from a clean, committed tree; a
+dirty tree is refused. A dev run may run a dirty tree: it records
+tree_hash = the tree of the working directory and is marked UNCOMMITTED.
+runs/<id>/manifest.json hashes every input. CLEAN EXIT = every module exit 0
+AND every pin passes; only then is reports/current (a symlink) replaced by
+rename(2) to point at runs/<id>/reports. On failure the run directory stays,
+with a FAILED marker naming the failing module; nothing is promoted; the run
+is recorded MISSED in runs/index.jsonl. The production lock is a pid file
+with a liveness check; the queue holds one pending request, which runs the
+tree as it is when it actually starts.
+
+B-0.iii — CHECKPOINTS. A module's completion marker is keyed on
+hash(inputs, config, engine source tree, environment lock). A later run with
+the same key copies the module's outputs from the run that computed them
+("cached from run Y") instead of recomputing. ANY source change — a comment
+— changes the key and invalidates every checkpoint. --force-full ignores
+checkpoints; `parity` compares a forced full run against an incremental one.
+
+B-0.ii — see engine/dev_slice.py.
+"""
+
+import argparse
+import hashlib
+import json
+import os
+import shutil
+import signal
+import subprocess
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor, FIRST_COMPLETED, wait
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RUNS = os.path.join(ROOT, "runs")
+INDEX = os.path.join(RUNS, "index.jsonl")
+LOCK = os.path.join(RUNS, ".lock")
+QUEUE = os.path.join(RUNS, ".queue")
+CURRENT = os.path.join(ROOT, "reports", "current")
+
+# what the checkpoint key and the manifest hash, by tree path prefix
+SOURCE_PREFIXES = ("engine/", "backtest/", "scripts/", "definitions/")
+INPUT_PREFIXES = ("clean_finsa/", "data/macro_releases", "lockbox.json",
+                  "config.yaml", "docs/parameter_registry.md",
+                  "docs/VARIANTS.md", "audit/strategy_findings_and_risks.md",
+                  "status/ideas.yaml", "definitions/")
+STAGE0, CLOSE, STATUS = "campaign.stage0", "campaign.close", "status.step"
+# dev runs skip what is the home leg's by construction
+DEV_SKIP = {STAGE0: "module 0 is the home leg (uk100fut) and its cash twin",
+            CLOSE: "the report, dashboard and parameter registry are "
+                   "production pages; the dashboard refuses DEV files",
+            "backtest.forward_migration": "reads the home leg (uk100fut) "
+                                          "only"}
+STAMP_OPEN = "<!-- run: "
+
+
+# ---- small helpers --------------------------------------------------------
+
+def _git(*args, cwd=None, env=None, check=True):
+    r = subprocess.run(["git", *args], cwd=cwd or ROOT, env=env,
+                       capture_output=True, text=True)
+    if check and r.returncode:
+        raise SystemExit(f"git {' '.join(args)} failed: {r.stderr.strip()}")
+    return r.stdout.strip()
+
+
+def _sha(text):
+    return hashlib.sha256(text.encode()).hexdigest()
+
+
+def sha_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _now():
+    return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+
+
+def _alive(pid):
+    try:
+        os.kill(int(pid), 0)
+    except (OSError, ValueError, TypeError):
+        return False
+    return True
+
+
+def index_append(rec):
+    os.makedirs(RUNS, exist_ok=True)
+    with open(INDEX, "a") as f:
+        f.write(json.dumps(rec, sort_keys=True) + "\n")
+
+
+def index_latest():
+    """{run_id: latest record}, in first-seen order."""
+    out = {}
+    if os.path.exists(INDEX):
+        for line in open(INDEX):
+            if line.strip():
+                r = json.loads(line)
+                out[r["run_id"]] = {**out.get(r["run_id"], {}), **r}
+    return out
+
+
+def run_dir(run_id, kind=None):
+    kind = kind or index_latest().get(run_id, {}).get("kind", "production")
+    return os.path.join(RUNS, "dev", run_id) if kind == "dev" \
+        else os.path.join(RUNS, run_id)
+
+
+# ---- tree, inputs, key ----------------------------------------------------
+
+def tree_state():
+    """(tree_hash, commit, dirty). A dirty tree is hashed through a
+    temporary index, so the user's index is never touched."""
+    dirty = bool(_git("status", "--porcelain"))
+    head = _git("rev-parse", "HEAD")
+    if not dirty:
+        return _git("rev-parse", "HEAD^{tree}"), head, False
+    tmp = os.path.join(RUNS, f".index.{os.getpid()}")
+    os.makedirs(RUNS, exist_ok=True)
+    env = {**os.environ, "GIT_INDEX_FILE": tmp}
+    try:
+        _git("read-tree", "HEAD", env=env)
+        _git("add", "-A", env=env)
+        tree = _git("write-tree", env=env)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+    commit = _git("commit-tree", tree, "-p", head, "-m",
+                  "UNCOMMITTED tree for a dev run (never pushed)")
+    return tree, commit, True
+
+
+def ls_tree(tree, cwd=None):
+    """{path: blob sha} for the whole tree."""
+    out = {}
+    for line in _git("ls-tree", "-r", tree, cwd=cwd).splitlines():
+        meta, path = line.split("\t", 1)
+        out[path] = meta.split()[2]
+    return out
+
+
+def source_tree_hash(blobs):
+    """Hash of the engine source tree: every tracked file under the
+    source prefixes. A comment-only edit changes it."""
+    src = sorted((p, h) for p, h in blobs.items()
+                 if p.startswith(SOURCE_PREFIXES))
+    return _sha(json.dumps(src))
+
+
+def inputs_of(blobs):
+    return {p: h for p, h in sorted(blobs.items())
+            if p.startswith(INPUT_PREFIXES)}
+
+
+def environment_lock():
+    """Hash of the interpreter version and the installed packages."""
+    fr = subprocess.run([sys.executable, "-m", "pip", "freeze"],
+                        capture_output=True, text=True).stdout
+    return _sha(sys.version + "\n" + fr)
+
+
+def checkpoint_key(blobs, env_lock, mode):
+    """hash(inputs, config, engine source tree, environment lock) + the
+    run mode (a dev slice and a production run never share checkpoints)."""
+    return _sha(json.dumps({
+        "inputs": _sha(json.dumps(inputs_of(blobs))),
+        "config": blobs.get("config.yaml"),
+        "source": source_tree_hash(blobs),
+        "environment": env_lock,
+        "mode": mode}, sort_keys=True))
+
+
+def tape_cutoff(wt):
+    """max close_ts per instrument: last 1M bar's open + one minute."""
+    import pandas as pd
+    out = {}
+    clean = os.path.join(wt, "clean_finsa")
+    for f in sorted(os.listdir(clean)):
+        if not f.endswith("_1min.csv"):
+            continue
+        with open(os.path.join(clean, f), "rb") as fh:
+            fh.seek(0, 2)
+            fh.seek(max(0, fh.tell() - 4096))
+            last = fh.read().decode().strip().splitlines()[-1]
+        ts = pd.Timestamp(last.split(",")[0])
+        out[f[:-len("_1min.csv")]] = str(ts + pd.Timedelta(minutes=1))
+    return out
+
+
+# ---- the lock and the queue (production only) -----------------------------
+
+def reconcile():
+    """A RUNNING run whose process is gone was killed: mark it FAILED and
+    MISSED. Called by every command, so a kill -9 never leaves a run
+    looking alive."""
+    for rid, r in index_latest().items():
+        if r.get("state") == "RUNNING" and not _alive(r.get("pid")):
+            mark_failed(rid, r.get("kind", "production"),
+                        "killed (process gone)", module=None)
+    if os.path.exists(LOCK):
+        try:
+            pid = json.load(open(LOCK)).get("pid")
+        except (ValueError, OSError):
+            pid = None
+        if not _alive(pid):
+            os.remove(LOCK)
+
+
+def lock_holder():
+    if not os.path.exists(LOCK):
+        return None
+    try:
+        d = json.load(open(LOCK))
+    except (ValueError, OSError):
+        return None
+    return d if _alive(d.get("pid")) else None
+
+
+def mark_failed(run_id, kind, why, module=None):
+    rd = run_dir(run_id, kind)
+    if os.path.isdir(rd):
+        marker = os.path.join(rd, "FAILED")
+        if not os.path.exists(marker):
+            with open(marker, "w") as f:
+                json.dump({"run_id": run_id, "failed_at": _now(),
+                           "failing_module": module, "why": why}, f, indent=1)
+        mp = os.path.join(rd, "manifest.json")
+        if os.path.exists(mp):
+            m = json.load(open(mp))
+            if m.get("state") != "FAILED":
+                m.update(state="FAILED", failed=why, failing_module=module,
+                         ended=_now())
+                json.dump(m, open(mp, "w"), indent=1, sort_keys=True)
+    rec = {"run_id": run_id, "kind": kind, "state": "FAILED", "why": why,
+           "failing_module": module, "ended": _now()}
+    if kind == "production":
+        rec["emission"] = "MISSED"
+    index_append(rec)
+
+
+# ---- the module plan ------------------------------------------------------
+
+def plan(kind):
+    from backtest.campaign import PART_C
+    steps = [STAGE0, *PART_C, STATUS, CLOSE]
+    if kind == "dev":
+        return [s for s in steps if s not in DEV_SKIP]
+    return steps
+
+
+def command_for(step, kind):
+    py = sys.executable
+    if step == STAGE0:
+        return [py, "-m", "backtest.campaign", "--only", "stage0"]
+    if step == CLOSE:
+        return [py, "-m", "backtest.campaign", "--only", "close"]
+    if step == STATUS:
+        return [py, "-m", "backtest.status_step"]
+    return [py, "-m", step]
+
+
+def read_trace(path, wt):
+    reads, writes = set(), set()
+    if os.path.exists(path):
+        for line in open(path):
+            k, _, p = line.rstrip("\n").partition("\t")
+            rel = os.path.relpath(p, wt)
+            if rel.startswith(".."):
+                continue
+            (writes if k == "w" else reads).add(rel)
+    return reads, writes
+
+
+def strip_stamp(text):
+    """Remove the run stamp a previous run appended to a markdown file."""
+    i = text.rfind("\n" + STAMP_OPEN)
+    if i >= 0 and text.rstrip().endswith("-->"):
+        return text[:i].rstrip("\n") + "\n"
+    return text
+
+
+def find_cache(key, kind, step, exclude):
+    """The most recent run of the same kind and key that COMPUTED or
+    cached `step` to completion. Returns (run_id, marker) or None."""
+    for rid, r in reversed(list(index_latest().items())):
+        if rid == exclude or r.get("kind") != kind or r.get("key") != key:
+            continue
+        mp = os.path.join(run_dir(rid, kind), "_run", "done",
+                          step + ".json")
+        if os.path.exists(mp):
+            m = json.load(open(mp))
+            if m.get("key") == key and m.get("state") == "DONE":
+                return rid, m
+    return None
+
+
+def restore(step, src_id, marker, kind, wt):
+    """Copy a checkpointed module's outputs from the run that holds them.
+    Every file is verified against the hash its marker recorded."""
+    src = run_dir(src_id, kind)
+    # a dev run stamps its files with the grade at the end; its pristine
+    # outputs are kept under _run/ckpt/ for exactly this copy
+    ckpt = os.path.join(src, "_run", "ckpt")
+    later = shared_writes(src, step)
+    for rel, sha in marker["writes"].items():
+        a = os.path.join(ckpt, rel)
+        if not os.path.exists(a):
+            a = os.path.join(src, rel)
+        b = os.path.join(wt, rel)
+        if not os.path.exists(a):
+            raise RuntimeError(f"checkpoint {step}: {rel} missing in {src_id}")
+        os.makedirs(os.path.dirname(b), exist_ok=True)
+        if rel.endswith(".md"):
+            text = strip_stamp(open(a).read())
+            open(b, "w").write(text)
+        else:
+            shutil.copy2(a, b)
+        # a file a LATER module of the source run also wrote (a shared
+        # ledger) holds that module's content, not this one's
+        if sha and sha_file(b) != sha and rel not in later:
+            raise RuntimeError(f"checkpoint {step}: {rel} in {src_id} does "
+                               f"not match its recorded hash")
+
+
+def shared_writes(src, step):
+    """Files written by `step` AND by another module of the run at src."""
+    done = os.path.join(src, "_run", "done")
+    out = set()
+    for f in os.listdir(done):
+        if f != step + ".json":
+            out |= set(json.load(open(os.path.join(done, f)))
+                       .get("writes") or {})
+    return out
+
+
+def run_step(step, ctx):
+    """Run (or restore) one module. Returns its marker dict."""
+    wt, kind, key, rid = ctx["wt"], ctx["kind"], ctx["key"], ctx["run_id"]
+    done = os.path.join(wt, "_run", "done", step + ".json")
+    t0 = time.time()
+    hit = None if ctx["force_full"] else find_cache(key, kind, step, rid)
+    if hit:
+        src_id, marker = hit
+        restore(step, src_id, marker, kind, wt)
+        rec = {**marker, "module": step, "state": "DONE",
+               "cached_from": marker.get("computed_in", src_id),
+               "seconds": round(time.time() - t0, 2)}
+        # the graph is re-read on every run: a checkpointed module's
+        # recorded reads are checked against the CURRENT declarations
+        from backtest import artifact_graph as _ag
+        rec["undeclared_reads"], _ = _ag.undeclared_reads(
+            step, rec.get("reads") or [], ctx["graph"], rec.get("writes"))
+        json.dump(rec, open(done, "w"), indent=1, sort_keys=True)
+        return rec
+    trace = os.path.join(wt, "_run", "trace", step + ".txt")
+    log = os.path.join(wt, "_run", "log", step + ".log")
+    env = {**os.environ, **ctx["env"],
+           "PYTHONPATH": os.path.join(wt, "backtest", "_trace"),
+           "PYTHONDONTWRITEBYTECODE": "1", "PYTHONUNBUFFERED": "1",
+           "VC_TRACE_OUT": trace, "VC_TRACE_ROOT": wt, "VC_RUN_ID": rid,
+           "VC_PARTC_START": str(ctx["partc_start"])}
+    with open(log, "w") as lf:
+        rc = subprocess.run(command_for(step, kind), cwd=wt, env=env,
+                            stdout=lf, stderr=subprocess.STDOUT).returncode
+    reads, writes = read_trace(trace, wt)
+    writes = {w for w in writes
+              if os.path.isfile(os.path.join(wt, w))
+              and not w.startswith("_run/")}
+    from backtest import artifact_graph as ag
+    rec = {"module": step, "key": key, "computed_in": rid,
+           "exit": rc, "state": "DONE" if rc == 0 else "FAILED",
+           "seconds": round(time.time() - t0, 1),
+           "reads": sorted(r for r in reads if not ag.ignored(r)),
+           "writes": {w: sha_file(os.path.join(wt, w))
+                      for w in sorted(writes) if not ag.ignored(w)}}
+    bad, why = ag.undeclared_reads(step, rec["reads"], ctx["graph"],
+                                   rec["writes"])
+    rec["undeclared_reads"] = bad
+    if rc == 0:
+        json.dump(rec, open(done, "w"), indent=1, sort_keys=True)
+    return rec
+
+
+# ---- the run ---------------------------------------------------------------
+
+def stamp_artifacts(wt, manifest, written):
+    """Every artifact carries run_id, tree_hash, manifest_hash: markdown
+    files as a closing comment line; every file (all formats) through
+    reports/RUN_STAMP.json, which lists each artifact with its hash."""
+    stamp = (f"{STAMP_OPEN}{manifest['run_id']} tree_hash: "
+             f"{manifest['tree_hash']} manifest_hash: "
+             f"{manifest['manifest_hash']} -->")
+    listed = {}
+    for rel in sorted(written):
+        p = os.path.join(wt, rel)
+        if not os.path.isfile(p):
+            continue
+        if rel.endswith(".md"):
+            text = strip_stamp(open(p).read())
+            open(p, "w").write(text.rstrip("\n") + "\n\n" + stamp + "\n")
+        listed[rel] = sha_file(p)
+    out = os.path.join(wt, "reports", "RUN_STAMP.json")
+    json.dump({**({"grade": manifest["grade"]} if manifest.get("grade")
+                  else {}),
+               "run_id": manifest["run_id"],
+               "tree_hash": manifest["tree_hash"],
+               "manifest_hash": manifest["manifest_hash"],
+               "state_of_tree": manifest["tree_state"],
+               "artifacts": listed}, open(out, "w"), indent=1, sort_keys=True)
+
+
+def promote(run_id):
+    """Replace reports/current by rename(2): readers see the old run or
+    the new one, never a mixture."""
+    target = os.path.join("..", "runs", run_id, "reports")
+    tmp = os.path.join(ROOT, "reports", ".current.tmp")
+    if os.path.lexists(tmp):
+        os.remove(tmp)
+    os.symlink(target, tmp)
+    os.replace(tmp, CURRENT)
+
+
+def work(run_id, kind, opts):
+    """The run itself (the detached worker)."""
+    wt = run_dir(run_id, kind)
+    m = json.load(open(os.path.join(wt, "manifest.json")))
+    from backtest import artifact_graph as ag
+    graph = ag.load(os.path.join(wt, "docs", "ARTIFACT_GRAPH.yaml"))
+    env = {}
+    if kind == "dev":
+        from engine import dev_slice
+        from engine.config import load as load_cfg
+        cfg = load_cfg(os.path.join(wt, "config.yaml"))
+        env = dev_slice.env_for(cfg.raw()["dev_slice"])
+    for d in ("done", "trace", "log"):
+        os.makedirs(os.path.join(wt, "_run", d), exist_ok=True)
+    ctx = {"wt": wt, "kind": kind, "key": m["checkpoint_key"],
+           "run_id": run_id, "env": env, "graph": graph,
+           "force_full": opts.get("force_full", False),
+           "partc_start": time.time()}
+    steps = plan(kind)
+    records, failed = {}, None
+
+    def finish(rec):
+        records[rec["module"]] = rec
+        m.setdefault("modules", {})[rec["module"]] = {
+            k: rec.get(k) for k in ("state", "seconds", "exit",
+                                    "cached_from", "computed_in",
+                                    "undeclared_reads")}
+        json.dump(m, open(os.path.join(wt, "manifest.json"), "w"),
+                  indent=1, sort_keys=True)
+
+    cores = int(env.get("VC_DEV_CORES", "1")) if kind == "dev" else 1
+    if kind == "dev":
+        # the journal door opens before any dev module (stage 0 is skipped)
+        subprocess.run([sys.executable, "-m", "backtest.campaign", "--only",
+                        "reset"], cwd=wt, check=True,
+                       env={**os.environ, **env})
+    if cores <= 1 or opts.get("sequential"):
+        for step in steps:
+            rec = run_step(step, ctx)
+            finish(rec)
+            if rec["state"] != "DONE":
+                failed = step
+                break
+    else:
+        deps = ag.dependencies(steps, graph)
+        pending, running, done_set = list(steps), {}, set()
+        with ThreadPoolExecutor(max_workers=cores) as ex:
+            while (pending or running) and not failed:
+                for s in [s for s in pending if deps[s] <= done_set]:
+                    if len(running) >= cores:
+                        break
+                    running[ex.submit(run_step, s, ctx)] = s
+                    pending.remove(s)
+                if not running:
+                    failed = pending[0]
+                    break
+                fin, _ = wait(list(running), return_when=FIRST_COMPLETED)
+                for f in fin:
+                    s = running.pop(f)
+                    rec = f.result()
+                    finish(rec)
+                    if rec["state"] != "DONE":
+                        failed = failed or s
+                    else:
+                        done_set.add(s)
+    if kind == "dev" and not failed:
+        r = subprocess.run([sys.executable, "-m", "backtest.campaign",
+                            "--only", "close-dev"], cwd=wt,
+                           env={**os.environ, **env}, capture_output=True,
+                           text=True)
+        open(os.path.join(wt, "_run", "log", "close-dev.log"),
+             "w").write(r.stdout + r.stderr)
+        if r.returncode:
+            failed = "campaign.close-dev"
+    if failed:
+        mark_failed(run_id, kind, f"module {failed} did not exit 0",
+                    module=failed)
+        return 1
+    # ---- pins ----
+    pins = {}
+    und = {s: r["undeclared_reads"] for s, r in records.items()
+           if r.get("undeclared_reads")}
+    pins["graph_check"] = {"pass": not und, "undeclared_reads": und}
+    # plan rule 2(iv): no module reads a CAMPAIGN ARTIFACT (a path some
+    # module of the graph declares as an output) that this run did not
+    # itself write, or restore from a matching checkpoint, before the
+    # read. A file no campaign module writes is a static record.
+    produced = [p for e in (graph.get("modules") or {}).values()
+                for p in (e.get("outputs") or [])]
+    static = list(graph.get("static_records") or [])
+    so_far, foreign = set(), {}
+    for s in steps:
+        r = records.get(s) or {}
+        own = set(r.get("writes") or {})
+        f = sorted(x for x in (r.get("reads") or [])
+                   if x not in so_far and x not in own
+                   and ag.matches(x, produced)
+                   and not ag.matches(x, static))
+        if f:
+            foreign[s] = f
+        so_far |= own
+    pins["no_foreign_reads"] = {"pass": not foreign, "foreign_reads": foreign}
+    moved = _git("status", "--porcelain", "--", "clean_finsa", "data",
+                 "config.yaml", "lockbox.json", "definitions", cwd=wt)
+    pins["tape_cutoff"] = {"pass": not moved and tape_cutoff(wt)
+                           == m["tape_cutoff"], "moved": moved}
+    if kind == "production":
+        from engine import dev_slice
+        bad = dev_slice.dev_files(os.path.join(wt, "reports"))
+        pins["no_dev_files"] = {"pass": not bad, "files": bad[:5]}
+    m["pins"] = pins
+    written = set()
+    for r in records.values():
+        written |= set(r.get("writes") or {})
+    m["artifacts_written"] = len(written)
+    hard = [k for k, v in pins.items() if not v["pass"]]
+    if opts.get("seed_graph"):
+        hard = [k for k in hard if k != "graph_check"]
+    if hard:
+        json.dump(m, open(os.path.join(wt, "manifest.json"), "w"),
+                  indent=1, sort_keys=True)
+        mark_failed(run_id, kind, f"pin(s) failed: {hard}", module=None)
+        return 1
+    if kind == "dev":
+        from engine import dev_slice
+        forms = {}
+        for rel in sorted(written):
+            p = os.path.join(wt, rel)
+            if os.path.isfile(p):
+                keep = os.path.join(wt, "_run", "ckpt", rel)
+                os.makedirs(os.path.dirname(keep), exist_ok=True)
+                shutil.copy2(p, keep)          # pristine, for checkpoints
+                forms[rel] = dev_slice.stamp_file(p)
+        m["dev_grade_stamped"] = len(forms)
+        m["grade"] = dev_slice.GRADE
+    stamp_artifacts(wt, m, written)
+    m.update(state="COMPLETE", ended=_now())
+    if kind == "production":
+        promote(run_id)
+        m["state"] = "PROMOTED"
+        m["promoted_at"] = _now()
+    json.dump(m, open(os.path.join(wt, "manifest.json"), "w"), indent=1,
+              sort_keys=True)
+    index_append({"run_id": run_id, "kind": kind, "state": m["state"],
+                  "ended": m["ended"]})
+    return 0
+
+
+def prepare(kind, opts):
+    """Create the run: tree, worktree, manifest. Returns the run id."""
+    tree, commit, dirty = tree_state()
+    if kind == "production" and dirty:
+        raise SystemExit(
+            "DIRTY TREE REFUSED: a production campaign runs a committed "
+            "tree only. Commit (or stash) first:\n"
+            + _git("status", "--porcelain")[:600])
+    run_id = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime()) + "-" + tree[:7]
+    wt = run_dir(run_id, kind)
+    os.makedirs(os.path.dirname(wt), exist_ok=True)
+    _git("worktree", "add", "--detach", wt, commit)
+    blobs = ls_tree(tree)
+    env_lock = environment_lock()
+    mode = kind
+    if kind == "dev":
+        import yaml
+        mode = "dev:" + json.dumps(
+            yaml.safe_load(open(os.path.join(wt, "config.yaml")))
+            ["dev_slice"], sort_keys=True)
+    inputs = inputs_of(blobs)
+    manifest = {
+        "run_id": run_id, "kind": kind, "state": "RUNNING",
+        "started": _now(), "tree_hash": tree, "commit": commit,
+        "tree_state": "UNCOMMITTED" if dirty else "committed",
+        "inputs": inputs, "manifest_hash": _sha(json.dumps(inputs)),
+        "source_tree_hash": source_tree_hash(blobs),
+        "environment_lock": env_lock,
+        "checkpoint_key": checkpoint_key(blobs, env_lock, mode),
+        "tape_cutoff": tape_cutoff(wt),
+        "force_full": bool(opts.get("force_full")),
+        "queued_request": opts.get("queued_request"),
+        "skipped": DEV_SKIP if kind == "dev" else {},
+    }
+    json.dump(manifest, open(os.path.join(wt, "manifest.json"), "w"),
+              indent=1, sort_keys=True)
+    return run_id, manifest
+
+
+def supervise(run_id, kind, opts):
+    """The detached parent: runs the worker, and if the worker dies for
+    any reason (kill -9 included) leaves FAILED and promotes nothing."""
+    args = [sys.executable, "-m", "backtest.run", "_work", run_id, kind,
+            json.dumps(opts)]
+    p = subprocess.Popen(args, cwd=ROOT, start_new_session=True)
+    index_append({"run_id": run_id, "kind": kind, "state": "RUNNING",
+                  "pid": p.pid, "supervisor": os.getpid()})
+
+    def _term(signum, frame):
+        try:
+            os.killpg(p.pid, signal.SIGTERM)
+        except OSError:
+            pass
+    signal.signal(signal.SIGTERM, _term)
+    rc = p.wait()
+    st = index_latest().get(run_id, {}).get("state")
+    if rc != 0 and st not in ("FAILED",):
+        try:
+            os.killpg(p.pid, signal.SIGTERM)      # orphaned module process
+        except OSError:
+            pass
+        mark_failed(run_id, kind, f"worker ended with status {rc} "
+                    "(killed)", module=None)
+    if kind == "production":
+        try:
+            mine = json.load(open(LOCK)).get("run_id") == run_id
+        except (OSError, ValueError):
+            mine = False
+        if mine:
+            os.remove(LOCK)
+        if os.path.exists(QUEUE):
+            req = json.load(open(QUEUE))
+            os.remove(QUEUE)
+            # the queued request runs the tree AS IT IS NOW
+            launch("production", {**req.get("opts", {}),
+                                  "queued_request": req})
+    return rc
+
+
+def launch(kind, opts, wait_for=False):
+    run_id, manifest = prepare(kind, opts)
+    index_append({"run_id": run_id, "kind": kind, "state": "RUNNING",
+                  "started": manifest["started"],
+                  "tree_hash": manifest["tree_hash"],
+                  "tree_state": manifest["tree_state"],
+                  "key": manifest["checkpoint_key"], "pid": os.getpid()})
+    log = open(os.path.join(run_dir(run_id, kind), "run.log"), "w")
+    p = subprocess.Popen([sys.executable, "-m", "backtest.run", "_supervise",
+                          run_id, kind, json.dumps(opts)], cwd=ROOT,
+                         stdout=log, stderr=subprocess.STDOUT,
+                         start_new_session=True)
+    index_append({"run_id": run_id, "kind": kind, "state": "RUNNING",
+                  "pid": p.pid})
+    if kind == "production":
+        json.dump({"pid": p.pid, "run_id": run_id, "at": _now()},
+                  open(LOCK, "w"))
+    print(f"run {run_id} ({kind}, tree {manifest['tree_hash'][:9]} "
+          f"{manifest['tree_state']}) started, pid {p.pid} — "
+          f"{os.path.relpath(run_dir(run_id, kind), ROOT)}/")
+    if wait_for:
+        p.wait()
+        st = index_latest()[run_id]["state"]
+        print(f"run {run_id}: {st}")
+        return run_id, st
+    return run_id, "RUNNING"
+
+
+# ---- commands ---------------------------------------------------------------
+
+def cmd_start(a):
+    reconcile()
+    opts = {"force_full": a.force_full}
+    tree, commit, dirty = tree_state()
+    if dirty:
+        raise SystemExit(
+            "DIRTY TREE REFUSED: a production campaign runs a committed "
+            "tree only. Commit (or stash) first:\n"
+            + _git("status", "--porcelain")[:600])
+    held = lock_holder()
+    if held:
+        if os.path.exists(QUEUE):
+            raise SystemExit(f"LOCKED by run {held['run_id']} and the queue "
+                             "already holds one request: refused")
+        json.dump({"requested_at": _now(), "opts": opts}, open(QUEUE, "w"))
+        print(f"LOCKED by run {held['run_id']}: request QUEUED (one deep); "
+              "it will run the tree as it is when it starts")
+        return
+    launch("production", opts, wait_for=a.wait)
+
+
+def cmd_dev(a):
+    reconcile()
+    launch("dev", {"force_full": a.force_full, "sequential": a.sequential,
+                   "seed_graph": a.seed_graph}, wait_for=a.wait)
+
+
+def cmd_status(a):
+    reconcile()
+    cur = os.readlink(CURRENT) if os.path.islink(CURRENT) else None
+    print(f"reports/current -> {cur}")
+    h = lock_holder()
+    print(f"production lock: {h['run_id'] if h else 'free'}; queue: "
+          f"{'one request pending' if os.path.exists(QUEUE) else 'empty'}")
+    for rid, r in index_latest().items():
+        extra = ""
+        if r.get("emission"):
+            extra += f"  emission {r['emission']}"
+        if r.get("failing_module"):
+            extra += f"  failing module {r['failing_module']}"
+        print(f"  {rid}  {r.get('kind', '?'):<10} {r.get('state', '?'):<9} "
+              f"tree {str(r.get('tree_hash'))[:9]} "
+              f"{r.get('tree_state', '')}{extra}")
+
+
+def artifacts_of(rid):
+    rd = run_dir(rid)
+    st = json.load(open(os.path.join(rd, "reports", "RUN_STAMP.json")))
+    out = {}
+    for rel in st["artifacts"]:
+        p = os.path.join(rd, rel)
+        if rel.endswith(".md"):
+            out[rel] = _sha(strip_stamp(open(p).read()))
+        else:
+            out[rel] = sha_file(p)
+    return out
+
+
+def parity(a_id, b_id, ignore=()):
+    """Artifact parity of two runs: same files, same content (the run
+    stamp line aside). Returns the list of differences."""
+    A, B = artifacts_of(a_id), artifacts_of(b_id)
+    diffs = []
+    for rel in sorted(set(A) | set(B)):
+        if any(rel.startswith(i) for i in ignore):
+            continue
+        if rel not in A or rel not in B:
+            diffs.append((rel, "only in " + (a_id if rel in A else b_id)))
+        elif A[rel] != B[rel]:
+            diffs.append((rel, "content differs"))
+    return diffs, len(set(A) | set(B))
+
+
+def cmd_parity(a):
+    diffs, n = parity(a.run_a, a.run_b)
+    for rel, why in diffs:
+        print(f"  DIFF {rel}: {why}")
+    print(f"parity {a.run_a} vs {a.run_b}: {n} artifacts, "
+          f"{len(diffs)} differ — {'FAIL' if diffs else 'PASS'}")
+    sys.exit(1 if diffs else 0)
+
+
+def cmd_adopt(a):
+    """Copy a PROMOTED run's artifacts into this tree's reports/ (and its
+    manifest to reports/run_manifests/) so they can be committed."""
+    r = index_latest().get(a.run_id, {})
+    if r.get("state") != "PROMOTED":
+        raise SystemExit(f"run {a.run_id} is {r.get('state')}, not PROMOTED: "
+                         "nothing is adopted from it")
+    rd = run_dir(a.run_id)
+    st = json.load(open(os.path.join(rd, "reports", "RUN_STAMP.json")))
+    n = 0
+    for rel in list(st["artifacts"]) + ["reports/RUN_STAMP.json"]:
+        src, dst = os.path.join(rd, rel), os.path.join(ROOT, rel)
+        if os.path.isfile(src):
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copy2(src, dst)
+            n += 1
+    md = os.path.join(ROOT, "reports", "run_manifests")
+    os.makedirs(md, exist_ok=True)
+    shutil.copy2(os.path.join(rd, "manifest.json"),
+                 os.path.join(md, a.run_id + ".json"))
+    print(f"adopted {n} artifacts from run {a.run_id}; manifest -> "
+          f"reports/run_manifests/{a.run_id}.json")
+
+
+def cmd_prune(a):
+    reconcile()
+    cur = os.readlink(CURRENT) if os.path.islink(CURRENT) else ""
+    runs = list(index_latest().items())
+    keep = {rid for rid, r in runs[-a.keep:]}
+    for rid, r in runs:
+        rd = run_dir(rid, r.get("kind"))
+        if rid in keep or rid in cur or r.get("state") == "RUNNING" \
+                or not os.path.isdir(rd):
+            continue
+        _git("worktree", "remove", "--force", rd, check=False)
+        print(f"pruned {rid}")
+    _git("worktree", "prune", check=False)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("start")
+    p.add_argument("--force-full", action="store_true")
+    p.add_argument("--wait", action="store_true")
+    p.set_defaults(f=cmd_start)
+    p = sub.add_parser("dev")
+    p.add_argument("--force-full", action="store_true")
+    p.add_argument("--sequential", action="store_true")
+    p.add_argument("--seed-graph", action="store_true",
+                   help="do not fail the run on an undeclared read "
+                        "(used once, to write the graph's first entries)")
+    p.add_argument("--wait", action="store_true")
+    p.set_defaults(f=cmd_dev)
+    sub.add_parser("status").set_defaults(f=cmd_status)
+    p = sub.add_parser("parity")
+    p.add_argument("run_a")
+    p.add_argument("run_b")
+    p.set_defaults(f=cmd_parity)
+    p = sub.add_parser("adopt")
+    p.add_argument("run_id")
+    p.set_defaults(f=cmd_adopt)
+    p = sub.add_parser("prune")
+    p.add_argument("--keep", type=int, default=3)
+    p.set_defaults(f=cmd_prune)
+    for internal in ("_supervise", "_work"):
+        p = sub.add_parser(internal)
+        p.add_argument("run_id")
+        p.add_argument("kind")
+        p.add_argument("opts")
+    a = ap.parse_args(argv)
+    if a.cmd == "_supervise":
+        sys.exit(supervise(a.run_id, a.kind, json.loads(a.opts)))
+    if a.cmd == "_work":
+        sys.exit(work(a.run_id, a.kind, json.loads(a.opts)))
+    a.f(a)
+
+
+if __name__ == "__main__":
+    main()

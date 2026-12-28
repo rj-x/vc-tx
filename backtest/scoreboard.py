@@ -42,6 +42,7 @@ NO POOLING across instruments — cross-instrument aggregation is a future
 registration.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -1208,8 +1209,8 @@ def _emit_reading_guide():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="+",
-                    default=["uk100fut", "ger40fut", "nas100fut",
-                             "us30fut"],
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut",
+                             "us30fut"]),
                     help="instruments to run, canonical first (register 40 "
                          "amendment: per-instrument sections, no pooling; "
                          "register 91 pin caught the default silently "

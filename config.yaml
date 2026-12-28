@@ -150,3 +150,17 @@ instruments:
     tick_size: 0.1
     point_value: 10.0
     auction_exclusion_min: 10
+
+# Programme Plan B-0.ii (register 158; operator, 2026-12-25): the DEV
+# SLICE. A dev run (`python -m backtest.run dev`) is a small campaign for
+# fast iteration and is never evidence: outputs go under runs/dev/<id>/,
+# every file carries "grade: DEV", and the register, INSIGHTS, the status
+# step and the dashboard refuse such files.
+dev_slice:
+  scored_from: "2026-09-01"      # the spent September sealed fortnight
+  scored_to: "2026-09-14"
+  tape_from: "2026-07-13"        # warm-up complete before the scored span
+  leg: us30fut
+  book_seeds: 5                  # first five B-RANDOM seeds, registered order
+  null_seeds: 10                 # first ten null seeds, registered order
+  # dev_cores = half of os.cpu_count(), computed at run time

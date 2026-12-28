@@ -1,7 +1,7 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 158 (freshness-checked by the weekly
+table.** Register-current-through: 159 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
@@ -131,6 +131,12 @@ CHECK (an operator-side verification).
 | Feed resilience (the NEXT order) | QUEUED 2026-12-23 by operator order, NOT STARTED (register 156): (i) response-shape pins on the finsa endpoint, failing the sync on any change; (ii) a second adapter behind the same collector port for the platform API — session token supplied by the operator outside the repo, hard failure on expiry, no scripted login; (iii) daily reconciliation of both routes on the trailing week, divergence or failure = alarm; (iv) route switch by config, finsa primary. Then tick-capture Phase 0 from the operator's live-chart HAR per docs/tickd_requirements_spec.md (that file is NOT in the repository yet), with browser-extension capture named as a candidate live adapter — SUPERSEDED IN PART 2026-12-27 (register 158): item (i), the response-shape pins, is BUILT as Programme Plan D0.3; items (ii)–(iv) are the plan's D4 and tick-capture Phase 0 is its D5, both NOT STARTED |
 | feed pins (Programme Plan D0.1, D0.3) | BUILT 2026-12-27 (register 158): scripts/feed_pins.py inside collect.py sync. Shape pins — payload keys, 6 fields per row, timestamp and numeric parse, page size 5,000 — halt the sync with exit 2, nothing merged (tests/test_feed_pins.py, ten malformed fixtures). Completeness pin — 1M rows per slug × native cash session × side against expected minutes, printed on every sync; a shortfall with no recorded cause in data/_completeness_causes.json exits 1. State: the 2026-12-27 back-fill added no row; every shortfall in the store is recorded per day (DATA.md, Feed pins) |
 | December 2026 roll (Programme Plan D0.2) | FOUND 2026-12-27, NOT MASKED: all four rolling futures hopped to the March contract on 2026-12-16 (uk100fut and ger40fut at 21:30Z, nas100fut and us30fut at 23:00Z; steps +21.0 / +204.2 / +262.8 / +371.3 points). Detector scripts/roll_detect.py (constants PROVISIONAL; uk100fut not detectable by basis, settled by the outright). The journal holds 128 trades open across the hop, +12,624.1 points of step in their P&L. An A4 finding by the plan's rule — the roll mask at load (D2) goes on the A8 fix list; nothing is fixed or re-emitted. Evidence: DATA.md, The December 2026 roll |
+| detached campaign runs (Programme Plan B-0.i) | BUILT 2026-12-28 (register 159): backtest/run.py — a run is a git worktree under runs/<id>/; manifest of every input; production refuses a dirty tree; clean exit = modules exit 0 and pins pass; promotion by renaming the reports/current symlink; FAILED marker and MISSED on failure; pid-file lock; one-deep queue. `python -m backtest.run start` · `status` · `adopt <id>` |
+| dev slice (Programme Plan B-0.ii) | BUILT 2026-12-28 (register 159): config.dev_slice + engine/dev_slice.py — us30fut, tape from 2026-07-13, scored 2026-09-01 to 09-14, 5 B-RANDOM seeds, 10 null seeds, half the cores; outputs under runs/dev/<id>/ with `grade: DEV` on every file; INSIGHTS, the dashboard, the status step and the register test refuse DEV files. `python -m backtest.run dev` |
+| checkpoints (Programme Plan B-0.iii) | BUILT 2026-12-28 (register 159): per-module completion markers keyed on hash(inputs, config, source tree, environment lock); any source change invalidates every checkpoint; `--force-full` ignores them; `python -m backtest.run parity A B` compares two runs. Graph-coarsened keys are a later item |
+| artifact graph + fixture pack (Programme Plan A0) | BUILT 2026-12-28 (register 159): docs/ARTIFACT_GRAPH.yaml (module → inputs → outputs → register entries) checked on every run from file-open traces; rule 2(iv) foreign-read pin; tests/fixtures/A0/ (604 forward stop trades with their stop bars; one B-RANDOM book; one leg-week row export; the conditioning-matrix row file) |
+| ideas file + status step (Programme Plan C.1) | BUILT 2026-12-28 (register 159): status/ideas.yaml, one record per idea, hand-seeded once; backtest/status_step.py fails the campaign when an idea has no record. The status page (C.2–C.4) is NOT STARTED |
+| last-hour cut (Order 01 item 6) | BUILT 2026-12-28, read-only, NOT REGISTERED: reports/sitting/last_hour_cut.md — final 60 minutes of the native cash session against the rest, per journal arm × leg. The R1 day-type split waits for R1 |
 | tick capture | BACKLOGGED 2026-12-23 (register 157: was BLOCKED-PENDING-CONSENT; Trade Nation's consent is recorded under docs/consent/ — VERBAL, by telephone, 2026-12-20; no written copy exists: corrected 2026-12-27, register 158). The consent gate is gone; the build gate stands — Phase 0 follows the Feed resilience order. Hurst and 3b lead-lag stay PARKED on that build (EXPLORATION_PROGRAM §10b) |
 | item 22 session-JSONL | parked-until-operator-restart-window (register 126/127: plain awaiting-build reworded — the behind-the-organ-start framing was stale; a live-loop restart is operator-supervised) |
 | scoreboard live attachment + calendar/suspension fixes | DEPLOYED 2026-08-19 12:38Z restart (attachment itself rides item 22's restart) |
@@ -183,34 +189,48 @@ Unordered findings from Order 01 on. Each is recorded here and in its landing re
 | 2026-12-27 | The clean store moved on 2026-12-26 (operator's sync, commit 5dba0a0: 1M tape through 2026-12-24) while every report under reports/ is still the campaign of 2026-12-24 on tape through 2026-12-18. Nothing was re-emitted | recorded; the next campaign reads the new tape |
 | 2026-12-27 | docs/PROGRAMME_PLAN.md's header reads v0.4 (2026-12-25) with Appendices 1–2; Order 01 and register 158 call it v0.5 | the operator's or reviewer's to change |
 | 2026-12-27 | The plan's operator calendar and D1 ask for the provider's verbatim consent text in docs/consent/; the operator's order of the same day says the consent was verbal and no written copy exists | needs a plan appendix; D5's gate cannot be met as written |
+| 2026-12-28 | docs/EXPLORATION_PROGRAM.md v2.8, as placed, still reads "tick capture (Trade Nation consent pending)" on the Hurst route (§10b); register 157 removed that gate on 2026-12-24 and v2.8 replaced the file that carried the edit | the operator's or reviewer's to restore; the register stands |
+| 2026-12-28 | backtest/vol_floor.py reads nas100fut on a us30fut dev run: its Q-BEVOL legs are written in the module, not taken from the leg list | recorded; dev-slice output only |
+| 2026-12-28 | Three dev-slice limits: module 0 and forward_migration are home-leg (uk100fut) by construction and are skipped on a dev run; the report, dashboard and parameter registry are not produced; the scored span is enforced through the sealed mask, so a reader that ignores that mask would score the whole tape (none was seen to: the dev journal opens 2026-09-01 to 09-14 only) | recorded |
+| 2026-12-28 | The register's main series has no entry 71 (70 is followed by 72) | recorded; nothing cites 71 |
+| 2026-12-28 | Next gates and holders on the 146 backlog-derived records of status/ideas.yaml were read off the backlog's status text, and nine group assignments were judgement calls (marked `group_ambiguous`) | for the operator and reviewer to correct in the file |
 
-## Exploration Program (docs/EXPLORATION_PROGRAM.md v2.7, filed 2026-11-28 — register 150; tags are its §11 closure table, verbatim)
+## Exploration Program (docs/EXPLORATION_PROGRAM.md v2.8, filed 2026-12-27 — registers 150, 159; tags are its §11 closure table)
 
-**Wave 1 is HELD pending the Regime Program's R2 finding; Wave 0 may
-proceed; nothing in Wave 1 builds until a sitting lifts the hold.**
+**Wave 1 is HELD pending R3 (plan F1)** — an ex-ante regime reader
+clearing on ≥ 3 legs, day-matched — or until a sitting decouples it
+(restated 2026-12-27, Programme Plan E2; was "pending R2"). Wave 0 may
+proceed. The docket's "earliest first emission" dates are struck:
+sequencing is the Programme Plan's.
 
-| idea | status |
-|---|---|
-| §12 verifications · thin-tape probe · NY fix · roll/contract audit · backlog + DATA.md refresh · SCREEN enforcement | BACKLOGGED → Wave 0 |
-| Sitting rulings (clause-3; R-OP2; H15 params) | BACKLOGGED → Wave 0 (gates §1.5 mints, §6) — clause 3 and R-OP2 ruled 2026-12-21 (register 152); H15 params still owed |
-| Day-matched joint permutation for ≥ 3-of-4 (register proposal) | BACKLOGGED → Wave 0 |
-| Organ #7 clock unit + ORGAN SCREEN | BACKLOGGED → Wave 1 (after Wave 0) — HELD |
-| 4a round numbers · 4b prior-day levels · 5c CLV-split | BACKLOGGED → Wave 1 (after audit; 4a after pins) — HELD |
-| S1-H15 sweep configuration (§6.1) | BACKLOGGED → Wave 1 (after 4a/4b; after H15 param ratification) — HELD |
-| Customers (a)–(e) | NAMED (not minted) |
-| Rolling / swing units | BACKLOGGED → Wave 2 (gate: minted customer names the unit) |
-| 3a non-confirmation · 5a variance ratio | BACKLOGGED → Wave 2 |
-| 2c information-driven units | BACKLOGGED → Wave 3 (gate: a minted customer names the unit type; forward-only; clock 2027-06-01) |
-| §6.2 motif discovery | BACKLOGGED → Wave 4 |
-| 3b lead-lag | PARKED (feed-skew bound → §10b route) |
-| 2d auction units | PARKED (developing-VA definition → Wave 2 definition task) |
-| Hurst | PARKED (`HURST_MIN_OBS` → tick capture or multi-session variant, Wave 3) |
-| EMT reference-mean ladder | PARKED ((e) must mint and emit once → stratum in the following order) |
-| Folk candle vocabulary as a customer | PARKED (no mechanism sentence → operator sentence) |
-| 2e volume-time | DEFERRED (neutral N → Wave 2 derivation study) |
-| 5b multi-scale coherence | DEFERRED (5M/1H unit types → Wave 2 order) |
-| 4c-calendar | DEFERRED (`EVENT_DAYS_MIN`; file built Wave 1, census ≈ mid-2027) |
-| DROPPED items (duplicates and rule conflicts) | DROPPED — listed in the program's §11; not re-listed here |
+The docket tag is the v2.8 label. Rows resolve under the old label too:
+`4c-audit` = 4c, `4c-calendar` = 4e.
+
+| docket tag | alias (v2.7) | idea | status |
+|---|---|---|---|
+| §12 | — | §12 verifications · thin-tape probe · NY fix · backlog + DATA.md refresh · SCREEN enforcement | BACKLOGGED → Wave 0 (Programme Plan D1) |
+| 4c | 4c-audit | Roll / contract / session audit + per-leg table | BACKLOGGED → Wave 0 (Programme Plan D2). The December 2026 roll is dated (D0.2, DATA.md); the mask is on the A8 fix list |
+| — | — | Sitting rulings (clause-3; R-OP2; H15 params) | BACKLOGGED → Wave 0 (gates §1.5 mints, §6) — clause 3 and R-OP2 ruled 2026-12-21 (register 152); H15 params still owed |
+| — | — | Day-matched joint permutation for ≥ 3-of-4 (register proposal) | BACKLOGGED → Wave 0 (§12.9; filed into A8) |
+| organ #7 | — | Organ #7 clock unit + ORGAN SCREEN | BACKLOGGED → Wave 1 (after Wave 0) — HELD pending R3 (plan F1) |
+| 4a · 4b · 5c | — | 4a round numbers · 4b prior-day levels · 5c CLV-split | BACKLOGGED → Wave 1 (after audit; 4a after pins) — HELD pending R3 (plan F1) |
+| 4d | — | Volume nodes (v2.8) | BACKLOGGED → Wave 1 (after 4a/4b) — HELD pending R3 (plan F1). OWN GATE: §12.13 volume provenance (operator lookup against exchange statistics) |
+| approach unit | — | Approach unit and customer (f) effort-on-approach (v2.8) | BACKLOGGED → Wave 1 — gate: customer (f) minted. OWN GATE: §12.13 volume provenance |
+| S1-H15 | — | S1-H15 sweep configuration (§6.1) | BACKLOGGED → Wave 1 (after 4a/4b) — HELD pending R3 (plan F1). OWN GATE: H15 parameter ratification (operator) |
+| customers | — | Customers (a)–(f) | NAMED (not minted); (f) added v2.8, gated on §12.13 |
+| 2a · 2b | — | Rolling / swing units | BACKLOGGED → Wave 2 (gate: minted customer names the unit) |
+| 3a · 5a | — | 3a non-confirmation · 5a variance ratio | BACKLOGGED → Wave 2 |
+| 2c | — | 2c information-driven units | BACKLOGGED → Wave 3 (gate: a minted customer names the unit type; forward-only; clock 2027-06-01) |
+| §6.2 | — | Motif discovery | BACKLOGGED → Wave 4 |
+| 3b | — | 3b lead-lag | PARKED (feed-skew bound → §10b route) |
+| 2d | — | 2d auction units | PARKED (developing-VA definition → Wave 2 definition task) |
+| Hurst | — | Hurst | PARKED (`HURST_MIN_OBS` → tick capture or multi-session variant, Wave 3) |
+| EMT ladder | — | EMT reference-mean ladder | PARKED ((e) must mint and emit once → stratum in the following order) |
+| folk candles | — | Folk candle vocabulary as a customer | PARKED (no mechanism sentence → operator sentence) |
+| 2e | — | 2e volume-time | DEFERRED (neutral N → Wave 2 derivation study) |
+| 5b | — | 5b multi-scale coherence | DEFERRED (5M/1H unit types → Wave 2 order) |
+| 4e | 4c-calendar | Flow calendar | DEFERRED (`EVENT_DAYS_MIN`; file built Wave 1, census ≈ mid-2027) |
+| — | — | DROPPED items (duplicates and rule conflicts) | DROPPED — listed in the program's §11; not re-listed here |
 
 ## Negative verdicts & expiries (register 74-C.3 — verdicts age with accrual; expiries implementer-proposed, operator-adjustable)
 

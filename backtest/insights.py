@@ -944,6 +944,9 @@ def write_ledger(art, head, path=LEDGER):
 
 
 def main():
+    # Programme Plan B-0.ii: dev-slice output never enters this page
+    from engine import dev_slice as _dev
+    _dev.refuse_dev_files(os.path.join(ROOT, "reports"), "INSIGHTS")
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=dt.date.today().isoformat(),
                     help="emission date (absolute; default today UTC-naive)")

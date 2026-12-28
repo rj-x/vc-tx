@@ -18,6 +18,7 @@ campaign: run by hand before a sitting
 (venv/bin/python -m backtest.sitting_package).
 """
 
+from engine import dev_slice as _ds
 import csv
 from backtest.journal_io import JOURNAL_FILES, record
 import json
@@ -28,7 +29,7 @@ import subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "reports", "sitting")
 SB = os.path.join(ROOT, "reports", "scoreboard")
-LEGS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+LEGS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 Q_BAR = 30                          # both questions' registered clock
 HN = "H" + str(8)                   # register-31 guard: no literal id
 SN = "S0-" + HN

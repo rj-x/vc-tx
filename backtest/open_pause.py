@@ -37,6 +37,7 @@ per 74-B (stratum gap vs day-permutation null; counterfactual delta vs
 member band).
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -61,7 +62,7 @@ from backtest.zone_census import atr_series, session_ordinals
 OUT = os.path.join(ROOT, "reports", "scoreboard")
 TRADES_CSV = os.path.join(ROOT, "reports", "trades.csv")
 
-INSTRUMENTS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 OPEN_W_MIN = 30          # the event-clock open±30 tag, reused
 TRAIL_SESSIONS = 20      # the register-130 window, reused
 STRATA = ("<80", "80-95", ">=95")

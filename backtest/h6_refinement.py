@@ -32,6 +32,7 @@ examines whatever registers.
     (tests/test_h6_refinement.py); weekly under Part C.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -58,9 +59,9 @@ CAND_MIN_LEGS = 3            # order-stated: >= 3 of 4 instruments
 CAP_KS = (3, 5, 8)           # order-stated time-cap grid
 REACH_ATR = 0.5              # the scalp target (register 94)
 NULL_SHUFFLES = 100
-NULL_SEEDS = tuple(range(NULL_SHUFFLES))
+NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
 ENRICH_CUTS = ("session", "quadrant", "mtf")
-INSTRUMENTS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 
 
 def load_rows():

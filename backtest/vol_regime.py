@@ -37,6 +37,7 @@ reaction. Nothing registers from this page. Twin-run pinned
 (tests/test_vol_regime.py). Weekly under Part C before the WATCH page.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -58,7 +59,7 @@ from backtest.zone_census import atr_series, session_ordinals
 OUT = os.path.join(ROOT, "reports", "scoreboard")
 TRADES_CSV = os.path.join(ROOT, "reports", "trades.csv")
 
-INSTRUMENTS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 SCALP_ARMS = ("R-SCALP-H" + str(6), "R-SCALP-H" + str(6) + "-REF")
 TRAIL_SESSIONS = 20      # the order's trailing window (native sessions)
 VOL_BUCKETS = (50, 80, 95)   # the order's bucket edges: <50/50-80/80-95/>=95

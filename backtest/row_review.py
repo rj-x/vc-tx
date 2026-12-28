@@ -45,6 +45,7 @@ IMPLEMENTER READINGS, fixed here before any table was read:
   share of gross winning points, flagged above TAIL_CARRY_SHARE.
 - MEMBER BANDS (7c). Quoted from the read package, not recomputed.
 """
+from engine import dev_slice as _ds
 import csv
 import os
 import re
@@ -62,7 +63,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "reports", "sitting")
 TRADES_CSV = os.path.join(ROOT, "reports", "trades.csv")
 PACKAGE = os.path.join(ROOT, "reports", "sealed", "sealed_read_2026_12.md")
-LEGS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+LEGS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 OP2 = "R-OP2"
 TOP = ">=95"
 TAPES = (("December slice", "2026-12-01", "2026-12-15"),

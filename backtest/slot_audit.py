@@ -15,6 +15,7 @@ only through the `legacy_slots()` context below.
     venv/bin/python -m backtest.slot_audit
 """
 
+from engine import dev_slice as _ds
 import contextlib
 import csv
 import json
@@ -32,7 +33,7 @@ import backtest.per_market_watch as pmw
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "reports", "archive")    # a one-shot audit (register 75 rule)
 ENRICHED = os.path.join(ROOT, "reports", "trades_enriched.csv")
-LEGS = ("uk100fut", "ger40fut", "nas100fut", "us30fut")
+LEGS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 # the tape each audited verdict read (inclusive UTC date of open_ts)
 TAPE_130_133 = "2026-08-31"     # registers 130/133 first reads; 135 re-read
 TAPE_138 = "2026-09-18"         # the WATCH cells are cumulative: the

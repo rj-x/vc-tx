@@ -40,6 +40,7 @@ aggregate; sealed untouched; twin-run pinned
 net delta vs the member band (floor pattern); counts descriptive.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -196,7 +197,7 @@ def run():
     pctls = {}
     forensic = worst_forensic_rows(pctls)
     floors = {}
-    for instr in ("uk100fut", "ger40fut", "nas100fut", "us30fut"):
+    for instr in _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut")):
         print(f"# vol_pause floors: {instr} ...", file=sys.stderr)
         floors[instr] = scalp_floor_bands(instr)
     return {"pause_x": list(PAUSE_X),

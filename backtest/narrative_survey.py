@@ -56,6 +56,7 @@ If the field glows only at null-expected rates at current data depth,
 that reading stresses the doctrine itself (register 69 clause 3).
 """
 
+from engine import dev_slice as _ds
 import argparse
 import json
 import os
@@ -84,7 +85,7 @@ SEQUEL_WINDOWS = (5, 15)                  # bars (register 71 pilot)
 CLASSES = ("absorption", "opposing", "effortless-same", "trend-flip",
            "map-arrival", "none")
 NULL_SHUFFLES = 100                       # clause 3; pinned
-NULL_SEEDS = tuple(range(NULL_SHUFFLES))  # pinned seed set
+NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))  # pinned seed set
 FOCAL = ("S0-H1", "absorption")           # clause 4
 # consistency statistic (register 73 amendment — the doctrine's actual
 # prediction shape): a PAIR (anchor x sequel) qualifies when >=3 of its
@@ -481,7 +482,7 @@ def _emit(results, head):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="*",
-                    default=["uk100fut", "ger40fut", "nas100fut", "us30fut"])
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut", "us30fut"]))
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,

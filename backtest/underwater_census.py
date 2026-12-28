@@ -62,6 +62,7 @@ per 74-B in each section. Weekly under Part C after first emission.
 Nothing here changes any live recipe, label, or signal.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -103,8 +104,8 @@ MIN_CELL_N = 25              # measurability convention
 REF_K = 3                    # declared reference bar for the nulls
 SPLIT_MIN_PP = 10.0          # qualifying gap (register 84 convention)
 NULL_SHUFFLES = 100
-NULL_SEEDS = tuple(range(NULL_SHUFFLES))
-THESIS_SEEDS = tuple(range(60, 80))    # 20 members (B-RANDOM lineage)
+NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
+THESIS_SEEDS = _ds.book_seeds(tuple(range(60, 80)))    # 20 members (B-RANDOM lineage)
 BASE_VARIANT = "R-NOTRAIL"   # the unmanaged full-hold base (declared)
 
 # full-coverage family map — extends the registered cofire/trend
@@ -532,8 +533,8 @@ def label_nulls(base, loud, fams):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="*",
-                    default=["uk100fut", "ger40fut", "nas100fut",
-                             "us30fut"])
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut",
+                             "us30fut"]))
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,

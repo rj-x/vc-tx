@@ -45,6 +45,7 @@ a leading '#' header line with reconciled row counts (readers:
 pd.read_csv(..., comment='#')).
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import os
@@ -497,7 +498,7 @@ def emit(all_rows, all_grades):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="*",
-                    default=["uk100fut", "ger40fut", "nas100fut", "us30fut"])
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut", "us30fut"]))
     a = ap.parse_args()
     rows, grades, floor_sess = [], [], {}
     for instr in a.instr:

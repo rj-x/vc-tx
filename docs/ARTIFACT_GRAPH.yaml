@@ -1,0 +1,566 @@
+# docs/ARTIFACT_GRAPH.yaml — the campaign's dependency map (Programme Plan A0; register 158).
+#
+# Per campaign module, in campaign order: the files it READS (inputs), the files it WRITES (outputs) and the
+# register entries that read those outputs (entries whose text names the module or one of its output files).
+# THE CHECK (backtest/artifact_graph.py, run by backtest/run.py on every run): a module that opens a file not
+# declared here — as its input, its own output, or a common input — fails the run's graph pin, and a failed
+# pin means no promotion. A second pin uses the outputs declared here for plan rule 2(iv): no module may read
+# a campaign artifact that this run did not itself write (or restore from a matching checkpoint) first.
+#
+# HOW IT WAS WRITTEN: seeded on 2026-12-27 from the file-open traces of dev run 20261227T212303Z-21042e6
+# (us30fut, tape 2026-07-13 to 2026-09-14) and of full-tape passes of module 0, forward_migration, the status
+# step and the closing steps; leg names were generalised to `*`. It is hand-maintained from here: a new read
+# is DECLARED, in the same commit as the code that makes it.
+# Patterns: `*` matches within one path segment, `**` across segments. Source files (.py) are not artifacts.
+# `register` lists are a text match, not a judgement: an entry may cite a file without resting on it.
+schema: 1
+common_inputs:
+- config.yaml
+- lockbox.json
+- definitions/*.yaml
+- reports/lab/journal_reads.json
+static_records:
+- reports/archive/**
+- reports/lab/trial_log.jsonl
+modules:
+  campaign.stage0:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - data/macro_releases.csv
+    outputs:
+    - reports/backtest_v1/*_abl_no_confirmation_2r.json
+    - reports/backtest_v1/*_abl_no_gating_2r.json
+    - reports/backtest_v1/*_abl_no_location_2r.json
+    - reports/backtest_v1/*_annotated_trades.json
+    - reports/backtest_v1/*_basis_check.json
+    - reports/backtest_v1/*_event_study.json
+    - reports/backtest_v1/*_exec_label_study.json
+    - reports/backtest_v1/*_expansion_study.json
+    - reports/backtest_v1/*_extended_label_study.json
+    - reports/backtest_v1/*_full-system_2R_narrative.jsonl
+    - reports/backtest_v1/*_full_1r.json
+    - reports/backtest_v1/*_full_2r.json
+    - reports/backtest_v1/*_full_3r.json
+    - reports/backtest_v1/*_full_context_flip.json
+    - reports/backtest_v1/*_full_opposing.json
+    - reports/backtest_v1/*_ladder_label_studies.json
+    - reports/backtest_v1/*_macro_volume_check.json
+    - reports/backtest_v1/*_migration.json
+    - reports/backtest_v1/*_norefine_2r.json
+    - reports/backtest_v1/*_spread_by_bin.json
+    - reports/backtest_v1/*_spread_vs_stop.json
+    - reports/backtest_v1/*_strict_2r.json
+    - reports/backtest_v1/*_zerocost_2r.json
+    - reports/backtest_v1/summary.json
+    - reports/opportunity_ledger.csv
+    - reports/opportunity_ledger.md
+    register:
+    - 3
+  backtest.scoreboard:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - docs/hypothesis_register.md
+    outputs:
+    - reports/fires.csv
+    - reports/scoreboard/READING_GUIDE.md
+    - reports/scoreboard/hypothesis_performance.json
+    - reports/scoreboard/hypothesis_performance.md
+    register:
+    - 33
+    - 35
+    - 37
+    - 91
+    - 92
+    - 93
+    - 98
+    - 99
+    - 100
+    - 105
+    - 115
+    - 126
+    - 143
+  backtest.recipes:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/recipe_performance.json
+    - reports/scoreboard/recipe_performance.md
+    register:
+    - 41
+    - 132
+  backtest.signal_points:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/SIGNAL_POINTS.md
+    - reports/scoreboard/signal_points.json
+    register:
+    - 59
+    - 98
+  backtest.bar_persistence:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/bar_persistence.json
+    - reports/scoreboard/bar_persistence.md
+    - reports/scoreboard/bar_persistence_fires.csv
+    register:
+    - 63
+    - 91
+    - 92
+    - 93
+    - 99
+    - 100
+    - 105
+    - 106
+    - 108
+  backtest.forward_migration:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/forward/migration_forward_*.json
+    register: []
+  backtest.cofire:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/cofire.json
+    - reports/scoreboard/cofire.md
+    register:
+    - 45
+  backtest.conditioning_matrix:
+    inputs:
+    - clean_finsa/*_1h.csv
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/conditioning_matrix.json
+    - reports/scoreboard/conditioning_matrix.md
+    - reports/scoreboard/conditioning_matrix_rows.csv
+    register:
+    - 52
+    - 152
+  backtest.gap_census:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/gap_census.json
+    - reports/scoreboard/gap_census.md
+    register:
+    - 67
+  backtest.signed_volume:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/signed_volume.json
+    - reports/scoreboard/signed_volume.md
+    register:
+    - 119
+  backtest.dwell_census:
+    inputs:
+    - clean_finsa/*_1d.csv
+    - clean_finsa/*_1min.csv
+    - clean_finsa/*_4h.csv
+    outputs:
+    - reports/scoreboard/dwell_census.json
+    - reports/scoreboard/dwell_census.md
+    register:
+    - 120
+  backtest.efficiency:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/efficiency.json
+    - reports/scoreboard/efficiency.md
+    register:
+    - 122
+  backtest.aggregation_decay:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/aggregation_decay.json
+    - reports/scoreboard/aggregation_decay.md
+    register:
+    - 121
+  backtest.narrative_survey:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/narrative_survey.json
+    - reports/scoreboard/narrative_survey.md
+    register: []
+  backtest.trade_layer:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - data/macro_releases.csv
+    outputs:
+    - reports/management_grades.csv
+    - reports/scoreboard/journal_baselines.json
+    - reports/trades.csv
+    - reports/weekly_summary.csv
+    register:
+    - 76
+    - 77
+    - 78
+    - 80
+    - 85
+    - 102
+    - 103
+    - 108
+    - 110
+    - 112
+    - 116
+    - 143
+    - 153
+    - 154
+    - 155
+    - 156
+    - 157
+  backtest.stop_fill:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - data/macro_releases.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/stop_fill.json
+    - reports/scoreboard/stop_fill.md
+    register:
+    - 155
+    - 156
+    - 157
+  backtest.stress_organ:
+    inputs:
+    - clean_finsa/*_1h.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/stress_state.json
+    - reports/scoreboard/stress_state.md
+    register:
+    - 123
+  backtest.vol_regime:
+    inputs:
+    - clean_finsa/*_15min.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/vol_regime.json
+    - reports/scoreboard/vol_regime.md
+    register:
+    - 130
+  backtest.vol_pause:
+    inputs:
+    - clean_finsa/*_15min.csv
+    - clean_finsa/*_1min.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/vol_pause.json
+    - reports/scoreboard/vol_pause.md
+    register:
+    - 132
+  backtest.open_pause:
+    inputs:
+    - clean_finsa/*_15min.csv
+    - clean_finsa/*_1min.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/open_pause.json
+    - reports/scoreboard/open_pause.md
+    register:
+    - 133
+  backtest.vol_floor:
+    inputs:
+    - clean_finsa/*_15min.csv
+    - clean_finsa/*_1min.csv
+    - reports/lab/trial_log.jsonl
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/vol_floor.json
+    - reports/scoreboard/vol_floor.md
+    register:
+    - 137
+    - 140
+    - 146
+    - 147
+  backtest.intra_trade_census:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/intra_trade_census.json
+    - reports/scoreboard/intra_trade_census.md
+    register:
+    - 78
+    - 95
+  backtest.journal_survey:
+    inputs:
+    - reports/scoreboard/journal_baselines.json
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/journal_survey.json
+    - reports/scoreboard/journal_survey.md
+    register:
+    - 80
+    - 85
+  backtest.vwap_census:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/vwap_census.json
+    - reports/scoreboard/vwap_census.md
+    register:
+    - 51
+  backtest.drift_census:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/drift_census.json
+    - reports/scoreboard/drift_census.md
+    register:
+    - 51
+  backtest.excursion_geometry:
+    inputs:
+    - clean_finsa/*_1min.csv
+    outputs:
+    - reports/scoreboard/excursion_geometry.json
+    - reports/scoreboard/excursion_geometry.md
+    register:
+    - 52
+    - 128
+  backtest.trade_forensics:
+    inputs:
+    - clean_finsa/*_15min.csv
+    - clean_finsa/*_1min.csv
+    - data/macro_releases.csv
+    - reports/scoreboard/journal_baselines.json
+    - reports/trades.csv
+    outputs:
+    - reports/forensics/*.md
+    - reports/forensics/cross_market.md
+    - reports/forensics/forensics.json
+    - reports/trades_enriched.csv
+    register:
+    - 84
+    - 86
+    - 98
+    - 101
+    - 124
+    - 133
+    - 140
+    - 154
+    - 155
+    - 156
+    - 157
+  backtest.fund_stop_census:
+    inputs:
+    - reports/lab/trial_log.jsonl
+    - reports/trades_enriched.csv
+    outputs:
+    - reports/fund_stop_census.json
+    - reports/fund_stop_census.md
+    register:
+    - 153
+  backtest.underwater_census:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/thesis_campaign.json
+    - reports/scoreboard/thesis_campaign.md
+    - reports/scoreboard/underwater_census.json
+    - reports/scoreboard/underwater_census.md
+    register:
+    - 87
+  backtest.capture_study:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/capture_study.json
+    - reports/scoreboard/capture_study.md
+    register:
+    - 88
+    - 107
+    - 122
+  backtest.zone_census:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - clean_finsa/*_4h.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/zone_census.json
+    - reports/scoreboard/zone_census.md
+    register:
+    - 95
+    - 96
+  backtest.zone_census_v3:
+    inputs:
+    - clean_finsa/*_1d.csv
+    - clean_finsa/*_1min.csv
+    - clean_finsa/*_4h.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/zone_census_v3.json
+    - reports/scoreboard/zone_census_v3.md
+    register:
+    - 111
+  backtest.zone_anatomy:
+    inputs:
+    - clean_finsa/*_1d.csv
+    - clean_finsa/*_1min.csv
+    - clean_finsa/*_4h.csv
+    outputs:
+    - reports/scoreboard/zone_anatomy.json
+    - reports/scoreboard/zone_anatomy.md
+    register:
+    - 114
+  backtest.circuit_breaker:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/circuit_breaker.json
+    register:
+    - 102
+  backtest.h6_refinement:
+    inputs:
+    - reports/fires.csv
+    - reports/scoreboard/bar_persistence.json
+    - reports/scoreboard/bar_persistence_fires.csv
+    - reports/scoreboard/circuit_breaker.json
+    - reports/trades_enriched.csv
+    outputs:
+    - reports/scoreboard/h6_refinement.json
+    - reports/scoreboard/h6_refinement.md
+    register:
+    - 100
+    - 101
+    - 102
+  backtest.scalp_risk_grid:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - reports/trades.csv
+    - reports/trades_enriched.csv
+    outputs:
+    - reports/scoreboard/scalp_risk_grid.json
+    - reports/scoreboard/scalp_risk_grid.md
+    register:
+    - 103
+  backtest.scalp_tp_ladder:
+    inputs:
+    - clean_finsa/*_1min.csv
+    - reports/trades.csv
+    - reports/trades_enriched.csv
+    outputs:
+    - reports/scoreboard/scalp_tp_ladder.json
+    - reports/scoreboard/scalp_tp_ladder.md
+    register:
+    - 106
+  backtest.event_clock:
+    inputs:
+    - data/macro_releases.csv
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/event_clock.json
+    - reports/scoreboard/event_clock.md
+    - reports/scoreboard/event_clock_slot_relabelled.csv
+    register:
+    - 104
+    - 124
+    - 139
+    - 140
+    - 145
+    - 150
+    - 152
+  backtest.per_market_watch:
+    inputs:
+    - data/macro_releases.csv
+    - reports/scoreboard/bar_persistence.json
+    - reports/scoreboard/bar_persistence_fires.csv
+    - reports/scoreboard/scalp_tp_ladder.json
+    - reports/scoreboard/vol_regime.json
+    - reports/scoreboard/zone_anatomy.json
+    - reports/trades.csv
+    outputs:
+    - reports/scoreboard/per_market_watch.json
+    - reports/scoreboard/per_market_watch.md
+    register:
+    - 105
+    - 106
+    - 108
+    - 113
+    - 114
+    - 140
+  backtest.insights:
+    inputs:
+    - audit/strategy_findings_and_risks.md
+    - reports/archive/cofire_reread_2026-08-28.json
+    - reports/forensics/forensics.json
+    - reports/scoreboard/capture_study.json
+    - reports/scoreboard/event_clock.json
+    - reports/scoreboard/h6_refinement.json
+    - reports/scoreboard/hypothesis_performance.json
+    - reports/scoreboard/journal_survey.json
+    - reports/scoreboard/narrative_survey.json
+    - reports/scoreboard/per_market_watch.json
+    - reports/scoreboard/scalp_risk_grid.json
+    - reports/scoreboard/scalp_tp_ladder.json
+    - reports/scoreboard/stress_state.json
+    - reports/scoreboard/vol_regime.json
+    - reports/scoreboard/zone_anatomy.json
+    - reports/scoreboard/zone_census.json
+    - reports/scoreboard/zone_census_v3.json
+    - reports/trades.csv
+    outputs:
+    - reports/INSIGHTS.md
+    - reports/lab/insights_ledger.jsonl
+    - reports/scoreboard/insights.json
+    register:
+    - 109
+    - 127
+    - 148
+    - 154
+    - 156
+  backtest.variants_doc:
+    inputs: []
+    outputs:
+    - docs/VARIANTS.md
+    register:
+    - 116
+    - 128
+    - 131
+    - 147
+    - 153
+    - 154
+  status.step:
+    inputs:
+    - audit/strategy_findings_and_risks.md
+    - reports/scoreboard/hypothesis_performance.json
+    - status/ideas.yaml
+    outputs: []
+    register: []
+  campaign.close:
+    inputs:
+    - ONBOARDING.md
+    - audit/strategy_findings_and_risks.md
+    - docs/backlog_status.md
+    - docs/hypothesis_register.md
+    - reports/backtest_v1/*.json
+    - reports/backtest_v1/*_basis_check.json
+    - reports/backtest_v1/*_event_study.json
+    - reports/backtest_v1/*_exec_label_study.json
+    - reports/backtest_v1/*_extended_label_study.json
+    - reports/backtest_v1/*_macro_volume_check.json
+    - reports/backtest_v1/*_spread_vs_stop.json
+    - reports/forward/*.json
+    - reports/paper/**
+    - reports/scoreboard/*.json
+    - reports/trades.csv
+    outputs:
+    - docs/parameter_registry.md
+    - reports/DASHBOARD.md
+    - reports/backtest_v1.md
+    register:
+    - 3
+    - 32
+    - 55
+    - 58
+    - 98
+    - 116

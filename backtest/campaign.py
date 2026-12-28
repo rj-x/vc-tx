@@ -322,7 +322,9 @@ def annotate_trades(engine, n=10, window_min=90):
     return out
 
 
-def main(slugs=(SLUG, "uk100")):
+def stage0(slugs=(SLUG, "uk100")):
+    """Module 0: the backtest_v1 report's own runs (home leg and its
+    cash twin), the opportunity ledger and summary.json."""
     os.makedirs(OUT, exist_ok=True)
     from backtest.ledger import (hypothesis_rows, signature_moment_rows,
                                  write_ledger)
@@ -512,80 +514,100 @@ def main(slugs=(SLUG, "uk100")):
                  os.path.join(ROOT, "reports", "opportunity_ledger.csv"))
     with open(os.path.join(OUT, "summary.json"), "w") as f:
         json.dump(summary, f, indent=2, default=str)
-    # ---- Part C (register 55, ADOPTED 2026-08-22): forward-zone and
-    # standing studies run weekly in the same command; each module carries
-    # its own stamps, conventions, and sealed-window skips.
+    return summary
+
+
+# ---- Part C (register 55, ADOPTED 2026-08-22): forward-zone and standing
+# studies run weekly in the same command; each module carries its own
+# stamps, conventions, and sealed-window skips. THE ORDER IS THE CONTRACT
+# (register 154): journal readers run after the trade layer.
+PART_C = ("backtest.scoreboard", "backtest.recipes",
+            "backtest.signal_points", "backtest.bar_persistence",
+            "backtest.forward_migration", "backtest.cofire",
+            "backtest.conditioning_matrix", "backtest.gap_census",
+            "backtest.signed_volume",       # register 119 (organ #4)
+            "backtest.dwell_census",        # register 120 (organ #5)
+            "backtest.efficiency",          # register 122 (organ #2
+                                            # regime/efficiency half)
+            "backtest.aggregation_decay",   # register 121 (census)
+            "backtest.narrative_survey", "backtest.trade_layer",
+            # register 154 (operator ruling 2026-12-22): the five
+            # journal readers below ran BEFORE the trade layer and
+            # so read the previous campaign's journal. They run
+            # after it now; journal_io asserts it at the end.
+            "backtest.stop_fill",           # registers 155/156 (the
+                                            # stop-fill side columns)
+            "backtest.stress_organ",        # register 123
+            "backtest.vol_regime",          # register 130 (before the
+                                            # WATCH page: clears graft)
+            "backtest.vol_pause",           # register 132 (the pause
+                                            # counterfactual; weekly
+                                            # retest on new tape)
+            "backtest.open_pause",          # register 133 (the
+                                            # conditional open cut;
+                                            # post-hoc fence stated)
+            "backtest.vol_floor",           # register 137 (minimum-
+                                            # volatility gate; pivot-
+                                            # cut origin recorded)
+            "backtest.intra_trade_census", "backtest.journal_survey",
+            "backtest.vwap_census",
+            "backtest.drift_census", "backtest.excursion_geometry",
+            "backtest.trade_forensics",     # register 84 (after the
+                                            # journal survey)
+            "backtest.fund_stop_census",    # register 153 (Q-FUND
+                                            # Stage 1; reads the
+                                            # enriched journal)
+            "backtest.underwater_census",   # register 87
+            "backtest.capture_study",       # register 88 item 4
+            "backtest.zone_census",         # register 95 item 2
+            "backtest.zone_census_v3",      # register 111 (departure
+                                            # bases; v2 stays the
+                                            # standing null)
+            "backtest.zone_anatomy",        # register 114 (the v3
+                                            # addendum: tape character
+                                            # at the zones; single-leg
+                                            # findings graft onto the
+                                            # WATCH page)
+            "backtest.circuit_breaker",     # register 102 (embedded
+                                            # by the refinement md)
+            "backtest.h6_refinement",       # register 100
+            "backtest.scalp_risk_grid",     # register 103
+            "backtest.scalp_tp_ladder",     # register 106 (before the
+                                            # WATCH page: hand-offs)
+            "backtest.event_clock",         # register 104
+            "backtest.per_market_watch",    # register 105 (after the
+                                            # event clock: reuses tags;
+                                            # register 108: reads the
+                                            # census clears)
+            "backtest.insights",            # register 109 (the index;
+                                            # reads everything above)
+            "backtest.variants_doc",       # register 116 (the
+                                            # VARIANTS reference —
+                                            # from the recipe one-home)
+)
+
+
+def reset_journal_door():
+    """Register 154: journal reads are recorded from here."""
+    from backtest import journal_io as _jio
+    _jio.reset()
+
+
+def part_c(start_time=None):
     import sys as _c_sys
     import subprocess as _c_sp
-    import time as _c_time
-    _partc_start = _c_time.time()
-    from backtest import journal_io as _jio
-    _jio.reset()                # register 154: reads recorded from here
-    for mod in ("backtest.scoreboard", "backtest.recipes",
-                "backtest.signal_points", "backtest.bar_persistence",
-                "backtest.forward_migration", "backtest.cofire",
-                "backtest.conditioning_matrix", "backtest.gap_census",
-                "backtest.signed_volume",       # register 119 (organ #4)
-                "backtest.dwell_census",        # register 120 (organ #5)
-                "backtest.efficiency",          # register 122 (organ #2
-                                                # regime/efficiency half)
-                "backtest.aggregation_decay",   # register 121 (census)
-                "backtest.narrative_survey", "backtest.trade_layer",
-                # register 154 (operator ruling 2026-12-22): the five
-                # journal readers below ran BEFORE the trade layer and
-                # so read the previous campaign's journal. They run
-                # after it now; journal_io asserts it at the end.
-                "backtest.stop_fill",           # registers 155/156 (the
-                                                # stop-fill side columns)
-                "backtest.stress_organ",        # register 123
-                "backtest.vol_regime",          # register 130 (before the
-                                                # WATCH page: clears graft)
-                "backtest.vol_pause",           # register 132 (the pause
-                                                # counterfactual; weekly
-                                                # retest on new tape)
-                "backtest.open_pause",          # register 133 (the
-                                                # conditional open cut;
-                                                # post-hoc fence stated)
-                "backtest.vol_floor",           # register 137 (minimum-
-                                                # volatility gate; pivot-
-                                                # cut origin recorded)
-                "backtest.intra_trade_census", "backtest.journal_survey",
-                "backtest.vwap_census",
-                "backtest.drift_census", "backtest.excursion_geometry",
-                "backtest.trade_forensics",     # register 84 (after the
-                                                # journal survey)
-                "backtest.fund_stop_census",    # register 153 (Q-FUND
-                                                # Stage 1; reads the
-                                                # enriched journal)
-                "backtest.underwater_census",   # register 87
-                "backtest.capture_study",       # register 88 item 4
-                "backtest.zone_census",         # register 95 item 2
-                "backtest.zone_census_v3",      # register 111 (departure
-                                                # bases; v2 stays the
-                                                # standing null)
-                "backtest.zone_anatomy",        # register 114 (the v3
-                                                # addendum: tape character
-                                                # at the zones; single-leg
-                                                # findings graft onto the
-                                                # WATCH page)
-                "backtest.circuit_breaker",     # register 102 (embedded
-                                                # by the refinement md)
-                "backtest.h6_refinement",       # register 100
-                "backtest.scalp_risk_grid",     # register 103
-                "backtest.scalp_tp_ladder",     # register 106 (before the
-                                                # WATCH page: hand-offs)
-                "backtest.event_clock",         # register 104
-                "backtest.per_market_watch",    # register 105 (after the
-                                                # event clock: reuses tags;
-                                                # register 108: reads the
-                                                # census clears)
-                "backtest.insights",            # register 109 (the index;
-                                                # reads everything above)
-                "backtest.variants_doc"):       # register 116 (the
-                                                # VARIANTS reference —
-                                                # from the recipe one-home)
+    for mod in PART_C:
         print(f"\n==== Part C: {mod} ====")
         _c_sp.run([_c_sys.executable, "-m", mod], check=True)
+
+
+def close(partc_start):
+    """The campaign's closing steps: archive candidates, freshness
+    warnings, the report, the dashboard, the journal-door assertion and
+    the parameter registry."""
+    import time as _c_time
+    from backtest import journal_io as _jio
+    _partc_start = partc_start
     # register 75 standing rule: not-campaign-regenerated +
     # not-dashboard-linked -> archived at the weekly run (warn-only;
     # moves are logged by hand in reports/archive/ARCHIVE_LOG.md)
@@ -657,6 +679,17 @@ def main(slugs=(SLUG, "uk100")):
               f"ruling (docs/lockbox_policy.md — no automatic unseal; "
               f"register 138)")
     print(f"\nWrote (generated):\n  {OUT}/\n  reports/backtest_v1.md")
+
+
+def main(slugs=(SLUG, "uk100")):
+    """The whole campaign in place (the legacy path; `backtest/run.py`
+    runs the same three stages as a detached, checkpointed run)."""
+    import time as _c_time
+    summary = stage0(slugs)
+    _partc_start = _c_time.time()
+    reset_journal_door()
+    part_c()
+    close(_partc_start)
     return summary
 
 
@@ -667,6 +700,24 @@ if __name__ == "__main__":
     if "--pot" in _sys.argv:
         from backtest.account_mode import main as _acct
         _acct(_sys.argv[1:])
+    elif "--only" in _sys.argv:
+        # Programme Plan B-0.i: backtest/run.py runs the campaign one
+        # stage at a time so each can be traced and checkpointed
+        _which = _sys.argv[_sys.argv.index("--only") + 1]
+        if _which == "stage0":
+            stage0()
+            reset_journal_door()
+        elif _which == "reset":             # dev runs skip stage 0
+            reset_journal_door()
+        elif _which == "close":
+            close(float(os.environ["VC_PARTC_START"]))
+        elif _which == "close-dev":         # the journal door only
+            from backtest import journal_io as _jio
+            _n, _final = _jio.assert_all_current()
+            print(f"JOURNAL READERS (register 154): {_n} reads, all at "
+                  f"the final content — {_final}")
+        else:
+            raise SystemExit(f"unknown stage {_which!r}")
     else:
         _argv = _sys.argv[1:]
         for flag, env in (("--from", "VC_PERIOD_FROM"),

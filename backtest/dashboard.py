@@ -448,6 +448,9 @@ def operator_queue(path=None):
 
 
 def main():
+    # Programme Plan B-0.ii: dev-slice output never enters this page
+    from engine import dev_slice as _dev
+    _dev.refuse_dev_files(os.path.join(ROOT, "reports"), "the dashboard")
     doc = generate()
     with open(os.path.join(ROOT, "reports", "DASHBOARD.md"), "w") as f:
         f.write(doc)

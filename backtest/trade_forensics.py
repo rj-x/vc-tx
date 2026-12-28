@@ -43,6 +43,7 @@ pinned (tests/test_trade_forensics.py). Weekly under Part C after the
 journal survey.
 """
 
+from engine import dev_slice as _ds
 import argparse
 import csv
 import json
@@ -78,7 +79,7 @@ TOP_LEDGER = 25          # NET LEDGER rows per market (cap stated,
 MIN_SIDE_N = 10          # both labels must carry at least this
 SPLIT_MIN_PP = 10.0      # separator qualifying |split|
 NULL_SHUFFLES = 100
-NULL_SEEDS = tuple(range(NULL_SHUFFLES))
+NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
 CONT_WINDOWS_MIN = (30, 60)
 INITIAL_STOP_ATR = 2.5   # shared by all seven journal variants
 WATCH_MIN_N = 12
@@ -901,8 +902,8 @@ def report(enriched, head, baselines=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instr", nargs="*",
-                    default=["uk100fut", "ger40fut", "nas100fut",
-                             "us30fut"])
+                    default=_ds.legs(["uk100fut", "ger40fut", "nas100fut",
+                             "us30fut"]))
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
