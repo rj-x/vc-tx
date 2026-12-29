@@ -1,5 +1,5 @@
 # Programme Plan — from piecemeal to a foundation
-**v0.4, 2026-12-25 (operator + reviewer). v0.3 → v0.4: operator decisions of 2026-12-25 — plan approved; ruling by decision sheet (due 2027-01-23) in place of a fixed sitting; slip rule split (pessimistic defaults for fills and costs, current form for statistical conventions); dev slice us30fut at half the cores; Wave 1 gated on R3. v0.3, 2026-12-24. v0.1 → v0.2: three-reviewer adversarial panel (`review/P1_ADJUDICATION.md`, 60 → 25 canonical, all applied). v0.2 → v0.3: one verification pass (same file, appendix V1: 34 items — 6 blockers, 15 major, 13 minor — all applied; one resolved conservatively rather than as suggested). Target home: `docs/PROGRAMME_PLAN.md`, a standing document Claude Code works down and reports against. Amended only by dated appendix written by the operator or reviewer at a sitting; Claude Code never edits it. The register remains authoritative; where this plan and a register entry conflict, the register wins and the plan is amended.**
+**v0.5, 2026-12-28 (operator + reviewer). v0.4 → v0.5: Appendix 1 (F5 confluence layer, 2026-12-26), Appendix 2 (Stream G book simulator, 2026-12-27), Appendix 3 (errata, 2026-12-28: consent gate; header). v0.4, 2026-12-25 (operator + reviewer). v0.3 → v0.4: operator decisions of 2026-12-25 — plan approved; ruling by decision sheet (due 2027-01-23) in place of a fixed sitting; slip rule split (pessimistic defaults for fills and costs, current form for statistical conventions); dev slice us30fut at half the cores; Wave 1 gated on R3. v0.3, 2026-12-24. v0.1 → v0.2: three-reviewer adversarial panel (`review/P1_ADJUDICATION.md`, 60 → 25 canonical, all applied). v0.2 → v0.3: one verification pass (same file, appendix V1: 34 items — 6 blockers, 15 major, 13 minor — all applied; one resolved conservatively rather than as suggested). Target home: `docs/PROGRAMME_PLAN.md`, a standing document Claude Code works down and reports against. Amended only by dated appendix written by the operator or reviewer at a sitting; Claude Code never edits it. The register remains authoritative; where this plan and a register entry conflict, the register wins and the plan is amended.**
 
 ---
 
@@ -178,3 +178,40 @@ Dated appendices only, written by the operator or reviewer at a sitting. An idea
 **Prediction recorded (reviewer):** at matched worst-week, the no-stop book's terminal-equity median is higher and its 5th percentile lower than the stop book's; ruin probability is driven by the overlay's gap tail, not by the 1M tape; the guaranteed-stop book sits between them with a known cost that is the honest price of the difference.
 
 `status/ideas.yaml`: Stream G items G0–G4 as UNBUILT, gate "A9 landed; D3 values present". Sequencing: after A9, alongside F2 (the first comparison needs the hold arms' trades).
+
+---
+
+## Appendix 3 — 2026-12-28 (reviewer): errata after the Order 01 landing report
+
+1. **Consent.** Trade Nation's consent was given verbally by telephone on 2026-12-20; no written copy exists (operator, 2026-12-27; `docs/consent/` corrected under Order 01). Every reference in this plan to "the provider's verbatim consent text" — D1's operator items, the calendar row "Consent text, verbatim, into docs/consent/", and D5's gate — reads instead: **"consent record on file (`docs/consent/`, verbal, 2026-12-20)"**. That record satisfies the gate. Nothing further is sought from the provider.
+2. **Header.** The filed header of this document read v0.4 after Appendices 1 and 2 were added; corrected to v0.5. Register 158's "v0.5" is right.
+3. **EXPLORATION_PROGRAM v2.8** carries "tick capture (Trade Nation consent pending)" on the Hurst route (§10b), undoing the register-157 edit; the reviewer's error. Order 02 strikes it: the route keeps the build gate only.
+4. **Roll finding.** The unmasked December hop (Order 01 Found: 128 trades, +12,624.1 points of contract step) is a Stream A finding (A4) under rule 2's DATA-INTEGRITY tests as written, and is filed for A8. Whether it is pulled forward as a one-item order is the operator's ruling; until then every artifact emitted on tape past 2026-12-16 is read with that contamination noted.
+
+---
+
+## Appendix 4 — 2026-12-29 (operator + reviewer): Stream H, execution readiness; and the parity pin's scope
+
+**Operator (2026-12-29):** the lab's purpose is reliable machinery to float, test and evaluate ideas, with a foundation on which trade automation can later be built. Backtesting "with money" (Stream G) is the evaluation standard. Live trading happens only when the operator chooses to take the risk; nothing in this plan starts it.
+
+### H — Execution readiness (named now, built later)
+
+**Gate:** a strategy book has cleared its forward floor in money (G3/G4) **and** the operator orders H by name. Until then Stream H is design intent only: it constrains how B-B is built and adds one pin. No order builds H items before the gate.
+
+- **H0 Replay parity (the pin that matters most).** The live signal path, fed a past session's 1M bars one at a time in order, produces that session's journal rows byte-for-byte as the batch campaign did on the same tape and commit — entries, exits, fills under the registered convention, stops. *Done when:* the pin runs on every promoted campaign over its final five sessions and passes; a divergence halts promotion (it is a DATA-INTEGRITY-class fault for H, read (ii)).
+- **H1 One code path.** B-B's incremental engine is designed as the future live path: per-bar evaluation with explicit state, not a cache in front of the batch. The batch campaign becomes "replay the incremental engine over the tape". *Constraint on B-B, effective now.*
+- **H2 Order model.** The live side places and reconciles orders under the same pessimistic fill convention the journal grades with (A8 slip rule); any live fill better than the model's is recorded as margin, never assumed.
+- **H3 State, restart, kill.** Positions and pending orders persist; a restart reconciles against the broker before acting; a kill switch flattens and halts; the account-level halt ladder (register 92 family) is enforced in code with its values in the registry.
+- **H4 Paper first.** Before any real stake: a paper book run live against the feed for a registered span, graded by the same G machinery as a backtest book, compared to its own backtest over the same span (H0 at account level).
+
+**Prediction recorded (reviewer):** H0 fails on first run for reasons of ordering and state (bar arrival vs session boundary, trailing stops updated on the wrong bar), not of signal logic; those are exactly the faults that would cost money live and are cheaper found here.
+
+### Parity pin scope (rulings pending from the operator, 2026-12-29)
+
+Order 01's production parity failed on provenance only (84 artifacts: printed commit, generated-at time, INSIGHTS emission date, ledger order); journal and fires byte-identical. Proposed, awaiting ruling:
+
+1. **Parity compares content.** Provenance fields (commit, run id, generated-at, emission date) are compared separately and reported beside the pin result; they never fail it. Rule 4 is amended accordingly on ruling.
+2. **Writers are deterministic.** The insights ledger (and any artifact found to vary in order) sorts canonically before writing — a source fix that blocks B-0.iii's Done-when, so it lands under rule 2.
+3. **Checkpoint key exclusions are declared.** The files outside the key (today: `docs/ARTIFACT_GRAPH.yaml`) are listed in the docs and pinned; an undeclared exclusion is a Found.
+4. **Emission date = tape cutoff date** (proposed), consistent with the emission-counting rule.
+5. **Journal history.** A parquet copy of the journal is committed per promoted campaign; the CSV stays local and uncommitted; the manifest records both hashes (proposed).
