@@ -1,0 +1,5 @@
+leg,hop_bar_open_utc,step_pts,journal_rows_open_across_the_hop,atr_window_end_utc,journal_rows_entered_while_atr14_holds_the_hop,median_atr_entry_those_rows,median_atr_entry_same_clock_window_day_before,share_atr_pctl_ge_95_those_rows,share_atr_pctl_ge_95_day_before,R-BE_non_overlap_rows_both_pctl_gt_95_in_window,journal_rows_after_hop_to_tape_end,h16_first_window_return_2026-12-17_as_coded,h16_first_window_return_less_the_step,h16_direction_as_coded,h16_direction_less_the_step
+uk100fut,2026-12-16 21:30,21.0,44,2026-12-17 02:00,46,12.24,11.79,0.0,0.0,0,2286,37.3,16.3,1,1
+ger40fut,2026-12-16 21:30,204.2,44,2026-12-17 02:15,63,41.85,34.07,0.0,0.0,0,1870,544.1,339.9,1,1
+nas100fut,2026-12-16 23:00,262.8,14,2026-12-17 02:30,31,83.19,75.93,0.0,0.0,0,2553,1047.0,784.2,1,1
+us30fut,2026-12-16 23:00,371.3,26,2026-12-17 02:30,64,80.93,77.96,0.0,0.0,0,2865,911.9,540.6,1,1

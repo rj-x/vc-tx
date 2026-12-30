@@ -1,7 +1,7 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 161 (freshness-checked by the weekly
+table.** Register-current-through: 162 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
@@ -210,6 +210,7 @@ Unordered findings from Order 01 on. Each is recorded here and in its landing re
 | 2026-12-30 | Forty-six backlog-derived tags in status/ideas.yaml are not named by Programme Plan C.2's state mapping (for example ADOPTED, DEPLOYED, GRADING, OPEN DESIGN ITEM); the status page reads them UNBUILT and lists them in its header | recorded; mapping is the reviewer's to extend |
 | 2026-12-30 | The status page's luck budget counts only artifacts that print `measurable_cells` (event_clock, h6_refinement, per_market_watch: 1,519 cells); thirty-six scoreboard artifacts print no field size and are outside the sum | recorded |
 | 2026-12-30 | DATA-INTEGRITY, rule 2 test (iii) (register 161): lockbox-span bars were in the sample of the per-leg cost constant (`_spread_median`). No number moved (the median is the same with and without them). Campaign `20261230T123854Z-b54614f` halted; minimal fix landed and pinned; NO RE-EMISSION WITHOUT AN ORDER | fixed by rule; awaiting the operator's order to re-emit |
+| 2026-12-30 | DATA-INTEGRITY, rule 2 test (ii) (register 162; review/A4_anchors.md): six classes of reader field read an input closing at or after the scored unit's open — the `stress` day state, zone membership in `zone_census` v2 and v3, `vwap_band` / `vwap_signed`, `atr_entry` and the fields built on it, and the S0-H16 firing time. The truncation pin fails on four of them. Sizes are rows whose field changes; the effect on clears is not measured. Campaign stays halted | NOT fixed: each fix is a choice of definition; awaiting the operator's ruling (fix now, or A8) |
 
 ## Exploration Program (docs/EXPLORATION_PROGRAM.md v2.8, filed 2026-12-27 — registers 150, 159; tags are its §11 closure table)
 

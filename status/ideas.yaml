@@ -6783,6 +6783,24 @@ ideas:
   holder: operator
   sealed_window_eligible: 'not eligible: not an idea under test'
   source: audit/strategy_findings_and_risks.md
+- id: REG-162
+  kind: programme-item
+  title: 'DATA-INTEGRITY findings (rule 2 ii) — six classes of reader field read past the scored unit''s open (A4); campaign stays halted; no fix applied, definitions put to the operator'
+  tag: REGISTERED (register entry; a data-integrity record)
+  register:
+  - 162
+  registered_on: '2026-12-30'
+  tape_seen_through: null
+  grading_window: null
+  instrument:
+    artifact: null
+    statistic_key: null
+    floor_key: null
+  unit: null
+  next_gate: 'operator: rule — fix now with named definitions, or carry to A8'
+  holder: operator
+  sealed_window_eligible: 'not eligible: not an idea under test'
+  source: audit/strategy_findings_and_risks.md
 - id: IVR-VARPREM
   kind: programme-item
   title: IVR / variance premium — implied-volatility rank and implied-minus-realised spread, external daily series per leg (VXD, VXN, VDAX-NEW; uk100 series to verify)

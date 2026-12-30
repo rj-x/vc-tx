@@ -1,0 +1,25 @@
+leg,census,rung,zones,journal_rows,rows_in_zone_as_coded,rows_in_zone_anchored_at_bar_close,rows_whose_flag_changes,in_as_coded_out_at_close,out_as_coded_in_at_close,distinct_entry_stamps_changing
+uk100fut,"v2 (reversal zones, H4)",x1.5/any,683,64095,12316,12291,233,129,104,50
+uk100fut,"v2 (reversal zones, H4)",x3/any,285,64095,8235,8235,0,0,0,0
+uk100fut,v3 (departure bases),1d/x1.5,2,64095,779,988,209,0,209,38
+uk100fut,v3 (departure bases),1d/x3,0,64095,0,0,0,0,0,0
+uk100fut,v3 (departure bases),4h/x1.5,27,64095,1430,1550,120,0,120,24
+uk100fut,v3 (departure bases),4h/x3,4,64095,0,0,0,0,0,0
+ger40fut,"v2 (reversal zones, H4)",x1.5/any,634,63357,8011,7932,253,166,87,55
+ger40fut,"v2 (reversal zones, H4)",x3/any,291,63357,7003,7003,0,0,0,0
+ger40fut,v3 (departure bases),1d/x1.5,6,63357,0,0,0,0,0,0
+ger40fut,v3 (departure bases),1d/x3,1,63357,0,0,0,0,0,0
+ger40fut,v3 (departure bases),4h/x1.5,29,63357,2496,2757,261,0,261,51
+ger40fut,v3 (departure bases),4h/x3,3,63357,0,0,0,0,0,0
+nas100fut,"v2 (reversal zones, H4)",x1.5/any,660,68655,9626,9756,292,81,211,68
+nas100fut,"v2 (reversal zones, H4)",x3/any,347,68655,8801,8827,58,16,42,17
+nas100fut,v3 (departure bases),1d/x1.5,2,68655,0,0,0,0,0,0
+nas100fut,v3 (departure bases),1d/x3,0,68655,0,0,0,0,0,0
+nas100fut,v3 (departure bases),4h/x1.5,53,68655,2139,2689,550,0,550,144
+nas100fut,v3 (departure bases),4h/x3,7,68655,101,147,46,0,46,14
+us30fut,"v2 (reversal zones, H4)",x1.5/any,706,78394,12973,13276,757,227,530,161
+us30fut,"v2 (reversal zones, H4)",x3/any,336,78394,12007,11946,143,102,41,28
+us30fut,v3 (departure bases),1d/x1.5,3,78394,0,0,0,0,0,0
+us30fut,v3 (departure bases),1d/x3,0,78394,0,0,0,0,0,0
+us30fut,v3 (departure bases),4h/x1.5,74,78394,3004,3564,560,0,560,134
+us30fut,v3 (departure bases),4h/x3,14,78394,1569,1728,159,0,159,36

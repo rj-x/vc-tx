@@ -1,0 +1,21 @@
+leg,class,native_date,cash_open_utc,tod_bin_minutes_since_anchor,engine_trading_day
+uk100fut,summer,2026-07-22,2026-07-22 07:00,630,2026-07-22
+ger40fut,summer,2026-07-22,2026-07-22 07:00,630,2026-07-22
+nas100fut,summer,2026-07-22,2026-07-22 13:30,1020,2026-07-22
+us30fut,summer,2026-07-22,2026-07-22 13:30,1020,2026-07-22
+uk100fut,winter,2026-12-09,2026-12-09 08:00,630,2026-12-09
+ger40fut,winter,2026-12-09,2026-12-09 08:00,630,2026-12-09
+nas100fut,winter,2026-12-09,2026-12-09 14:30,1020,2026-12-09
+us30fut,winter,2026-12-09,2026-12-09 14:30,1020,2026-12-09
+uk100fut,"misalignment week (UK/EU off DST, US on)",2026-10-28,2026-10-28 08:00,630,2026-10-28
+ger40fut,"misalignment week (UK/EU off DST, US on)",2026-10-28,2026-10-28 08:00,630,2026-10-28
+nas100fut,"misalignment week (UK/EU off DST, US on)",2026-10-28,2026-10-28 13:30,960,2026-10-28
+us30fut,"misalignment week (UK/EU off DST, US on)",2026-10-28,2026-10-28 13:30,960,2026-10-28
+uk100fut,"half-day (US, day after Thanksgiving)",2026-11-27,2026-11-27 08:00,630,2026-11-27
+ger40fut,"half-day (US, day after Thanksgiving)",2026-11-27,2026-11-27 08:00,630,2026-11-27
+nas100fut,"half-day (US, day after Thanksgiving)",2026-11-27,2026-11-27 14:30,1020,2026-11-27
+us30fut,"half-day (US, day after Thanksgiving)",2026-11-27,2026-11-27 14:30,1020,2026-11-27
+uk100fut,non-native holiday (UK summer bank holiday),2026-08-31,2026-08-31 07:00,630,2026-08-31
+ger40fut,non-native holiday (UK summer bank holiday),2026-08-31,2026-08-31 07:00,630,2026-08-31
+nas100fut,non-native holiday (UK summer bank holiday),2026-08-31,2026-08-31 13:30,1020,2026-08-31
+us30fut,non-native holiday (UK summer bank holiday),2026-08-31,2026-08-31 13:30,1020,2026-08-31

@@ -1,0 +1,1307 @@
+{
+ "D_END": "2026-09-11 23:59:59",
+ "files": {},
+ "files_written": 88,
+ "d1_vs_whole": {
+  "identical": 76,
+  "differing": {
+   "reports/scoreboard/efficiency.json": 4,
+   "reports/scoreboard/efficiency.md": 2,
+   "reports/scoreboard/hypothesis_performance.json": 4,
+   "reports/scoreboard/open_pause.json": 2,
+   "reports/scoreboard/signed_volume.json": 2,
+   "reports/scoreboard/signed_volume.md": 2,
+   "reports/scoreboard/stress_state.json": 790,
+   "reports/scoreboard/stress_state.md": 32,
+   "reports/scoreboard/zone_census.json": 20,
+   "reports/scoreboard/zone_census.md": 18,
+   "reports/scoreboard/zone_census_v3.json": 8,
+   "reports/scoreboard/zone_census_v3.md": 6
+  }
+ },
+ "row_artifacts": {
+  "reports/trades.csv": {
+   "rows_le_D": {
+    "D": 6679,
+    "D1": 6679
+   },
+   "rows_only_in_D": 0,
+   "rows_only_in_D1": 0,
+   "reader_columns": [
+    "status",
+    "is_composite",
+    "open_price",
+    "session",
+    "atr_entry",
+    "spread_x_atr",
+    "with_trend",
+    "new_hh",
+    "new_hl",
+    "new_lh",
+    "new_ll",
+    "retest_level"
+   ],
+   "outcome_columns": [
+    "close_ts",
+    "close_price",
+    "points",
+    "exit_reason",
+    "duration_min",
+    "stop_fill_barclose",
+    "stop_fill_worst"
+   ],
+   "unclassified_columns": [],
+   "reader_cells_differing": {},
+   "outcome_cells_differing": {
+    "close_ts": 18,
+    "close_price": 18,
+    "points": 18,
+    "exit_reason": 18,
+    "duration_min": 18
+   },
+   "fixture": "rows_D_D1_trades.csv"
+  },
+  "reports/trades_enriched.csv": {
+   "rows_le_D": {
+    "D": 6679,
+    "D1": 6679
+   },
+   "rows_only_in_D": 0,
+   "rows_only_in_D1": 0,
+   "reader_columns": [
+    "status",
+    "is_composite",
+    "open_price",
+    "session",
+    "atr_entry",
+    "spread_x_atr",
+    "with_trend",
+    "new_hh",
+    "new_hl",
+    "new_lh",
+    "new_ll",
+    "retest_level",
+    "dow",
+    "hour_utc",
+    "quadrant",
+    "mtf",
+    "h11",
+    "phase",
+    "vwap_band",
+    "vwap_signed",
+    "sequel_class",
+    "in_lockbox_span",
+    "atr_pctl",
+    "atr_pctl_tod",
+    "slot_relabelled"
+   ],
+   "outcome_columns": [
+    "close_ts",
+    "close_price",
+    "points",
+    "exit_reason",
+    "duration_min",
+    "stop_fill_barclose",
+    "stop_fill_worst",
+    "mae_pts",
+    "mfe_pts",
+    "mae_atr",
+    "mfe_atr",
+    "time_to_mfe_min",
+    "bars_to_resolution",
+    "cont_30m_pts",
+    "cont_60m_pts",
+    "postexit_mfe_60m_pts",
+    "r_multiple",
+    "outcome",
+    "spans_high_event"
+   ],
+   "unclassified_columns": [],
+   "reader_cells_differing": {},
+   "outcome_cells_differing": {
+    "close_ts": 18,
+    "close_price": 18,
+    "points": 18,
+    "exit_reason": 18,
+    "duration_min": 18,
+    "mfe_pts": 10,
+    "mfe_atr": 10,
+    "time_to_mfe_min": 10,
+    "bars_to_resolution": 18,
+    "cont_30m_pts": 18,
+    "cont_60m_pts": 18,
+    "postexit_mfe_60m_pts": 18,
+    "r_multiple": 18,
+    "outcome": 10,
+    "mae_pts": 11,
+    "mae_atr": 11,
+    "spans_high_event": 2
+   },
+   "fixture": "rows_D_D1_trades_enriched.csv"
+  },
+  "reports/fires.csv": {
+   "rows_le_D": {
+    "D": 2860,
+    "D1": 2860
+   },
+   "rows_only_in_D": 0,
+   "rows_only_in_D1": 0,
+   "reader_columns": [
+    "session",
+    "zone",
+    "conditioned_class",
+    "in_class"
+   ],
+   "outcome_columns": [
+    "initiation_hit",
+    "matched_episode_start",
+    "points_remaining_at_fire",
+    "participation_hit",
+    "participation_capture_pts"
+   ],
+   "unclassified_columns": [],
+   "reader_cells_differing": {},
+   "outcome_cells_differing": {
+    "participation_hit": 7,
+    "participation_capture_pts": 7,
+    "matched_episode_start": 8
+   },
+   "fixture": "rows_D_D1_fires.csv"
+  },
+  "reports/scoreboard/bar_persistence_fires.csv": {
+   "rows_le_D": {
+    "D": 2497,
+    "D1": 2497
+   },
+   "rows_only_in_D": 0,
+   "rows_only_in_D1": 0,
+   "reader_columns": [
+    "session",
+    "zone",
+    "spread_pts",
+    "atr15_at_fire"
+   ],
+   "outcome_columns": [
+    "touched_0p5atr_5b",
+    "touched_0p5atr_5b_net_of_spread",
+    "bar_of_first_touch",
+    "cum_pts_bar3",
+    "cum_pts_bar5",
+    "cum_pts_bar8",
+    "cum_pts_bar10"
+   ],
+   "unclassified_columns": [],
+   "reader_cells_differing": {},
+   "outcome_cells_differing": {},
+   "fixture": null
+  },
+  "reports/scoreboard/conditioning_matrix_rows.csv": {
+   "rows_le_D": {
+    "D": 2488,
+    "D1": 2488
+   },
+   "rows_only_in_D": 0,
+   "rows_only_in_D1": 0,
+   "reader_columns": [
+    "mtf",
+    "quadrant",
+    "h11",
+    "coil",
+    "va",
+    "phase",
+    "session",
+    "sv",
+    "stress"
+   ],
+   "outcome_columns": [
+    "hit_either",
+    "hit_directional"
+   ],
+   "unclassified_columns": [],
+   "reader_cells_differing": {},
+   "outcome_cells_differing": {},
+   "fixture": null
+  }
+ },
+ "weekly_summary": {
+  "rows_le_week_of_D": 273,
+  "differing": 79,
+  "by_week": {
+   "2026-W36": 0,
+   "2026-W37": 79
+  }
+ },
+ "other_artifacts": {
+  "reports/INSIGHTS.md": {
+   "state": "differs"
+  },
+  "reports/SIGNAL_POINTS.md": {
+   "state": "differs"
+  },
+  "reports/forensics/cross_market.md": {
+   "state": "differs"
+  },
+  "reports/forensics/forensics.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 55760,
+    "D1": 64916
+   },
+   "common": 55748,
+   "differing": 39928,
+   "only_in_D": 12,
+   "only_in_D1": 9168,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/cross_market[0]/splits_pp/us30fut",
+    "/cross_market[0]/value",
+    "/cross_market[100]/feature",
+    "/cross_market[100]/sentence",
+    "/cross_market[100]/session",
+    "/cross_market[100]/sign"
+   ],
+   "fixture": null
+  },
+  "reports/forensics/us30.md": {
+   "state": "differs"
+  },
+  "reports/fund_stop_census.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 991,
+    "D1": 991
+   },
+   "common": 991,
+   "differing": 83,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/cells/us30fut|R-ARM15|forward/grid/10/20/n",
+    "/cells/us30fut|R-ARM15|forward/grid/10/20/win_share",
+    "/cells/us30fut|R-ARM15|forward/grid/10/25/n",
+    "/cells/us30fut|R-ARM15|forward/grid/5/20/n",
+    "/cells/us30fut|R-ARM15|forward/mae_atr_median",
+    "/cells/us30fut|R-ARM15|forward/n"
+   ],
+   "fixture": null
+  },
+  "reports/fund_stop_census.md": {
+   "state": "differs"
+  },
+  "reports/lab/insights_ledger.jsonl": {
+   "state": "differs"
+  },
+  "reports/management_grades.csv": {
+   "state": "differs"
+  },
+  "reports/scoreboard/READING_GUIDE.md": {
+   "state": "identical"
+  },
+  "reports/scoreboard/aggregation_decay.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 137,
+    "D1": 137
+   },
+   "common": 137,
+   "differing": 94,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/arrival/forward|false-lead|15min/arrival_min/median",
+    "/results[0]/arrival/forward|false-lead|15min/arrival_min/n",
+    "/results[0]/arrival/forward|false-lead|15min/arrival_min/p90",
+    "/results[0]/arrival/forward|false-lead|15min/arrived",
+    "/results[0]/arrival/forward|false-lead|15min/klag_floor_min/n",
+    "/results[0]/arrival/forward|false-lead|15min/n"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/aggregation_decay.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/bar_persistence.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 17687,
+    "D1": 17979
+   },
+   "common": 17677,
+   "differing": 8582,
+   "only_in_D": 10,
+   "only_in_D1": 302,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/baselines/B-ALWAYS-LONG/forward/asia/atr_0.25@1/net_median",
+    "/results[0]/baselines/B-ALWAYS-LONG/forward/asia/atr_0.25@1/net_range[0]",
+    "/results[0]/baselines/B-ALWAYS-LONG/forward/asia/atr_0.25@1/net_range[1]",
+    "/results[0]/baselines/B-ALWAYS-LONG/forward/asia/atr_0.25@10/net_median",
+    "/results[0]/baselines/B-ALWAYS-LONG/forward/asia/atr_0.25@10/net_range[0]",
+    "/results[0]/baselines/B-ALWAYS-LONG/forward/asia/atr_0.25@10/net_range[1]"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/bar_persistence.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/capture_study.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 4488,
+    "D1": 4653
+   },
+   "common": 4488,
+   "differing": 1748,
+   "only_in_D": 0,
+   "only_in_D1": 165,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/per_instrument/us30fut/cells/composite|dead|clean/n",
+    "/per_instrument/us30fut/cells/composite|dead|clean/policies/BE@0.25/n",
+    "/per_instrument/us30fut/cells/composite|dead|clean/policies/BE@0.25/net_delta",
+    "/per_instrument/us30fut/cells/composite|dead|clean/policies/BE@0.5/median_kept_pts",
+    "/per_instrument/us30fut/cells/composite|dead|clean/policies/BE@0.5/n",
+    "/per_instrument/us30fut/cells/composite|dead|clean/policies/BE@1.5/median_kept_pts"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/capture_study.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/circuit_breaker.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 178,
+    "D1": 178
+   },
+   "common": 178,
+   "differing": 24,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/cells/us30fut|R-SCALP-H6-REF|forward/halt@1stops/days",
+    "/cells/us30fut|R-SCALP-H6-REF|forward/halt@2stops/days",
+    "/cells/us30fut|R-SCALP-H6-REF|forward/halt@3losers/days",
+    "/cells/us30fut|R-SCALP-H6-REF|forward/halt@5losers/days",
+    "/cells/us30fut|R-SCALP-H6|forward/halt@1stops/days",
+    "/cells/us30fut|R-SCALP-H6|forward/halt@2stops/days"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/cofire.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 324,
+    "D1": 324
+   },
+   "common": 324,
+   "differing": 161,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/pairs/S0-H1->S0-H3/w15/forward/coverage_note",
+    "/results[0]/pairs/S0-H1->S0-H3/w15/forward/without/hits",
+    "/results[0]/pairs/S0-H1->S0-H3/w15/forward/without/n",
+    "/results[0]/pairs/S0-H1->S0-H3/w15/forward/without/pct",
+    "/results[0]/pairs/S0-H1->S0-H3/w5/forward/coverage_note",
+    "/results[0]/pairs/S0-H1->S0-H3/w5/forward/without/hits"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/cofire.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/conditioning_matrix.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 4478,
+    "D1": 4638
+   },
+   "common": 4478,
+   "differing": 2181,
+   "only_in_D": 0,
+   "only_in_D1": 160,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/cells/S0-H10|forward|coil|coil/hits",
+    "/results[0]/cells/S0-H10|forward|coil|coil/hits_dir",
+    "/results[0]/cells/S0-H10|forward|coil|coil/lift_pp",
+    "/results[0]/cells/S0-H10|forward|coil|coil/n",
+    "/results[0]/cells/S0-H10|forward|coil|coil/payoff_net",
+    "/results[0]/cells/S0-H10|forward|coil|coil/pct"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/conditioning_matrix.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/drift_census.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 32,
+    "D1": 32
+   },
+   "common": 32,
+   "differing": 12,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/overnight_vs_intraday/forward/intraday/mean_bps",
+    "/results[0]/overnight_vs_intraday/forward/intraday/median_bps",
+    "/results[0]/overnight_vs_intraday/forward/intraday/n",
+    "/results[0]/overnight_vs_intraday/forward/overnight/mean_bps",
+    "/results[0]/overnight_vs_intraday/forward/overnight/median_bps",
+    "/results[0]/overnight_vs_intraday/forward/overnight/n"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/drift_census.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/dwell_census.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 35,
+    "D1": 35
+   },
+   "common": 35,
+   "differing": 12,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/classes/h11-node|forward/bars_in_band",
+    "/results[0]/classes/h11-node|forward/dwell_max",
+    "/results[0]/classes/h11-node|forward/dwell_p75",
+    "/results[0]/classes/h11-node|forward/dwell_p90",
+    "/results[0]/classes/h11-node|forward/episodes",
+    "/results[0]/classes/h11-node|forward/in_band_bar_share"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/dwell_census.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/efficiency.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 56,
+    "D1": 56
+   },
+   "common": 56,
+   "differing": 35,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/cells/forward|asia/eff15/median",
+    "/results[0]/cells/forward|asia/eff15/n",
+    "/results[0]/cells/forward|asia/eff15/p90",
+    "/results[0]/cells/forward|asia/eff_sess/median",
+    "/results[0]/cells/forward|asia/eff_sess/n",
+    "/results[0]/cells/forward|asia/eff_sess/p90"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/efficiency.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/event_clock.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 2104,
+    "D1": 2101
+   },
+   "common": 2099,
+   "differing": 1057,
+   "only_in_D": 5,
+   "only_in_D1": 2,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/candidates/R-ARM15|close15/legs/us30fut/gap_pp",
+    "/candidates/R-ARM15|close15/legs/us30fut/null_p95",
+    "/candidates/R-ARM15|close30/legs/us30fut/gap_pp",
+    "/candidates/R-ARM15|close30/legs/us30fut/null_p95",
+    "/candidates/R-ARM15|held:high/legs/us30fut/gap_pp",
+    "/candidates/R-ARM15|held:high/legs/us30fut/null_p95"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/event_clock.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/event_clock_slot_relabelled.csv": {
+   "state": "identical"
+  },
+  "reports/scoreboard/excursion_geometry.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 1312,
+    "D1": 1336
+   },
+   "common": 1312,
+   "differing": 703,
+   "only_in_D": 0,
+   "only_in_D1": 24,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/adverse/forward/S0-H1/asia/mae120/n",
+    "/results[0]/adverse/forward/S0-H1/asia/mae120/p90",
+    "/results[0]/adverse/forward/S0-H1/asia/mae120/p95",
+    "/results[0]/adverse/forward/S0-H1/asia/mae60/median",
+    "/results[0]/adverse/forward/S0-H1/asia/mae60/n",
+    "/results[0]/adverse/forward/S0-H1/asia/mae60/p90"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/excursion_geometry.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/gap_census.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 118,
+    "D1": 118
+   },
+   "common": 118,
+   "differing": 87,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/cash_seam/forward/continuation_mean_pts",
+    "/results[0]/cash_seam/forward/continuation_median_pts",
+    "/results[0]/cash_seam/forward/median_abs_atr",
+    "/results[0]/cash_seam/forward/n",
+    "/results[0]/cash_seam/forward/up_pct",
+    "/results[0]/micro/forward/median_abs_atr"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/gap_census.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/h6_refinement.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 483,
+    "D1": 493
+   },
+   "common": 483,
+   "differing": 169,
+   "only_in_D": 0,
+   "only_in_D1": 10,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/cell_budget/features",
+    "/cell_budget/split_cells",
+    "/discriminator/cofire:S0-H1/grade",
+    "/discriminator/cofire:S0-H1/legs/us30fut/clears",
+    "/discriminator/cofire:S0-H1/legs/us30fut/n_with",
+    "/discriminator/cofire:S0-H1/legs/us30fut/null_p95"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/h6_refinement.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/hypothesis_performance.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 5387,
+    "D1": 5451
+   },
+   "common": 5384,
+   "differing": 1684,
+   "only_in_D": 3,
+   "only_in_D1": 67,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/instruments/us30fut/founding_recipes_at_confirmation/forward/H2/coverage/of",
+    "/instruments/us30fut/founding_recipes_at_confirmation/forward/H2/coverage/pct",
+    "/instruments/us30fut/founding_recipes_at_confirmation/forward/H2/initiation/of",
+    "/instruments/us30fut/founding_recipes_at_confirmation/forward/H2/initiation/pct",
+    "/instruments/us30fut/founding_recipes_at_confirmation/forward/H2/n_fires",
+    "/instruments/us30fut/founding_recipes_at_confirmation/forward/H2/payoff/horizon_marks_net/20"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/hypothesis_performance.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/insights.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 2520,
+    "D1": 2424
+   },
+   "common": 2419,
+   "differing": 584,
+   "only_in_D": 101,
+   "only_in_D1": 5,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/bench[0]/status",
+    "/bench[4]/status",
+    "/clearing[10]/n",
+    "/clearing[10]/value",
+    "/clearing[11]/age_weeks",
+    "/clearing[11]/cell"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/intra_trade_census.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 732,
+    "D1": 732
+   },
+   "common": 732,
+   "differing": 480,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/cells/R-ARM15|forward|absorption-against/counterfactual_actual_minus_exit_median",
+    "/results[0]/cells/R-ARM15|forward|absorption-against/early_n",
+    "/results[0]/cells/R-ARM15|forward|absorption-against/floor_remaining_median_pts",
+    "/results[0]/cells/R-ARM15|forward|absorption-against/n_with",
+    "/results[0]/cells/R-ARM15|forward|absorption-against/n_without",
+    "/results[0]/cells/R-ARM15|forward|absorption-against/post_arming_n"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/intra_trade_census.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/journal_baselines.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 1802,
+    "D1": 1811
+   },
+   "common": 1801,
+   "differing": 1248,
+   "only_in_D": 1,
+   "only_in_D1": 10,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/floors/us30fut/R-ARM15|B-ALWAYS-LONG|asia[0]",
+    "/floors/us30fut/R-ARM15|B-ALWAYS-LONG|ny_only[0]",
+    "/floors/us30fut/R-ARM15|B-ALWAYS-LONG|overlap[0]",
+    "/floors/us30fut/R-ARM15|B-RANDOM|asia[0]",
+    "/floors/us30fut/R-ARM15|B-RANDOM|asia[1]",
+    "/floors/us30fut/R-ARM15|B-RANDOM|asia[2]"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/journal_survey.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 144,
+    "D1": 77
+   },
+   "common": 76,
+   "differing": 50,
+   "only_in_D": 68,
+   "only_in_D1": 1,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/concentration/measurable_by_variant/R-NEXIT-EARLY",
+    "/concentration/measurable_by_variant/R-NEXIT-FULL",
+    "/concentration/measurable_by_variant/R-NEXIT-SENT",
+    "/concentration/measurable_by_variant/R-OP2",
+    "/concentration/null_p95",
+    "/concentration/positive_by_variant/R-NEXIT-SENT"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/journal_survey.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/narrative_survey.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 1635,
+    "D1": 1651
+   },
+   "common": 1635,
+   "differing": 756,
+   "only_in_D": 0,
+   "only_in_D1": 16,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/cells/S0-H10|15|forward|absorption/class_base_pct",
+    "/results[0]/cells/S0-H10|15|forward|absorption/lift_pp",
+    "/results[0]/cells/S0-H10|15|forward|effortless-same/class_base_pct",
+    "/results[0]/cells/S0-H10|15|forward|effortless-same/lift_pp",
+    "/results[0]/cells/S0-H10|15|forward|map-arrival/class_base_pct",
+    "/results[0]/cells/S0-H10|15|forward|map-arrival/init_pct"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/narrative_survey.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/open_pause.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 700,
+    "D1": 700
+   },
+   "common": 700,
+   "differing": 135,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/counterfactual/us30fut|R-ARM15|forward|80/n",
+    "/counterfactual/us30fut|R-ARM15|forward|80/n_distinct",
+    "/counterfactual/us30fut|R-ARM15|forward|80/skip_share",
+    "/counterfactual/us30fut|R-ARM15|forward|95/n",
+    "/counterfactual/us30fut|R-ARM15|forward|95/n_distinct",
+    "/counterfactual/us30fut|R-BE|forward|80/n"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/open_pause.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/per_market_watch.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 1701,
+    "D1": 1736
+   },
+   "common": 1685,
+   "differing": 773,
+   "only_in_D": 16,
+   "only_in_D1": 51,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/anatomy_watch[0]/base_value",
+    "/anatomy_watch[0]/pct_vs_null",
+    "/anatomy_watch[0]/sel_pct",
+    "/anatomy_watch[0]/shift",
+    "/anatomy_watch[1]/base_value",
+    "/anatomy_watch[1]/sel_pct"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/per_market_watch.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/recipe_performance.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 4279,
+    "D1": 4329
+   },
+   "common": 4279,
+   "differing": 2213,
+   "only_in_D": 0,
+   "only_in_D1": 50,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/recipes/R-ARM15/S0-H1/forward/avg_duration_min",
+    "/results[0]/recipes/R-ARM15/S0-H1/forward/biggest_loss",
+    "/results[0]/recipes/R-ARM15/S0-H1/forward/median_pts",
+    "/results[0]/recipes/R-ARM15/S0-H1/forward/n",
+    "/results[0]/recipes/R-ARM15/S0-H1/forward/net_by_session/asia",
+    "/results[0]/recipes/R-ARM15/S0-H1/forward/net_by_session/dead"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/recipe_performance.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/scalp_risk_grid.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 711,
+    "D1": 709
+   },
+   "common": 708,
+   "differing": 173,
+   "only_in_D": 3,
+   "only_in_D1": 1,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/candidates/cooldown|R-SCALP-H6-REF|forward|120/legs/us30fut/band[0]",
+    "/candidates/cooldown|R-SCALP-H6-REF|forward|120/legs/us30fut/band[1]",
+    "/candidates/cooldown|R-SCALP-H6-REF|forward|15/grade",
+    "/candidates/cooldown|R-SCALP-H6-REF|forward|15/legs/us30fut/band[0]",
+    "/candidates/cooldown|R-SCALP-H6-REF|forward|15/legs/us30fut/band[1]",
+    "/candidates/cooldown|R-SCALP-H6-REF|forward|15/legs/us30fut/clears"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/scalp_risk_grid.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/scalp_tp_ladder.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 726,
+    "D1": 726
+   },
+   "common": 726,
+   "differing": 444,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/candidates/R-SCALP-H6-REF|0.25/legs/us30fut/band_median_max",
+    "/candidates/R-SCALP-H6-REF|0.25/legs/us30fut/band_win_max",
+    "/candidates/R-SCALP-H6-REF|0.25/legs/us30fut/median",
+    "/candidates/R-SCALP-H6-REF|0.25/legs/us30fut/win_rate",
+    "/candidates/R-SCALP-H6-REF|0.75/legs/us30fut/band_median_max",
+    "/candidates/R-SCALP-H6-REF|0.75/legs/us30fut/band_win_max"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/scalp_tp_ladder.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/signal_points.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 1955,
+    "D1": 2051
+   },
+   "common": 1955,
+   "differing": 813,
+   "only_in_D": 0,
+   "only_in_D1": 96,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/baselines/B-ALWAYS-LONG/1.5x/forward/median_pts_median",
+    "/results[0]/baselines/B-ALWAYS-LONG/1.5x/forward/median_pts_range[0]",
+    "/results[0]/baselines/B-ALWAYS-LONG/1.5x/forward/median_pts_range[1]",
+    "/results[0]/baselines/B-ALWAYS-LONG/1.5x/forward/n_median",
+    "/results[0]/baselines/B-ALWAYS-LONG/1.5x/forward/net_pts_median",
+    "/results[0]/baselines/B-ALWAYS-LONG/1.5x/forward/net_pts_range[0]"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/signed_volume.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 65,
+    "D1": 65
+   },
+   "common": 65,
+   "differing": 50,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/cells/forward|asia/sv15/median",
+    "/results[0]/cells/forward|asia/sv15/n",
+    "/results[0]/cells/forward|asia/sv15/p10",
+    "/results[0]/cells/forward|asia/sv15/share_positive",
+    "/results[0]/cells/forward|asia/sv_sess/median",
+    "/results[0]/cells/forward|asia/sv_sess/n"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/signed_volume.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/stop_fill.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 275,
+    "D1": 275
+   },
+   "common": 275,
+   "differing": 68,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/cells[0]/net",
+    "/cells[0]/net_barclose",
+    "/cells[0]/net_worst",
+    "/cells[0]/rows",
+    "/cells[0]/stops",
+    "/cells[10]/net"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/stop_fill.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/stress_state.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 3067,
+    "D1": 3073
+   },
+   "common": 3067,
+   "differing": 73,
+   "only_in_D": 0,
+   "only_in_D1": 6,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/days_covered",
+    "/fields_tail[0][0]",
+    "/fields_tail[0][1]/corr_pctile",
+    "/fields_tail[0][1]/rvol_pctile",
+    "/fields_tail[10][0]",
+    "/fields_tail[10][1]/alarms"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/stress_state.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/thesis_campaign.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 166,
+    "D1": 166
+   },
+   "common": 166,
+   "differing": 88,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/per_instrument/us30fut/n_campaigns_total",
+    "/per_instrument/us30fut/n_campaigns_used",
+    "/per_instrument/us30fut/policies/backoff_k2_print/campaigns",
+    "/per_instrument/us30fut/policies/backoff_k2_print/net",
+    "/per_instrument/us30fut/policies/backoff_k2_print/probes",
+    "/per_instrument/us30fut/policies/backoff_k2_print/scratches"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/thesis_campaign.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/underwater_census.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 1316,
+    "D1": 1316
+   },
+   "common": 1316,
+   "differing": 599,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/per_instrument/us30fut/be_ladder/0.25/amputated_pts",
+    "/per_instrument/us30fut/be_ladder/0.25/capped_pts_saved",
+    "/per_instrument/us30fut/be_ladder/0.25/losses_capped",
+    "/per_instrument/us30fut/be_ladder/0.25/net_delta",
+    "/per_instrument/us30fut/be_ladder/0.25/scratches_created",
+    "/per_instrument/us30fut/be_ladder/0.25/winners_amputated"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/underwater_census.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/vol_floor.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 875,
+    "D1": 879
+   },
+   "common": 873,
+   "differing": 504,
+   "only_in_D": 2,
+   "only_in_D1": 6,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/cells/us30fut|R-ARM15|forward|joint|50/avoided_loss_pts",
+    "/cells/us30fut|R-ARM15|forward|joint|50/n",
+    "/cells/us30fut|R-ARM15|forward|joint|50/n_distinct",
+    "/cells/us30fut|R-ARM15|forward|joint|50/net_delta",
+    "/cells/us30fut|R-ARM15|forward|joint|50/skip_share",
+    "/cells/us30fut|R-ARM15|forward|joint|50/skipped"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/vol_floor.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/vol_pause.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 514,
+    "D1": 514
+   },
+   "common": 514,
+   "differing": 189,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/cells/us30fut|R-ARM15|forward|80/avoided_loss_pts",
+    "/cells/us30fut|R-ARM15|forward|80/foregone_win_pts",
+    "/cells/us30fut|R-ARM15|forward|80/n",
+    "/cells/us30fut|R-ARM15|forward|80/n_distinct",
+    "/cells/us30fut|R-ARM15|forward|80/net_delta",
+    "/cells/us30fut|R-ARM15|forward|80/skip_share"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/vol_pause.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/vol_regime.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 543,
+    "D1": 551
+   },
+   "common": 543,
+   "differing": 333,
+   "only_in_D": 0,
+   "only_in_D1": 8,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/candidates/R-ARM15|vol>=95/legs/us30fut/gap_pp",
+    "/candidates/R-ARM15|vol>=95/legs/us30fut/null_p95",
+    "/candidates/R-BE|vol>=95/grade",
+    "/candidates/R-BE|vol>=95/legs/us30fut/clears",
+    "/candidates/R-BE|vol>=95/legs/us30fut/gap_pp",
+    "/candidates/R-BE|vol>=95/legs/us30fut/null_p95"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/vol_regime.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/vwap_census.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 588,
+    "D1": 618
+   },
+   "common": 588,
+   "differing": 130,
+   "only_in_D": 0,
+   "only_in_D1": 30,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/conditioner_cut/S0-H1/forward/2s/toward/n",
+    "/results[0]/conditioner_cut/S0-H1/forward/2s/toward/payoff_median",
+    "/results[0]/conditioner_cut/S0-H1/forward/2s/toward/payoff_net",
+    "/results[0]/conditioner_cut/S0-H1/forward/2s/toward/pct",
+    "/results[0]/conditioner_cut/S0-H1/forward/at/away/n",
+    "/results[0]/conditioner_cut/S0-H1/forward/at/away/payoff_median"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/vwap_census.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/zone_anatomy.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 1309,
+    "D1": 1337
+   },
+   "common": 1309,
+   "differing": 123,
+   "only_in_D": 0,
+   "only_in_D1": 28,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/cells/1d|D|forward/climax_rate/out_n",
+    "/results[0]/cells/1d|D|forward/loud_rate/out_n",
+    "/results[0]/cells/1d|D|forward/narrow_loud_share/out_n",
+    "/results[0]/cells/1d|D|forward/nd_rate/out_n",
+    "/results[0]/cells/1d|D|forward/ns_rate/out_n",
+    "/results[0]/cells/1d|D|forward/phase_flip_rate/out_n"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/zone_anatomy.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/zone_census.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 3525,
+    "D1": 3543
+   },
+   "common": 3525,
+   "differing": 1530,
+   "only_in_D": 0,
+   "only_in_D1": 18,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/h4_span[1]",
+    "/results[0]/h4_store_bars",
+    "/results[0]/ladder/x1.5/1s/active_at_once_max",
+    "/results[0]/ladder/x1.5/1s/freshness_age/forward|<=1/lift_pp",
+    "/results[0]/ladder/x1.5/1s/freshness_age/forward|<=1/zone_base_pct",
+    "/results[0]/ladder/x1.5/1s/freshness_age/forward|<=3/lift_pp"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/zone_census.md": {
+   "state": "differs"
+  },
+  "reports/scoreboard/zone_census_v3.json": {
+   "state": "differs",
+   "leaves": {
+    "D": 1477,
+    "D1": 1477
+   },
+   "common": 1477,
+   "differing": 711,
+   "only_in_D": 0,
+   "only_in_D1": 0,
+   "dated_le_D_differing": 0,
+   "dated_le_D_one_sided": 0,
+   "sample_differing": [
+    "/results[0]/ladder/1d/x1.5/journal_cells/R-ARM15|forward|out/max_win_share",
+    "/results[0]/ladder/1d/x1.5/journal_cells/R-ARM15|forward|out/median",
+    "/results[0]/ladder/1d/x1.5/journal_cells/R-ARM15|forward|out/n",
+    "/results[0]/ladder/1d/x1.5/journal_cells/R-ARM15|forward|out/n_distinct",
+    "/results[0]/ladder/1d/x1.5/journal_cells/R-ARM15|forward|out/net_pts",
+    "/results[0]/ladder/1d/x1.5/journal_cells/R-ARM15|forward|out/weeks_meas"
+   ],
+   "fixture": null
+  },
+  "reports/scoreboard/zone_census_v3.md": {
+   "state": "differs"
+  }
+ },
+ "summary": {
+  "identical_D_D1": [
+   "reports/scoreboard/READING_GUIDE.md",
+   "reports/scoreboard/event_clock_slot_relabelled.csv"
+  ],
+  "differs_D_D1": [
+   "reports/INSIGHTS.md",
+   "reports/SIGNAL_POINTS.md",
+   "reports/forensics/cross_market.md",
+   "reports/forensics/forensics.json",
+   "reports/forensics/us30.md",
+   "reports/fund_stop_census.json",
+   "reports/fund_stop_census.md",
+   "reports/lab/insights_ledger.jsonl",
+   "reports/management_grades.csv",
+   "reports/scoreboard/aggregation_decay.json",
+   "reports/scoreboard/aggregation_decay.md",
+   "reports/scoreboard/bar_persistence.json",
+   "reports/scoreboard/bar_persistence.md",
+   "reports/scoreboard/capture_study.json",
+   "reports/scoreboard/capture_study.md",
+   "reports/scoreboard/circuit_breaker.json",
+   "reports/scoreboard/cofire.json",
+   "reports/scoreboard/cofire.md",
+   "reports/scoreboard/conditioning_matrix.json",
+   "reports/scoreboard/conditioning_matrix.md",
+   "reports/scoreboard/drift_census.json",
+   "reports/scoreboard/drift_census.md",
+   "reports/scoreboard/dwell_census.json",
+   "reports/scoreboard/dwell_census.md",
+   "reports/scoreboard/efficiency.json",
+   "reports/scoreboard/efficiency.md",
+   "reports/scoreboard/event_clock.json",
+   "reports/scoreboard/event_clock.md",
+   "reports/scoreboard/excursion_geometry.json",
+   "reports/scoreboard/excursion_geometry.md",
+   "reports/scoreboard/gap_census.json",
+   "reports/scoreboard/gap_census.md",
+   "reports/scoreboard/h6_refinement.json",
+   "reports/scoreboard/h6_refinement.md",
+   "reports/scoreboard/hypothesis_performance.json",
+   "reports/scoreboard/hypothesis_performance.md",
+   "reports/scoreboard/insights.json",
+   "reports/scoreboard/intra_trade_census.json",
+   "reports/scoreboard/intra_trade_census.md",
+   "reports/scoreboard/journal_baselines.json",
+   "reports/scoreboard/journal_survey.json",
+   "reports/scoreboard/journal_survey.md",
+   "reports/scoreboard/narrative_survey.json",
+   "reports/scoreboard/narrative_survey.md",
+   "reports/scoreboard/open_pause.json",
+   "reports/scoreboard/open_pause.md",
+   "reports/scoreboard/per_market_watch.json",
+   "reports/scoreboard/per_market_watch.md",
+   "reports/scoreboard/recipe_performance.json",
+   "reports/scoreboard/recipe_performance.md",
+   "reports/scoreboard/scalp_risk_grid.json",
+   "reports/scoreboard/scalp_risk_grid.md",
+   "reports/scoreboard/scalp_tp_ladder.json",
+   "reports/scoreboard/scalp_tp_ladder.md",
+   "reports/scoreboard/signal_points.json",
+   "reports/scoreboard/signed_volume.json",
+   "reports/scoreboard/signed_volume.md",
+   "reports/scoreboard/stop_fill.json",
+   "reports/scoreboard/stop_fill.md",
+   "reports/scoreboard/stress_state.json",
+   "reports/scoreboard/stress_state.md",
+   "reports/scoreboard/thesis_campaign.json",
+   "reports/scoreboard/thesis_campaign.md",
+   "reports/scoreboard/underwater_census.json",
+   "reports/scoreboard/underwater_census.md",
+   "reports/scoreboard/vol_floor.json",
+   "reports/scoreboard/vol_floor.md",
+   "reports/scoreboard/vol_pause.json",
+   "reports/scoreboard/vol_pause.md",
+   "reports/scoreboard/vol_regime.json",
+   "reports/scoreboard/vol_regime.md",
+   "reports/scoreboard/vwap_census.json",
+   "reports/scoreboard/vwap_census.md",
+   "reports/scoreboard/zone_anatomy.json",
+   "reports/scoreboard/zone_anatomy.md",
+   "reports/scoreboard/zone_census.json",
+   "reports/scoreboard/zone_census.md",
+   "reports/scoreboard/zone_census_v3.json",
+   "reports/scoreboard/zone_census_v3.md"
+  ]
+ }
+}

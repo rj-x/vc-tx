@@ -1,0 +1,6 @@
+{
+ "covered_days": 122,
+ "days_state_differs_at_noon": 41,
+ "journal_rows_before_noon_on_covered_days": 138601,
+ "journal_rows_before_noon_on_differing_days": 51262
+}

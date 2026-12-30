@@ -1,0 +1,5 @@
+leg,journal_rows,rows_with_a_vwap_label,label_equals_entry_bar_reading,label_equals_fire_bar_reading,rows_where_the_two_readings_differ,of_those_journal_carries_entry_bar_reading,of_those_journal_carries_fire_bar_reading,band_differs,signed_differs
+uk100fut,64095,24872,64095,58509,5586,5586,0,4833,1177
+ger40fut,63357,23230,63357,58562,4795,4795,0,4278,888
+nas100fut,68655,20956,68655,63865,4790,4790,0,4124,1101
+us30fut,78394,21871,78394,73456,4938,4938,0,4348,1165

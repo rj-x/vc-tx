@@ -1,0 +1,23 @@
+key,column,D,D1,class
+us30fut|2026-09-04 03:19:00+00:00|S0-H10|directional|-1,participation_hit,False,True,outcome
+us30fut|2026-09-04 03:19:00+00:00|S0-H10|directional|-1,participation_capture_pts,,18.5,outcome
+us30fut|2026-09-04 03:36:00+00:00|S0-H10|directional|-1,participation_hit,False,True,outcome
+us30fut|2026-09-04 03:36:00+00:00|S0-H10|directional|-1,participation_capture_pts,,19.0,outcome
+us30fut|2026-09-07 01:16:00+00:00|S1-H11|directional|-1,matched_episode_start,2026-09-07 02:01:00+00:00,2026-09-07 01:55:00+00:00,outcome
+us30fut|2026-09-07 01:19:00+00:00|S1-H11|directional|-1,matched_episode_start,2026-09-07 02:01:00+00:00,2026-09-07 01:55:00+00:00,outcome
+us30fut|2026-09-07 01:26:00+00:00|S0-H10|directional|-1,matched_episode_start,2026-09-07 02:01:00+00:00,2026-09-07 01:55:00+00:00,outcome
+us30fut|2026-09-07 01:29:00+00:00|S0-H10|directional|-1,matched_episode_start,2026-09-07 02:01:00+00:00,2026-09-07 01:55:00+00:00,outcome
+us30fut|2026-09-07 01:31:00+00:00|S0-H14|directional|-1,matched_episode_start,2026-09-07 02:01:00+00:00,2026-09-07 01:55:00+00:00,outcome
+us30fut|2026-09-08 02:56:00+00:00|S0-H2|directional|1,participation_hit,True,False,outcome
+us30fut|2026-09-08 02:56:00+00:00|S0-H2|directional|1,participation_capture_pts,53.0,,outcome
+us30fut|2026-09-08 02:56:00+00:00|S0-H8|either-direction|1,participation_hit,True,False,outcome
+us30fut|2026-09-08 02:56:00+00:00|S0-H8|either-direction|1,participation_capture_pts,53.0,,outcome
+us30fut|2026-09-08 02:56:00+00:00|S1-H2|directional|1,participation_hit,True,False,outcome
+us30fut|2026-09-08 02:56:00+00:00|S1-H2|directional|1,participation_capture_pts,53.0,,outcome
+us30fut|2026-09-08 03:28:00+00:00|S0-H7|directional|-1,matched_episode_start,2026-09-08 04:15:00+00:00,2026-09-08 04:14:00+00:00,outcome
+us30fut|2026-09-08 03:28:00+00:00|S0-H7 (either-dir)|either-direction|-1,matched_episode_start,2026-09-08 04:15:00+00:00,2026-09-08 04:14:00+00:00,outcome
+us30fut|2026-09-09 19:30:00+00:00|S0-H16|directional|-1,participation_hit,True,False,outcome
+us30fut|2026-09-09 19:30:00+00:00|S0-H16|directional|-1,participation_capture_pts,55.0,,outcome
+us30fut|2026-09-09 23:00:00+00:00|S0-H9|directional|1,matched_episode_start,2026-09-09 23:15:00+00:00,2026-09-09 23:16:00+00:00,outcome
+us30fut|2026-09-10 05:01:00+00:00|S0-H11|directional|1,participation_hit,True,False,outcome
+us30fut|2026-09-10 05:01:00+00:00|S0-H11|directional|1,participation_capture_pts,26.5,,outcome

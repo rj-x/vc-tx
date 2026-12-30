@@ -1,0 +1,242 @@
+{
+ "name": "D1",
+ "cut": "2026-09-14 23:59:59",
+ "head": "cb7dec3d68676779073b880738161dfce21add0d",
+ "started": "2026-12-30T15:25:54Z",
+ "store_cut": {
+  "us30_15min.csv": {
+   "rows_before": 33046,
+   "rows_after": 26178,
+   "last": "2026-09-14 23:45:00+00:00"
+  },
+  "us30_1d.csv": {
+   "rows_before": 3942,
+   "rows_after": 3867,
+   "last": "2026-09-14 00:00:00+00:00"
+  },
+  "us30_1h.csv": {
+   "rows_before": 14186,
+   "rows_after": 12461,
+   "last": "2026-09-14 23:00:00+00:00"
+  },
+  "us30_1min.csv": {
+   "rows_before": 172940,
+   "rows_after": 69946,
+   "last": "2026-09-14 23:59:00+00:00"
+  },
+  "us30_4h.csv": {
+   "rows_before": 3711,
+   "rows_after": 3259,
+   "last": "2026-09-14 22:00:00+00:00"
+  },
+  "us30fut_15min.csv": {
+   "rows_before": 32060,
+   "rows_after": 25191,
+   "last": "2026-09-14 23:45:00+00:00"
+  },
+  "us30fut_1d.csv": {
+   "rows_before": 1418,
+   "rows_after": 1343,
+   "last": "2026-09-14 00:00:00+00:00"
+  },
+  "us30fut_1h.csv": {
+   "rows_before": 13943,
+   "rows_after": 12218,
+   "last": "2026-09-14 23:00:00+00:00"
+  },
+  "us30fut_1min.csv": {
+   "rows_before": 159169,
+   "rows_after": 56162,
+   "last": "2026-09-14 23:59:00+00:00"
+  },
+  "us30fut_4h.csv": {
+   "rows_before": 3647,
+   "rows_after": 3195,
+   "last": "2026-09-14 22:00:00+00:00"
+  }
+ },
+ "env": {
+  "VC_DEV_SLICE": "1",
+  "VC_DEV_LEG": "us30fut",
+  "VC_DEV_SCORED_FROM": "2026-09-01",
+  "VC_DEV_SCORED_TO": "2026-09-14",
+  "VC_DEV_BOOK_SEEDS": "5",
+  "VC_DEV_NULL_SEEDS": "10",
+  "VC_PERIOD_FROM": "2026-07-13",
+  "VC_PERIOD_TO": "2026-09-14 23:59:59",
+  "VC_DEV_CORES": "8",
+  "VC_TAPE_CUTOFF_DATE": "2026-09-14",
+  "VC_RUN_MANIFEST": "/Users/r.john/git/vc-tx2/runs/audit_a4/D1/manifest.json",
+  "VC_EMISSION": "0",
+  "VC_RUN_ID": "a4-D1",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "PYTHONUNBUFFERED": "1"
+ },
+ "steps": {
+  "backtest.scoreboard": {
+   "exit": 0,
+   "seconds": 47.4
+  },
+  "backtest.recipes": {
+   "exit": 0,
+   "seconds": 33.3
+  },
+  "backtest.signal_points": {
+   "exit": 0,
+   "seconds": 30.5
+  },
+  "backtest.bar_persistence": {
+   "exit": 0,
+   "seconds": 32.9
+  },
+  "backtest.cofire": {
+   "exit": 0,
+   "seconds": 41.6
+  },
+  "backtest.conditioning_matrix": {
+   "exit": 0,
+   "seconds": 42.2
+  },
+  "backtest.gap_census": {
+   "exit": 0,
+   "seconds": 12.7
+  },
+  "backtest.signed_volume": {
+   "exit": 0,
+   "seconds": 0.6
+  },
+  "backtest.dwell_census": {
+   "exit": 0,
+   "seconds": 10.6
+  },
+  "backtest.efficiency": {
+   "exit": 0,
+   "seconds": 0.6
+  },
+  "backtest.aggregation_decay": {
+   "exit": 0,
+   "seconds": 21.6
+  },
+  "backtest.narrative_survey": {
+   "exit": 0,
+   "seconds": 39.6
+  },
+  "backtest.trade_layer": {
+   "exit": 0,
+   "seconds": 73.7
+  },
+  "backtest.stop_fill": {
+   "exit": 0,
+   "seconds": 1.2
+  },
+  "backtest.stress_organ": {
+   "exit": 0,
+   "seconds": 0.9
+  },
+  "backtest.vol_regime": {
+   "exit": 0,
+   "seconds": 1.4
+  },
+  "backtest.vol_pause": {
+   "exit": 0,
+   "seconds": 28.0
+  },
+  "backtest.open_pause": {
+   "exit": 0,
+   "seconds": 27.3
+  },
+  "backtest.vol_floor": {
+   "exit": 0,
+   "seconds": 81.3
+  },
+  "backtest.intra_trade_census": {
+   "exit": 0,
+   "seconds": 27.5
+  },
+  "backtest.journal_survey": {
+   "exit": 0,
+   "seconds": 0.8
+  },
+  "backtest.vwap_census": {
+   "exit": 0,
+   "seconds": 41.5
+  },
+  "backtest.drift_census": {
+   "exit": 0,
+   "seconds": 0.8
+  },
+  "backtest.excursion_geometry": {
+   "exit": 0,
+   "seconds": 26.7
+  },
+  "backtest.trade_forensics": {
+   "exit": 0,
+   "seconds": 11.7
+  },
+  "backtest.fund_stop_census": {
+   "exit": 0,
+   "seconds": 0.4
+  },
+  "backtest.underwater_census": {
+   "exit": 0,
+   "seconds": 27.0
+  },
+  "backtest.capture_study": {
+   "exit": 0,
+   "seconds": 27.3
+  },
+  "backtest.zone_census": {
+   "exit": 0,
+   "seconds": 40.8
+  },
+  "backtest.zone_census_v3": {
+   "exit": 0,
+   "seconds": 40.1
+  },
+  "backtest.zone_anatomy": {
+   "exit": 0,
+   "seconds": 8.8
+  },
+  "backtest.circuit_breaker": {
+   "exit": 0,
+   "seconds": 8.5
+  },
+  "backtest.h6_refinement": {
+   "exit": 0,
+   "seconds": 0.5
+  },
+  "backtest.scalp_risk_grid": {
+   "exit": 0,
+   "seconds": 9.5
+  },
+  "backtest.scalp_tp_ladder": {
+   "exit": 0,
+   "seconds": 10.0
+  },
+  "backtest.event_clock": {
+   "exit": 0,
+   "seconds": 1.7
+  },
+  "backtest.per_market_watch": {
+   "exit": 0,
+   "seconds": 1.3
+  },
+  "backtest.insights": {
+   "exit": 0,
+   "seconds": 0.4
+  },
+  "backtest.variants_doc": {
+   "exit": 0,
+   "seconds": 0.4
+  },
+  "status.step": {
+   "exit": 0,
+   "seconds": 0.7
+  }
+ },
+ "close_dev": {
+  "exit": 0,
+  "out": "JOURNAL READERS (register 154): 24 reads, all at the final content \u2014 {'trades.csv': '35719018f3f4', 'trades_enriched.csv': 'f07692851988'}\n"
+ },
+ "ended": "2026-12-30T15:39:30Z"
+}
