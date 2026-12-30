@@ -305,3 +305,18 @@ first uses them, or the commit doesn't pass.
 - **fixture run** — register 160 (`docs/B_A_DESIGN.md`): a production-scale run of the current source on a frozen fixture's tape, never promoted.
 - **programme status page (`reports/PROGRAM_STATUS.md`)** — register 160 (Programme Plan C.2–C.4): one generated row per record of `status/ideas.yaml`; states derived, statistics refreshed at emissions only.
 - **overnight constants (`constants/overnight.yaml`)** — register 160 (Programme Plan D3): the overnight cost model's values per leg and series type, each with source, retrieval date and initials; empty until the operator supplies them.
+
+## Exploration Program terms (docs/EXPLORATION_PROGRAM.md v2.8, §12.8)
+
+- **unit** — an aggregate of 1M bars on which a question is asked; 1M bars themselves carry no derived attributes (§0.7).
+- **constituent** — one 1M bar inside a unit, counted by its position k of n; a clock minute with no store row is a missing constituent, a flat bar with zero volume is a constituent (§0.7, §1.1).
+- **unit type** — the rule that says which 1M bars make a unit: clock unit, rolling unit, swing-leg unit, information-driven unit, approach unit; the word "rung" stays reserved for the timeframe ladder (§0.7, §1.3).
+- **information-driven unit** — a unit that closes when cumulative volume, cumulative movement or the signed-volume imbalance crosses a threshold fixed from prior sessions, instead of when the clock says so (§2c).
+- **episode** — a maximal run of consecutive constituents that satisfy one stated condition; always named with its kind (§0.7).
+- **strike episode / hold episode** — a run of constituents at a unit's high or low; a hold if its last constituent closes at the extreme, a strike otherwise (§1.1).
+- **refusal episode** — in the non-confirmation study, the leading leg of a pair closes at a new session extreme while the other leg does not exceed its own within the registered number of 1M bars; consecutive leader extremes during one refusal are one episode, stamped at its first bar (§3a).
+- **ORGAN SCREEN** — the weekly artifact that splits each organ-#7 field above and below its trailing within-slot median and prices the split by permutation, in two outcome panels (reports/organ_screen.md; §1.6).
+- **SCREEN-grade** — the grade of a screen's output: texture that may be printed and listed in its own INSIGHTS section but routes nothing, never appears among cells that clear a null or on the WATCH page, and is never cited as evidence (§0.4).
+- **CLV-split** — each minute's volume divided into a buying and a selling part by where the close sits in the minute's range, (close − low) ÷ range, a zero-range minute counting half and half; printed beside organ #4's signed volume, never replacing it (§5c).
+- **S1-H15** — the second signal configuration of hypothesis H15 (sweep-and-reclaim): H15's machinery at round and prior-day levels with a volume clause on the breaching bar (§6.1).
+- **surrogate null** — a null built from artificial series that keep a real series' distribution and short-range autocorrelation but destroy its shape at the scale being tested (§0.4, §6.2).
