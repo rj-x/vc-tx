@@ -93,6 +93,7 @@ def test_baseline_fires_deterministic():
     bars = [(100 + (i % 9) * 0.3, 100.5 + (i % 9) * 0.3,
              99.5 + (i % 4) * 0.2, 100.1) for i in range(400)]
     env = _env(bars)
+    env.leg = "us30fut"     # build_env sets it: the random streams' leg
     t0 = pd.Timestamp("2026-08-17 09:00", tz="UTC").value
     events = [{"type": "PHASE_EVAL", "tf": "1min",
                "ts": pd.Timestamp(t0 + i * 60_000_000_000, tz="UTC"),

@@ -57,6 +57,7 @@ that reading stresses the doctrine itself (register 69 clause 3).
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import json
 import os
@@ -86,6 +87,11 @@ CLASSES = ("absorption", "opposing", "effortless-same", "trend-flip",
            "map-arrival", "none")
 NULL_SHUFFLES = 100                       # clause 3; pinned
 NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))  # pinned seed set
+# the random stream of the sequel-class label null (docs/B_A_DESIGN.md);
+# each sequel window W draws from its own stream, named
+# SURVEY_NULL_STREAM + "|W<W>": one fire sits in every W's stratum, and
+# the W strata are shuffled independently
+SURVEY_NULL_STREAM = "narrative_survey.survey_nulls"
 FOCAL = ("S0-H1", "absorption")           # clause 4
 # consistency statistic (register 73 amendment — the doctrine's actual
 # prediction shape): a PAIR (anchor x sequel) qualifies when >=3 of its
@@ -161,11 +167,36 @@ def survey_nulls(cells_by_anchor, bases):
     measurable (n>=20) cells; CONSISTENCY — the null distribution of
     the count of qualifying pairs (>=3 cells n>=15, same-signed,
     |lift|>3pp). Labels permute within (anchor, W, window); each cell's
-    n is preserved; bases do not reshuffle. Deterministic (pinned)."""
+    n is preserved; bases do not reshuffle. Deterministic (pinned).
+    A pair is (class, hit, leg, UTC fire day): the last two are the
+    fire's random-stream key. Per seed and W, every fire gets one key
+    from the stream of its own (leg, day); a stratum's permutation is
+    the rank order of its fires' keys. Fires of one (leg, day) take
+    stream numbers in (anchor, window) order, then fire order — never
+    in dictionary order."""
     keys = list(cells_by_anchor)
+    by_w = {}
+    for key in sorted(keys):
+        v = by_w.setdefault(key[1], {"legs": [], "days": [], "span": {}})
+        a = len(v["legs"])
+        v["legs"] += [p[2] for p in cells_by_anchor[key]]
+        v["days"] += [p[3] for p in cells_by_anchor[key]]
+        v["span"][key] = (a, len(v["legs"]))
+    for v in by_w.values():
+        v["groups"] = _rng.row_groups(v["legs"], v["days"])
+
+    def shuffles(seed):
+        """stratum -> its permutation, for one seed."""
+        out = {}
+        for W, v in by_w.items():
+            k = _rng.row_keys(f"{SURVEY_NULL_STREAM}|W{W}", seed,
+                              groups=v["groups"])
+            for key, (a, b) in v["span"].items():
+                out[key] = _rng.permutation(k[a:b])
+        return out
     maxima, cons_counts = [], []
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        perms = shuffles(seed)
         lifts = []
         pair_cells = {}
         for key in keys:
@@ -173,7 +204,7 @@ def survey_nulls(cells_by_anchor, bases):
             pairs = cells_by_anchor[key]
             labels = [p[0] for p in pairs]
             hits = np.array([p[1] for p in pairs])
-            perm = rs.permutation(len(labels))
+            perm = perms[key]
             shuffled = [labels[k] for k in perm]
             for cls in CLASSES:
                 m = np.array([sh == cls for sh in shuffled])
@@ -193,14 +224,14 @@ def survey_nulls(cells_by_anchor, bases):
     exp_max = float(np.mean(maxima))
     glows = []
     for k, seed in enumerate(NULL_SEEDS):
-        rs = np.random.RandomState(seed)
+        perms = shuffles(seed)      # the SAME shuffles as above
         cnt = 0
         for key in keys:
             anchor, W, win = key
             pairs = cells_by_anchor[key]
             labels = [p[0] for p in pairs]
             hits = np.array([p[1] for p in pairs])
-            perm = rs.permutation(len(labels))
+            perm = perms[key]
             shuffled = [labels[k2] for k2 in perm]
             for cls in CLASSES:
                 m = np.array([sh == cls for sh in shuffled])
@@ -327,7 +358,7 @@ def run_instrument(instr):
                         continue
                     cls = classify(i, f["dir"], closedir[i], W, arrs, n)
                     hit = bool(hits_all[i])
-                    pairs.append((cls, hit))
+                    pairs.append((cls, hit, instr, str(f["ts"])[:10]))
                     per_cls.setdefault(cls, []).append((f, hit))
                 if pairs:
                     cells_by_anchor[(anchor, W, wname)] = pairs

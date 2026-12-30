@@ -44,6 +44,7 @@ journal survey.
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import csv
 import json
@@ -80,6 +81,8 @@ MIN_SIDE_N = 10          # both labels must carry at least this
 SPLIT_MIN_PP = 10.0      # separator qualifying |split|
 NULL_SHUFFLES = 100
 NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
+# the random stream of the win/loss label null (docs/B_A_DESIGN.md)
+SEPARATORS_NULL_STREAM = "trade_forensics.separators"
 CONT_WINDOWS_MIN = (30, 60)
 INITIAL_STOP_ATR = 2.5   # shared by all seven journal variants
 WATCH_MIN_N = 12
@@ -421,11 +424,16 @@ def separators(rows):
     Strata = sentence x variant (labels shuffled within; sessions
     inherit). Cell set FIXED at observed measurability. Deterministic."""
     strata = {}
+    pos = {}            # stratum -> its rows' positions among `kept`
+    kept = []           # the null's rows, in journal order
     for r in rows:
         if r["outcome"] == "scratch":
             continue
         strata.setdefault((r["sentence_id"], r["variant"]),
                           []).append(r)
+        pos.setdefault((r["sentence_id"], r["variant"]),
+                       []).append(len(kept))
+        kept.append(r)
     cells = []          # observed, measurable
     stat_data = []      # per stratum: arrays for the null loop
     for sk in sorted(strata):
@@ -466,21 +474,26 @@ def separators(rows):
                         "base_share_pct": round(100 * base, 1),
                         "split_pp": round(100 * (p_w - p_l), 1),
                         "_stratum": sk, "_code": code, "_feat": f})
-        stat_data.append((sk, w, sidx, ns, feats))
-    # the null: within-stratum label shuffles, pinned seeds
+        stat_data.append((sk, w, sidx, ns, feats, np.array(pos[sk])))
+    # the null: within-stratum label shuffles, pinned seeds. One random
+    # key per row from the stream of its own (instrument, UTC open
+    # day), in journal order inside the day; a stratum's shuffle is the
+    # rank order of its rows' keys (strata share no generator)
+    groups = _rng.row_groups([r["instrument"] for r in kept],
+                             [r["open_ts"] for r in kept])
     null_abs = {i: [] for i in range(len(cells))}
     by_stratum = {}
     for i, c in enumerate(cells):
         by_stratum.setdefault(c["_stratum"], []).append(i)
     field_counts = []
     for seed in NULL_SEEDS:
-        rng = np.random.RandomState(seed)
+        rkeys = _rng.row_keys(SEPARATORS_NULL_STREAM, seed, groups=groups)
         count = 0
-        for sk, w, sidx, ns, feats in stat_data:
+        for sk, w, sidx, ns, feats, ridx in stat_data:
             idxs = by_stratum.get(sk)
             if not idxs:
                 continue
-            wp = w[rng.permutation(len(w))]
+            wp = w[_rng.permutation(rkeys[ridx])]
             win_tot = np.bincount(sidx[wp], minlength=ns)
             los_tot = np.bincount(sidx[~wp], minlength=ns)
             per_feat = {}

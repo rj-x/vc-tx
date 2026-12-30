@@ -11,8 +11,15 @@ register, signature-moment expansion bracket entry (walk-forward evidence).
 
 import numpy as np
 
+from engine import rng as _rng
 from backtest.horizons import STANDARD_HORIZONS as HORIZONS  # registry: standard outcome horizons (R1 ruling 2026-08-18)
 NOMINAL_BUFFER_PTS = 0.5    # chop-rate nominal bracket buffer (1 tick), stated
+# the random streams of the two sub-samples (docs/B_A_DESIGN.md). Neither
+# is session-local: the key is (name, seed, segment, 0). The matched pool
+# keeps its fixed seed 1; the baseline sample, whose seed was the crc of
+# the segment name, now carries the segment in the key and takes seed 0
+MATCHED_POOL_STREAM = "expansion.matched_pool"
+BASELINE_SAMPLE_STREAM = "expansion.baseline_sample"
 
 
 _REF_CLASS = {"session_high": "session_extreme", "session_low": "session_extreme",
@@ -68,8 +75,8 @@ def expansion_study(events, exec_bars, exec_tf, median_spread_pts):
         for q in range(5):
             qi = [pool[j] for j in np.nonzero(qs == q)[0]]
             if len(qi) > 1500:
-                qi = list(np.random.default_rng(1).choice(qi, 1500,
-                                                          replace=False))
+                qi = list(_rng.stream(MATCHED_POOL_STREAM, 1, seg, 0)
+                          .choice(qi, 1500, replace=False))
             for k in HORIZONS:
                 v2 = [stats(i, k)["range"] for i in qi if stats(i, k)]
                 matched_base[(seg, q, k)] = (float(np.mean(v2)) if v2
@@ -109,12 +116,11 @@ def expansion_study(events, exec_bars, exec_tf, median_spread_pts):
     # run (verified: two identical runs, cash_5 mean_range 10.79 vs 10.63).
     # Sorted order + a per-segment stable seed makes the sample a pure
     # function of the data.
-    import zlib
     for seg in sorted(set(segs)):
-        rng = np.random.default_rng(zlib.crc32(str(seg).encode()))
         idxs = np.nonzero(segs == seg)[0]
         if len(idxs) > 3000:
-            idxs = rng.choice(idxs, 3000, replace=False)
+            idxs = _rng.stream(BASELINE_SAMPLE_STREAM, 0, seg, 0) \
+                .choice(idxs, 3000, replace=False)
         for k in HORIZONS:
             vals = [stats(i, k)["range"] for i in idxs if stats(i, k)]
             base[f"{seg}_{k}"] = {"mean_range": round(float(np.mean(vals)), 2),

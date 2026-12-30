@@ -63,7 +63,10 @@ def test_precedence_within_bar_and_first_bar():
 
 def test_null_calibration_deterministic_and_shaped():
     rs = np.random.RandomState(7)
-    pairs = [(CLASSES[i % 3], bool(rs.randint(2))) for i in range(120)]
+    # (class, hit, leg, UTC fire day): the last two are the fire's
+    # random-stream key (docs/B_A_DESIGN.md)
+    pairs = [(CLASSES[i % 3], bool(rs.randint(2)), "uk100fut",
+              f"2026-08-{10 + i % 5}") for i in range(120)]
     cba = {("S0-Hx", 5, "backtest"): pairs,
            ("S0-Hx", 15, "forward"): pairs[:60]}
     bases = {(W, w, c): 45.0 for W in (5, 15)

@@ -56,7 +56,10 @@ def _rows(spec, seed=0):
     out, i = [], 0
     for bucket, base, n in spec:
         for p in rs.normal(base, 1.0, n):
+            # instrument + open_ts: the row's random-stream key
             out.append({"bucket": bucket, "pts": float(p),
+                        "instrument": "uk100fut",
+                        "open_ts": f"2026-08-{10 + i % 5} 09:00:00+00:00",
                         "stopped": p < 0, "path": f"p{i}"})
             i += 1
     return out

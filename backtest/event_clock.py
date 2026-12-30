@@ -45,6 +45,7 @@ Part C.
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import csv
 import json
@@ -102,6 +103,10 @@ SPLIT_MIN_PP = 10.0
 CAND_MIN_LEGS = 3
 NULL_SHUFFLES = 100
 NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
+# the random stream of the in-window label null (docs/B_A_DESIGN.md);
+# each tag draws from its own stream, named LUCK_STREAM + "|" + tag,
+# so two tags' shuffles of one stratum stay independent
+LUCK_STREAM = "event_clock.luck"
 INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 
 
@@ -317,8 +322,15 @@ def luck(rows, tags, res):
     # boolean membership per row per tag (None -> excluded)
     memb = {tag: np.array([tg.get(tag) for tg in tags], dtype=object)
             for tag in tag_names}
+    # one key per journal row and tag, from the stream of the row's own
+    # (instrument, UTC open day); a cell's shuffle is the rank order of
+    # its valid rows' keys
+    groups = _rng.row_groups([r["instrument"] for r in rows],
+                             [r["open_ts"] for r in rows])
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        tag_keys = {tag: _rng.row_keys(f"{LUCK_STREAM}|{tag}", seed,
+                                       groups=groups)
+                    for tag in tag_names}
         n_q = 0
         for k in keys:
             instr, var, w, tag = k
@@ -327,7 +339,7 @@ def luck(rows, tags, res):
             valid = np.array([x is not None for x in m])
             idxs = idxs[valid]
             lab = np.array([bool(x) for x in m[valid]])
-            perm = rs.permutation(len(lab))
+            perm = _rng.permutation(tag_keys[tag][idxs])
             lab = lab[perm]
             h = hits[idxs]
             if lab.sum() and (~lab).sum():

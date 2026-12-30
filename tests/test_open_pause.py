@@ -14,6 +14,7 @@ from backtest.vol_pause import pause_cell
 
 def _r(pts, day, pct, in_open, path):
     return {"pts": pts, "day": day, "open_pctl": pct,
+            "instrument": "uk100fut",   # the day map's stream is the leg's
             "in_open": in_open,
             "stratum": stratum_of(pct) if in_open else None,
             "atr_pctl": pct if in_open else None,

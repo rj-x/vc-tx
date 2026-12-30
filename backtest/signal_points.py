@@ -39,6 +39,7 @@ from backtest.recipes import _spread_median, build_env, simulate
 from backtest.scoreboard import (PROVISIONAL_INSTRS, PROVISIONAL_STAMP,
                                  _replay, event_derived_fires, make_cfg)
 
+from engine import rng as _rng
 OUT = os.path.join(ROOT, "reports", "scoreboard")
 PAGE = os.path.join(ROOT, "reports", "SIGNAL_POINTS.md")
 
@@ -95,14 +96,43 @@ def baseline_fires(env, events):
                 if trend[i] != 0 and age[i] >= ESTABLISHED_TREND_AGE]
         out["B-TREND"].append(_mk("B-TREND", grid,
                                   [int(trend[i]) for i in grid]))
-    out["B-RANDOM"] = []
-    k = max(1, n // BASELINE_INTERVAL_BARS)
-    for seed in BASELINE_SEEDS:
-        rs = np.random.RandomState(seed)
-        idx = np.sort(rs.choice(n, size=min(k, n), replace=False))
-        dirs = rs.choice([-1, 1], size=len(idx))
-        out["B-RANDOM"].append(_mk("B-RANDOM", idx, dirs))
+    out["B-RANDOM"] = [_mk("B-RANDOM", *random_book(ts, env.leg, seed))
+                       for seed in BASELINE_SEEDS]
     return out
+
+
+BRANDOM_STREAM = "signal_points.B-RANDOM"     # the book's stream name
+
+
+def random_book(ts, leg, seed):
+    """One B-RANDOM member: (entry bar indices, directions).
+
+    RE-BASED (Programme Plan B-A; docs/B_A_DESIGN.md; register 160): each
+    UTC day of the tape draws its own entries from its own stream
+    (artifact, seed, leg, day). The registered rate is unchanged — one
+    entry per BASELINE_INTERVAL_BARS bars: a day of n bars draws
+    floor(n / interval) entries plus one more with probability equal to
+    the remainder, without replacement inside the day. A day's entries
+    therefore never change when tape is appended (the earlier form drew
+    one choice() over the whole tape, so every entry moved with n)."""
+    days = (np.asarray(ts, dtype="int64") // 86_400_000_000_000)
+    idx_all, dir_all = [], []
+    bounds = np.flatnonzero(np.diff(days)) + 1
+    for a, b in zip(np.r_[0, bounds], np.r_[bounds, len(days)]):
+        n_d = int(b - a)
+        day = str(np.datetime64(int(days[a]), "D"))
+        g = _rng.stream(BRANDOM_STREAM, seed, leg, day)
+        q, r = divmod(n_d, BASELINE_INTERVAL_BARS)
+        k = q + int(g.random() < r / BASELINE_INTERVAL_BARS)
+        k = min(k, n_d)
+        idx = np.sort(g.choice(n_d, size=k, replace=False)) + a if k \
+            else np.empty(0, dtype=int)
+        idx_all.append(idx)
+        dir_all.append(g.choice(np.array([-1, 1]), size=k))
+    if not idx_all:
+        return np.empty(0, dtype=int), np.empty(0, dtype=int)
+    return (np.concatenate(idx_all).astype(int),
+            np.concatenate(dir_all).astype(int))
 
 
 def _ensemble_summary(member_cells):

@@ -12,6 +12,14 @@ from backtest.zone_anatomy import (ANATOMY_MIN_BARS, ANATOMY_MIN_LEGS,
                                    perm_null)
 
 
+def _groups(n):
+    # the rows' random-stream keys (docs/B_A_DESIGN.md): one leg, 400
+    # bars a UTC day
+    from engine import rng
+    return rng.row_groups(["uk100fut"] * n,
+                          [20260801 + i // 400 for i in range(n)])
+
+
 def _world(n=4000, shift=0.0, seed=0):
     rs = np.random.RandomState(seed)
     vals = rs.normal(1.0, 0.3, n)
@@ -42,8 +50,8 @@ def test_session_standardized_base():
 
 def test_perm_null_twin_run_and_directions():
     vals, valid, sess, im, om = _world(shift=0.5)
-    n1 = perm_null("median", vals, valid, im, om, sess)
-    n2 = perm_null("median", vals, valid, im, om, sess)
+    n1 = perm_null("median", vals, valid, im, om, sess, _groups(len(vals)))
+    n2 = perm_null("median", vals, valid, im, om, sess, _groups(len(vals)))
     assert np.allclose(n1, n2, equal_nan=True)         # twin-run
     iv, base, sh, _ = cell_shift("median", vals, valid, im, om, sess)
     c = _cell_result("median", "u", int(im.sum()), int(om.sum()),
@@ -54,7 +62,8 @@ def test_perm_null_twin_run_and_directions():
     iv0, b0, sh0, _ = cell_shift("median", vals0, valid0, im0, om0, sess0)
     c0 = _cell_result("median", "u", int(im0.sum()), int(om0.sum()),
                       iv0, b0, sh0,
-                      perm_null("median", vals0, valid0, im0, om0, sess0),
+                      perm_null("median", vals0, valid0, im0, om0, sess0,
+                                _groups(len(vals0))),
                       ANATOMY_MIN_BARS)
     assert not c0["significant"]
     # thin in-zone population is unmeasurable however bright

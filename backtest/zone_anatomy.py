@@ -50,6 +50,7 @@ pinned (tests/test_zone_anatomy.py). Weekly under Part C with v3.
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import json
 import os
@@ -80,6 +81,10 @@ ANATOMY_MIN_BARS = 100   # bar-cell measurability — implementer-proposed
                          # at prereg, FLAGGED (a session-hour of 1M bars)
 ANATOMY_MIN_LEGS = 25    # leg-cell measurability — the trade convention's
                          # count reused, FLAGGED
+# the random streams (docs/B_A_DESIGN.md): the bar cells' in/out label
+# null and the swing-leg cells' — two nulls, two names
+BAR_NULL_STREAM = "zone_anatomy.perm_null"
+LEG_NULL_STREAM = "zone_anatomy.leg_perm_null"
 CLAIM_MIN_LEGS = 3       # the >= 3-of-4-leg replication bar (standing)
 
 # (name, kind, unit): kind 'median' | 'share' (x100) | leg metrics apart
@@ -143,9 +148,20 @@ def cell_shift(kind, vals, valid, in_mask, out_mask, sess_codes):
     return in_val, base, in_val - base, weights
 
 
-def perm_null(kind, vals, valid, in_mask, out_mask, sess_codes):
+def utc_days(ts_ns):
+    """YYYY-MM-DD of each nanosecond UTC timestamp."""
+    return np.asarray(ts_ns, dtype="int64").astype("datetime64[ns]") \
+        .astype("datetime64[D]").astype(str)
+
+
+def perm_null(kind, vals, valid, in_mask, out_mask, sess_codes, groups,
+              artifact=BAR_NULL_STREAM):
     """Two-sided permutation null: in/out labels shuffled within
-    session strata (pinned seeds); the fake |shift| distribution."""
+    session strata (pinned seeds); the fake |shift| distribution.
+    `groups` = engine.rng.row_groups(leg per row, UTC day per row):
+    every row gets one random key from the stream of its own (leg,
+    day), and a stratum's fake in-set is its n_in rows of smallest key
+    — a uniform subset, drawn with no generator shared between strata."""
     universe = (in_mask | out_mask)
     strata = {}
     for s in np.unique(sess_codes[universe & valid]):
@@ -154,12 +170,12 @@ def perm_null(kind, vals, valid, in_mask, out_mask, sess_codes):
         strata[s] = (idxs, n_in)
     fakes = []
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        rkeys = _rng.row_keys(artifact, seed, groups=groups)
         fin = np.zeros(len(vals), dtype=bool)
         for idxs, n_in in strata.values():
             if n_in and len(idxs):
-                pick = rs.choice(len(idxs), size=min(n_in, len(idxs)),
-                                 replace=False)
+                pick = np.argsort(rkeys[idxs], kind="stable")[
+                    :min(n_in, len(idxs))]
                 fin[idxs[pick]] = True
         fout = universe & valid & ~fin
         _iv, _b, sh, _w = cell_shift(kind, vals, valid, fin, fout,
@@ -302,6 +318,11 @@ def leg_cells(P, state, win_mask):
     sessc = np.array([P["sess"][f["j"]] for f in flags], dtype=object)
     valid = np.ones(len(flags), dtype=bool)
     outm = np.array([not f["in"] and not f["departing"] for f in flags])
+    # a swing leg's stream key: the leg's instrument and the UTC day of
+    # its confirmation bar
+    groups = _rng.row_groups(
+        [P["instr"]] * len(flags),
+        utc_days([P["ts"][f["j"]] for f in flags]))
     cells = {}
     for name, sel in (("velocity_arriving",
                        np.array([f["arriving"] for f in flags])),
@@ -309,7 +330,8 @@ def leg_cells(P, state, win_mask):
                        np.array([f["departing"] for f in flags]))):
         in_val, base, shift, _w = cell_shift("median", vel, valid, sel,
                                              outm, sessc)
-        null = perm_null("median", vel, valid, sel, outm, sessc)
+        null = perm_null("median", vel, valid, sel, outm, sessc, groups,
+                         LEG_NULL_STREAM)
         cells[name] = _cell_result("median", "pts/bar", int(sel.sum()),
                                    int(outm.sum()), in_val, base, shift,
                                    null, ANATOMY_MIN_LEGS)
@@ -346,6 +368,9 @@ def run_instrument(P, frames):
     period = int(P["cfg"].context.atr_period)
     marrays = bar_metric_arrays(P)
     out = {"instrument": P["instr"], "cells": {}}
+    # a bar's stream key: the instrument and the bar's UTC day
+    groups = _rng.row_groups([P["instr"]] * len(P["ts"]),
+                             utc_days(P["ts"]))
     ratio_stack = []
     for tf in SOURCE_TFS:
         zs = departure_bases(frames[tf], k, period, DEPART_MULTS[0])
@@ -370,7 +395,7 @@ def run_instrument(P, frames):
                     in_val, base, shift, _wts = cell_shift(
                         kind, vals, valid, in_mask, out_mask, P["sess"])
                     null = perm_null(kind, vals, valid, in_mask,
-                                     out_mask, P["sess"])
+                                     out_mask, P["sess"], groups)
                     c = _cell_result(
                         kind, unit, int((in_mask & valid).sum()),
                         int((out_mask & valid).sum()), in_val, base,

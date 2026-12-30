@@ -15,7 +15,10 @@ from backtest.per_market_watch import (CANDIDATE_POOL, TAIL_CARRY_SHARE,
 def _rows(pts, week="2026-W33", **kw):
     base = {"instrument": "uk100fut", "variant": "R-NOTRAIL",
             "session": "london", "slot": "none", "window": "forward"}
-    return [{**base, **kw, "pts": p, "week": week} for p in pts]
+    # open_ts: the row's random-stream key (docs/B_A_DESIGN.md) — rows
+    # spread over five UTC days
+    return [{**base, "open_ts": f"2026-08-{10 + i % 5} 09:00:00+00:00",
+             **kw, "pts": p, "week": week} for i, p in enumerate(pts)]
 
 
 def test_tail_carry_cap_and_weekly_count():
@@ -97,8 +100,11 @@ def test_census_selection_null_twin_run_and_direction():
     from backtest.per_market_watch import (census_selection_null,
                                            null_p95)
     rs = np.random.RandomState(3)
-    fires = [(s, float(rs.rand() < 0.2)) for s in ("A", "B", "C", "D")
-             for _ in range(40)]
+    # (signal, net touch, instrument, fire_ts): the last two are the
+    # fire's random-stream key (docs/B_A_DESIGN.md)
+    fires = [(s, float(rs.rand() < 0.2), "uk100fut",
+              f"2026-08-{10 + k % 5} 09:00:00+00:00")
+             for s in ("A", "B", "C", "D") for k in range(40)]
     n1, n2 = census_selection_null(fires), census_selection_null(fires)
     assert json.dumps(n1.tolist()) == json.dumps(n2.tolist())
     assert not np.isnan(n1).any()

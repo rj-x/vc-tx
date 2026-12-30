@@ -35,7 +35,7 @@ import zlib
 
 import numpy as np
 
-__all__ = ["stream", "session_id", "row_keys", "permutation",
+__all__ = ["stream", "session_id", "row_groups", "row_keys", "permutation",
            "permute_within", "session_choice", "signs", "integers"]
 
 
@@ -63,16 +63,27 @@ def stream(artifact, seed, leg="", session=0):
         [_h(artifact), int(seed), _h(leg), session_id(session)])))
 
 
-def row_keys(artifact, seed, legs, sessions):
+def row_groups(legs, sessions):
+    """(leg, session) -> the row positions holding it, in row order: the
+    grouping row_keys walks. A null that draws many seeds over the same
+    rows builds it once and passes it as `groups` (the keys are the
+    same either way)."""
+    groups = {}
+    for i in range(len(legs)):
+        groups.setdefault((legs[i], session_id(sessions[i])), []).append(i)
+    return groups
+
+
+def row_keys(artifact, seed, legs=None, sessions=None, groups=None):
     """One uniform number per row. `legs` and `sessions` are per-row
     sequences; rows of one (leg, session) take that stream's numbers in
     the order they appear. Appending rows of another session never
-    changes an existing row's number."""
-    n = len(legs)
+    changes an existing row's number. `groups` = row_groups(legs,
+    sessions), built once by the caller, replaces the two sequences."""
+    if groups is None:
+        groups = row_groups(legs, sessions)
+    n = sum(len(idx) for idx in groups.values())
     out = np.empty(n, dtype=float)
-    groups = {}
-    for i in range(n):
-        groups.setdefault((legs[i], session_id(sessions[i])), []).append(i)
     for (leg, sess), idx in groups.items():
         out[idx] = stream(artifact, seed, leg, sess).random(len(idx))
     return out

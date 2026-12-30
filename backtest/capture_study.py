@@ -53,6 +53,7 @@ passing makes R-SCOPED-BE buildable through the front door, no more.
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import json
 import os
@@ -92,6 +93,19 @@ NEVER_AGAIN_BOUND_ATR = 1.0   # register 89 item 1: the operator's
 REGIME_GATE_POLICY = "BE@0.25"   # register 92: R-SCOPED-BE's rung
 GATE_PCTL = 95.0                 # beyond-luck bar (the survey convention)
 REGIMES = ("ranging-at-entry", "trending-at-entry")
+
+
+# the random streams (docs/B_A_DESIGN.md): one name per null
+REGIME_GATE_STREAM = "capture_study.regime_gate"
+DIFF_STATISTIC_STREAM = "capture_study.diff_statistic"
+
+
+def _trade_groups(base):
+    """The (leg, UTC open day) grouping of the trades: each trade's
+    random key comes from the stream of its own journal row's
+    instrument and open day, in journal order inside the day."""
+    return _rng.row_groups([t["r"]["instrument"] for t in base],
+                           [t["r"]["open_ts"] for t in base])
 
 
 def regime_of(ei, t1):
@@ -245,11 +259,14 @@ def regime_gate(base, spread, A, floors):
         return float(np.mean(r_) - np.mean(t_))
     obs = gap(regs)
     null = []
+    groups = _trade_groups(base)
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        # one key per trade; a stratum's permutation is the rank order
+        # of its own trades' keys (strata share no generator)
+        rkeys = _rng.row_keys(REGIME_GATE_STREAM, seed, groups=groups)
         lab = list(regs)
         for idxs in strata.values():
-            perm = rs.permutation(len(idxs))
+            perm = _rng.permutation(rkeys[idxs])
             vals = [regs[idxs[j]] for j in perm]
             for j, i in enumerate(idxs):
                 lab[i] = vals[j]
@@ -432,11 +449,12 @@ def diff_statistic(base, spread):
         return n_q
     obs = count(tapes0)
     null = []
+    groups = _trade_groups(base)
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        rkeys = _rng.row_keys(DIFF_STATISTIC_STREAM, seed, groups=groups)
         tapes = list(tapes0)
         for idxs in strata.values():
-            perm = rs.permutation(len(idxs))
+            perm = _rng.permutation(rkeys[idxs])
             vals = [tapes0[idxs[j]] for j in perm]
             for j, i in enumerate(idxs):
                 tapes[i] = vals[j]

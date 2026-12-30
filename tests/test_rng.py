@@ -85,9 +85,9 @@ def test_one_sessions_random_entries_depend_on_nothing_else():
 
 
 def test_no_generator_is_made_outside_engine_rng():
-    """The pin the re-base closes on: every site moved. Until the last
-    site has moved, the sites still to move are listed here by file, and
-    the list can only shrink."""
+    """The pin the re-base closes on: every site moved. STILL_TO_MOVE
+    listed the sites still to move while they moved; it is empty and
+    stays empty."""
     import re
     pat = re.compile(r"RandomState\(|default_rng\(|np\.random\.(seed|rand|"
                      r"randn|randint|choice|permutation|shuffle)\(")
@@ -104,14 +104,4 @@ def test_no_generator_is_made_outside_engine_rng():
     assert set(found) <= STILL_TO_MOVE, sorted(set(found) - STILL_TO_MOVE)
 
 
-STILL_TO_MOVE = {
-    "backtest/signal_points.py", "backtest/underwater_census.py",
-    "backtest/cofire_reread.py", "backtest/per_market_watch.py",
-    "backtest/vol_regime.py", "backtest/row_review.py",
-    "backtest/zone_census_v3.py", "backtest/capture_study.py",
-    "backtest/journal_survey.py", "backtest/h6_refinement.py",
-    "backtest/trade_forensics.py", "backtest/narrative_survey.py",
-    "backtest/event_clock.py", "backtest/open_pause.py",
-    "backtest/stress_organ.py", "backtest/zone_anatomy.py",
-    "backtest/vol_floor.py", "backtest/expansion.py",
-}
+STILL_TO_MOVE = set()      # every site has moved (docs/B_A_DESIGN.md s.6 step 3)

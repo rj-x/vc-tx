@@ -58,6 +58,7 @@ import backtest.per_market_watch as pmw
 import backtest.vol_regime as vr
 from backtest.journal_io import open_journal, sha256_of
 from engine.store_loader import in_lockbox_span
+from engine import rng as _rng
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "reports", "sitting")
@@ -73,6 +74,10 @@ THROUGH = "2026-12-18"          # the read's last forward day (item 6)
 TWINS = ("us30fut", "london", "none")
 WORST_N = 5                     # the order: "worst five"
 H1_PREFIX = "R-H1-"
+# the random stream of the within-day null (docs/B_A_DESIGN.md).
+# stratum_null has no name of its own: it IS vol_regime's permutation
+# (vr.STRATUM_NULL_STREAM), read in another unit.
+DAY_NULL_STREAM = "row_review.day_null"
 
 
 # ---------------------------------------------------------------- journal
@@ -122,11 +127,16 @@ def gap_of(rows, key):
 
 def stratum_null(rows, key):
     """Bucket labels permuted across the stratum (vol_regime's seeds and
-    permutation, verbatim); the gap recomputed in `key`'s unit."""
+    permutation, verbatim — its stream, vr.STRATUM_NULL_STREAM, so the
+    points reading is register 130's own null); the gap recomputed in
+    `key`'s unit."""
     labs = [r["bucket"] for r in rows]
+    groups = _rng.row_groups([r["instrument"] for r in rows],
+                             [r["open_ts"] for r in rows])
     out = []
     for seed in vr.NULL_SEEDS:
-        perm = np.random.RandomState(seed).permutation(len(labs))
+        perm = _rng.permutation(_rng.row_keys(
+            vr.STRATUM_NULL_STREAM, seed, groups=groups))
         g, _t, _r = gap_of([dict(r, bucket=labs[j])
                             for r, j in zip(rows, perm)], key)
         out.append(np.nan if g is None else g)
@@ -140,16 +150,21 @@ def day_matched(rows):
 
 
 def day_null(rows, key):
-    """Bucket labels permuted WITHIN each UTC day (pinned seeds)."""
+    """Bucket labels permuted WITHIN each UTC day (pinned seeds). One
+    random key per row from the stream of its own (instrument, UTC open
+    day); a day's permutation is the rank order of its rows' keys, so
+    the days share no generator and their order does not matter."""
     by = {}
     for i, r in enumerate(rows):
         by.setdefault(r["open_ts"][:10], []).append(i)
+    groups = _rng.row_groups([r["instrument"] for r in rows],
+                             [r["open_ts"] for r in rows])
     out = []
     for seed in vr.NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        keys = _rng.row_keys(DAY_NULL_STREAM, seed, groups=groups)
         labs = [r["bucket"] for r in rows]
         for ix in by.values():
-            perm = rs.permutation(len(ix))
+            perm = _rng.permutation(keys[ix])
             for a, b in zip(ix, perm):
                 labs[a] = rows[ix[b]]["bucket"]
         g, _t, _r = gap_of([dict(r, bucket=l) for r, l in zip(rows, labs)],
