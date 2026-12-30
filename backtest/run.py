@@ -69,6 +69,17 @@ DEV_SKIP = {STAGE0: "module 0 is the home leg (uk100fut) and its cash twin",
             PAGE: "the status page is a production page (it refuses DEV "
                   "files and joins production manifests only)"}
 STAMP_OPEN = "<!-- run: "
+# A TRIAL is a production-scale run that is never promoted (Programme Plan
+# B-A, A4, A6; docs/B_A_DESIGN.md section 4): the current source on a
+# frozen fixture's inputs (a FIXTURE RUN), or the current tree on a
+# replaced tape (an ORACLE or ablation run). It starts through the start
+# command, holds the production lock, writes under runs/trial/<id>/, and
+# every file it writes carries the non-evidence grade.
+TRIAL = "trial"
+TRIAL_SKIP = {PAGE: "the status page joins production manifests only"}
+LOCKED_KINDS = ("production", TRIAL)
+# what a fixture run takes from HEAD; everything else is the fixture's
+FIXTURE_SOURCE = SOURCE_PREFIXES + ("docs/ARTIFACT_GRAPH.yaml",)
 
 
 # ---- small helpers --------------------------------------------------------
@@ -124,8 +135,9 @@ def index_latest():
 
 def run_dir(run_id, kind=None):
     kind = kind or index_latest().get(run_id, {}).get("kind", "production")
-    return os.path.join(RUNS, "dev", run_id) if kind == "dev" \
-        else os.path.join(RUNS, run_id)
+    if kind in ("dev", TRIAL):
+        return os.path.join(RUNS, kind, run_id)
+    return os.path.join(RUNS, run_id)
 
 
 # ---- tree, inputs, key ----------------------------------------------------
@@ -275,6 +287,8 @@ def plan(kind):
     steps = [STAGE0, *PART_C, STATUS, CLOSE, PAGE]
     if kind == "dev":
         return [s for s in steps if s not in DEV_SKIP]
+    if kind == TRIAL:
+        return [s for s in steps if s not in TRIAL_SKIP]
     return steps
 
 
@@ -569,6 +583,10 @@ def work(run_id, kind, opts):
     # Order 02 item 0.g: the emission date is the tape cutoff this run
     # pinned at its start; every module is handed it, none reads a clock
     env["VC_TAPE_CUTOFF_DATE"] = tape_cutoff_day(m["tape_cutoff"])
+    if (m.get("trial") or {}).get("emission_date"):
+        # a fixture run prints the fixture's own emission date, so the
+        # comparison is of content, not of dating
+        env["VC_TAPE_CUTOFF_DATE"] = m["trial"]["emission_date"]
     # plan C.2 / C.4: the status page joins this run's manifest, and its
     # statistics refresh at EMISSIONS only — the weekly forced full run
     env["VC_RUN_MANIFEST"] = os.path.join(wt, "manifest.json")
@@ -667,8 +685,14 @@ def work(run_id, kind, opts):
     pins["no_foreign_reads"] = {"pass": not foreign, "foreign_reads": foreign}
     moved = _git("status", "--porcelain", "--", "clean_finsa", "data",
                  "config.yaml", "lockbox.json", "definitions", cwd=wt)
+    if kind == TRIAL:
+        # a trial's worktree differs from its commit by construction (the
+        # overlaid tape or source): the pin is that it did not move
+        # DURING the run
+        moved = "" if _sha(moved) == m.get("tape_status_at_start") \
+            else moved
     pins["tape_cutoff"] = {"pass": not moved and tape_cutoff(wt)
-                           == m["tape_cutoff"], "moved": moved}
+                           == m["tape_cutoff"], "moved": moved[:600]}
     if kind == "production":
         from engine import dev_slice
         bad = dev_slice.dev_files(os.path.join(wt, "reports"))
@@ -686,7 +710,7 @@ def work(run_id, kind, opts):
                   indent=1, sort_keys=True)
         mark_failed(run_id, kind, f"pin(s) failed: {hard}", module=None)
         return 1
-    if kind == "dev":
+    if kind in ("dev", TRIAL):
         from engine import dev_slice
         forms = {}
         for rel in sorted(written):
@@ -727,7 +751,7 @@ def work(run_id, kind, opts):
 def prepare(kind, opts):
     """Create the run: tree, worktree, manifest. Returns the run id."""
     tree, commit, dirty = tree_state()
-    if kind == "production" and dirty:
+    if kind in LOCKED_KINDS and dirty:
         raise SystemExit(
             "DIRTY TREE REFUSED: a production campaign runs a committed "
             "tree only. Commit (or stash) first:\n"
@@ -735,10 +759,47 @@ def prepare(kind, opts):
     run_id = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime()) + "-" + tree[:7]
     wt = run_dir(run_id, kind)
     os.makedirs(os.path.dirname(wt), exist_ok=True)
-    _git("worktree", "add", "--detach", wt, commit)
+    trial = dict(opts.get("trial") or {}) if kind == TRIAL else None
+    base = commit
+    if trial and trial.get("fixture"):
+        fx = json.load(open(os.path.join(PARITY_DIR, trial["fixture"],
+                                         "FIXTURE.json")))
+        base = fx["run_commit"]
+        trial.update(base_commit=base, source_commit=commit,
+                     emission_date=fx.get("emission_date_printed"))
+    _git("worktree", "add", "--detach", wt, base)
     blobs = ls_tree(tree)
+    if trial and trial.get("fixture"):
+        # the fixture's whole tree, with the SOURCE of HEAD laid over it
+        old = ls_tree(base)
+        for pth in old:
+            if pth.startswith(FIXTURE_SOURCE) and pth not in blobs:
+                os.remove(os.path.join(wt, pth))      # gone from HEAD
+        _git("checkout", commit, "--",
+             *sorted(k for k in blobs if k.startswith(FIXTURE_SOURCE)),
+             cwd=wt)
+        blobs = {**{k: v for k, v in old.items()
+                    if not k.startswith(FIXTURE_SOURCE)},
+                 **{k: v for k, v in blobs.items()
+                    if k.startswith(FIXTURE_SOURCE)}}
+    if trial and trial.get("tape_dir"):
+        # the current tree on a replaced tape: every file of the given
+        # directory is laid over clean_finsa/
+        src = trial["tape_dir"]
+        laid = {}
+        for f in sorted(os.listdir(src)):
+            if f.endswith(".csv"):
+                dst = os.path.join(wt, "clean_finsa", f)
+                shutil.copy2(os.path.join(src, f), dst)
+                blobs["clean_finsa/" + f] = _git("hash-object", dst)
+                laid[f] = sha_file(dst)
+        trial["tape_files"] = laid
     env_lock = environment_lock()
     mode = kind
+    if trial:
+        mode = "trial:" + json.dumps(
+            {k: trial.get(k) for k in ("label", "fixture", "tape_files")},
+            sort_keys=True)
     if kind == "dev":
         import yaml
         mode = "dev:" + json.dumps(
@@ -756,8 +817,14 @@ def prepare(kind, opts):
         "tape_cutoff": tape_cutoff(wt),
         "force_full": bool(opts.get("force_full")),
         "queued_request": opts.get("queued_request"),
-        "skipped": DEV_SKIP if kind == "dev" else {},
+        "skipped": DEV_SKIP if kind == "dev" else TRIAL_SKIP
+        if kind == TRIAL else {},
     }
+    if trial:
+        manifest["trial"] = trial
+        manifest["tape_status_at_start"] = _sha(_git(
+            "status", "--porcelain", "--", "clean_finsa", "data",
+            "config.yaml", "lockbox.json", "definitions", cwd=wt))
     json.dump(manifest, open(os.path.join(wt, "manifest.json"), "w"),
               indent=1, sort_keys=True)
     return run_id, manifest
@@ -787,7 +854,7 @@ def supervise(run_id, kind, opts):
             pass
         mark_failed(run_id, kind, f"worker ended with status {rc} "
                     "(killed)", module=None)
-    if kind == "production":
+    if kind in LOCKED_KINDS:
         try:
             mine = json.load(open(LOCK)).get("run_id") == run_id
         except (OSError, ValueError):
@@ -798,8 +865,8 @@ def supervise(run_id, kind, opts):
             req = json.load(open(QUEUE))
             os.remove(QUEUE)
             # the queued request runs the tree AS IT IS NOW
-            launch("production", {**req.get("opts", {}),
-                                  "queued_request": req},
+            launch(req.get("kind", "production"),
+                   {**req.get("opts", {}), "queued_request": req},
                    _via=_VIA_START)        # queued BY the start command
     return rc
 
@@ -811,7 +878,7 @@ def launch(kind, opts, wait_for=False, _via=None):
     # Order 02 item 0.d: a production run starts only through the start
     # command (or the one-deep queue the start command filled). The
     # direct call of 2026-12-28 is the one recorded exception.
-    if kind == "production" and _via is not _VIA_START:
+    if kind in LOCKED_KINDS and _via is not _VIA_START:
         raise SystemExit(
             "REFUSED: a production run starts only through "
             "`python -m backtest.run start` (Order 02 item 0.d); an "
@@ -830,7 +897,7 @@ def launch(kind, opts, wait_for=False, _via=None):
                          start_new_session=True)
     index_append({"run_id": run_id, "kind": kind, "state": "RUNNING",
                   "pid": p.pid})
-    if kind == "production":
+    if kind in LOCKED_KINDS:
         json.dump({"pid": p.pid, "run_id": run_id, "at": _now()},
                   open(LOCK, "w"))
     print(f"run {run_id} ({kind}, tree {manifest['tree_hash'][:9]} "
@@ -886,10 +953,24 @@ def weekly_parity(run_id, key):
 
 def cmd_start(a):
     reconcile()
-    opts = {"force_full": a.force_full or full_run_due()}
-    if opts["force_full"] and not a.force_full:
-        print(f"no forced full production run promoted in the last "
-              f"{FULL_EVERY_DAYS} days: this run is a FORCED FULL run")
+    kind = "production"
+    if a.fixture or a.tape_dir:
+        # a TRIAL: never promoted; resumes from its own checkpoints
+        if not a.label:
+            raise SystemExit("a trial needs --label (it names the run's "
+                             "checkpoints and its report)")
+        if a.fixture and a.tape_dir:
+            raise SystemExit("--fixture or --tape-dir, not both")
+        kind = TRIAL
+        opts = {"force_full": a.force_full,
+                "trial": {"label": a.label, "fixture": a.fixture,
+                          "tape_dir": os.path.abspath(a.tape_dir)
+                          if a.tape_dir else None}}
+    else:
+        opts = {"force_full": a.force_full or full_run_due()}
+        if opts["force_full"] and not a.force_full:
+            print(f"no forced full production run promoted in the last "
+                  f"{FULL_EVERY_DAYS} days: this run is a FORCED FULL run")
     tree, commit, dirty = tree_state()
     if dirty:
         raise SystemExit(
@@ -901,11 +982,12 @@ def cmd_start(a):
         if os.path.exists(QUEUE):
             raise SystemExit(f"LOCKED by run {held['run_id']} and the queue "
                              "already holds one request: refused")
-        json.dump({"requested_at": _now(), "opts": opts}, open(QUEUE, "w"))
+        json.dump({"requested_at": _now(), "opts": opts, "kind": kind},
+                  open(QUEUE, "w"))
         print(f"LOCKED by run {held['run_id']}: request QUEUED (one deep); "
               "it will run the tree as it is when it starts")
         return
-    launch("production", opts, wait_for=a.wait, _via=_VIA_START)
+    launch(kind, opts, wait_for=a.wait, _via=_VIA_START)
 
 
 def cmd_dev(a):
@@ -1353,6 +1435,13 @@ def main(argv=None):
     p = sub.add_parser("start")
     p.add_argument("--force-full", action="store_true")
     p.add_argument("--wait", action="store_true")
+    p.add_argument("--fixture", default=None,
+                   help="TRIAL: the current source on this parity "
+                        "fixture's inputs (never promoted)")
+    p.add_argument("--tape-dir", default=None,
+                   help="TRIAL: the current tree with this directory's "
+                        "CSVs laid over clean_finsa/ (never promoted)")
+    p.add_argument("--label", default=None, help="the trial's name")
     p.set_defaults(f=cmd_start)
     p = sub.add_parser("dev")
     p.add_argument("--force-full", action="store_true")

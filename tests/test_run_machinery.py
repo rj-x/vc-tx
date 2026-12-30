@@ -179,6 +179,7 @@ def test_the_lock_is_a_pid_file_with_a_liveness_check_and_a_one_deep_queue(
     class A:
         force_full = False
         wait = False
+        fixture = tape_dir = label = None
     R.cmd_start(A())                                   # locked -> queued
     assert os.path.exists(R.QUEUE)
     assert "QUEUED" in capsys.readouterr().out
@@ -453,3 +454,80 @@ def test_the_emission_date_is_the_tape_cutoff_date():
     # a last bar at 23:59 closes at midnight: the bar's own date
     assert R.tape_cutoff_day({"a": "2026-12-25 00:00:00+00:00"}) \
         == "2026-12-24"
+
+
+# ---- trials: production-scale runs that are never promoted -----------------
+
+def _tape_repo(repo):
+    (repo / "clean_finsa").mkdir()
+    (repo / "clean_finsa" / "us30fut_1min.csv").write_text(
+        "time,open\n2026-12-24 18:13:00+00:00,1\n")
+    _g(repo, "add", "-A")
+    _g(repo, "commit", "-q", "-m", "tape")
+
+
+def test_a_trial_lays_a_tape_over_the_tree_and_has_its_own_key(repo,
+                                                              tmp_path):
+    _tape_repo(repo)
+    tape = tmp_path / "oracle"
+    tape.mkdir()
+    (tape / "us30fut_1min.csv").write_text(
+        "time,open\n2026-09-14 20:00:00+00:00,7\n")
+    rid, m = R.prepare(R.TRIAL, {"trial": {"label": "oracle-a",
+                                          "tape_dir": str(tape)}})
+    wt = repo / "runs" / "trial" / rid
+    assert (wt / "clean_finsa" / "us30fut_1min.csv").read_text().endswith(
+        ",7\n")                                    # the laid tape
+    assert m["kind"] == R.TRIAL and m["trial"]["label"] == "oracle-a"
+    assert m["tape_cutoff"]["us30fut"].startswith("2026-09-14 20:01")
+    assert "us30fut_1min.csv" in m["trial"]["tape_files"]
+    rid2, m2 = R.prepare("production", {})
+    assert m2["checkpoint_key"] != m["checkpoint_key"]   # never shared
+    assert R.PAGE not in R.plan(R.TRIAL)
+    # the main tree's tape is untouched
+    assert (repo / "clean_finsa" / "us30fut_1min.csv").read_text().endswith(
+        ",1\n")
+
+
+def test_a_trial_starts_only_through_the_start_command_and_never_dirty(repo):
+    _tape_repo(repo)
+    with pytest.raises(SystemExit) as e:
+        R.launch(R.TRIAL, {"trial": {"label": "x"}})
+    assert "only through" in str(e.value)
+    (repo / "backtest" / "m.py").write_text("X = 3\n")
+    with pytest.raises(SystemExit) as e:
+        R.prepare(R.TRIAL, {"trial": {"label": "x"}})
+    assert "DIRTY TREE REFUSED" in str(e.value)
+
+
+def test_a_fixture_run_takes_the_fixtures_inputs_and_heads_source(
+        repo, monkeypatch):
+    _tape_repo(repo)
+    base = _g(repo, "rev-parse", "HEAD")
+    # later: the source and the config both move
+    (repo / "backtest" / "m.py").write_text("X = 99\n")
+    (repo / "backtest" / "new.py").write_text("Y = 1\n")
+    (repo / "config.yaml").write_text("a: 2\n")
+    (repo / "clean_finsa" / "us30fut_1min.csv").write_text(
+        "time,open\n2026-12-30 11:00:00+00:00,5\n")
+    _g(repo, "add", "-A")
+    _g(repo, "commit", "-q", "-m", "later")
+    fxdir = repo / "tests" / "parity" / "P0"
+    fxdir.mkdir(parents=True)
+    (fxdir / "FIXTURE.json").write_text(json.dumps(
+        {"run_commit": base, "emission_date_printed": "2026-12-28"}))
+    monkeypatch.setattr(R, "PARITY_DIR", str(repo / "tests" / "parity"))
+    (repo / ".gitignore").write_text("runs/\nreports/current\ntests/\n")
+    _g(repo, "add", "-A")
+    _g(repo, "commit", "-q", "-m", "ignore")
+    rid, m = R.prepare(R.TRIAL, {"trial": {"label": "p0-check",
+                                          "fixture": "P0"}})
+    wt = repo / "runs" / "trial" / rid
+    assert (wt / "backtest" / "m.py").read_text() == "X = 99\n"   # HEAD
+    assert (wt / "backtest" / "new.py").exists()
+    assert (wt / "config.yaml").read_text() == "a: 1\n"       # fixture's
+    assert (wt / "clean_finsa" / "us30fut_1min.csv").read_text().endswith(
+        ",1\n")                                          # fixture's tape
+    assert m["trial"]["base_commit"] == base
+    assert m["trial"]["emission_date"] == "2026-12-28"
+    assert m["tape_cutoff"]["us30fut"].startswith("2026-12-24")
