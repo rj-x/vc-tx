@@ -113,7 +113,7 @@ def is_sealed(ts, _calendar_only=False):
                 and t.day <= SEALED_DAYS)
 
 
-def sealed_mask(ts_ns):
+def sealed_mask(ts_ns, _calendar_only=False):
     """Vectorised is_sealed over an int64 UTC-nanosecond array: True on
     bars inside a standing, unspent sealed window. Register 151: a
     bar-count denominator (a base rate) must drop the same bars its
@@ -128,10 +128,23 @@ def sealed_mask(ts_ns):
          & (ix.day <= SEALED_DAYS))
     spent = pd.Index(ix.strftime("%Y-%m")).isin(SPENT_SEALED)
     out = np.asarray(m & ~spent)
-    _span = _dev_slice.scored_span()            # dev run only (B-0.ii)
+    # dev run only (B-0.ii); _calendar_only asks for the sealed windows
+    # alone, as refuse_if_sealed does
+    _span = None if _calendar_only else _dev_slice.scored_span()
     if _span is not None:
         out = out | np.asarray((ix < _span[0]) | (ix >= _span[1]))
     return out
+
+
+def lockbox_mask(ts, root=None):
+    """Vectorised in_lockbox_span: True on bars inside the legacy lockbox
+    span (boundary <= t < go-live; register 85)."""
+    ix = pd.DatetimeIndex(pd.to_datetime(np.asarray(ts), utc=True))
+    z = zones(root)
+    m = ix >= z["working_end"]
+    if z["go_live"] is not None:
+        m = m & (ix < z["go_live"])
+    return np.asarray(m)
 
 
 def refuse_if_sealed(ts, what="read"):

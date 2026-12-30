@@ -617,8 +617,21 @@ def _eod_flags(bars, slug):
 
 
 def _spread_median(slug):
+    """The leg's cost constant: the median per-bar spread over its
+    cash-hours 1M bars.
+
+    DATA-INTEGRITY FIX (Programme Plan rule 2, test iii; register 160,
+    2026-12-30): bars inside the Aug 4-14 lockbox span and inside any
+    unspent sealed window no longer enter this median. They did — the
+    store file was read whole. The value did not move on any leg (the
+    spread is a tariff by clock band: 1.3 / 1.5 / 1.8 / 2.6 points with
+    and without those bars); the read is what the rule forbids."""
+    from engine.store_loader import lockbox_mask, sealed_mask
     df = pd.read_csv(os.path.join(ROOT, "clean_finsa", f"{slug}_1min.csv"))
-    s = df[df["in_cash"]]["spread"].dropna()
+    barred = lockbox_mask(df["time"]) | sealed_mask(
+        pd.DatetimeIndex(pd.to_datetime(df["time"], utc=True)),
+        _calendar_only=True)
+    s = df[df["in_cash"] & ~barred]["spread"].dropna()
     return round(float(s.median()), 2) if len(s) else 0.0
 
 
@@ -647,7 +660,9 @@ def build_env(instr, cfg, bars, narr=None):
     op = np.array([x.open for x in b1m])
     atr_by_tf, rung = _rung_data(bars, cfg.context.atr_period)
     eod = _eod_flags(b1m, instr)
-    return Env((ts, op, hi, lo, cl), atr_by_tf, rung, eod, narr)
+    env = Env((ts, op, hi, lo, cl), atr_by_tf, rung, eod, narr)
+    env.leg = instr        # the random streams are keyed on the leg
+    return env
 
 
 def run_instrument(instr):

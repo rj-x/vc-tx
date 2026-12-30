@@ -6765,6 +6765,24 @@ ideas:
   holder: none
   sealed_window_eligible: 'not eligible: not an idea under test'
   source: audit/strategy_findings_and_risks.md
+- id: REG-161
+  kind: programme-item
+  title: 'DATA-INTEGRITY halt (rule 2 iii) — lockbox bars entered the per-leg cost constant; minimal fix, no number moved; no re-emission without an order'
+  tag: REGISTERED (register entry; a data-integrity record)
+  register:
+  - 161
+  registered_on: '2026-12-30'
+  tape_seen_through: null
+  grading_window: null
+  instrument:
+    artifact: null
+    statistic_key: null
+    floor_key: null
+  unit: null
+  next_gate: 'operator: order the re-emission'
+  holder: operator
+  sealed_window_eligible: 'not eligible: not an idea under test'
+  source: audit/strategy_findings_and_risks.md
 - id: IVR-VARPREM
   kind: programme-item
   title: IVR / variance premium — implied-volatility rank and implied-minus-realised spread, external daily series per leg (VXD, VXN, VDAX-NEW; uk100 series to verify)
