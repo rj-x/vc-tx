@@ -33,6 +33,7 @@ examines whatever registers.
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import csv
 import json
@@ -60,6 +61,8 @@ CAP_KS = (3, 5, 8)           # order-stated time-cap grid
 REACH_ATR = 0.5              # the scalp target (register 94)
 NULL_SHUFFLES = 100
 NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
+# the random stream of the touch-label null (docs/B_A_DESIGN.md)
+LUCK_STREAM = "h6_refinement.luck"
 ENRICH_CUTS = ("session", "quadrant", "mtf")
 INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 
@@ -170,11 +173,15 @@ def luck(bp, tags, enr, cells):
         instr, w, feat = k
         idx_by_key[k] = [i for i, r in enumerate(bp)
                          if r["instrument"] == instr and r["zone"] == w]
+    # one key per fire from the stream of its own (instrument, UTC fire
+    # day); a stratum's permutation is the rank order of its fires' keys
+    groups = _rng.row_groups([r["instrument"] for r in bp],
+                             [r["fire_ts"] for r in bp])
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        rkeys = _rng.row_keys(LUCK_STREAM, seed, groups=groups)
         lab = list(labels0)
         for idxs in strata.values():
-            perm = rs.permutation(len(idxs))
+            perm = _rng.permutation(rkeys[idxs])
             vals = [labels0[idxs[j]] for j in perm]
             for j, i in enumerate(idxs):
                 lab[i] = vals[j]

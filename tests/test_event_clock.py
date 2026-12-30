@@ -126,6 +126,8 @@ def test_hit_definition_and_luck_twin_run():
         inw = i % 2 == 0
         rows.append({"instrument": "uk100fut", "variant": "R-NOTRAIL",
                      "window": "forward", "pts": 2.0 if inw else -2.0,
+                     # the row's random-stream key (with instrument)
+                     "open_ts": f"2026-08-{10 + i % 5} 09:00:00+00:00",
                      "reason": "eod"})
         tags.append({"open15": inw})
     res = cells(rows, tags)

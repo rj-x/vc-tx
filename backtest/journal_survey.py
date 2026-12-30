@@ -31,6 +31,7 @@ TAINTED-RERUNNABLE and re-verified on the excluded cut at the ruling
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import csv
 import json
@@ -55,6 +56,8 @@ BASE_JSON = os.path.join(OUT, "journal_baselines.json")
 MIN_CELL_N = 25
 NULL_SHUFFLES = 100
 NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
+# the random stream of the variant-label null (docs/B_A_DESIGN.md)
+CONCENTRATION_NULL_STREAM = "journal_survey.null_concentration"
 
 
 def build_cells(rows):
@@ -83,19 +86,25 @@ def concentration(cells):
 
 def null_concentration(rows):
     """Shuffle variant labels within sentence×session strata; the null
-    distribution of max-positive-cells-in-one-variant. Deterministic."""
+    distribution of max-positive-cells-in-one-variant. Deterministic.
+    One random key per journal row from the stream of its own
+    (instrument, UTC open day), in journal order inside the day; a
+    stratum's permutation is the rank order of its rows' keys."""
     strata = {}
-    for r in rows:
+    for i, r in enumerate(rows):
         strata.setdefault((r["sentence_id"], r["session"]), []).append(
-            (r["variant"], float(r["points"])))
+            (r["variant"], float(r["points"]), i))
+    groups = _rng.row_groups([r["instrument"] for r in rows],
+                             [r["open_ts"] for r in rows])
     maxima = []
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        rkeys = _rng.row_keys(CONCENTRATION_NULL_STREAM, seed,
+                              groups=groups)
         cells = {}
         for (sent, sess), pairs in strata.items():
             labels = [p[0] for p in pairs]
             pts = [p[1] for p in pairs]
-            perm = rs.permutation(len(labels))
+            perm = _rng.permutation(rkeys[[p[2] for p in pairs]])
             for i, j in enumerate(perm):
                 cells.setdefault((sent, labels[j], sess),
                                  []).append(pts[i])

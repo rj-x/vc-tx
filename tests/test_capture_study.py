@@ -23,7 +23,9 @@ def _trade(closes, pts, atr0=4.0, entry=100.0, hi_off=0.5,
     traj = trajectory(0, len(c) - 1, 1, entry, atr0, h, l, c, ld)
     return {"traj": traj, "pts": pts, "atr0": atr0,
             "mfe_path": h - entry, "family": "event",
-            "r": {"session": "london"}}
+            # instrument + open_ts: the trade's random-stream key
+            "r": {"session": "london", "instrument": "uk100fut",
+                  "open_ts": "2026-08-20 10:00:00+00:00"}}
 
 
 def test_be_and_trail_fills():
@@ -79,15 +81,21 @@ def _gate_world(n_each=30):
     Members (B-RANDOM stand-ins) never benefit from BE."""
     t1 = np.zeros(1000, int)
     base = []
+
+    def row(i):     # the trade's journal row; instrument + open_ts are
+        #             its random-stream key (docs/B_A_DESIGN.md)
+        return {"session": "london", "variant": "X",
+                "instrument": "uk100fut",
+                "open_ts": f"2026-08-{10 + i % 5} 10:00:00+00:00"}
     for i in range(n_each):
         # fire bar (ei-1) ranging: t1 == 0 at index 2*i+1... keep ei even
         ei = 2 * (i + 1)
         base.append(dict(_trade([100.0, 101.3, 98.0], -2.0 - 1.0),
-                         ei=ei, r={"session": "london", "variant": "X"}))
+                         ei=ei, r=row(i)))
         ej = 2 * (i + 1) + 400
         t1[ej - 1] = 1                      # trending at the fire bar
         base.append(dict(_trade([100.0, 101.3, 103.0], 3.0 - 1.0),
-                         ei=ej, r={"session": "london", "variant": "X"}))
+                         ei=ej, r=row(i)))
     members = []
     for m in range(5):
         mt = []

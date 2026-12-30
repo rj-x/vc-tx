@@ -105,11 +105,7 @@ def test_no_generator_is_made_outside_engine_rng():
 
 
 STILL_TO_MOVE = {
-    "backtest/underwater_census.py",
-    "backtest/cofire_reread.py", "backtest/capture_study.py",
-    "backtest/journal_survey.py", "backtest/h6_refinement.py",
-    "backtest/trade_forensics.py", "backtest/narrative_survey.py",
-    "backtest/event_clock.py", "backtest/open_pause.py",
+    "backtest/cofire_reread.py", "backtest/open_pause.py",
     "backtest/stress_organ.py", "backtest/zone_anatomy.py",
     "backtest/vol_floor.py", "backtest/expansion.py",
 }

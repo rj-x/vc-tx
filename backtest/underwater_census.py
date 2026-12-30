@@ -63,6 +63,7 @@ Nothing here changes any live recipe, label, or signal.
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import csv
 import json
@@ -105,6 +106,9 @@ REF_K = 3                    # declared reference bar for the nulls
 SPLIT_MIN_PP = 10.0          # qualifying gap (register 84 convention)
 NULL_SHUFFLES = 100
 NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
+# the random streams (docs/B_A_DESIGN.md): one name per null
+LABEL_NULL_STREAM = "underwater_census.label_nulls"
+RANDOM_THESIS_STREAM = "underwater_census.random_thesis"
 THESIS_SEEDS = _ds.book_seeds(tuple(range(60, 80)))    # 20 members (B-RANDOM lineage)
 BASE_VARIANT = "R-NOTRAIL"   # the unmanaged full-hold base (declared)
 
@@ -508,11 +512,15 @@ def label_nulls(base, loud, fams):
                           []).append(i)
     null_sep, null_gap = [], []
     labels0 = [t["pts"] > 0 for t in base]
+    # one key per trade from the stream of its own (leg, UTC open day);
+    # a stratum's permutation is the rank order of its trades' keys
+    groups = _rng.row_groups([t["r"]["instrument"] for t in base],
+                             [t["r"]["open_ts"] for t in base])
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
+        rkeys = _rng.row_keys(LABEL_NULL_STREAM, seed, groups=groups)
         lab = list(labels0)
         for idxs in strata.values():
-            perm = rs.permutation(len(idxs))
+            perm = _rng.permutation(rkeys[idxs])
             vals = [labels0[idxs[j]] for j in perm]
             for j, i in enumerate(idxs):
                 lab[i] = vals[j]
@@ -718,9 +726,16 @@ def main():
                     for c_ in camps]
         # random-thesis controls (same windows, member directions)
         rand_nets = {}
+        # one direction per campaign, from the stream of the campaign's
+        # own (leg, UTC day of its first bar): a campaign's direction
+        # does not change when later campaigns are appended
+        cgroups = _rng.row_groups(
+            [instr] * len(camps),
+            [str(np.datetime64(int(A["ts"][c_[0]]), "ns"))[:10]
+             for c_ in camps])
         for seed in THESIS_SEEDS:
-            rs = np.random.RandomState(seed)
-            dirs = rs.choice([-1, 1], size=len(camps))
+            dirs = np.where(_rng.row_keys(RANDOM_THESIS_STREAM, seed,
+                                          groups=cgroups) >= 0.5, 1, -1)
             per = [run_campaign((c_[0], c_[1], int(dirs[i])),
                                 [f for f in fires
                                  if f[1] == int(dirs[i])], A,
