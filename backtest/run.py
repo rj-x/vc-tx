@@ -1203,6 +1203,122 @@ def cmd_restore_journal(a):
             raise SystemExit(1)
 
 
+# ---- parity fixtures (Programme Plan rule 4, B-A) -------------------------
+PARITY_DIR = os.path.join(ROOT, "tests", "parity")
+
+
+def cmd_freeze(a):
+    """Freeze a PROMOTED run as a parity fixture under tests/parity/<name>/:
+    tape snapshot hash, commit, and per artifact its byte hash, its content
+    digest (provenance taken out) and its provenance values. The bytes
+    themselves stay in git at --artifacts-commit (the commit that adopted
+    the run), named by blob id."""
+    r = index_latest().get(a.run_id, {})
+    if r.get("state") != "PROMOTED":
+        raise SystemExit(f"run {a.run_id} is {r.get('state')}, not PROMOTED")
+    out = os.path.join(PARITY_DIR, a.name)
+    if os.path.exists(os.path.join(out, "FIXTURE.json")) and not a.force:
+        raise SystemExit(f"fixture {a.name} exists: a frozen fixture is "
+                         "not re-frozen")
+    rd = run_dir(a.run_id)
+    man = json.load(open(os.path.join(rd, "manifest.json")))
+    commits = run_commits(a.run_id)
+    arts = artifacts_of(a.run_id, commits)
+    held = ls_tree(a.artifacts_commit) if a.artifacts_commit else {}
+    listed, missing = {}, []
+    for rel, (content, _raw, prov) in sorted(arts.items()):
+        p = os.path.join(rd, rel)
+        blob = _git("hash-object", p)
+        rec = {"sha256": sha_file(p), "content": content,
+               "git_blob": blob, "provenance": prov}
+        if held:
+            if held.get(rel) == blob:
+                rec["bytes_at"] = a.artifacts_commit
+            elif rel in held:
+                rec["bytes_at"] = a.artifacts_commit
+                rec["adopted_blob"] = held[rel]      # adopted unstamped
+            else:
+                missing.append(rel)
+        listed[rel] = rec
+    computed = sorted({json.load(open(os.path.join(rd, "_run", "done", f)))
+                       .get("computed_in") or a.run_id
+                       for f in os.listdir(os.path.join(rd, "_run", "done"))})
+    tape = {p: h for p, h in man["inputs"].items()
+            if p.startswith("clean_finsa/")}
+    fx = {"name": a.name, "frozen_on": a.date, "run_id": a.run_id,
+          "run_commit": man["commit"], "tree_hash": man["tree_hash"],
+          "computed_in": {c: json.load(open(os.path.join(
+              run_dir(c), "manifest.json")))["commit"] for c in computed},
+          "source_tree_hash": man["source_tree_hash"],
+          "environment_lock": man["environment_lock"],
+          "checkpoint_key": man["checkpoint_key"],
+          "manifest_hash": man["manifest_hash"],
+          "tape": {"snapshot_hash": _sha(json.dumps(sorted(tape.items()))),
+                   "files": len(tape), "cutoff": man["tape_cutoff"],
+                   "cutoff_date": tape_cutoff_day(man["tape_cutoff"])},
+          "emission_date_printed": run_emission(a.run_id),
+          "artifacts_commit": a.artifacts_commit,
+          "artifacts_not_in_that_commit": missing,
+          "scope": "content parity; provenance beside (register 160)",
+          "artifacts": listed}
+    os.makedirs(out, exist_ok=True)
+    json.dump(fx, open(os.path.join(out, "FIXTURE.json"), "w"), indent=1,
+              sort_keys=True)
+    shutil.copy2(os.path.join(rd, "manifest.json"),
+                 os.path.join(out, "run_manifest.json"))
+    print(f"fixture {a.name}: run {a.run_id}, {len(listed)} artifacts, "
+          f"tape snapshot {fx['tape']['snapshot_hash'][:12]} through "
+          f"{fx['tape']['cutoff_date']}, commit {man['commit'][:9]} -> "
+          f"{os.path.relpath(out, ROOT)}/"
+          + (f"; NOT in {a.artifacts_commit}: {missing}" if missing else ""))
+
+
+def fixture_parity(name, run_id):
+    """A run against a frozen fixture, on content. Returns (differences,
+    n, provenance differences, per-artifact class) — class from the
+    fixture's RANDOMISED.json when it exists (B-A's RNG re-base)."""
+    fx = json.load(open(os.path.join(PARITY_DIR, name, "FIXTURE.json")))
+    commits = run_commits(run_id) | {fx["run_commit"]} \
+        | set(fx["computed_in"].values())
+    R = artifacts_of(run_id, commits)
+    rp = os.path.join(PARITY_DIR, name, "RANDOMISED.json")
+    randomised = set(json.load(open(rp))["artifacts"]) \
+        if os.path.exists(rp) else set()
+    diffs, prov = [], {}
+    for rel in sorted(set(R) | set(fx["artifacts"])):
+        cls = "randomised" if rel in randomised else "deterministic"
+        if rel not in R or rel not in fx["artifacts"]:
+            diffs.append((rel, "only in " + (run_id if rel in R else name),
+                          cls))
+            continue
+        f = fx["artifacts"][rel]
+        pa, pb = f["provenance"], R[rel][2]
+        d = {k: (pa.get(k, []), pb.get(k, []))
+             for k in sorted(set(pa) | set(pb)) if pa.get(k) != pb.get(k)}
+        if d:
+            prov[rel] = d
+        if f["content"] != R[rel][0]:
+            diffs.append((rel, "content differs", cls))
+    return diffs, len(set(R) | set(fx["artifacts"])), prov
+
+
+def cmd_parity_fixture(a):
+    diffs, n, prov = fixture_parity(a.name, a.run_id)
+    det = [d for d in diffs if d[2] == "deterministic"]
+    rnd = [d for d in diffs if d[2] == "randomised"]
+    for rel, why, cls in diffs:
+        print(f"  DIFF [{cls}] {rel}: {why}")
+    print(f"content parity {a.run_id} vs fixture {a.name}: {n} artifacts; "
+          f"deterministic differing {len(det)} — "
+          f"{'FAIL' if det else 'PASS'}; randomised differing {len(rnd)} "
+          "(a declared re-base's delta, reported, not failed)")
+    print(f"provenance beside: {len(prov)} artifact(s) differ in a "
+          "provenance field")
+    for line in provenance_summary(prov):
+        print(line)
+    sys.exit(1 if det else 0)
+
+
 def cmd_prune(a):
     reconcile()
     cur = os.readlink(CURRENT) if os.path.islink(CURRENT) else ""
@@ -1245,6 +1361,17 @@ def main(argv=None):
                    help="text appended to the commit message")
     p.set_defaults(f=cmd_adopt)
     sub.add_parser("restore-journal").set_defaults(f=cmd_restore_journal)
+    p = sub.add_parser("freeze")
+    p.add_argument("name")
+    p.add_argument("run_id")
+    p.add_argument("--artifacts-commit", default=None)
+    p.add_argument("--date", required=True, help="the freeze date")
+    p.add_argument("--force", action="store_true")
+    p.set_defaults(f=cmd_freeze)
+    p = sub.add_parser("parity-fixture")
+    p.add_argument("name")
+    p.add_argument("run_id")
+    p.set_defaults(f=cmd_parity_fixture)
     p = sub.add_parser("prune")
     p.add_argument("--keep", type=int, default=3)
     p.set_defaults(f=cmd_prune)
