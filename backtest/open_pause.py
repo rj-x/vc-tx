@@ -38,6 +38,7 @@ member band).
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import csv
 import json
@@ -67,6 +68,8 @@ OPEN_W_MIN = 30          # the event-clock open±30 tag, reused
 TRAIL_SESSIONS = 20      # the register-130 window, reused
 STRATA = ("<80", "80-95", ">=95")
 MIN_STRATUM_N = 10       # the matrix convention
+# the random stream of the day-map null (docs/B_A_DESIGN.md)
+DAY_PERM_NULL_STREAM = "open_pause.day_perm_null"
 
 
 def stratum_of(pct):
@@ -176,13 +179,20 @@ def stratum_gap(rows):
 
 def day_perm_null(rows, pctls_by_day):
     """The day→bucket map permuted across the leg's covered days
-    (pinned seeds); the null of the stratum gap."""
+    (pinned seeds); the null of the stratum gap. One random key per
+    covered day, from that (leg, day)'s own stream; the permutation is
+    the rank order of the days' keys. The rows are one leg's (the map
+    is the leg's): the leg is read off them."""
     days = sorted(pctls_by_day)
     vals = [pctls_by_day[d] for d in days]
+    legs = {r["instrument"] for r in rows}
+    assert len(legs) <= 1, sorted(legs)
+    leg = legs.pop() if legs else ""
+    groups = _rng.row_groups([leg] * len(days), days)
     out = []
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
-        perm = rs.permutation(len(days))
+        perm = _rng.permutation(_rng.row_keys(
+            DAY_PERM_NULL_STREAM, seed, groups=groups))
         fake_map = {d: vals[j] for d, j in zip(days, perm)}
         fake = []
         for r in rows:

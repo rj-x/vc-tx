@@ -59,6 +59,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from backtest.per_market_watch import (MIN_CELL_N, NULL_SEEDS,
                                        cell_stats)
+from engine import rng as _rng
 
 OUT = os.path.join(ROOT, "reports", "scoreboard")
 TRADES_CSV = os.path.join(ROOT, "reports", "trades.csv")
@@ -67,6 +68,8 @@ FEEDS = ("gold", "eurusd", "us500")   # the named non-traded feeds
 MOM_SESSIONS = 5          # one trading week — implementer-proposed, FLAGGED
 STRESS_PCTILE = 0.80      # alarm bar on the store's own percentile —
                           # implementer-proposed, FLAGGED
+# the random stream of the day-state null (docs/B_A_DESIGN.md)
+SCALP_SPLIT_NULL_STREAM = "stress_organ.scalp_split"
 WARMUP_DAYS = 60          # minimum prior days before a percentile reads
 STATES = ("calm", "mixed", "stressed")
 SCALP_ARMS = ("R-SCALP-H" + str(6), "R-SCALP-H" + str(6) + "-REF")
@@ -190,10 +193,13 @@ def scalp_split(rows, states):
         # the covered days, counts preserved)
         days = sorted({x["day"] for x in rr})
         dstates = [states[d] for d in days]
+        # one random key per covered day, from that (leg, day)'s own
+        # stream; the permutation is the rank order of the days' keys
+        groups = _rng.row_groups([key[0]] * len(days), days)
         null = []
         for seed in NULL_SEEDS:
-            rs = np.random.RandomState(seed)
-            perm = rs.permutation(len(dstates))
+            perm = _rng.permutation(_rng.row_keys(
+                SCALP_SPLIT_NULL_STREAM, seed, groups=groups))
             fake = {d: dstates[j] for d, j in zip(days, perm)}
             fs = {}
             for x in rr:

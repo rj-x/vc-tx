@@ -45,6 +45,7 @@ the cell never grades itself (rows-confirm).
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import argparse
 import json
 import os
@@ -91,6 +92,10 @@ BEVOL_BAR_PCTL = 95
 BEVOL_BAR_SEED = 147     # pinned; draws are WITH replacement (implementer
 #                          reading, FLAGGED: the ruling does not say, and
 #                          a pooled book smaller than N admits no other)
+# the random stream of the bar's bootstrap (docs/B_A_DESIGN.md): not
+# session-local and not a leg's — the bar is a function of the pool and
+# N alone, so the key is (name, BEVOL_BAR_SEED, "", 0)
+BEVOL_BAR_STREAM = "vol_floor.bevol_pooled_bar"
 
 
 def bevol_registered(path=None):
@@ -149,8 +154,8 @@ def bevol_pooled_bar(pool_pts, n):
     if not pool_pts or not n:
         return None
     wins = (np.asarray(pool_pts, float) > 0).astype(float)
-    rs = np.random.RandomState(BEVOL_BAR_SEED)
-    idx = rs.randint(0, len(wins), size=(BEVOL_BAR_DRAWS, int(n)))
+    idx = _rng.integers(BEVOL_BAR_STREAM, BEVOL_BAR_SEED, "", 0, 0,
+                        len(wins), size=(BEVOL_BAR_DRAWS, int(n)))
     return round(float(np.percentile(wins[idx].mean(axis=1),
                                      BEVOL_BAR_PCTL)), 3)
 

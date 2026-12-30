@@ -20,6 +20,7 @@ null). No pair mints from this read — results to the sitting.
 """
 
 from engine import dev_slice as _ds
+from engine import rng as _rng
 import json
 import os
 import subprocess
@@ -36,6 +37,8 @@ CONS_MIN_LIFT_PP = 3.0
 CONS_PCTL = 95.0
 NULL_SHUFFLES = 100
 NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
+# the random stream of the sign-flip null (docs/B_A_DESIGN.md)
+SIGN_NULL_STREAM = "cofire_reread.null_counts"
 
 
 def collect_cells(art):
@@ -88,11 +91,19 @@ def qualifying(pairs):
 
 
 def null_counts(pairs):
+    """Each measurable cell's lift keeps its size and takes a random
+    sign. A cell is a (pair, instrument|window|zone) aggregate and has
+    no date of its own, so its stream is keyed on its NAME (the pair
+    and the cell id as the leg part, session 0): a cell's sign never
+    depends on which other cells or pairs are present."""
     counts = []
     keys = sorted(pairs)
+    names = [f"{p}|{cid}" for p in keys for cid, _n, _l in pairs[p]]
+    groups = _rng.row_groups(names, [0] * len(names))
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
-        perm = {p: [(cid, n, abs(l) * rs.choice((-1, 1)))
+        sgn = iter(np.where(_rng.row_keys(SIGN_NULL_STREAM, seed,
+                                          groups=groups) >= 0.5, 1, -1))
+        perm = {p: [(cid, n, abs(l) * int(next(sgn)))
                     for cid, n, l in pairs[p]] for p in keys}
         counts.append(len(qualifying(perm)))
     return counts
