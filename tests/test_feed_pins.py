@@ -116,5 +116,63 @@ def test_the_sync_runs_the_pins():
     src = open(os.path.join(ROOT, "scripts", "collect.py")).read()
     assert "feed_pins.check_payload(payload" in src
     assert "feed_pins.check_walk(" in src
-    assert "if not _completeness(slugs):\n        sys.exit(1)" in src
+    assert "complete = _completeness(slugs)" in src
+    assert "if not complete:\n        sys.exit(1)" in src
     assert 'errors="coerce"' not in src
+
+
+@pytest.mark.parametrize("tf", collect.TFS)
+@pytest.mark.parametrize("side", ["mid", "bid", "ask"])
+def test_a_planted_fetch_failure_fails_the_sync(tf, side, monkeypatch,
+                                                tmp_path, capsys):
+    """D0.4 Done-when (Order 02 item 0.e): a fetch that fails on ANY
+    timeframe and side fails the sync, and nothing from that feed is
+    merged — including the pages its walk had already fetched."""
+    calls = {"n": 0}
+    t0 = pd.Timestamp("2026-12-23T20:00:00+00:00")
+    page = [(t0 - pd.Timedelta(minutes=k)).isoformat() + ",1,2,0.5,1.5,10"
+            for k in range(feed_pins.PAGE_CAP)]
+
+    def urlopen(req, timeout=60):
+        # the first page arrives whole; the walk's second request dies
+        calls["n"] += 1
+        if calls["n"] == 1:
+            return _Resp(json.dumps({"data": page,
+                                     "last_offset": 0}).encode())
+        raise OSError("planted: connection reset")
+    monkeypatch.setattr(collect.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(collect.time, "sleep", lambda s: None)
+    monkeypatch.setattr(collect, "DATA_DIR", str(tmp_path))
+    monkeypatch.setattr(collect, "MANIFEST", str(tmp_path / "_manifest.json"))
+    monkeypatch.setattr(collect, "_completeness", lambda slugs=None: True)
+    args = types.SimpleNamespace(instr=["us30fut"], tf=[tf], sides=[side],
+                                 sleep=0)
+    with pytest.raises(SystemExit) as e:
+        collect.cmd_sync(args)
+    assert e.value.code == collect.FETCH_FAILED_RC == 3
+    assert not list(tmp_path.glob("*.csv"))           # nothing merged
+    assert not (tmp_path / "_manifest.json").exists()
+    assert "FETCH FAILED on 1 feed(s)" in capsys.readouterr().out
+
+
+def test_a_fetch_failure_on_one_feed_does_not_stop_the_others(monkeypatch,
+                                                              tmp_path):
+    """The failed feed merges nothing; the others still sync (a 1M bar
+    not fetched today may be past the retention floor tomorrow); the
+    sync still exits non-zero."""
+    def urlopen(req, timeout=60):
+        if "/ask" in req.full_url or "ask" in req.full_url.split("?")[0]:
+            raise OSError("planted")
+        return _Resp(json.dumps(FIX["ok"]).encode())
+    monkeypatch.setattr(collect.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(collect.time, "sleep", lambda s: None)
+    monkeypatch.setattr(collect, "DATA_DIR", str(tmp_path))
+    monkeypatch.setattr(collect, "MANIFEST", str(tmp_path / "_manifest.json"))
+    monkeypatch.setattr(collect, "_completeness", lambda slugs=None: True)
+    args = types.SimpleNamespace(instr=["us30fut"], tf=["minute"],
+                                 sides=["mid", "ask"], sleep=0)
+    with pytest.raises(SystemExit) as e:
+        collect.cmd_sync(args)
+    assert e.value.code == 3
+    names = sorted(f.name for f in tmp_path.glob("*.csv"))
+    assert names == ["us30fut_minute_mid.csv"]

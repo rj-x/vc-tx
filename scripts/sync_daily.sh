@@ -25,6 +25,8 @@ echo "and appending to $LOG"
   #    response shape has changed (D0.3 — halted, nothing merged) and 1
   #    when a cash session is short of its minutes with no recorded cause
   #    (D0.1 — the completeness pin prints at the end of every sync).
+  #    D0.4 (register 160): it exits 3 when any feed's fetch failed —
+  #    nothing from that feed merged; re-run the sync.
   venv/bin/python scripts/collect.py sync --instr all
   SYNC_RC=$?
 

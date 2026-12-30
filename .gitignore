@@ -17,3 +17,5 @@ runs/
 reports/current
 reports/.current.tmp
 reports/lab/journal_reads.json.lock
+reports/trades.csv
+reports/trades_enriched.csv

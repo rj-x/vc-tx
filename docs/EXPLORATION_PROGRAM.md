@@ -5,6 +5,8 @@
 
 **Amendment, 2026-12-27 (operator order 01, item 5; Programme Plan E2; register 159). Three changes, made here so the docket reads as amended; nothing else in v2.8 is altered.** (1) **The Wave-1 hold is restated: Wave 1 is HELD pending R3 (plan F1)** — an ex-ante regime reader clearing on ≥ 3 legs, day-matched — or until a sitting decouples it. This supersedes "HELD pending R2" in the version line and in the filing note above; R2 is descriptive and does not gate Wave 1. (2) **§10's "Earliest first emission" dates are struck**: no item of this docket carries a calendar date for its first emission; sequencing is the Programme Plan's (`docs/PROGRAMME_PLAN.md`, stream F4). (3) **Own gates, restated for the backlog:** 4d volume nodes and customer (f) are gated on §12.13 (volume provenance); S1-H15 is gated on H15 parameter ratification; both gates stand in addition to the hold. The v2.7 labels `4c-audit` and `4c-calendar` remain aliases of 4c and 4e.
 
+**Amendment, 2026-12-29 (operator order 02, item 0.b; Programme Plan Appendix 3 item 3). One change.** In §10b the Hurst route read "tick capture (Trade Nation consent pending)", which undid the register-157 edit: consent is on file (`docs/consent/`, verbal, 2026-12-20). The words are struck in place; **the route keeps its build gate only.** Nothing else in v2.8 is altered.
+
 ---
 
 ## 0. Rules of the road
@@ -287,7 +289,7 @@ The December 1–14 window is spent on the project's already-pending dockets; th
 | 2d auction units | no developing-VA definition | define it per §2d (three FLAGGED constants, organ #1 machinery) → a minted customer names it → register as a unit type | 2 (definition) / on mint (unit) |
 | 2e volume-time | neutral N | derivation study (§2e: all-bar, slot-stratified, strictly prior) → second reach column | 2 |
 | 5b multi-scale coherence | 5M/1H clock units | register the two unit types in the Wave-2 order, cap pre-budgeted; agreement field and nesting null as stated | 2 |
-| Hurst | observations per window | tick capture (Trade Nation consent pending) **or** multi-session daily-return variant | 3 |
+| Hurst | observations per window | tick capture ~~(Trade Nation consent pending)~~ struck 2026-12-29 **or** multi-session daily-return variant | 3 |
 | EMT reference-mean ladder | (e) must mint and emit once | register the ladder as a stratum of (e) in the order following its first emission | the order after (e)'s first emission |
 | 4e flow calendar | event-day count | build the calendar file in Wave 1 so accrual begins; census opens at `EVENT_DAYS_MIN` | 1 (file) / ≈ mid-2027 (census) |
 | 3b lead-lag | exchange-side feed-skew bound | tick capture or provider statement; §12.12's two-leg probe narrows the constraint to delivery skew but does not clear it | 3 |

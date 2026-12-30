@@ -37,6 +37,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import signal
 import subprocess
@@ -205,6 +206,14 @@ def tape_cutoff(wt):
     return out
 
 
+def tape_cutoff_day(cutoff):
+    """The UTC date of the latest 1M bar over every instrument of a
+    pinned tape cutoff ({slug: close_ts}): the emission date."""
+    import pandas as pd
+    last = max(pd.Timestamp(v) for v in cutoff.values())
+    return str((last - pd.Timedelta(minutes=1)).date())
+
+
 # ---- the lock and the queue (production only) -----------------------------
 
 def reconcile():
@@ -292,8 +301,12 @@ def read_trace(path, wt):
 def strip_stamp(text):
     """Remove the run stamp a previous run appended to a markdown file."""
     i = text.rfind("\n" + STAMP_OPEN)
-    if i >= 0 and text.rstrip().endswith("-->"):
-        return text[:i].rstrip("\n") + "\n"
+    if i >= 0:
+        tail = text[i:].strip().split("\n")
+        # the stamp line, optionally followed by the roll note
+        if tail[0].endswith("-->") and all(
+                not l or l.startswith("> ") for l in tail[1:]):
+            return text[:i].rstrip("\n") + "\n"
     return text
 
 
@@ -401,6 +414,97 @@ def run_step(step, ctx):
 
 # ---- the run ---------------------------------------------------------------
 
+# Order 02 item 0.i (operator ruling 2026-12-29: the December roll is
+# fixed in A8, not now): until the roll mask lands, every artifact on
+# tape past the hop carries this note (Programme Plan Appendix 3 item 4).
+ROLL_HOP = "2026-12-16"
+ROLL_MASK_LANDED = False
+ROLL_NOTE = ("ROLL CONTAMINATION NOTE (Programme Plan Appendix 3 item 4; "
+             "register 159): this tape runs past the futures contract hop "
+             "of 2026-12-16, which is NOT MASKED. Trades open across the "
+             "hop carry the contract step in their P&L (128 trades, "
+             "+12,624.1 points on the journal of 2026-12-24) and every "
+             "futures-side base after the hop is on the March contract. "
+             "Read every futures-side number here with that noted; the "
+             "fix is on the A8 list.")
+
+
+def roll_note(manifest):
+    """The note, when this run's tape is past the unmasked hop."""
+    if ROLL_MASK_LANDED:
+        return None
+    return ROLL_NOTE if tape_cutoff_day(manifest["tape_cutoff"]) \
+        > ROLL_HOP else None
+
+
+# the journal's two files, named once, by the journal door; the parquet
+# copy is taken after the campaign has closed, at the final content
+from backtest.journal_io import JOURNAL_FILES as _JOURNAL_FILES  # noqa: E402
+JOURNAL_CSVS = tuple("reports/" + n for n in _JOURNAL_FILES)
+
+
+def journal_to_parquet(csv_path, pq_path):
+    """Order 02 item 0.h: the parquet copy of a journal file. Every
+    column is kept AS TEXT, exactly as the CSV prints it, and the CSV's
+    leading comment lines ride in the file metadata, so the CSV can be
+    rebuilt from the parquet (parquet_to_journal). Returns the row
+    count."""
+    import pandas as pd
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    comments, eol = [], "\n"
+    with open(csv_path, newline="") as f:
+        for line in f:
+            if not line.startswith("#"):
+                eol = "\r\n" if line.endswith("\r\n") else "\n"
+                break
+            comments.append(line)          # with its own line ending
+    df = pd.read_csv(csv_path, comment=None, skiprows=len(comments),
+                     dtype=str, keep_default_na=False, na_filter=False)
+    t = pa.table({c: pa.array(df[c].tolist(), type=pa.string())
+                  for c in df.columns})
+    t = t.replace_schema_metadata(
+        {"vc_comment_lines": json.dumps(comments),
+         "vc_line_terminator": json.dumps(eol),
+         "vc_source": os.path.basename(csv_path)})
+    pq.write_table(t, pq_path, compression="zstd", compression_level=9)
+    return len(df)
+
+
+def parquet_to_journal(pq_path, csv_path):
+    """Rebuild the journal CSV from its parquet copy."""
+    import csv as _csv
+    import pyarrow.parquet as pq
+    t = pq.read_table(pq_path)
+    meta = t.schema.metadata or {}
+    comments = json.loads(meta.get(b"vc_comment_lines", b"[]"))
+    cols = [t.column(i).to_pylist() for i in range(t.num_columns)]
+    with open(csv_path, "w", newline="") as f:
+        for c in comments:
+            f.write(c)
+        w = _csv.writer(f, lineterminator=json.loads(
+            meta.get(b"vc_line_terminator", b'"\\n"')))
+        w.writerow(t.column_names)
+        w.writerows(zip(*cols))
+
+
+def journal_parquets(wt):
+    """Write the parquet copy of each journal file of a run; returns
+    ({file: {csv_sha256, parquet, parquet_sha256, rows}}, [parquet paths])."""
+    out, made = {}, []
+    for rel in JOURNAL_CSVS:
+        src = os.path.join(wt, rel)
+        if not os.path.isfile(src):
+            continue
+        pq_rel = rel[:-len(".csv")] + ".parquet"
+        rows = journal_to_parquet(src, os.path.join(wt, pq_rel))
+        out[rel] = {"csv_sha256": sha_file(src), "parquet": pq_rel,
+                    "parquet_sha256": sha_file(os.path.join(wt, pq_rel)),
+                    "rows": rows}
+        made.append(pq_rel)
+    return out, made
+
+
 def stamp_artifacts(wt, manifest, written):
     """Every artifact carries run_id, tree_hash, manifest_hash: markdown
     files as a closing comment line; every file (all formats) through
@@ -408,6 +512,10 @@ def stamp_artifacts(wt, manifest, written):
     stamp = (f"{STAMP_OPEN}{manifest['run_id']} tree_hash: "
              f"{manifest['tree_hash']} manifest_hash: "
              f"{manifest['manifest_hash']} -->")
+    note = roll_note(manifest)
+    if note:
+        # below the stamp line, so strip_stamp removes both
+        stamp += "\n\n> " + note
     listed = {}
     for rel in sorted(written):
         p = os.path.join(wt, rel)
@@ -424,6 +532,7 @@ def stamp_artifacts(wt, manifest, written):
                "tree_hash": manifest["tree_hash"],
                "manifest_hash": manifest["manifest_hash"],
                "state_of_tree": manifest["tree_state"],
+               **({"note": note} if note else {}),
                "artifacts": listed}, open(out, "w"), indent=1, sort_keys=True)
 
 
@@ -450,6 +559,9 @@ def work(run_id, kind, opts):
         from engine.config import load as load_cfg
         cfg = load_cfg(os.path.join(wt, "config.yaml"))
         env = dev_slice.env_for(cfg.raw()["dev_slice"])
+    # Order 02 item 0.g: the emission date is the tape cutoff this run
+    # pinned at its start; every module is handed it, none reads a clock
+    env["VC_TAPE_CUTOFF_DATE"] = tape_cutoff_day(m["tape_cutoff"])
     for d in ("done", "trace", "log"):
         os.makedirs(os.path.join(wt, "_run", d), exist_ok=True)
     ctx = {"wt": wt, "kind": kind, "key": m["checkpoint_key"],
@@ -573,6 +685,11 @@ def work(run_id, kind, opts):
                 forms[rel] = dev_slice.stamp_file(p)
         m["dev_grade_stamped"] = len(forms)
         m["grade"] = dev_slice.GRADE
+    if kind == "production":
+        # Order 02 item 0.h: the journal's parquet copy, both hashes in
+        # the manifest; adopt commits the parquet, never the CSV
+        m["journal"], made = journal_parquets(wt)
+        written |= set(made)
     stamp_artifacts(wt, m, written)
     if kind == "production" and ctx["force_full"]:
         pins["weekly_parity"] = weekly_parity(run_id, m["checkpoint_key"])
@@ -669,11 +786,23 @@ def supervise(run_id, kind, opts):
             os.remove(QUEUE)
             # the queued request runs the tree AS IT IS NOW
             launch("production", {**req.get("opts", {}),
-                                  "queued_request": req})
+                                  "queued_request": req},
+                   _via=_VIA_START)        # queued BY the start command
     return rc
 
 
-def launch(kind, opts, wait_for=False):
+_VIA_START = object()     # handed to launch() by the start command only
+
+
+def launch(kind, opts, wait_for=False, _via=None):
+    # Order 02 item 0.d: a production run starts only through the start
+    # command (or the one-deep queue the start command filled). The
+    # direct call of 2026-12-28 is the one recorded exception.
+    if kind == "production" and _via is not _VIA_START:
+        raise SystemExit(
+            "REFUSED: a production run starts only through "
+            "`python -m backtest.run start` (Order 02 item 0.d); an "
+            "exception is ordered first")
     run_id, manifest = prepare(kind, opts)
     index_append({"run_id": run_id, "kind": kind, "state": "RUNNING",
                   "force_full": bool(opts.get("force_full")),
@@ -731,10 +860,13 @@ def weekly_parity(run_id, key):
         if rid != run_id and r.get("kind") == "production" \
                 and r.get("key") == key and r.get("state") == "PROMOTED" \
                 and not r.get("force_full"):
-            diffs, n, order_only = parity(rid, run_id)
+            diffs, n, order_only, prov = parity(rid, run_id)
             return {"pass": not diffs, "against": rid, "artifacts": n,
+                    "scope": "content; provenance beside, never failing",
                     "differ": diffs[:20],
-                    "equal_after_canonical_sort": order_only}
+                    "equal_after_canonical_sort": order_only,
+                    "provenance_differs_in": len(prov),
+                    "provenance": provenance_summary(prov)}
     return {"pass": True, "against": None,
             "note": "no promoted incremental run with this key to compare"}
 
@@ -760,7 +892,7 @@ def cmd_start(a):
         print(f"LOCKED by run {held['run_id']}: request QUEUED (one deep); "
               "it will run the tree as it is when it starts")
         return
-    launch("production", opts, wait_for=a.wait)
+    launch("production", opts, wait_for=a.wait, _via=_VIA_START)
 
 
 def cmd_dev(a):
@@ -801,43 +933,134 @@ def canonical(obj):
     return obj
 
 
-WALL_CLOCK_KEYS = ("at",)        # reports/lab/journal_reads.json: when a
-#                                  reader read the journal, not what it read
+# ---- parity: CONTENT, with provenance beside it --------------------------
+# Operator ruling 2026-12-29 (Order 02 item 0.f; Programme Plan Appendix 4):
+# PARITY COMPARES CONTENT. Provenance fields — the commit an artifact
+# prints, a run id, a generated-at time, the emission date — are taken
+# out before the comparison, compared separately and REPORTED BESIDE the
+# result; they never fail it. What counts as provenance is this table and
+# nothing else:
+#   every artifact     the commit of the run (and of the runs its
+#                      checkpoints were computed in), at any printed
+#                      length >= 7; any run id
+#   reports/DASHBOARD.md            its "page generated ... UTC" time
+#   reports/lab/journal_reads.json  the "at" time of each journal read
+#   the INSIGHTS trio (INSIGHTS.md, insights.json, insights_ledger.jsonl)
+#                      the emission date, and the ages counted from it
+#                      (age_weeks, age_days; the age columns of the page)
+RUN_ID_RE = re.compile(r"20\d{6}T\d{6}Z-[0-9a-f]{7}")
+GENERATED_RE = re.compile(r"page generated \d{4}-\d\d-\d\d \d\d:\d\d UTC")
+READ_AT_RE = re.compile(r'"at": "[^"]*"')
+AGE_JSON_RE = re.compile(r'"(age_weeks|age_days)": -?\d+')
+AGE_MD_LAST_RE = re.compile(r"\| -?\d+ \|$", re.M)
+AGE_MD_PAIR_RE = re.compile(r"\| (\d+) / -?\d+ \|")
+INSIGHTS_TRIO = ("reports/INSIGHTS.md", "reports/scoreboard/insights.json",
+                 "reports/lab/insights_ledger.jsonl")
 
 
-def artifact_digest(path, rel):
-    """What parity compares for one artifact: markdown without the run
-    stamp; JSON and JSON-lines in canonical form (the journal-door ledger
-    without its wall-clock stamps); CSV as sorted lines; else bytes."""
-    try:
+def split_provenance(text, rel, commits=(), emission=None):
+    """(content text, {provenance field: sorted distinct values})."""
+    prov = {}
+
+    def take(field, rx, repl):
+        nonlocal text
+        def _f(m):
+            prov.setdefault(field, set()).add(m.group(0))
+            return m.expand(repl) if "\\" in repl else repl
+        text = rx.sub(_f, text)
+    cs = sorted({c[:7] for c in commits if c})
+    if cs:
+        take("commit", re.compile(
+            r"(?<![0-9a-f])(?:" + "|".join(cs) + r")[0-9a-f]{0,33}"
+            r"(?![0-9a-f])"), "<commit>")
+    take("run id", RUN_ID_RE, "<run>")
+    if rel == "reports/DASHBOARD.md":
+        take("generated-at", GENERATED_RE, "page generated <at>")
+    if rel.endswith("journal_reads.json"):
+        take("generated-at", READ_AT_RE, '"at": "<at>"')
+    if rel in INSIGHTS_TRIO and emission:
+        take("emission date", re.compile(re.escape(emission)), "<emission>")
+        take("ages from the emission date", AGE_JSON_RE, r'"\1": 0')
         if rel.endswith(".md"):
-            return _sha(strip_stamp(open(path).read()))
-        if rel.endswith(".json"):
-            d = json.load(open(path))
-            if rel.endswith("journal_reads.json") and isinstance(d, dict):
-                d = {k: {a: b for a, b in v.items()
-                         if a not in WALL_CLOCK_KEYS}
-                     if isinstance(v, dict) else v for k, v in d.items()}
-            return _sha(json.dumps(canonical(d), sort_keys=True,
-                                   default=str))
-        if rel.endswith(".jsonl"):
-            return _sha("\n".join(sorted(
-                json.dumps(canonical(json.loads(l)), sort_keys=True,
-                           default=str)
-                for l in open(path) if l.strip())))
-        if rel.endswith(".csv"):
-            return _sha("\n".join(sorted(open(path).read().splitlines())))
+            take("ages from the emission date", AGE_MD_LAST_RE, "| <age> |")
+            take("ages from the emission date", AGE_MD_PAIR_RE,
+                 r"| \1 / <age> |")
+    return text, {k: sorted(v) for k, v in prov.items()}
+
+
+def artifact_digest(path, rel, commits=(), emission=None):
+    """(content digest, provenance) of one artifact. Content: markdown
+    without the run stamp; JSON and JSON-lines in canonical form; CSV as
+    sorted lines; anything else as bytes — each with its provenance
+    fields taken out first."""
+    try:
+        if rel.endswith((".md", ".json", ".jsonl", ".csv")):
+            text = open(path).read()
+            if rel.endswith(".md"):
+                text = strip_stamp(text)
+            text, prov = split_provenance(text, rel, commits, emission)
+            if rel.endswith(".md"):
+                return _sha(text), prov
+            if rel.endswith(".json"):
+                return _sha(json.dumps(canonical(json.loads(text)),
+                                       sort_keys=True, default=str)), prov
+            if rel.endswith(".jsonl"):
+                return _sha("\n".join(sorted(
+                    json.dumps(canonical(json.loads(l)), sort_keys=True,
+                               default=str)
+                    for l in text.splitlines() if l.strip()))), prov
+            return _sha("\n".join(sorted(text.splitlines()))), prov
     except (ValueError, UnicodeDecodeError):
         pass
-    return sha_file(path)
+    return sha_file(path), {}
 
 
-def artifacts_of(rid):
-    """{artifact: (canonical digest, byte digest)} for a finished run. A
-    dev run is read from its pristine checkpoint copies (before the
-    grade stamp)."""
+def run_commits(rid):
+    """The commits a run's artifacts may print: its own, and those of the
+    runs its checkpoints were computed in."""
+    rd, out = run_dir(rid), set()
+
+    def _commit(r):
+        try:
+            return json.load(open(os.path.join(
+                run_dir(r), "manifest.json"))).get("commit")
+        except (OSError, ValueError):
+            return None
+    out.add(_commit(rid))
+    done = os.path.join(rd, "_run", "done")
+    if os.path.isdir(done):
+        for f in os.listdir(done):
+            try:
+                src = json.load(open(os.path.join(done, f))) \
+                    .get("computed_in")
+            except (OSError, ValueError):
+                continue
+            if src and src != rid:
+                out.add(_commit(src))
+    return {c for c in out if c}
+
+
+def run_emission(rid):
+    """The emission date a run's INSIGHTS carries, if it emitted one."""
+    for base in (os.path.join("_run", "ckpt"), ""):
+        p = os.path.join(run_dir(rid), base, "reports", "scoreboard",
+                         "insights.json")
+        if os.path.exists(p):
+            try:
+                return json.load(open(p)).get("date")
+            except ValueError:
+                return None
+    return None
+
+
+def artifacts_of(rid, commits=None):
+    """{artifact: (content digest, byte digest, provenance)} for a
+    finished run. A dev run is read from its pristine checkpoint copies
+    (before the grade stamp)."""
     rd = run_dir(rid)
     st = json.load(open(os.path.join(rd, "reports", "RUN_STAMP.json")))
+    commits = run_commits(rid) if commits is None else commits
+    emission = run_emission(rid)
     out = {}
     for rel in st["artifacts"]:
         p = os.path.join(rd, "_run", "ckpt", rel)
@@ -845,50 +1068,85 @@ def artifacts_of(rid):
             p = os.path.join(rd, rel)
         raw = _sha(strip_stamp(open(p).read())) if rel.endswith(".md") \
             else sha_file(p)
-        out[rel] = (artifact_digest(p, rel), raw)
+        dig, prov = artifact_digest(p, rel, commits, emission)
+        out[rel] = (dig, raw, prov)
     return out
 
 
 def parity(a_id, b_id, ignore=()):
-    """Artifact parity of two runs: same files, same content (the run
-    stamp line aside). Returns the list of differences."""
-    A, B = artifacts_of(a_id), artifacts_of(b_id)
-    diffs, order_only = [], []
+    """Content parity of two runs. Returns (content differences, number
+    of artifacts, artifacts equal only after canonical sort, provenance
+    differences {artifact: {field: (values in a, values in b)}}).
+    Provenance differences never fail the comparison."""
+    commits = run_commits(a_id) | run_commits(b_id)
+    A, B = artifacts_of(a_id, commits), artifacts_of(b_id, commits)
+    diffs, order_only, prov = [], [], {}
     for rel in sorted(set(A) | set(B)):
         if any(rel.startswith(i) for i in ignore):
             continue
         if rel not in A or rel not in B:
             diffs.append((rel, "only in " + (a_id if rel in A else b_id)))
-        elif A[rel][0] != B[rel][0]:
+            continue
+        pa, pb = A[rel][2], B[rel][2]
+        d = {f: (pa.get(f, []), pb.get(f, []))
+             for f in sorted(set(pa) | set(pb)) if pa.get(f) != pb.get(f)}
+        if d:
+            prov[rel] = d
+        if A[rel][0] != B[rel][0]:
             diffs.append((rel, "content differs"))
-        elif A[rel][1] != B[rel][1]:
+        elif A[rel][1] != B[rel][1] and not d:
             order_only.append(rel)
-    return diffs, len(set(A) | set(B)), order_only
+    return diffs, len(set(A) | set(B)), order_only, prov
+
+
+def provenance_summary(prov):
+    """Lines for a report: per provenance field, how many artifacts
+    differ in it and one example."""
+    by = {}
+    for rel, d in prov.items():
+        for f, (va, vb) in d.items():
+            by.setdefault(f, []).append((rel, va, vb))
+    out = []
+    for f, rows in sorted(by.items()):
+        rel, va, vb = rows[0]
+        ex = (f"{va[0] if va else '-'} | {vb[0] if vb else '-'}"
+              if f != "ages from the emission date"
+              else f"{len(va)} | {len(vb)} distinct age cells")
+        out.append(f"  PROVENANCE {f}: {len(rows)} artifact(s) differ "
+                   f"(e.g. {rel}: {ex})")
+    return out
 
 
 def cmd_parity(a):
-    diffs, n, order_only = parity(a.run_a, a.run_b)
+    diffs, n, order_only, prov = parity(a.run_a, a.run_b)
     for rel, why in diffs:
         print(f"  DIFF {rel}: {why}")
     for rel in order_only:
         print(f"  same after canonical sort, bytes differ: {rel}")
-    print(f"parity {a.run_a} vs {a.run_b}: {n} artifacts, "
+    print(f"content parity {a.run_a} vs {a.run_b}: {n} artifacts, "
           f"{len(diffs)} differ — {'FAIL' if diffs else 'PASS'}"
           + (f" ({len(order_only)} equal only after canonical sort)"
              if order_only else ""))
+    print(f"provenance, reported beside the result, never failing it: "
+          f"{len(prov)} artifact(s) differ in a provenance field")
+    for line in provenance_summary(prov):
+        print(line)
     sys.exit(1 if diffs else 0)
 
 
 def cmd_adopt(a):
-    """Copy a PROMOTED run's artifacts into this tree's reports/ (and its
-    manifest to reports/run_manifests/) so they can be committed."""
+    """Copy a PROMOTED run's artifacts into this tree (and its manifest
+    to reports/run_manifests/) and COMMIT them. The journal is committed
+    as its parquet copy (Order 02 item 0.h): the journal CSVs are copied
+    for local readers and stay untracked (.gitignore)."""
     r = index_latest().get(a.run_id, {})
     if r.get("state") != "PROMOTED":
         raise SystemExit(f"run {a.run_id} is {r.get('state')}, not PROMOTED: "
                          "nothing is adopted from it")
     rd = run_dir(a.run_id)
     st = json.load(open(os.path.join(rd, "reports", "RUN_STAMP.json")))
-    n = 0
+    man = json.load(open(os.path.join(rd, "manifest.json")))
+    n, tracked = 0, []
     for rel in list(st["artifacts"]) + ["reports/RUN_STAMP.json"]:
         src, dst = os.path.join(rd, rel), os.path.join(ROOT, rel)
         if os.path.isfile(src):
@@ -901,12 +1159,48 @@ def cmd_adopt(a):
             else:
                 shutil.copy2(src, dst)
             n += 1
+            if rel not in JOURNAL_CSVS:
+                tracked.append(rel)
     md = os.path.join(ROOT, "reports", "run_manifests")
     os.makedirs(md, exist_ok=True)
-    shutil.copy2(os.path.join(rd, "manifest.json"),
-                 os.path.join(md, a.run_id + ".json"))
-    print(f"adopted {n} artifacts from run {a.run_id}; manifest -> "
-          f"reports/run_manifests/{a.run_id}.json")
+    mrel = os.path.join("reports", "run_manifests", a.run_id + ".json")
+    shutil.copy2(os.path.join(rd, "manifest.json"), os.path.join(ROOT, mrel))
+    tracked.append(mrel)
+    print(f"adopted {n} artifacts from run {a.run_id}; manifest -> {mrel}")
+    for rel, j in sorted((man.get("journal") or {}).items()):
+        print(f"  journal {rel}: {j['rows']:,} rows, csv sha256 "
+              f"{j['csv_sha256'][:12]} (local, untracked), parquet "
+              f"{j['parquet']} sha256 {j['parquet_sha256'][:12]}")
+    if a.no_commit:
+        return
+    _git("add", "--", *tracked)
+    msg = (f"Adopt run {a.run_id}: {n} artifacts, tape through "
+           f"{tape_cutoff_day(man['tape_cutoff'])}; journal as parquet")
+    if a.trailer:
+        msg += "\n\n" + a.trailer
+    if _git("diff", "--cached", "--name-only", "--", *tracked):
+        _git("commit", "-q", "-m", msg, "--", *tracked)
+        print("committed: " + _git("log", "--oneline", "-1")[:100])
+    else:
+        print("nothing to commit: the tree already holds this run")
+
+
+def cmd_restore_journal(a):
+    """Rebuild the local journal CSVs from the committed parquet copies
+    (a fresh clone has no CSV), verified against the hash the adopted
+    run's manifest recorded."""
+    st = json.load(open(os.path.join(ROOT, "reports", "RUN_STAMP.json")))
+    man = json.load(open(os.path.join(ROOT, "reports", "run_manifests",
+                                      st["run_id"] + ".json")))
+    for rel, j in sorted(man["journal"].items()):
+        dst = os.path.join(ROOT, rel)
+        parquet_to_journal(os.path.join(ROOT, j["parquet"]), dst)
+        ok = sha_file(dst) == j["csv_sha256"]
+        print(f"{rel}: rebuilt from {j['parquet']} — "
+              f"{'matches' if ok else 'DOES NOT MATCH'} the manifest's "
+              f"csv sha256 ({st['run_id']})")
+        if not ok:
+            raise SystemExit(1)
 
 
 def cmd_prune(a):
@@ -946,7 +1240,11 @@ def main(argv=None):
     p.set_defaults(f=cmd_parity)
     p = sub.add_parser("adopt")
     p.add_argument("run_id")
+    p.add_argument("--no-commit", action="store_true")
+    p.add_argument("--trailer", default="",
+                   help="text appended to the commit message")
     p.set_defaults(f=cmd_adopt)
+    sub.add_parser("restore-journal").set_defaults(f=cmd_restore_journal)
     p = sub.add_parser("prune")
     p.add_argument("--keep", type=int, default=3)
     p.set_defaults(f=cmd_prune)

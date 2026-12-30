@@ -1,7 +1,7 @@
 # Backlog Status — every idea, exactly one status
 
 **Register 45 (2026-08-20): "is everything moving?" is a glance at this
-table.** Register-current-through: 159 (freshness-checked by the weekly
+table.** Register-current-through: 160 (freshness-checked by the weekly
 campaign, register 55). Statuses: `testable-now` (a weekly artifact measures it) ·
 `awaiting-ratification-of-X` (operator word unblocks) · `awaiting-build-Y`
 (a named build unblocks) · `awaiting-decision-Z` (operator decision, not a
@@ -197,6 +197,13 @@ Unordered findings from Order 01 on. Each is recorded here and in its landing re
 | 2026-12-28 | Next gates and holders on the 146 backlog-derived records of status/ideas.yaml were read off the backlog's status text, and nine group assignments were judgement calls (marked `group_ambiguous`) | for the operator and reviewer to correct in the file |
 | 2026-12-29 | Production-scale weekly parity FAILS on stamps, not statistics (register 159, second follow-through note): forced full run `20261228T214114Z-40758b0` against promoted `20261228T214002Z-40758b0` — 84 of 129 artifacts differ; 80 only in the printed engine commit (the checkpoint key excludes files such as docs/ARTIFACT_GRAPH.yaml, so a restored artifact prints the commit that computed it); the rest in wall-clock dates (dashboard time; INSIGHTS emission date and ages). Journal and fires byte-identical. Not fixed: plan rule 4 puts timestamps inside parity. For B-A (the first frozen fixture meets both causes) | — |
 | 2026-12-28 | The journal file nears the host's size limit: reports/trades_enriched.csv is 86.7 MB at push (host warns above 50 MB, refuses above 100 MB) and grows weekly. Not fixed | — |
+| 2026-12-29 | RESOLVED by ruling (register 160, Order 02 item 0.f/0.g): production weekly parity now compares content with provenance beside it — the two runs of 2026-12-28 PASS, 129 artifacts, 0 differ; the INSIGHTS first-seen map sorts before writing; emissions are dated by tape cutoff | resolved |
+| 2026-12-29 | RESOLVED by ruling (register 160, Order 02 item 0.h): the journal is committed as parquet (4.8 MB + 10.1 MB); the CSVs are untracked | resolved |
+| 2026-12-29 | RESOLVED by order (register 160, Order 02 item 0.e, D0.4): a fetch failure on any feed fails the sync with exit 3 | resolved |
+| 2026-12-30 | Thirty-seven tracked files are READ by a campaign module, are not campaign outputs, and are outside the checkpoint key: docs/backlog_status.md, docs/hypothesis_register.md and ONBOARDING.md (the closing step; the dashboard is generated from the backlog), reports/archive/** (27), reports/paper/** (3), reports/lab/trial_log.jsonl, reports/scoreboard/location_census.json and r2_experiment.json. An edit to one does not force a recompute, so an incremental run can restore a dashboard built from the old backlog. Declared and marked `read_by_modules` in docs/ARTIFACT_GRAPH.yaml (Order 02 item 0.c); not moved into the key | recorded; not fixed |
+| 2026-12-30 | The environment is defined by the venv alone: there is no requirements or lock file in the repo; the environment lock is a hash of `pip freeze`. pyarrow 27.0.0 was added for the journal parquet (register 160) | recorded; not fixed |
+| 2026-12-30 | Programme Plan rule 4 and the heading of Appendix 4's parity section still read as before the ruling ("rulings pending"); the ruling is in Order 02 and register 160. The plan is the operator's and reviewer's to amend | recorded |
+| 2026-12-30 | backtest/campaign.py's closing step prints its sealed-span warning from the wall clock (line 676); it prints to the log only and enters no artifact | recorded; not fixed |
 
 ## Exploration Program (docs/EXPLORATION_PROGRAM.md v2.8, filed 2026-12-27 — registers 150, 159; tags are its §11 closure table)
 

@@ -148,11 +148,14 @@ EXPIRY_CHECKS = (
 )
 
 
-def unbuilt_block(latest_register):
+def unbuilt_block(latest_register, today=None):
+    # ages count from the emission date (Order 02 item 0.g), never from
+    # the wall clock
+    today = dt.date.fromisoformat(today) if today else emission_day()
     rows = []
     for u in sorted(UNBUILT_PREREGS, key=lambda x: x["register"]):
         age_r = latest_register - u["register"]
-        age_d = (dt.date.today() - dt.date.fromisoformat(
+        age_d = (today - dt.date.fromisoformat(
             u["prereg_date"])).days
         rows.append({**u, "age_registers": age_r, "age_days": age_d,
                      "loud": bool(age_r > 10 and not
@@ -523,6 +526,51 @@ def parked_state(zone, cofire_reread):
     return out
 
 
+DATED_BY = "tape_cutoff"
+
+
+def emission_day(root=None):
+    """The emission date (operator ruling 2026-12-29, Order 02 item 0.g):
+    THE RUN'S TAPE CUTOFF DATE — the UTC date of the latest 1M bar in the
+    clean store, across instruments — never the wall clock, so a run that
+    crosses midnight, a re-run and a checkpoint restore all date
+    themselves alike. A detached run passes the cutoff it pinned at its
+    start (VC_TAPE_CUTOFF_DATE); otherwise the store is read."""
+    env = os.environ.get("VC_TAPE_CUTOFF_DATE")
+    if env:
+        return dt.date.fromisoformat(env)
+    return dt.date.fromisoformat(tape_cutoff_date(root or ROOT))
+
+
+def tape_cutoff_date(root):
+    """UTC date of the last 1M bar (its open time) over every instrument
+    in root's clean store."""
+    last = None
+    clean = os.path.join(root, "clean_finsa")
+    for f in sorted(os.listdir(clean)):
+        if not f.endswith("_1min.csv"):
+            continue
+        with open(os.path.join(clean, f), "rb") as fh:
+            fh.seek(0, 2)
+            fh.seek(max(0, fh.tell() - 4096))
+            ts = fh.read().decode().strip().splitlines()[-1].split(",")[0]
+        last = ts if last is None or ts[:19] > last[:19] else last
+    return last[:10]
+
+
+def same_emission(line, date, tape=None):
+    """Is this ledger line the emission being written? Lines dated by
+    tape cutoff: the same date. Lines written before Order 02 were dated
+    by the wall clock and are HISTORY, kept as recorded — except the one
+    whose session-date stamp equals this emission's, which is this very
+    emission under the old dating."""
+    if line.get("dated_by") == DATED_BY:
+        return line.get("date") == date
+    stamp = (line.get("tape") or {}).get("current")
+    want = (tape or {}).get("current")
+    return bool(stamp and want and ":" in str(stamp) and stamp == want)
+
+
 def load_ledger(path=LEDGER):
     if not os.path.exists(path):
         return []
@@ -726,7 +774,9 @@ def delta(prev, clearing_keys, watch_keys, today):
             "died": sorted(p_clear - set(clearing_keys)),
             "watch_new": sorted(set(watch_keys) - p_watch),
             "watch_died": sorted(p_watch - set(watch_keys)),
-            "first_seen": first,
+            # sorted: the union above iterates a set, whose order varied
+            # from run to run (Order 02 item 0.f — deterministic writers)
+            "first_seen": dict(sorted(first.items())),
             "rebased": bool(prev and prev.get("date", "") < REBASE[0]
                             <= today),
             "previous_date": (prev or {}).get("date")}
@@ -768,10 +818,10 @@ def build(today, prev=None):
         c["age_weeks"] = age_weeks(d["first_seen"], c["key"], today)
     for w in watch:
         w["age_weeks"] = age_weeks(d["first_seen"], w["key"], today)
-    led = [l for l in load_ledger() if l.get("date") != today]
     jt = journal_tape()
     tape = {"current": jt, "lagged": jt}
-    now = {"date": today, "tape": tape,
+    led = [l for l in load_ledger() if not same_emission(l, today, tape)]
+    now = {"date": today, "tape": tape, "dated_by": DATED_BY,
            "clearing": [c["key"] for c in clearing]}
     d["rebase"] = rebase_record(led + [now])
     d["tape"] = tape
@@ -781,7 +831,7 @@ def build(today, prev=None):
                                    if slot_keyed(c["key"]))
     return {"date": today, "clearing": clearing, "watch": watch,
             "forensics_watch": fwatch, "bench": bench, "parked": parked,
-            "unbuilt_prereg": unbuilt_block(latest_register()),
+            "unbuilt_prereg": unbuilt_block(latest_register(), today),
             "expiry_crossed": expiry_crossed(),
             "delta": d}
 
@@ -932,8 +982,11 @@ def _emit(art, head):
 
 
 def write_ledger(art, head, path=LEDGER):
-    lines = [l for l in load_ledger(path) if l.get("date") != art["date"]]
-    lines.append({"date": art["date"], "engine_commit": head,
+    tape = art["delta"].get("tape")
+    lines = [l for l in load_ledger(path)
+             if not same_emission(l, art["date"], tape)]
+    lines.append({"date": art["date"], "dated_by": DATED_BY,
+                  "engine_commit": head,
                   "clearing": [c["key"] for c in art["clearing"]],
                   "watch": [w["key"] for w in art["watch"]],
                   "first_seen": art["delta"]["first_seen"],
@@ -948,12 +1001,16 @@ def main():
     from engine import dev_slice as _dev
     _dev.refuse_dev_files(os.path.join(ROOT, "reports"), "INSIGHTS")
     ap = argparse.ArgumentParser()
-    ap.add_argument("--date", default=dt.date.today().isoformat(),
-                    help="emission date (absolute; default today UTC-naive)")
+    ap.add_argument("--date", default=None,
+                    help="emission date (absolute; default: the tape "
+                         "cutoff date — Order 02 item 0.g)")
     a = ap.parse_args()
+    a.date = a.date or emission_day().isoformat()
     head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
                           capture_output=True, text=True).stdout.strip()
-    prior = [l for l in load_ledger() if l.get("date") != a.date]
+    _jt = journal_tape()
+    prior = [l for l in load_ledger()
+             if not same_emission(l, a.date, {"current": _jt})]
     prev = prior[-1] if prior else None
     art = build(a.date, prev)
     art = {"STAMP": ("INSIGHTS ledger — an index of what clears, what is "

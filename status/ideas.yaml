@@ -8,7 +8,7 @@
 # Fields: id · kind · title · tag · register (entries that cite it) · registered_on · tape_seen_through ·
 # grading_window · instrument {artifact, statistic_key, floor_key} · unit · next_gate · holder (operator / build /
 # tape / none) · sealed_window_eligible · group (atoms only: L Location, B Behaviour, R Regime, C Clock,
-# X Cross-market, S Structure; plan Appendix 1) · group_ambiguous (the reason, where the group was a judgement).
+# X Cross-market, S Structure; plan Appendix 1) · group_ruled / group_was_ambiguous (nine groups were judgement calls; ruled as assigned by the operator, 2026-12-29 — the reason is kept).
 # RULE 6: for ideas registered before 2026-12-24, registered_on is the date of the first register entry citing
 # the idea and the grading window is the forward window as already registered; no existing clock restarts.
 # tape_seen_through is therefore null on those records and is filled for ideas registered from 2026-12-24.
@@ -619,7 +619,8 @@ ideas:
   group: B
   source: docs/hypothesis_register.md
   atom: true
-  group_ambiguous: 'B or L: absorption (effort without result) is behaviour, but it is defined at a price level'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'B or L: absorption (effort without result) is behaviour, but it is defined at a price level'
 - id: S0-H4
   kind: signal-row
   title: 'H4: In an established trend, a quiet (low-volume) pullback resolves with trend resumption.'
@@ -639,7 +640,8 @@ ideas:
   group: S
   source: docs/hypothesis_register.md
   atom: true
-  group_ambiguous: 'S or B: a pullback is a retrace leg; its quiet volume is behaviour'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'S or B: a pullback is a retrace leg; its quiet volume is behaviour'
 - id: S0-H5
   kind: signal-row
   title: 'H5: A buying climax that extends far above its trend mean mean-reverts (climax-extension fade; registered short-side only).'
@@ -708,7 +710,8 @@ ideas:
   group: B
   source: docs/hypothesis_register.md
   atom: true
-  group_ambiguous: 'B or L: effortless decline is behaviour, but only at a session extreme'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'B or L: effortless decline is behaviour, but only at a session extreme'
   registered_on_basis: earliest register entry citing the record; no headline names it
 - id: S0-H8
   kind: signal-row
@@ -883,7 +886,8 @@ ideas:
   group: L
   source: docs/hypothesis_register.md
   atom: true
-  group_ambiguous: 'L or B: a revisited zone is location; the absorption inside it is behaviour'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'L or B: a revisited zone is location; the absorption inside it is behaviour'
 - id: S0-H13
   kind: signal-row
   title: 'H13: After price breaks out of the session value area on declining volume and reclaims it on expanding volume, it continues toward the far side of the value area.'
@@ -904,7 +908,8 @@ ideas:
   group: L
   source: docs/hypothesis_register.md
   atom: true
-  group_ambiguous: 'L or S: the value area is a level set; the break-and-reclaim is structure'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'L or S: the value area is a level set; the break-and-reclaim is structure'
   registered_on_basis: register 50 (its headline names the idea)
 - id: S0-H14
   kind: signal-row
@@ -968,7 +973,8 @@ ideas:
   group: C
   source: docs/hypothesis_register.md
   atom: true
-  group_ambiguous: 'C or R: session-to-session direction is a clock relation, and reads like a day-type label'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'C or R: session-to-session direction is a clock relation, and reads like a day-type label'
 - id: S0-H17
   kind: composite
   title: 'H17: A climax reversal signal followed by absorption within five bars — effort meeting a quiet counter-party — marks a genuine exhaustion turn: the two-chapter story'
@@ -4768,7 +4774,8 @@ ideas:
   gate_basis: seeded from the backlog row's status text
   group: C
   atom: true
-  group_ambiguous: 'C or B: a clock unit is a clock; its ORGAN SCREEN reads behaviour on it'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'C or B: a clock unit is a clock; its ORGAN SCREEN reads behaviour on it'
 - id: BL-4a-round-numbers-4b-prior-day-levels-5c-clv-spli
   kind: docket-item
   title: 4a round numbers · 4b prior-day levels · 5c CLV-split [4a · 4b · 5c]
@@ -4789,7 +4796,8 @@ ideas:
   gate_basis: seeded from the backlog row's status text
   group: L
   atom: true
-  group_ambiguous: 'three ideas in one backlog row (4a L, 4b L, 5c CLV-split B): split when built'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'three ideas in one backlog row (4a L, 4b L, 5c CLV-split B): split when built'
 - id: BL-volume-nodes-v2-8-4d
   kind: docket-item
   title: Volume nodes (v2.8) [4d]
@@ -5632,7 +5640,8 @@ ideas:
   named_on: '2026-12-27'
   source: Order 01 item 4 (2026-12-27)
   provisional_number: true
-  group_ambiguous: 'L or S: the opening range is a level set (plan Appendix 1 lists it under Location); the breakout itself is a break (Structure)'
+  group_ruled: 'as assigned (operator, 2026-12-29, Order 02 item 0.j)'
+  group_was_ambiguous: 'L or S: the opening range is a level set (plan Appendix 1 lists it under Location); the breakout itself is a break (Structure)'
   atom: true
 - id: R-NOSTOP
   kind: arm
@@ -6738,3 +6747,44 @@ ideas:
   holder: none
   sealed_window_eligible: 'not eligible: not an idea under test'
   source: audit/strategy_findings_and_risks.md
+- id: REG-160
+  kind: programme-item
+  title: 'Order 02 item 0 — Plan v0.5 Appendices 3–4 filed; content-only parity; emission date = tape cutoff; journal as parquet; checkpoint-key exclusions declared; fetch failures fail the sync'
+  tag: REGISTERED (register entry; rulings of 2026-12-29 applied)
+  register:
+  - 160
+  registered_on: '2026-12-29'
+  tape_seen_through: null
+  grading_window: null
+  instrument:
+    artifact: null
+    statistic_key: null
+    floor_key: null
+  unit: null
+  next_gate: 'none: a record of what was built'
+  holder: none
+  sealed_window_eligible: 'not eligible: not an idea under test'
+  source: audit/strategy_findings_and_risks.md
+- id: IVR-VARPREM
+  kind: programme-item
+  title: IVR / variance premium — implied-volatility rank and implied-minus-realised spread, external daily series per leg (VXD, VXN, VDAX-NEW; uk100 series to verify)
+  tag: NAMED
+  register:
+  - 160
+  registered_on: null
+  tape_seen_through: null
+  grading_window: null
+  instrument:
+    artifact: null
+    statistic_key: null
+    floor_key: null
+  unit: null
+  constraint: external daily data source; per-market availability
+  route: 'D6 (fetch/store with provenance, prior-close join) -> R1c (regime census beside R1) -> F5 group-R atom'
+  group: R
+  next_gate: R1 registered
+  holder: operator
+  sealed_window_eligible: 'not eligible: no build'
+  named_on: '2026-12-29'
+  state: NAMED
+  source: Order 02 item 0.k (2026-12-29); no build

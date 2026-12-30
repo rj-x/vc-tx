@@ -211,6 +211,8 @@ the days below, each now recorded:
 not known. The untraded series (`us500`, `gold`, `goldvar`, `eurusd`)
 are pinned the same way; their records are in the causes file.
 
+**D0.4 — a failed fetch fails the sync (register 160).** A feed whose fetch raises (network, HTTP error, timeout after three attempts) is listed at the end of the sync and the sync exits **3**. Nothing from that feed is merged, including pages its walk had already fetched. The other feeds still sync: a 1M bar not fetched today may be past the retention floor tomorrow. This holds on every timeframe (minute, quarter, hour, day) and every side (mid, bid, ask). Exit codes of `collect.py sync`: 0 clean; 1 completeness shortfall with no recorded cause; 2 shape pin (halted); 3 fetch failure. Re-run the sync after a 3.
+
 ## The December 2026 roll (Programme Plan D0.2; run 2026-12-27)
 
 **All four rolling futures hopped to the March 2027 contract on the

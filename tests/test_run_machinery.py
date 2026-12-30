@@ -286,7 +286,7 @@ def test_parity_is_after_canonical_sort_and_catches_a_changed_value(repo):
              {"r|trades.csv": {"sha256": "s", "at": "T2"}})}
     _fake_run(repo, "INC", a)
     _fake_run(repo, "FULL", b, force_full=True)
-    diffs, n, order_only = R.parity("INC", "FULL")
+    diffs, n, order_only, _prov = R.parity("INC", "FULL")
     assert diffs == [] and n == 4
     assert "reports/a.json" in order_only
     w = R.weekly_parity("FULL", "K")
@@ -294,7 +294,7 @@ def test_parity_is_after_canonical_sort_and_catches_a_changed_value(repo):
     c = dict(b)
     c["reports/a.json"] = json.dumps({"k": [1, 2, 4], "z": {"a": 2, "b": 1}})
     _fake_run(repo, "FULL2", c, force_full=True)
-    diffs, _, _ = R.parity("INC", "FULL2")
+    diffs, _, _, _ = R.parity("INC", "FULL2")
     assert diffs == [("reports/a.json", "content differs")]
     assert not R.weekly_parity("FULL2", "K")["pass"]
 
@@ -307,3 +307,149 @@ def test_a_forced_full_run_is_due_weekly(repo):
                     "state": "PROMOTED", "force_full": True})
     assert not R.full_run_due()
     assert R.full_run_due(now=time.time() + 8 * 86400)
+
+
+# ---- Order 02 item 0.f: content parity, provenance beside it ---------------
+
+def _with_commit(repo, rid, commit):
+    (repo / "runs" / rid / "manifest.json").write_text(
+        json.dumps({"commit": commit}))
+
+
+def test_parity_is_content_only_and_reports_provenance_beside(repo):
+    ca, cb = "7cc2a863662607c7" + "0" * 24, "8d465be1180653d2" + "1" * 24
+    def files(commit, at, emission, age, value=1.5):
+        ins = {"date": emission, "engine_commit": commit,
+               "clearing": [{"key": "k", "value": value, "age_weeks": age}],
+               "delta": {"first_seen": {"k": "2026-09-01", "n": emission}},
+               "unbuilt_prereg": [{"item": "x", "age_days": age * 7}]}
+        return {
+            "reports/scoreboard/x.md": f"# x\n\nEngine `{commit[:9]}` — "
+                                       f"n 12, median {value}\n",
+            "reports/scoreboard/x.json": json.dumps(
+                {"engine": commit, "median": value}),
+            "reports/DASHBOARD.md": f"- engine `{commit[:9]}` · page "
+                                    f"generated {at} UTC\n",
+            "reports/scoreboard/insights.json": json.dumps(ins),
+            "reports/INSIGHTS.md": f"Engine `{commit[:9]}` — emission "
+                                   f"{emission}; previous 2026-12-24.\n\n"
+                                   f"| cell | value | age (w) |\n|---|---|---|\n"
+                                   f"| k | {value} | {age} |\n"
+                                   f"| item | 92 | 67 / {age * 7} | tag |\n",
+            "reports/lab/insights_ledger.jsonl": json.dumps(
+                {"date": "2026-12-24", "first_seen": {"k": "2026-09-01"}})
+            + "\n" + json.dumps({"date": emission, "engine_commit": commit,
+                                 "first_seen": {"k": "2026-09-01",
+                                                "n": emission}}) + "\n"}
+    _fake_run(repo, "A", files(ca, "2026-12-28 18:42", "2026-12-28", 16))
+    _fake_run(repo, "B", files(cb, "2026-12-29 06:59", "2026-12-29", 17),
+              force_full=True)
+    _with_commit(repo, "A", ca)
+    _with_commit(repo, "B", cb)
+    diffs, n, order_only, prov = R.parity("A", "B")
+    assert diffs == [] and n == 6                 # content: PASS
+    assert set(prov) == {
+        "reports/scoreboard/x.md", "reports/scoreboard/x.json",
+        "reports/DASHBOARD.md", "reports/scoreboard/insights.json",
+        "reports/INSIGHTS.md", "reports/lab/insights_ledger.jsonl"}
+    assert prov["reports/scoreboard/x.md"]["commit"] == (
+        [ca[:9]], [cb[:9]])
+    assert "generated-at" in prov["reports/DASHBOARD.md"]
+    assert prov["reports/INSIGHTS.md"]["emission date"] == (
+        ["2026-12-28"], ["2026-12-29"])
+    assert "ages from the emission date" in prov["reports/INSIGHTS.md"]
+    w = R.weekly_parity("B", "K")
+    assert w["pass"] and w["provenance_differs_in"] == 6
+    lines = R.provenance_summary(prov)
+    assert any("commit: 6 artifact(s)" in l for l in lines)
+    # ... and a CONTENT change under the same provenance noise still fails
+    _fake_run(repo, "C", files(cb, "2026-12-29 06:59", "2026-12-29", 17,
+                               value=1.6), force_full=True)
+    _with_commit(repo, "C", cb)
+    diffs, _, _, _ = R.parity("A", "C")
+    assert {d[0] for d in diffs} == {
+        "reports/scoreboard/x.md", "reports/scoreboard/x.json",
+        "reports/scoreboard/insights.json", "reports/INSIGHTS.md"}
+    assert not R.weekly_parity("C", "K")["pass"]
+
+
+def test_only_the_declared_fields_are_provenance():
+    # a date that is not the emission date, a hex string that is not a
+    # run's commit and a last-column integer outside INSIGHTS are CONTENT
+    t = "| cell | 12 |\nopened 2026-12-28, engine deadbeefcafe\n"
+    out, prov = R.split_provenance(t, "reports/scoreboard/x.md",
+                                   commits=("7cc2a863" + "0" * 32,),
+                                   emission="2026-12-28")
+    assert out == t and prov == {}
+
+
+# ---- Order 02 item 0.d: production starts through the start command only ---
+
+def test_a_direct_launcher_call_is_refused_for_production(repo):
+    with pytest.raises(SystemExit) as e:
+        R.launch("production", {"force_full": False})
+    assert "only through" in str(e.value)
+    assert not (repo / "runs").exists() or not [
+        d for d in os.listdir(repo / "runs") if d.startswith("20")]
+
+
+# ---- Order 02 item 0.h: the journal's parquet copy -------------------------
+
+def test_the_journal_parquet_round_trips_byte_for_byte(tmp_path):
+    src = tmp_path / "trades.csv"
+    src.write_bytes(b"# THE JOURNAL - comment, with a comma\n"
+                    b"instrument,points,note,flag\r\n"
+                    b"us30fut,-92.55,\"a, quoted\",True\r\n"
+                    b"us30fut,262.940,,\r\n"
+                    b"ger40fut,1e-05,NA,False\r\n")
+    pq = tmp_path / "trades.parquet"
+    assert R.journal_to_parquet(str(src), str(pq)) == 3
+    first = R.sha_file(str(pq))
+    R.journal_to_parquet(str(src), str(pq))
+    assert R.sha_file(str(pq)) == first                 # deterministic
+    back = tmp_path / "back.csv"
+    R.parquet_to_journal(str(pq), str(back))
+    assert back.read_bytes() == src.read_bytes()
+
+
+def test_the_journal_csv_is_not_tracked_and_its_parquet_is():
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    tracked = subprocess.run(["git", "ls-files", "reports"], cwd=root,
+                             capture_output=True, text=True).stdout.split()
+    assert "reports/trades.csv" not in tracked
+    assert "reports/trades_enriched.csv" not in tracked
+    ignore = open(os.path.join(root, ".gitignore")).read().split()
+    assert "reports/trades.csv" in ignore
+    assert "reports/trades_enriched.csv" in ignore
+
+
+# ---- Order 02 item 0.i: the roll contamination note ------------------------
+
+def test_artifacts_on_tape_past_the_hop_carry_the_roll_note(tmp_path):
+    wt = tmp_path
+    (wt / "reports").mkdir()
+    (wt / "reports" / "p.md").write_text("# page\n\nbody\n")
+    (wt / "reports" / "d.json").write_text("{}")
+    base = {"run_id": "RID", "tree_hash": "t", "manifest_hash": "m",
+            "tree_state": "committed"}
+    past = {**base, "tape_cutoff": {"us30fut": "2026-12-24 18:15:00+00:00",
+                                    "uk100fut": "2026-12-24 12:50:00+00:00"}}
+    R.stamp_artifacts(str(wt), past, {"reports/p.md", "reports/d.json"})
+    text = (wt / "reports" / "p.md").read_text()
+    assert "ROLL CONTAMINATION NOTE" in text and "NOT MASKED" in text
+    assert json.load(open(wt / "reports" / "RUN_STAMP.json"))["note"] \
+        == R.ROLL_NOTE
+    assert R.strip_stamp(text) == "# page\n\nbody\n"       # stamp + note
+    before = {**base, "tape_cutoff": {"us30fut": "2026-09-14 20:00:00+00:00"}}
+    R.stamp_artifacts(str(wt), before, {"reports/p.md"})
+    assert "ROLL CONTAMINATION" not in (wt / "reports" / "p.md").read_text()
+    assert "note" not in json.load(open(wt / "reports" / "RUN_STAMP.json"))
+
+
+def test_the_emission_date_is_the_tape_cutoff_date():
+    assert R.tape_cutoff_day({"a": "2026-12-24 18:15:00+00:00",
+                              "b": "2026-12-23 22:00:00+00:00"}) \
+        == "2026-12-24"
+    # a last bar at 23:59 closes at midnight: the bar's own date
+    assert R.tape_cutoff_day({"a": "2026-12-25 00:00:00+00:00"}) \
+        == "2026-12-24"

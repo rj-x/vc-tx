@@ -246,21 +246,34 @@ def check(df, tf):
 # Commands
 # ---------------------------------------------------------------------------
 
+FETCH_FAILED_RC = 3      # D0.4: at least one feed's fetch failed
+
+
 def cmd_sync(a):
     man = read_manifest()
     slugs = list(INSTRUMENTS) if a.instr == ["all"] else a.instr
+    failed = []
     for slug in slugs:
         iid = INSTRUMENTS[slug]
         print(f"\n=== {slug} (id {iid}) -> {DATA_DIR} ===")
         try:
-            _sync_one(slug, iid, a, man)
+            _sync_one(slug, iid, a, man, failed)
         except ShapeError as e:
             # D0.3: the feed's shape changed. Halt; nothing from the
             # offending response was merged.
             print(f"\n!!! SHAPE PIN FAILED — sync halted on {slug}: {e}")
             sys.exit(2)
     print("\nDone. `python3 collect.py status` for a summary.")
-    if not _completeness(slugs):
+    complete = _completeness(slugs)
+    if failed:
+        # D0.4 (Programme Plan, Order 02 item 0.e): any feed whose fetch
+        # failed — every timeframe, every side — fails the sync
+        print(f"\n!!! FETCH FAILED on {len(failed)} feed(s) — nothing "
+              "from them was merged; re-run the sync:")
+        for slug, tf, side, why in failed:
+            print(f"    {slug} {tf}/{side}: {why}")
+        sys.exit(FETCH_FAILED_RC)
+    if not complete:
         sys.exit(1)
 
 
@@ -303,7 +316,7 @@ def drop_recycled(slug, new, verbose=True):
     return new
 
 
-def _sync_one(slug, iid, a, man):
+def _sync_one(slug, iid, a, man, failed):
     for tf in a.tf:
         for side in a.sides:
             print(f"  {tf}/{side}:")
@@ -312,7 +325,13 @@ def _sync_one(slug, iid, a, man):
             except ShapeError:
                 raise
             except Exception as e:
+                # D0.4: a fetch failure is never swallowed. Nothing from
+                # this feed's walk is merged (the pages already fetched
+                # are discarded); the other feeds still sync, because a
+                # 1M bar not fetched today may be gone tomorrow; the sync
+                # then exits FETCH_FAILED_RC.
                 print(f"      FAILED — {e}\n")
+                failed.append((slug, tf, side, f"{type(e).__name__}: {e}"))
                 continue
             if new is None:
                 print("      nothing returned\n")
