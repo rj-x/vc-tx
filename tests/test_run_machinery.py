@@ -547,6 +547,9 @@ def test_a_dev_run_may_take_a_replaced_tape_with_its_own_key(repo, tmp_path):
     wt = repo / "runs" / "dev" / rid
     assert (wt / "clean_finsa" / "us30fut_1min.csv").read_text().endswith(
         ",7\n")
+    import time
+    time.sleep(1.1)         # a run id is tree + second: two runs of one
+    #                         tree in one second would share a worktree
     rid2, m2 = R.prepare("dev", {})
     assert m2["checkpoint_key"] != m["checkpoint_key"]
     assert "tape_status_at_start" in m and "trial" not in m2
