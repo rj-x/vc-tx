@@ -25,13 +25,13 @@ static_records:
 # THE CHECKPOINT KEY'S DECLARED EXCLUSIONS (Order 02 item 0.c; Programme Plan Appendix 4, parity scope 3).
 # A checkpoint is keyed on hash(inputs, config, engine source tree, environment lock). IN the key: every tracked
 # file under engine/, backtest/, scripts/, definitions/ (source) and clean_finsa/, data/macro_releases*,
-# lockbox.json, config.yaml, docs/parameter_registry.md, docs/VARIANTS.md, the register, status/ideas.yaml
+# lockbox.json, config.yaml, constants/, docs/parameter_registry.md, docs/VARIANTS.md, the register, status/ideas.yaml
 # (inputs) — backtest/run.py SOURCE_PREFIXES and INPUT_PREFIXES. Every OTHER tracked file must match a pattern
 # below, with its reason: editing one never invalidates a checkpoint. A tracked file in neither set fails
 # tests/test_checkpoint_key.py (an undeclared exclusion is a Found). `read_by_modules: true` marks an exclusion
 # that some module READS: its change does not force a recompute, and that is recorded under Found, not fixed.
 outside_checkpoint_key:
-- {pattern: docs/ARTIFACT_GRAPH.yaml, why: "this map; every run, cached or not, is checked against the current copy"}
+- {pattern: docs/ARTIFACT_GRAPH.yaml, why: "this map; every run, cached or not, is checked against the current copy; the status page reads it to name the module that wrote an artifact", read_by_modules: true}
 - {pattern: docs/backlog_status.md, why: "hand-maintained record; the closing step reads it for the dashboard and the freshness warning", read_by_modules: true}
 - {pattern: docs/hypothesis_register.md, why: "hand-maintained record; the closing step reads it", read_by_modules: true}
 - {pattern: ONBOARDING.md, why: "hand-maintained page; the closing step reads its freshness marker", read_by_modules: true}
@@ -596,3 +596,16 @@ modules:
     - 58
     - 98
     - 116
+  program.status:
+    inputs:
+    - docs/ARTIFACT_GRAPH.yaml
+    - manifest.json
+    - reports/lab/insights_ledger.jsonl
+    - reports/scoreboard/*.json
+    - reports/trades.csv
+    - status/ideas.yaml
+    outputs:
+    - reports/PROGRAM_STATUS.md
+    - reports/status/program_status.json
+    register:
+    - 160

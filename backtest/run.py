@@ -57,14 +57,17 @@ SOURCE_PREFIXES = ("engine/", "backtest/", "scripts/", "definitions/")
 INPUT_PREFIXES = ("clean_finsa/", "data/macro_releases", "lockbox.json",
                   "config.yaml", "docs/parameter_registry.md",
                   "docs/VARIANTS.md", "audit/strategy_findings_and_risks.md",
-                  "status/ideas.yaml", "definitions/")
+                  "status/ideas.yaml", "definitions/", "constants/")
 STAGE0, CLOSE, STATUS = "campaign.stage0", "campaign.close", "status.step"
+PAGE = "program.status"       # the status page (plan C.2): the last step
 # dev runs skip what is the home leg's by construction
 DEV_SKIP = {STAGE0: "module 0 is the home leg (uk100fut) and its cash twin",
             CLOSE: "the report, dashboard and parameter registry are "
                    "production pages; the dashboard refuses DEV files",
             "backtest.forward_migration": "reads the home leg (uk100fut) "
-                                          "only"}
+                                          "only",
+            PAGE: "the status page is a production page (it refuses DEV "
+                  "files and joins production manifests only)"}
 STAMP_OPEN = "<!-- run: "
 
 
@@ -269,7 +272,7 @@ def mark_failed(run_id, kind, why, module=None):
 
 def plan(kind):
     from backtest.campaign import PART_C
-    steps = [STAGE0, *PART_C, STATUS, CLOSE]
+    steps = [STAGE0, *PART_C, STATUS, CLOSE, PAGE]
     if kind == "dev":
         return [s for s in steps if s not in DEV_SKIP]
     return steps
@@ -283,6 +286,8 @@ def command_for(step, kind):
         return [py, "-m", "backtest.campaign", "--only", "close"]
     if step == STATUS:
         return [py, "-m", "backtest.status_step"]
+    if step == PAGE:
+        return [py, "-m", "backtest.program_status"]
     return [py, "-m", step]
 
 
@@ -389,6 +394,8 @@ def run_step(step, ctx):
            "PYTHONPATH": os.path.join(wt, "backtest", "_trace"),
            "PYTHONDONTWRITEBYTECODE": "1", "PYTHONUNBUFFERED": "1",
            "VC_TRACE_OUT": trace, "VC_TRACE_ROOT": wt, "VC_RUN_ID": rid,
+           "VC_PROFILE_OUT": os.path.join(wt, "_run", "profile",
+                                          step + ".jsonl"),
            "VC_PARTC_START": str(ctx["partc_start"])}
     with open(log, "w") as lf:
         rc = subprocess.run(command_for(step, kind), cwd=wt, env=env,
@@ -562,7 +569,13 @@ def work(run_id, kind, opts):
     # Order 02 item 0.g: the emission date is the tape cutoff this run
     # pinned at its start; every module is handed it, none reads a clock
     env["VC_TAPE_CUTOFF_DATE"] = tape_cutoff_day(m["tape_cutoff"])
-    for d in ("done", "trace", "log"):
+    # plan C.2 / C.4: the status page joins this run's manifest, and its
+    # statistics refresh at EMISSIONS only — the weekly forced full run
+    env["VC_RUN_MANIFEST"] = os.path.join(wt, "manifest.json")
+    env["VC_EMISSION"] = "1" if (kind == "production"
+                                 and opts.get("force_full")) else "0"
+    m["emission"] = env["VC_EMISSION"] == "1"
+    for d in ("done", "trace", "log", "profile"):
         os.makedirs(os.path.join(wt, "_run", d), exist_ok=True)
     ctx = {"wt": wt, "kind": kind, "key": m["checkpoint_key"],
            "run_id": run_id, "env": env, "graph": graph,

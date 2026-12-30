@@ -1,0 +1,57 @@
+# constants/overnight.yaml — the overnight cost model's values (Programme Plan D3; register 160).
+#
+# SCHEMA ONLY: every value below is null until the operator supplies it. A value counts as PRESENT only when
+# all four of value, source_url, retrieved_on (YYYY-MM-DD) and initials are filled; anything less is MISSING,
+# and a consumer whose leg has a missing value prints "unmeasurable" in its overnight cells (engine/overnight.py).
+# Claude Code never fills a value here.
+#
+# Per leg and per SERIES TYPE:
+#   futures slugs — roll_gap (points lost or gained holding through a contract roll, per roll),
+#                   overnight_spread (points, the spread paid on a position carried over the close),
+#                   financing (annual rate, as a fraction; 0 if the provider's terms charge none on futures —
+#                   to be verified against the provider's terms).
+#   cash slugs    — funding_benchmark (annual rate), funding_markup (annual rate, charged over or under the
+#                   benchmark; daily cost = (benchmark ± markup) / 365 × notional),
+#                   ex_dividend_calendar (a list of {date, points}; ger40 is exempt: the DAX is total-return).
+schema: 1
+series:
+  uk100fut:
+    series_type: future
+    roll_gap: {value: null, unit: points_per_roll, source_url: null, retrieved_on: null, initials: null}
+    overnight_spread: {value: null, unit: points, source_url: null, retrieved_on: null, initials: null}
+    financing: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+  ger40fut:
+    series_type: future
+    roll_gap: {value: null, unit: points_per_roll, source_url: null, retrieved_on: null, initials: null}
+    overnight_spread: {value: null, unit: points, source_url: null, retrieved_on: null, initials: null}
+    financing: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+  nas100fut:
+    series_type: future
+    roll_gap: {value: null, unit: points_per_roll, source_url: null, retrieved_on: null, initials: null}
+    overnight_spread: {value: null, unit: points, source_url: null, retrieved_on: null, initials: null}
+    financing: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+  us30fut:
+    series_type: future
+    roll_gap: {value: null, unit: points_per_roll, source_url: null, retrieved_on: null, initials: null}
+    overnight_spread: {value: null, unit: points, source_url: null, retrieved_on: null, initials: null}
+    financing: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+  uk100:
+    series_type: cash
+    funding_benchmark: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+    funding_markup: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+    ex_dividend_calendar: {value: null, unit: "list of {date, points}", source_url: null, retrieved_on: null, initials: null}
+  ger40:
+    series_type: cash
+    funding_benchmark: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+    funding_markup: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+    ex_dividend_calendar: {exempt: true, why: "the DAX is a total-return index"}
+  nas100:
+    series_type: cash
+    funding_benchmark: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+    funding_markup: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+    ex_dividend_calendar: {value: null, unit: "list of {date, points}", source_url: null, retrieved_on: null, initials: null}
+  us30:
+    series_type: cash
+    funding_benchmark: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+    funding_markup: {value: null, unit: annual_rate, source_url: null, retrieved_on: null, initials: null}
+    ex_dividend_calendar: {value: null, unit: "list of {date, points}", source_url: null, retrieved_on: null, initials: null}

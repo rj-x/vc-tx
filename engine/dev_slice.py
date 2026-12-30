@@ -35,14 +35,68 @@ def active():
     return os.environ.get("VC_DEV_SLICE") == "1"
 
 
+# ---- the profile (Programme Plan B-A) --------------------------------------
+# Every module's leg loop and seed loop iterates a sequence that came
+# through legs() / book_seeds() / null_seeds(). When a run sets
+# VC_PROFILE_OUT, those sequences time their own iteration — wall-clock
+# per leg, per book seed, per null seed — and append one JSON line per
+# item to that file. Iteration order and values are untouched; with the
+# variable unset the plain sequence is returned, as before.
+
+def _profile_out():
+    return os.environ.get("VC_PROFILE_OUT")
+
+
+def _timed_iter(items, dim):
+    import time
+    out = _profile_out()
+    for x in items:
+        t0 = time.perf_counter()
+        try:
+            yield x
+        finally:
+            try:
+                with open(out, "a") as f:
+                    f.write(json.dumps({"dim": dim, "item": str(x),
+                                        "seconds": round(
+                                            time.perf_counter() - t0, 4),
+                                        "pid": os.getpid()}) + "\n")
+            except OSError:
+                pass
+
+
+class _TimedList(list):
+    _dim = "leg"
+
+    def __iter__(self):
+        return _timed_iter(list.__iter__(self), self._dim)
+
+
+class _TimedTuple(tuple):
+    _dim = "leg"
+
+    def __iter__(self):
+        return _timed_iter(tuple.__iter__(self), self._dim)
+
+
+def _timed(seq, dim):
+    if not _profile_out() or not isinstance(seq, (list, tuple)):
+        return seq
+    cls = _TimedTuple if isinstance(seq, tuple) else _TimedList
+    out = cls(seq)
+    out._dim = dim
+    return out
+
+
 def legs(seq):
     """The leg list a module iterates: all of them in production; the one
     dev leg (if the module has it) on a dev run."""
     if not active():
-        return seq
+        return _timed(seq, "leg")
     leg = os.environ["VC_DEV_LEG"]
     kept = [x for x in seq if x == leg]
-    return type(seq)(kept) if isinstance(seq, (list, tuple)) else kept
+    return _timed(type(seq)(kept) if isinstance(seq, (list, tuple))
+                  else kept, "leg")
 
 
 def _first(seq, env):
@@ -54,12 +108,12 @@ def _first(seq, env):
 
 def book_seeds(seq):
     """B-RANDOM member seeds: the first N in registered order."""
-    return _first(seq, "VC_DEV_BOOK_SEEDS")
+    return _timed(_first(seq, "VC_DEV_BOOK_SEEDS"), "book_seed")
 
 
 def null_seeds(seq):
     """Null / permutation seeds: the first N in registered order."""
-    return _first(seq, "VC_DEV_NULL_SEEDS")
+    return _timed(_first(seq, "VC_DEV_NULL_SEEDS"), "null_seed")
 
 
 def scored_span():

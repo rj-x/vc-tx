@@ -423,7 +423,11 @@ def generate():
           "without a section fails the suite). Read when a variant name "
           "is opaque.",
           "- `docs/backlog_status.md` — is everything moving. Glance "
-          "weekly.", ""]
+          "weekly.",
+          "- [`reports/PROGRAM_STATUS.md`](reports/PROGRAM_STATUS.md) — "
+          "the programme status page (Programme Plan C.2-C.4): one row "
+          "per idea, state derived, written by the run after this page; "
+          "its statistics refresh at emissions only.", ""]
     return "\n".join(L)
 
 
