@@ -330,7 +330,10 @@ def run_instrument(instr):
     labs = ([f"atr_{k:g}" for k in ATR_LADDER]
             + ([f"pts_{p:g}" for p in PTS_LADDER] if home else []))
     for bname, members in baseline_fires(
-            type("E", (), {"ts": ts})(), engine.narrative.events).items():
+            # the tape and the leg: all baseline_fires reads of an env
+            # (the leg keys the B-RANDOM streams, docs/B_A_DESIGN.md)
+            type("E", (), {"ts": ts, "leg": instr})(),
+            engine.narrative.events).items():
         member_rows = [persistence(mf, ts, op, hi, lo, cl, atr_at,
                                    spread, home=home) for mf in members]
         member_aggs[bname] = {}
