@@ -1,0 +1,82 @@
+{
+ "ger40fut": {
+  "outright": "ger40mar27",
+  "outright_hop": {
+   "coincides_from_first_common_bar": false,
+   "common_bars_before": 3748,
+   "first_coinciding_bar_open": "2026-12-16 21:30:00+00:00",
+   "first_common_bar": "2026-12-14 03:28:00+00:00",
+   "spread_before_median": -217.3
+  },
+  "rolls": [
+   {
+    "basis_after_median": 213.2,
+    "basis_before_median": 9.0,
+    "basis_trailing_sd": 3.943,
+    "declared_at": "2026-12-16 21:31:00+00:00",
+    "first_post_roll_bar_open": "2026-12-16 21:30:00+00:00",
+    "last_pre_roll_bar_open": "2026-12-16 21:14:00+00:00",
+    "step": 204.2,
+    "step_in_sd": 51.8,
+    "threshold": 31.54
+   }
+  ]
+ },
+ "nas100fut": {
+  "outright": "nas100mar27",
+  "outright_hop": {
+   "coincides_from_first_common_bar": false,
+   "common_bars_before": 3885,
+   "first_coinciding_bar_open": "2026-12-16 23:00:00+00:00",
+   "first_common_bar": "2026-12-14 03:15:00+00:00",
+   "spread_before_median": -273.0
+  },
+  "rolls": [
+   {
+    "basis_after_median": 285.7,
+    "basis_before_median": 22.9,
+    "basis_trailing_sd": 3.665,
+    "declared_at": "2026-12-16 23:01:00+00:00",
+    "first_post_roll_bar_open": "2026-12-16 23:00:00+00:00",
+    "last_pre_roll_bar_open": "2026-12-16 21:59:00+00:00",
+    "step": 262.8,
+    "step_in_sd": 71.7,
+    "threshold": 29.32
+   }
+  ]
+ },
+ "uk100fut": {
+  "outright": "uk100mar27",
+  "outright_hop": {
+   "coincides_from_first_common_bar": false,
+   "common_bars_before": 3779,
+   "first_coinciding_bar_open": "2026-12-16 21:30:00+00:00",
+   "first_common_bar": "2026-12-14 03:34:00+00:00",
+   "spread_before_median": -24.7
+  },
+  "rolls": []
+ },
+ "us30fut": {
+  "outright": "us30mar27",
+  "outright_hop": {
+   "coincides_from_first_common_bar": false,
+   "common_bars_before": 3888,
+   "first_coinciding_bar_open": "2026-12-16 23:00:00+00:00",
+   "first_common_bar": "2026-12-14 03:12:00+00:00",
+   "spread_before_median": -395.0
+  },
+  "rolls": [
+   {
+    "basis_after_median": 399.0,
+    "basis_before_median": 27.7,
+    "basis_trailing_sd": 4.275,
+    "declared_at": "2026-12-16 23:01:00+00:00",
+    "first_post_roll_bar_open": "2026-12-16 23:00:00+00:00",
+    "last_pre_roll_bar_open": "2026-12-16 21:59:00+00:00",
+    "step": 371.3,
+    "step_in_sd": 86.8,
+    "threshold": 34.2
+   }
+  ]
+ }
+}

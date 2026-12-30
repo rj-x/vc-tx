@@ -1,0 +1,146 @@
+{
+ "calendar": {
+  "distinct_high_minutes": 121,
+  "first": "2026-07-14T12:30:00Z",
+  "high_rows": 200,
+  "impact_values": [
+   "High"
+  ],
+  "last": "2026-12-30T19:00:00Z",
+  "rows": 200,
+  "rows_not_on_a_whole_minute": 0
+ },
+ "cost_constant": {
+  "ger40fut": {
+   "distinct_spread_values_ex_lockbox": [
+    1.5,
+    2.5,
+    7.0
+   ],
+   "implied_from_journal": 1.5,
+   "in_cash_bars_ex_lockbox": 54284,
+   "in_cash_bars_inside_lockbox_span_read_by_recipes_spread_median": 4565,
+   "journal_rows": 63357,
+   "max_abs_deviation_from_constant": 0.005,
+   "store_mean_all_hours_ex_lockbox": 3.776,
+   "store_median_all_hours_ex_lockbox": 2.5,
+   "store_median_in_cash_ex_lockbox": 1.5,
+   "store_median_in_cash_ex_lockbox_through_2026-12-24": 1.5
+  },
+  "nas100fut": {
+   "distinct_spread_values_ex_lockbox": [
+    1.8,
+    2.2,
+    2.8
+   ],
+   "implied_from_journal": 1.8,
+   "in_cash_bars_ex_lockbox": 41335,
+   "in_cash_bars_inside_lockbox_span_read_by_recipes_spread_median": 3215,
+   "journal_rows": 68655,
+   "max_abs_deviation_from_constant": 0.005,
+   "store_mean_all_hours_ex_lockbox": 2.323,
+   "store_median_all_hours_ex_lockbox": 2.2,
+   "store_median_in_cash_ex_lockbox": 1.8,
+   "store_median_in_cash_ex_lockbox_through_2026-12-24": 1.8
+  },
+  "uk100fut": {
+   "distinct_spread_values_ex_lockbox": [
+    1.3,
+    1.6,
+    6.0
+   ],
+   "implied_from_journal": 1.3,
+   "in_cash_bars_ex_lockbox": 56100,
+   "in_cash_bars_inside_lockbox_span_read_by_recipes_spread_median": 4565,
+   "journal_rows": 64095,
+   "max_abs_deviation_from_constant": 0.005,
+   "store_mean_all_hours_ex_lockbox": 3.151,
+   "store_median_all_hours_ex_lockbox": 1.6,
+   "store_median_in_cash_ex_lockbox": 1.3,
+   "store_median_in_cash_ex_lockbox_through_2026-12-24": 1.3
+  },
+  "us30fut": {
+   "distinct_spread_values_ex_lockbox": [
+    2.6,
+    3.5,
+    6.0
+   ],
+   "implied_from_journal": 2.6,
+   "in_cash_bars_ex_lockbox": 41335,
+   "in_cash_bars_inside_lockbox_span_read_by_recipes_spread_median": 3215,
+   "journal_rows": 78394,
+   "max_abs_deviation_from_constant": 0.005,
+   "store_mean_all_hours_ex_lockbox": 4.229,
+   "store_median_all_hours_ex_lockbox": 3.5,
+   "store_median_in_cash_ex_lockbox": 2.6,
+   "store_median_in_cash_ex_lockbox_through_2026-12-24": 2.6
+  }
+ },
+ "fixture": {
+  "bar_close_kinder_than_level": 329,
+  "distinct_leg_x_entry_x_stop_bar_x_dir": 365,
+  "distinct_leg_x_stop_bar": 125,
+  "entry_and_stop_in_same_bar": 32,
+  "entry_bar_found_in_store": 604,
+  "entry_bar_in_cash": 175,
+  "entry_bar_spread_gt_constant": 429,
+  "entry_price_equals_store_open_of_entry_bar": 604,
+  "exit_reason": {
+   "stop": 588,
+   "stop_gap": 16
+  },
+  "extreme_minus_level_pts_sum": -21921.2,
+  "fixture_bar_equals_current_store_bar": 604,
+  "on_release_any": 604,
+  "on_release_home": 473,
+  "own_spread_cost_gt_constant": 429,
+  "per_leg": {
+   "ger40fut": 107,
+   "nas100fut": 153,
+   "uk100fut": 111,
+   "us30fut": 233
+  },
+  "registered_net": -25068.6,
+  "rows": 604,
+  "side_column_barclose_equals_bar_close": 604,
+  "side_column_worst_equals_adverse_extreme": 604,
+  "stop_bar_found_in_store": 604,
+  "stop_bar_in_cash": 204,
+  "stop_bar_spread_gt_constant": 400,
+  "stop_gap_rows": 16,
+  "stop_gap_rows_fill_equals_bar_open": 16,
+  "stop_rows": 588,
+  "stop_rows_level_inside_bar_range": 588
+ },
+ "fixture_sha256_matches_A0_manifest": true,
+ "fixture_vs_journal_on_disk": {
+  "fixture_only": 0,
+  "in_both": 604,
+  "in_both_points_equal": 604,
+  "journal_forward_rows_with_side_columns": 606,
+  "journal_only": 2
+ },
+ "forward_journal": {
+  "arm_x_leg_cells": 56,
+  "cells_sign_flip_at_own_spread": 6,
+  "cells_sign_flip_inside_cost_bracket": 10,
+  "entry_bar_missing_from_store": 0,
+  "entry_not_equal_bar_open": 0,
+  "exit_bar_missing_from_store": 0,
+  "exit_reason": {
+   "end_of_data": 17,
+   "eod": 14232,
+   "narrative": 127118,
+   "stop": 91079,
+   "stop_gap": 4269,
+   "target": 2827,
+   "target_gap": 25
+  },
+  "nonconforming_rows": 5,
+  "rows": 239567
+ },
+ "journal_matches_A0_manifest": false,
+ "journal_sha256_in_A0_manifest": "b88ea5e2e27af3f9e32c67645d513cb70ce6b05e2225ed10c3d80ddc7c648d58",
+ "journal_sha256_now": "782179fb17c5b6ddca224905004f73dd440e17e68df6e540c238c85add21a218",
+ "stop_bar_is_close_ts_minus_1min": true
+}

@@ -1,0 +1,44 @@
+release_ccy,release_name,n,stop_bars,registered,stop_close,stop_extreme,delta_extreme
+USD,CPI m/m ; CPI y/y ; Core CPI m/m ; Core CPI y/y,75,2,-7194.4,-3084.8,-11210.1,-4015.7
+USD,Average Hourly Earnings m/m ; Non-Farm Employment Change ; Unemployment Rate,45,2,-4015.3,-4043.2,-7663.1,-3647.8
+USD,Core CPI m/m ; Core CPI y/y ; CPI m/m ; CPI y/y,56,1,1674.8,667.0,-1788.5,-3463.3
+USD,CPI m/m ; Core CPI m/m,45,1,-2141.2,-3004.3,-5235.4,-3094.2
+CAD|USD,Employment Change ; Unemployment Rate ; Average Hourly Earnings m/m ; Non-Farm Employment Change,37,1,-1635.9,-1677.3,-3686.9,-2051.0
+USD,Core PCE Price Index m/m ; Final GDP q/q,22,1,-2151.8,-2728.4,-3278.9,-1127.1
+USD,Core PPI m/m ; PPI m/m,30,3,-1713.9,-1658.4,-2500.2,-786.3
+CAD|USD,Employment Change ; Average Hourly Earnings m/m ; Non-Farm Employment Change ; Unemployment Rate,9,1,168.9,-1.9,-591.4,-760.3
+USD,Core PPI m/m ; Core Retail Sales m/m ; PPI m/m ; Retail Sales m/m,17,1,-1154.2,-604.8,-1665.7,-511.5
+USD,Fed Chairman Warsh Speaks ; Prelim Benchmark Payrolls Revision,18,1,-901.0,-1079.6,-1373.2,-472.2
+USD,FOMC Economic Projections ; FOMC Statement ; Federal Funds Rate,34,2,-1673.2,-932.2,-2113.4,-440.2
+GBP,MPC Official Bank Rate Votes ; Monetary Policy Summary ; Official Bank Rate,26,2,-229.0,-276.3,-485.2,-256.2
+USD,Core PCE Price Index m/m ; Prelim GDP q/q,7,2,-143.0,-83.6,-323.7,-180.7
+USD,FOMC Statement ; Federal Funds Rate,10,1,-107.2,327.1,-258.7,-151.5
+GBP,UK Claimant Count Change,19,1,-810.2,-760.0,-960.8,-150.6
+GBP,CPI y/y,29,4,563.8,718.4,431.1,-132.7
+EUR,ECB Press Conference,6,2,-325.8,-414.1,-441.1,-115.3
+GBP,BOE Gov Bailey Speaks,9,4,-255.8,-118.6,-340.8,-85.0
+JPY,BOJ Press Conference,5,1,-302.6,-321.7,-373.2,-70.6
+CAD,BOC Monetary Policy Report ; BOC Rate Statement ; Overnight Rate,8,1,-461.4,-446.0,-522.8,-61.3
+NZD,Official Cash Rate ; RBNZ Rate Statement,9,1,-68.5,-102.5,-125.7,-57.2
+AUD,Employment Change ; Unemployment Rate,4,2,-563.0,-562.7,-602.2,-39.2
+USD,Advance GDP q/q ; Core PCE Price Index m/m,5,1,-101.4,-97.1,-135.4,-34.0
+CHF,SNB Monetary Policy Assessment ; SNB Policy Rate,9,1,-449.9,-354.1,-480.1,-30.2
+USD,Core Retail Sales m/m ; Retail Sales m/m,5,2,-69.1,-18.0,-93.5,-24.4
+AUD,CPI m/m ; CPI y/y ; Trimmed Mean CPI m/m,9,2,121.7,149.2,97.5,-24.2
+GBP,UK CPI y/y,16,1,-252.0,-176.2,-273.3,-21.2
+USD,FOMC Meeting Minutes,5,2,-71.2,-80.6,-87.6,-16.4
+AUD,Cash Rate ; RBA Monetary Policy Statement ; RBA Rate Statement,5,1,32.1,35.9,16.3,-15.8
+AUD,Cash Rate ; RBA Rate Statement,5,1,-23.2,-28.7,-37.7,-14.5
+GBP,Claimant Count Change,2,1,-23.2,-20.2,-37.2,-14.0
+USD,FOMC Press Conference,3,1,-36.5,-8.8,-49.3,-12.8
+EUR,Main Refinancing Rate ; Monetary Policy Statement,3,1,-20.6,-17.6,-32.8,-12.2
+CAD,GDP m/m,2,1,-14.7,-19.8,-23.2,-8.5
+GBP,BOE Monetary Policy Report ; MPC Official Bank Rate Votes ; Monetary Policy Summary ; Official Bank Rate,2,1,-22.3,2.6,-27.7,-5.4
+GBP,GDP m/m,1,1,13.2,10.7,8.1,-5.1
+CAD,BOC Press Conference,2,1,-61.3,-51.2,-64.2,-2.9
+GBP,Annual Budget Release,1,1,-15.2,-17.6,-17.6,-2.5
+CAD,CPI m/m ; Median CPI y/y ; Trimmed CPI y/y,3,1,0.4,23.9,-1.9,-2.3
+All,Jackson Hole Symposium,3,1,-653.6,-652.8,-655.8,-2.2
+NZD,RBNZ Press Conference,1,1,-6.2,-7.0,-7.5,-1.2
+JPY,BOJ Policy Rate ; Monetary Policy Statement,1,1,-1.5,-1.4,-2.4,-0.9
+CHF,SNB Press Conference,1,1,25.8,30.9,25.4,-0.4

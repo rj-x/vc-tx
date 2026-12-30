@@ -1,0 +1,5 @@
+leg,forward_trades,registered_net,entries_outside_cash_hours,net_of_entries_outside_cash_hours,entries_after_session_close_local,held_across_a_local_date,net_of_held_across_a_local_date,held_two_or_more_dates,held_through_a_closure_gt_30min,net_of_held_through_a_closure,held_through_a_closure_gt_40h,net_of_held_through_a_closure_gt_40h,max_duration_min,own_spread_cost_sum,registered_cost_sum,own_spread_cost_missing,own_minus_registered_cost
+ger40fut,55933,-9269.1,35182,3641.5,13625,3032,86060.9,615,3028,86023.6,615,16008.3,4375.0,205640.0,83899.5,0,121740.5
+nas100fut,60040,-16796.0,41568,-195.2,18764,2972,170007.1,184,1433,56728.1,184,15405.8,4317.0,137194.0,108072.0,0,29122.0
+uk100fut,54158,-73269.3,33414,-45342.5,15571,3235,8495.1,636,2986,5275.2,636,-350.3,5751.0,161843.6,70405.4,0,91438.2
+us30fut,69436,-66523.0,49871,-56866.0,20465,3283,108390.0,233,1592,6679.4,233,-7658.6,4319.0,285037.7,180533.6,0,104504.1

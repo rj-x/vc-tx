@@ -1,0 +1,59 @@
+A7 clean-room re-derivation — output of tools/cleanroom/rederive.py
+tape: clean_finsa/us30fut_1min.csv through open stamp 2026-12-24 18:13:00+00:00 (155668 bars from 2026-07-19 22:01:00+00:00); flat spread 2.6
+
+VERDICTS
+  1 harvest row  MATCH     R-BE x us30fut x 2026-W50 (entry stamps 2026-12-07 00:00Z to 2026-12-14 00:00Z exclusive)
+  2 census cell  MATCH     bar-persistence census: us30fut x S0-H6 x forward x whole, reach 0.5xATR(15M) within 5 bars
+  3 matrix cell  MATCH     register 130 top bucket: us30fut|R-BE|forward|>=95 (reports/scoreboard/vol_regime.json)
+
+1. HARVEST ROW
+  fires: reports/scoreboard/bar_persistence_fires.csv (timestamps, names, directions); 33547 us30fut fires, 24484 after the 5-minute re-fire rule
+  week published : {'n': 202, 'net': 1716.9, 'median': -2.6, 'win_rate': 0.193}  exits {'stop': 154, 'eod': 46, 'stop_gap': 2}
+  week re-derived: {'n': 202, 'net': 1716.9, 'median': -2.6, 'win_rate': 0.193}  exits {'stop': 154, 'eod': 46, 'stop_gap': 2}  (stop moved to entry on 108 trades)
+  trade by trade : journal 202, re-derived 202, matched 202, missing 0, extra 0, matched with a differing quantity 0
+  weekly_summary.csv: 19 of 19 sentence rows match (trades, winners, losers, net)
+  whole tape (texture): published {'n': 4072, 'net': 37188.0, 'median': -2.6, 'win_rate': 0.195}
+                        re-derived {'n': 4072, 'net': 37188.0, 'median': -2.6, 'win_rate': 0.195}
+                        {'matched': 4072, 'missing': 0, 'extra': 0, 'matched_with_differences': 0}
+  EOD exits in the week leave at native clock time(s): ['15:59']
+  alternative conventions (one change each, against the as-coded re-derivation):
+    - EOD flat at the native close (bar opening 15:59 NY, exit 16:00) instead of one bar earlier
+        week {'n': 203, 'net': 1229.9, 'median': -2.6, 'win_rate': 0.182}  net change -487.0; rows changed 45, dropped 3, new 4
+        whole tape {'n': 4071, 'net': 35343.9, 'median': -2.6, 'win_rate': 0.193}  net change -1844.1
+    - ATR(15M) from bars closed at the fill (entry bar's open) instead of at the entry bar's close
+        week {'n': 203, 'net': 1708.4, 'median': -2.6, 'win_rate': 0.192}  net change -8.5; rows changed 8, dropped 0, new 1
+        whole tape {'n': 4077, 'net': 37151.0, 'median': -2.6, 'win_rate': 0.194}  net change -37.0
+    - ATR(15M) over every 15M bar, partial ones included (the census's ATR) instead of full bars only
+        week {'n': 202, 'net': 1736.4, 'median': -2.6, 'win_rate': 0.193}  net change +19.5; rows changed 4, dropped 0, new 0
+        whole tape {'n': 4068, 'net': 39252.5, 'median': -2.6, 'win_rate': 0.195}  net change +2064.5
+  entries whose ATR reads a 15M bar closing with the entry minute: week 22 of 202; whole tape 238 of 4072
+    {'sentence': 'S0-H1', 'entry_ts': '2026-12-09 23:30', 'atr_as_coded': 237.24, 'atr_at_fill': 234.21}
+    {'sentence': 'S0-H11', 'entry_ts': '2026-12-07 22:00', 'atr_as_coded': 54.48, 'atr_at_fill': 56.41}
+    {'sentence': 'S0-H11', 'entry_ts': '2026-12-10 14:45', 'atr_as_coded': 127.71, 'atr_at_fill': 104.96}
+    {'sentence': 'S0-H11', 'entry_ts': '2026-12-11 15:30', 'atr_as_coded': 92.74, 'atr_at_fill': 90.19}
+    {'sentence': 'S0-H14', 'entry_ts': '2026-12-09 15:00', 'atr_as_coded': 72.38, 'atr_at_fill': 67.48}
+    {'sentence': 'S0-H18', 'entry_ts': '2026-12-07 02:15', 'atr_as_coded': 69.42, 'atr_at_fill': 69.52}
+    {'sentence': 'S0-H19', 'entry_ts': '2026-12-07 00:45', 'atr_as_coded': 72.59, 'atr_at_fill': 73.49}
+    {'sentence': 'S0-H19', 'entry_ts': '2026-12-09 00:30', 'atr_as_coded': 44.08, 'atr_at_fill': 44.99}
+  cost, week: {'n': 202, 'entries_outside_cash_hours': 131, 'net_flat_spread': 1716.9, 'net_per_bar_spread': 1497.8, 'difference': -219.2, 'median_flat': -2.6, 'median_per_bar': -4.75}
+  cost, whole_tape: {'n': 4072, 'entries_outside_cash_hours': 2854, 'net_flat_spread': 37188.0, 'net_per_bar_spread': 32566.9, 'difference': -4621.1, 'median_flat': -2.6, 'median_per_bar': -4.75}
+
+2. CENSUS CELL
+  published            : {'n': 721, 'gross_pct': 37.0, 'net_pct': 34.0, 'spread_pts': 2.6}
+  re-derived (as coded): {'n': 721, 'gross_pct': 37.0, 'net_pct': 34.0, 'fires_with_different_atr': 0, 'fires_with_different_reach_flag': 0}
+  with the harvest's ATR (full 15M bars only): {'n': 721, 'gross_pct': 37.0, 'net_pct': 34.0, 'fires_with_different_atr': 3, 'fires_with_different_reach_flag': 0}
+  partial 15M bars on tape: 71 of 10384
+
+3. MATRIX CELL
+  published                                    : {'n': 298, 'n_distinct': 265, 'stop_rate': 0.313, 'net': 2207.6, 'median': -2.6, 'win_rate': 0.43}
+  rederived_membership_from_1m_journal_points  : {'n': 298, 'n_distinct': 265, 'stop_rate': 0.313, 'net': 2207.6, 'median': -2.6, 'win_rate': 0.43}
+  rederived_fully_own_trades                   : {'n': 298, 'n_distinct': 265, 'stop_rate': 0.313, 'net': 2207.6, 'median': -2.6, 'win_rate': 0.43}
+  stratum gate published : {'median_gap': 0.0, 'stop_rate_gap': -0.444, 'top_n_distinct': 265, 'rest_n_distinct': 2997, 'null_p95': 0.0, 'pct_vs_null': 0.0, 'clears': False}
+  stratum gate re-derived: {'median_gap': 0.0, 'stop_rate_gap': -0.444, 'top_n_distinct': 265, 'rest_n_distinct': 2997, 'null_p95': 0.0, 'pct_vs_null': 0.0, 'clears': False}
+  forward rows 3573, with a percentile 3573; ATR-at-entry differing from the journal's on 0 rows
+  per-row percentile vs the A0 row export: {'rows': 871, 'rows_differing_by_more_than_0.05': 0, 'max_abs_difference': 0.0, 'top_bucket_membership_flips': 0}
+  alternative_strictly_before_fill: {'cell': {'n': 298, 'n_distinct': 265, 'stop_rate': 0.313, 'net': 2207.6, 'median': -2.6, 'win_rate': 0.43}, 'membership_added': 0, 'membership_removed': 0, 'rows_with_any_percentile_change': 79}
+  alternative_unrounded_atr: {'cell': {'n': 299, 'n_distinct': 266, 'stop_rate': 0.312, 'net': 2174.5, 'median': -2.6, 'win_rate': 0.429}, 'membership_added': 1, 'membership_removed': 0}
+  rebuilt 15M vs provider 15M: {'provider_15m_bars_in_span': 10382, 'rebuilt_15m_bars_in_span': 10382, 'common': 10382, 'common_with_different_high_low_close': 0, 'of_which_partial_in_1m': 0, 'only_in_provider': 0, 'only_in_rebuilt': 0}
+  'session' in the trailing window: {'london_dates_on_tape': 137, 'of_which_sundays': 23, 'median_15m_bars_weekday_date': 92.0, 'median_15m_bars_sunday_date': 4.0}
+

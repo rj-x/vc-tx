@@ -1,0 +1,4 @@
+book,n,median,win,exp,worst_week,tc_win,tc_loss
+"B-RANDOM seed 60 (A0 fixture), R-SCALP-H6 management, us30fut, forward",1108,18.385,0.789711,-7.41535,-1145.72,0.0169703,0.0183386
+"R-SCALP-H6, us30fut, forward, all buckets",475,22.86,0.816842,-2.73463,-810.62,0.0274714,0.037792
+"R-SCALP-H6-REF, us30fut, forward, all buckets",466,22.72,0.830472,-4.40118,-793.19,0.0235047,0.0383372

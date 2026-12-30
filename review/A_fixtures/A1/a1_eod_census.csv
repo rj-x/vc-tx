@@ -1,0 +1,5 @@
+leg,forward_trades,eod_exits,eod_share,exit_equals_store_close_of_exit_bar,exit_bar_is_last_minute_before_session_close,exit_bar_earlier_than_last_minute,exit_bar_at_or_after_session_close,distinct_exit_bars,registered_net,registered_cost_constant,exit_bar_spread_median,exit_bar_spread_p90,exit_bar_spread_max,eod_exits_entered_on_an_earlier_local_date
+uk100fut,54158,3274,0.0605,3274,0,3274,0,94,81066.4,1.3,1.2999999999992724,1.3000000000010914,1.3000000000010914,514
+ger40fut,55933,3530,0.0631,3530,0,3530,0,93,304447.2,1.5,1.5,1.5,1.5,526
+nas100fut,60040,3570,0.0595,3570,0,3570,0,95,446438.8,1.8,1.7999999999992724,1.8000000000029104,1.8000000000029104,522
+us30fut,69436,3858,0.0556,3858,0,3858,0,95,557793.9,2.6,2.599999999998545,2.6000000000058208,2.6000000000058208,401

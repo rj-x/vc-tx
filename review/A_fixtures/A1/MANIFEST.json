@@ -1,0 +1,41 @@
+{
+ "built_by": "tools/audit/a1_fills.py",
+ "inputs": {
+  "clean_finsa/ger40fut_1min.csv": "8874c1383c49823343d3bb7e409a2cf0f59c5a56f137b5fc85db3675f446a921",
+  "clean_finsa/nas100fut_1min.csv": "53f5e851ffbeb83e2f1a9576df3c58ba5afa8f457394020fba7a706c36837b4d",
+  "clean_finsa/uk100fut_1min.csv": "02032180dfb895e51d68d392df2907ff8677e8856ec9b26f44977cd021e0ede6",
+  "clean_finsa/us30fut_1min.csv": "e2db2fdf84384d0e90690fcf355c1ed5ed79a74203dd25083bf9a0e9dd6965a1",
+  "data/macro_releases.csv": "960aef0a24e783d3646c4513d2378237cbe72f609ac6b780dc69b388f64ee993",
+  "lockbox.json": "e51cc42198cc5ada7b1ce55c8e42d044df425240f4861cf828273dc930112da3",
+  "reports/trades.csv": "782179fb17c5b6ddca224905004f73dd440e17e68df6e540c238c85add21a218",
+  "tests/fixtures/A0/MANIFEST.json": "d11fec8169a95dbcb06ecd2ac8301a37373f05d97da7bab75ff27dc0bbfd5b00",
+  "tests/fixtures/A0/stop_trades_forward.csv": "65c9b8352123c6e10effe6c02e748cac705c6b4b8bf504fa7d7fbf35cec186ff"
+ },
+ "outputs": {
+  "review/A_fixtures/A1/a1_604_by_release.csv": "81eb72fac4fe12f71c74dba81fd3e3eef5f7f207801b01ab9a7aeb2fc66a2657",
+  "review/A_fixtures/A1/a1_checks.json": "af77680936dce688e8e91aee74b637e421ff096b6b229a8a79c3b2c6f1490124",
+  "review/A_fixtures/A1/a1_eod_census.csv": "0c566b3d9fff2c58cff9eee87ed9f9a7f2687ce41db9d0aee496764523218e90",
+  "review/A_fixtures/A1/a1_eod_exit_minute.csv": "652b9395cc8e70a76da952233e00ce4aafee51580d080b108dda10ac2dfb7e63",
+  "review/A_fixtures/A1/a1_fixture_vs_store_mismatches.csv": "25720a9b1eb5b9370d2d1904c1f8a0cf26d1a06ee12bb1070b97791db820174e",
+  "review/A_fixtures/A1/a1_forward_cost_bracket_by_arm.csv": "f8b17f03e894a9d87763039adf9a80b36f6c5cfc61f34dc4857e9c0916716441",
+  "review/A_fixtures/A1/a1_forward_cost_by_session.csv": "8abd509286078ffb1baa7fcda691e078aafb007be8b366a14dae9619e31e74c2",
+  "review/A_fixtures/A1/a1_forward_fill_conformance.csv": "e11122088a74c0e71ebcdedb5d260ed28ca73041330e2ee71f3c4e2edaea6e51",
+  "review/A_fixtures/A1/a1_forward_fill_nonconforming_rows.csv": "4ac59b72a9d4a4486a78ad8ed36bccf9bb2796590a51fb485ae27df744d10da1",
+  "review/A_fixtures/A1/a1_forward_overnight_and_cost_census.csv": "1526fabca3038f5aab854f12b2d666a8df887b34297f0a794b88da4f2d2f6d6f",
+  "review/A_fixtures/A1/a1_forward_overnight_holds_by_arm.csv": "8f93279a56e88ec3997952b61b430280e8b5accbcee03a6647a2e7d15665dc74",
+  "review/A_fixtures/A1/a1_forward_stops_near_release.csv": "b028578cf3aa92b122005c29a763754f97d876a8361e861e404f9e6219bb5513",
+  "review/A_fixtures/A1/a1_journal_rows_not_in_fixture.csv": "5ef08b4f256bb4aff8792c2ee4cbc11e76b8542e5f152dcd91364f217b527ea1",
+  "review/A_fixtures/A1/a1_spread_at_fills_604.csv": "cfbf4cd6e1ce26fc2d79da1a24a231829eeb3d96888e133a3f1e61c0661d164d",
+  "review/A_fixtures/A1/a1_spread_on_release_minutes.csv": "aee0b2ad73f46c26118928ad5b84c0274224e3521f3a019b6886173b3cec82a5",
+  "review/A_fixtures/A1/a1_spread_time_of_day.csv": "4d0be9c1bcd0bb20856fdec670a0c80954775e7de1798d93a9ccdd4dc2a28de7",
+  "review/A_fixtures/A1/a1_summary_table.csv": "0d63bab7c64b3674e9f168baae3e2d31b82b04094720a996db8ed83bf1f16c59",
+  "review/A_fixtures/A1/a1_trades_by_convention.csv": "cb32312de43ce8378b5f9ae715f65f0280a00fc0425feb09839709d5ff123f55"
+ },
+ "script_sha256": "bde4d6ccb4c40d102ca4d77871b1091a18a93c03d51ddeccd96ff952bf8d7a6c",
+ "store_last_1m_bar": {
+  "ger40fut": "2026-12-30 11:18:00+00:00",
+  "nas100fut": "2026-12-30 11:19:00+00:00",
+  "uk100fut": "2026-12-30 11:18:00+00:00",
+  "us30fut": "2026-12-30 11:20:00+00:00"
+ }
+}

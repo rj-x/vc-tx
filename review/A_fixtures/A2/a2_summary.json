@@ -1,0 +1,63 @@
+{
+ "distinct_paths": 221846,
+ "emitted_rows_ex_lockbox": 259452,
+ "reproduction": {
+  "cell_checks": 2165,
+  "checks": 2498,
+  "gate_checks": 333,
+  "mismatches": 0
+ },
+ "rows_ex_lockbox": 259452,
+ "rows_in_lockbox_dropped": 15049,
+ "rows_unmeasured_pctl": 0,
+ "rows_used": 259452,
+ "strata": 111,
+ "tape": {
+  "first_open": "2026-07-14 15:01:00+00:00",
+  "last_open": "2026-12-24 18:11:00+00:00"
+ },
+ "unit_agreement_buckets": {
+  "cells_measurable": 339,
+  "exp|day|above_p95": 52,
+  "exp|day|below_p05": 56,
+  "exp|sign": 17,
+  "exp|strat|above_p95": 62,
+  "exp|strat|below_p05": 75,
+  "median|day|above_p95": 73,
+  "median|day|below_p05": 67,
+  "median|strat|above_p95": 79,
+  "median|strat|below_p05": 76,
+  "tc_loss|day|above_p95": 56,
+  "tc_loss|day|below_p05": 110,
+  "tc_loss|strat|above_p95": 45,
+  "tc_loss|strat|below_p05": 114,
+  "tc_win|day|above_p95": 25,
+  "tc_win|day|below_p05": 73,
+  "tc_win|strat|above_p95": 25,
+  "tc_win|strat|below_p05": 76,
+  "worst_week|day|above_p95": 33,
+  "worst_week|day|below_p05": 53,
+  "worst_week|different_week": 70,
+  "worst_week|strat|above_p95": 38,
+  "worst_week|strat|below_p05": 88
+ },
+ "unit_agreement_gap": {
+  "clears_differs|day": 7,
+  "clears_differs|dm": 7,
+  "clears_differs|dm_cut": 7,
+  "clears_differs|emitted": 6,
+  "clears_differs|strat": 7,
+  "clears|day|atr": 0,
+  "clears|day|pts": 7,
+  "clears|dm_cut|atr": 0,
+  "clears|dm_cut|pts": 7,
+  "clears|dm|atr": 0,
+  "clears|dm|pts": 7,
+  "clears|emitted|atr": 0,
+  "clears|emitted|pts": 6,
+  "clears|strat|atr": 0,
+  "clears|strat|pts": 7,
+  "sign_differs": 20,
+  "strata_measurable": 75
+ }
+}
