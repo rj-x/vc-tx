@@ -531,3 +531,22 @@ def test_a_fixture_run_takes_the_fixtures_inputs_and_heads_source(
     assert m["trial"]["base_commit"] == base
     assert m["trial"]["emission_date"] == "2026-12-28"
     assert m["tape_cutoff"]["us30fut"].startswith("2026-12-24")
+
+
+def test_a_dev_run_may_take_a_replaced_tape_with_its_own_key(repo, tmp_path):
+    _tape_repo(repo)
+    (repo / "config.yaml").write_text("a: 1\ndev_slice: {leg: us30fut}\n")
+    _g(repo, "add", "-A")
+    _g(repo, "commit", "-q", "-m", "cfg")
+    tape = tmp_path / "oracle"
+    tape.mkdir()
+    (tape / "us30fut_1min.csv").write_text(
+        "time,open\n2026-09-14 20:00:00+00:00,7\n")
+    rid, m = R.prepare("dev", {"trial": {"label": "oracle-a-dev",
+                                        "tape_dir": str(tape)}})
+    wt = repo / "runs" / "dev" / rid
+    assert (wt / "clean_finsa" / "us30fut_1min.csv").read_text().endswith(
+        ",7\n")
+    rid2, m2 = R.prepare("dev", {})
+    assert m2["checkpoint_key"] != m["checkpoint_key"]
+    assert "tape_status_at_start" in m and "trial" not in m2

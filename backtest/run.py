@@ -685,7 +685,7 @@ def work(run_id, kind, opts):
     pins["no_foreign_reads"] = {"pass": not foreign, "foreign_reads": foreign}
     moved = _git("status", "--porcelain", "--", "clean_finsa", "data",
                  "config.yaml", "lockbox.json", "definitions", cwd=wt)
-    if kind == TRIAL:
+    if m.get("trial"):
         # a trial's worktree differs from its commit by construction (the
         # overlaid tape or source): the pin is that it did not move
         # DURING the run
@@ -759,7 +759,9 @@ def prepare(kind, opts):
     run_id = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime()) + "-" + tree[:7]
     wt = run_dir(run_id, kind)
     os.makedirs(os.path.dirname(wt), exist_ok=True)
-    trial = dict(opts.get("trial") or {}) if kind == TRIAL else None
+    # a dev run may also take a replaced tape (the oracle's dev stage)
+    trial = dict(opts["trial"]) if kind in (TRIAL, "dev") \
+        and opts.get("trial") else None
     base = commit
     if trial and trial.get("fixture"):
         fx = json.load(open(os.path.join(PARITY_DIR, trial["fixture"],
@@ -796,15 +798,15 @@ def prepare(kind, opts):
         trial["tape_files"] = laid
     env_lock = environment_lock()
     mode = kind
-    if trial:
-        mode = "trial:" + json.dumps(
-            {k: trial.get(k) for k in ("label", "fixture", "tape_files")},
-            sort_keys=True)
     if kind == "dev":
         import yaml
         mode = "dev:" + json.dumps(
             yaml.safe_load(open(os.path.join(wt, "config.yaml")))
             ["dev_slice"], sort_keys=True)
+    if trial:
+        mode = mode + "|trial:" + json.dumps(
+            {k: trial.get(k) for k in ("label", "fixture", "tape_files")},
+            sort_keys=True)
     inputs = inputs_of(blobs)
     manifest = {
         "run_id": run_id, "kind": kind, "state": "RUNNING",
@@ -992,8 +994,14 @@ def cmd_start(a):
 
 def cmd_dev(a):
     reconcile()
-    launch("dev", {"force_full": a.force_full, "sequential": a.sequential,
-                   "seed_graph": a.seed_graph}, wait_for=a.wait)
+    opts = {"force_full": a.force_full, "sequential": a.sequential,
+            "seed_graph": a.seed_graph}
+    if a.tape_dir:
+        if not a.label:
+            raise SystemExit("--tape-dir needs --label")
+        opts["trial"] = {"label": a.label, "fixture": None,
+                         "tape_dir": os.path.abspath(a.tape_dir)}
+    launch("dev", opts, wait_for=a.wait)
 
 
 def cmd_status(a):
@@ -1446,6 +1454,10 @@ def main(argv=None):
     p = sub.add_parser("dev")
     p.add_argument("--force-full", action="store_true")
     p.add_argument("--sequential", action="store_true")
+    p.add_argument("--tape-dir", default=None,
+                   help="lay this directory's CSVs over clean_finsa/ "
+                        "(the oracle's dev stage)")
+    p.add_argument("--label", default=None)
     p.add_argument("--seed-graph", action="store_true",
                    help="do not fail the run on an undeclared read "
                         "(used once, to write the graph's first entries)")
