@@ -1,0 +1,772 @@
+{
+ "audit_seed": 3003,
+ "census": {
+  "beats_day": 15,
+  "beats_together": 14,
+  "co_fired_bars": {
+   "ger40fut|backtest": {
+    "bars_x_direction": 1266,
+    "fires": 1530,
+    "groups_with_mixed_outcome": 0,
+    "groups_with_two_or_more_signals": 230
+   },
+   "ger40fut|forward": {
+    "bars_x_direction": 19071,
+    "fires": 22450,
+    "groups_with_mixed_outcome": 0,
+    "groups_with_two_or_more_signals": 2905
+   },
+   "nas100fut|backtest": {
+    "bars_x_direction": 1542,
+    "fires": 1885,
+    "groups_with_mixed_outcome": 0,
+    "groups_with_two_or_more_signals": 299
+   },
+   "nas100fut|forward": {
+    "bars_x_direction": 22268,
+    "fires": 26004,
+    "groups_with_mixed_outcome": 0,
+    "groups_with_two_or_more_signals": 3188
+   },
+   "uk100fut|backtest": {
+    "bars_x_direction": 2011,
+    "fires": 2365,
+    "groups_with_mixed_outcome": 0,
+    "groups_with_two_or_more_signals": 318
+   },
+   "uk100fut|forward": {
+    "bars_x_direction": 17287,
+    "fires": 20597,
+    "groups_with_mixed_outcome": 0,
+    "groups_with_two_or_more_signals": 2931
+   },
+   "us30fut|backtest": {
+    "bars_x_direction": 1620,
+    "fires": 1950,
+    "groups_with_mixed_outcome": 0,
+    "groups_with_two_or_more_signals": 288
+   },
+   "us30fut|forward": {
+    "bars_x_direction": 24921,
+    "fires": 29257,
+    "groups_with_mixed_outcome": 0,
+    "groups_with_two_or_more_signals": 3750
+   }
+  },
+  "draws": 1000,
+  "published_beats": 16,
+  "published_beats_under_20_sessions": 8,
+  "reproduced_all": true
+ },
+ "draws": 1000,
+ "effective_n_watch_cells": {
+  "cells_45_paths_with_neff_below_45": 49,
+  "cells_with_estimate": 668,
+  "cells_with_ratio_below_half_mean_pts": 95,
+  "ratio_neff_over_n_mean_pts": {
+   "p25": 0.629,
+   "p5": 0.377,
+   "p50": 0.879,
+   "p75": 1.086,
+   "p95": 1.873
+  },
+  "ratio_neff_over_n_win": {
+   "p25": 0.737,
+   "p5": 0.452,
+   "p50": 0.934,
+   "p75": 1.111,
+   "p95": 1.89
+  }
+ },
+ "event": {
+  "clears_day_matched": 72,
+  "clears_day_matched_only": 7,
+  "clears_published": 72,
+  "clears_stratum": 80,
+  "clears_under_20_sessions": 38,
+  "dev_slice": {
+   "cells": 56,
+   "clears_both": 9,
+   "clears_day": 9,
+   "clears_stratum": 9,
+   "from": "2026-09-01",
+   "leg": "us30fut",
+   "median_in_days": 7.0,
+   "median_p95_ratio_day_over_stratum": 1.0,
+   "to": "2026-09-14"
+  },
+  "draws": 1000,
+  "field_count": {
+   "day_null_median": 95.0,
+   "day_null_p95": 106.0,
+   "observed_qualifying": 170,
+   "pct_vs_day_null": 100.0,
+   "stratum_null_median": 91.0,
+   "stratum_null_p95": 103.0
+  },
+  "measurable_cells": 502,
+  "published_clears_that_fall_day_matched": 7,
+  "reproduction": {
+   "luck_budget_published": {
+    "measurable_cells": 502,
+    "null_median": 90.0,
+    "null_p95": 104.05,
+    "observed_qualifying": 170,
+    "percentile_vs_null": 100.0
+   },
+   "luck_budget_rebuilt": {
+    "measurable_cells": 502,
+    "null_median": 90.0,
+    "null_p95": 104.05,
+    "observed_qualifying": 170,
+    "percentile_vs_null": 100.0
+   },
+   "measurable_cells_mismatching_published": 0
+  }
+ },
+ "floors_watch_cells": {
+  "by_window": {
+   "backtest": {
+    "cells": 218,
+    "pass_20_sessions": 0,
+    "pass_45": 97,
+    "pass_45_under_20_sessions": 97
+   },
+   "forward": {
+    "cells": 475,
+    "pass_20_sessions": 352,
+    "pass_45": 341,
+    "pass_45_under_20_sessions": 22
+   }
+  },
+  "measurable_cells": 693,
+  "pass_20_sessions": 352,
+  "pass_45_but_under_20_sessions": 119,
+  "pass_45_distinct_paths": 438
+ },
+ "head": "cb7dec3d68676779073b880738161dfce21add0d",
+ "journal": {
+  "journal_rows_all_zones": 274501,
+  "journal_sha256": "782179fb17c5b6ddca224905004f73dd440e17e68df6e540c238c85add21a218",
+  "rows_ex_lockbox": 259452
+ },
+ "table": {
+  "by_source": {
+   "bar_persistence.md (via WATCH census clears)": {
+    "clears": 16,
+    "current_1000_draws": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 16
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 16
+    },
+    "day_matched": {
+     "falls": 1,
+     "not computed": 0,
+     "stands": 15
+    },
+    "distinct_paths": {
+     "falls": 0,
+     "not computed": 16,
+     "stands": 0
+    },
+    "fire_level": {
+     "falls": 2,
+     "not computed": 0,
+     "stands": 14
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 16,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 16,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 16,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 8,
+     "not computed": 0,
+     "stands": 8
+    }
+   },
+   "event_clock.md": {
+    "clears": 53,
+    "current_1000_draws": {
+     "falls": 2,
+     "not computed": 1,
+     "stands": 50
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 53
+    },
+    "day_matched": {
+     "falls": 4,
+     "not computed": 1,
+     "stands": 48
+    },
+    "distinct_paths": {
+     "falls": 5,
+     "not computed": 23,
+     "stands": 25
+    },
+    "fire_level": {
+     "falls": 0,
+     "not computed": 53,
+     "stands": 0
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 53,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 53,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 53,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 18,
+     "not computed": 1,
+     "stands": 34
+    }
+   },
+   "h6_refinement.md": {
+    "clears": 1,
+    "current_1000_draws": {
+     "falls": 0,
+     "not computed": 1,
+     "stands": 0
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 1
+    },
+    "day_matched": {
+     "falls": 0,
+     "not computed": 1,
+     "stands": 0
+    },
+    "distinct_paths": {
+     "falls": 0,
+     "not computed": 1,
+     "stands": 0
+    },
+    "fire_level": {
+     "falls": 0,
+     "not computed": 1,
+     "stands": 0
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 1,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 1,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 1,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 0,
+     "not computed": 1,
+     "stands": 0
+    }
+   },
+   "journal_survey.md": {
+    "clears": 10,
+    "current_1000_draws": {
+     "falls": 0,
+     "not computed": 10,
+     "stands": 0
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 10
+    },
+    "day_matched": {
+     "falls": 0,
+     "not computed": 10,
+     "stands": 0
+    },
+    "distinct_paths": {
+     "falls": 0,
+     "not computed": 10,
+     "stands": 0
+    },
+    "fire_level": {
+     "falls": 0,
+     "not computed": 10,
+     "stands": 0
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 10,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 10,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 10,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 0,
+     "not computed": 10,
+     "stands": 0
+    }
+   },
+   "narrative_survey.md": {
+    "clears": 59,
+    "current_1000_draws": {
+     "falls": 0,
+     "not computed": 59,
+     "stands": 0
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 59
+    },
+    "day_matched": {
+     "falls": 0,
+     "not computed": 59,
+     "stands": 0
+    },
+    "distinct_paths": {
+     "falls": 0,
+     "not computed": 59,
+     "stands": 0
+    },
+    "fire_level": {
+     "falls": 0,
+     "not computed": 59,
+     "stands": 0
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 59,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 59,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 59,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 0,
+     "not computed": 59,
+     "stands": 0
+    }
+   },
+   "per_market_watch.md": {
+    "clears": 129,
+    "current_1000_draws": {
+     "falls": 2,
+     "not computed": 0,
+     "stands": 127
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 129
+    },
+    "day_matched": {
+     "falls": 1,
+     "not computed": 0,
+     "stands": 128
+    },
+    "distinct_paths": {
+     "falls": 2,
+     "not computed": 0,
+     "stands": 127
+    },
+    "fire_level": {
+     "falls": 125,
+     "not computed": 0,
+     "stands": 4
+    },
+    "fire_level_day": {
+     "falls": 126,
+     "not computed": 0,
+     "stands": 3
+    },
+    "fire_level_day_own_arm": {
+     "falls": 110,
+     "not computed": 0,
+     "stands": 19
+    },
+    "fire_level_own_arm": {
+     "falls": 110,
+     "not computed": 0,
+     "stands": 19
+    },
+    "floor_20_sessions": {
+     "falls": 67,
+     "not computed": 0,
+     "stands": 62
+    }
+   },
+   "scalp_risk_grid.md": {
+    "clears": 4,
+    "current_1000_draws": {
+     "falls": 0,
+     "not computed": 4,
+     "stands": 0
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 4
+    },
+    "day_matched": {
+     "falls": 0,
+     "not computed": 4,
+     "stands": 0
+    },
+    "distinct_paths": {
+     "falls": 0,
+     "not computed": 4,
+     "stands": 0
+    },
+    "fire_level": {
+     "falls": 0,
+     "not computed": 4,
+     "stands": 0
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 4,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 4,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 4,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 0,
+     "not computed": 4,
+     "stands": 0
+    }
+   },
+   "scalp_tp_ladder.md (via WATCH hand-offs)": {
+    "clears": 7,
+    "current_1000_draws": {
+     "falls": 0,
+     "not computed": 7,
+     "stands": 0
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 7
+    },
+    "day_matched": {
+     "falls": 0,
+     "not computed": 7,
+     "stands": 0
+    },
+    "distinct_paths": {
+     "falls": 0,
+     "not computed": 7,
+     "stands": 0
+    },
+    "fire_level": {
+     "falls": 0,
+     "not computed": 7,
+     "stands": 0
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 7,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 7,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 7,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 0,
+     "not computed": 7,
+     "stands": 0
+    }
+   },
+   "vol_regime.md": {
+    "clears": 5,
+    "current_1000_draws": {
+     "falls": 0,
+     "not computed": 5,
+     "stands": 0
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 5
+    },
+    "day_matched": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 5
+    },
+    "distinct_paths": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 5
+    },
+    "fire_level": {
+     "falls": 0,
+     "not computed": 5,
+     "stands": 0
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 5,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 5,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 5,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 5
+    }
+   },
+   "zone_anatomy.md": {
+    "clears": 11,
+    "current_1000_draws": {
+     "falls": 0,
+     "not computed": 11,
+     "stands": 0
+    },
+    "current_as_published": {
+     "falls": 0,
+     "not computed": 0,
+     "stands": 11
+    },
+    "day_matched": {
+     "falls": 0,
+     "not computed": 11,
+     "stands": 0
+    },
+    "distinct_paths": {
+     "falls": 0,
+     "not computed": 11,
+     "stands": 0
+    },
+    "fire_level": {
+     "falls": 0,
+     "not computed": 11,
+     "stands": 0
+    },
+    "fire_level_day": {
+     "falls": 0,
+     "not computed": 11,
+     "stands": 0
+    },
+    "fire_level_day_own_arm": {
+     "falls": 0,
+     "not computed": 11,
+     "stands": 0
+    },
+    "fire_level_own_arm": {
+     "falls": 0,
+     "not computed": 11,
+     "stands": 0
+    },
+    "floor_20_sessions": {
+     "falls": 0,
+     "not computed": 11,
+     "stands": 0
+    }
+   }
+  },
+  "total": {
+   "clears": 295,
+   "computed_on_at_least_one_alternative": 202,
+   "current_1000_draws": {
+    "falls": 4,
+    "not computed": 98,
+    "stands": 193
+   },
+   "current_as_published": {
+    "falls": 0,
+    "not computed": 0,
+    "stands": 295
+   },
+   "day_matched": {
+    "falls": 6,
+    "not computed": 93,
+    "stands": 196
+   },
+   "distinct_paths": {
+    "falls": 7,
+    "not computed": 131,
+    "stands": 157
+   },
+   "fire_level": {
+    "falls": 127,
+    "not computed": 150,
+    "stands": 18
+   },
+   "fire_level_day": {
+    "falls": 126,
+    "not computed": 166,
+    "stands": 3
+   },
+   "fire_level_day_own_arm": {
+    "falls": 110,
+    "not computed": 166,
+    "stands": 19
+   },
+   "fire_level_own_arm": {
+    "falls": 110,
+    "not computed": 166,
+    "stands": 19
+   },
+   "floor_20_sessions": {
+    "falls": 93,
+    "not computed": 93,
+    "stands": 109
+   },
+   "stands_on_every_alternative_computed": 44
+  }
+ },
+ "watch": {
+  "all_markets_reproduced": true,
+  "constructions": {
+   "A_rows": "published construction: the (variant, session, slot) label of every row shuffled across all rows of the leg and window",
+   "B_paths": "the same shuffle after each co-fired group (one arm, one path key) is collapsed to one row (brief A5's construction B)",
+   "C_rows_day": "the published shuffle confined to the UTC day: a row can only receive the label of another row opened the same day",
+   "D0_rows_keepvariant": "rows keep their own variant; only the (session, slot) label is shuffled, inside the variant",
+   "D_fire": "fire level: every fire receives the (session, slot) of another fire; all rows on a fire travel together and keep their own variant",
+   "E_fire_day": "fire level, confined to the UTC day"
+  },
+  "markets": {
+   "ger40fut|backtest": {
+    "cell_mismatches_vs_published": 0,
+    "days": 12,
+    "distinct_fires": 901,
+    "labels": 107,
+    "rows": 3907,
+    "rows_after_collapse_B": 3314,
+    "seconds": 5
+   },
+   "ger40fut|forward": {
+    "cell_mismatches_vs_published": 0,
+    "days": 113,
+    "distinct_fires": 12863,
+    "labels": 161,
+    "rows": 55933,
+    "rows_after_collapse_B": 47916,
+    "seconds": 79
+   },
+   "nas100fut|backtest": {
+    "cell_mismatches_vs_published": 0,
+    "days": 12,
+    "distinct_fires": 1025,
+    "labels": 106,
+    "rows": 4531,
+    "rows_after_collapse_B": 3776,
+    "seconds": 6
+   },
+   "nas100fut|forward": {
+    "cell_mismatches_vs_published": 0,
+    "days": 114,
+    "distinct_fires": 14373,
+    "labels": 162,
+    "rows": 60040,
+    "rows_after_collapse_B": 51656,
+    "seconds": 105
+   },
+   "uk100fut|backtest": {
+    "cell_mismatches_vs_published": 0,
+    "days": 18,
+    "distinct_fires": 1447,
+    "labels": 127,
+    "rows": 6567,
+    "rows_after_collapse_B": 5648,
+    "seconds": 11
+   },
+   "uk100fut|forward": {
+    "cell_mismatches_vs_published": 0,
+    "days": 111,
+    "distinct_fires": 12003,
+    "labels": 163,
+    "rows": 54158,
+    "rows_after_collapse_B": 45858,
+    "seconds": 96
+   },
+   "us30fut|backtest": {
+    "cell_mismatches_vs_published": 0,
+    "days": 12,
+    "distinct_fires": 1125,
+    "labels": 120,
+    "rows": 4880,
+    "rows_after_collapse_B": 4069,
+    "seconds": 6
+   },
+   "us30fut|forward": {
+    "cell_mismatches_vs_published": 0,
+    "days": 114,
+    "distinct_fires": 16385,
+    "labels": 173,
+    "rows": 69436,
+    "rows_after_collapse_B": 59609,
+    "seconds": 97
+   }
+  }
+ }
+}

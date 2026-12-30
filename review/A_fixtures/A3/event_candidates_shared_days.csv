@@ -1,0 +1,6 @@
+candidate,legs_clearing,legs,in_days_per_leg,distinct_days_over_legs,leg_days_summed,days_common_to_all_clearing_legs,mean_pairwise_overlap_of_smaller_leg
+R-BE|held:high,3,ger40fut nas100fut uk100fut,72 70 67,76,209,63,0.961
+R-NEXIT-EARLY|held:high,3,nas100fut uk100fut us30fut,46 42 46,52,134,36,0.908
+R-NOTRAIL|held:high,3,ger40fut nas100fut uk100fut,74 77 74,77,225,72,0.991
+R-OP2|held:high,4,ger40fut nas100fut uk100fut us30fut,29 32 35 32,49,128,15,0.738
+R-SCALP-H6|held:high,3,ger40fut nas100fut uk100fut,14 10 14,27,38,3,0.419

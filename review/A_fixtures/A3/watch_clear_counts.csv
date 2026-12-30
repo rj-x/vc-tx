@@ -1,0 +1,9 @@
+market,rankable_cells,win>A_rows_registered100,median>A_rows_registered100,win>A_rows,median>A_rows,win>B_paths,median>B_paths,win>C_rows_day,median>C_rows_day,win>D0_rows_keepvariant,median>D0_rows_keepvariant,win>D_fire,median>D_fire,win>E_fire_day,median>E_fire_day
+ger40fut|backtest,28,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+ger40fut|forward,88,10,11,12,17,13,17,14,17,0,0,0,0,0,0
+nas100fut|backtest,29,1,5,1,5,1,5,1,5,0,1,1,1,1,1
+nas100fut|forward,88,11,13,12,13,12,13,13,13,0,0,1,0,1,0
+uk100fut|backtest,37,3,5,5,4,3,4,5,5,0,0,0,0,0,0
+uk100fut|forward,91,16,17,15,17,15,17,15,17,0,0,0,0,0,0
+us30fut|backtest,35,1,6,1,6,1,6,1,6,0,0,0,0,0,0
+us30fut|forward,94,13,15,13,15,13,15,13,15,0,1,0,1,0,0

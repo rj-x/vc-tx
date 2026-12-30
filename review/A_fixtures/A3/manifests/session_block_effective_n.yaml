@@ -1,0 +1,33 @@
+# DRAFT for the A8 fix list. Not a fix; nothing here is registered.
+id: A3-M5
+title: Effective n by session-block bootstrap printed beside n
+status: draft
+source: review/A3_nulls.md section 6 (finding F10)
+slip_default: a printed column, no verdict reads it until ruled
+what_changes:
+  - module: backtest/per_market_watch.py
+    function: cell_stats
+    change: n_eff = n x (iid variance of the mean / variance of the mean when whole sessions are resampled), on distinct paths, 2,000 resamples, stream from engine/rng.py keyed (artifact, seed, leg, 0)
+  - module: backtest/program_status.py
+    change: MDE at current n computed on n_eff
+behaviour_pin: >
+  planted cell A: 100 paths, 5 per day, identical inside a day; n_eff
+  within 20 +/- 6. Planted cell B: 100 independent paths on 100 days;
+  n_eff within 100 +/- 25. No such field exists today
+expected_delta:
+  moves: [per_market_watch.json (new field), PROGRAM_STATUS.md (MDE column)]
+  clear_flags: none unless a floor is later set on n_eff
+  measured_over_668_watch_cells:
+    ratio_n_eff_over_n_mean_points: {p5: 0.38, p25: 0.63, p50: 0.88, p75: 1.09, p95: 1.87}
+    ratio_n_eff_over_n_win_rate: {p5: 0.45, p25: 0.74, p50: 0.93, p75: 1.11, p95: 1.89}
+    cells_below_half: 95
+    cells_passing_45_paths_with_n_eff_below_45: 49
+  everything_else: parity
+open_choices_for_the_operator:
+  - which statistic's n_eff is printed (mean points, win indicator, or both); the median has no closed iid variance and was not used
+  - whether n_eff above n is capped at n (it exceeds n in a sizeable minority of cells; with few sessions the estimate is noisy)
+  - whether any floor reads it, or it stays a printed column
+  - block: the UTC day or the ISO week (week blocks would also absorb multi-day runs)
+evidence:
+  - review/A_fixtures/A3/watch_cells.csv (neff_* columns)
+  - review/A_fixtures/A3/summary.json (effective_n_watch_cells)

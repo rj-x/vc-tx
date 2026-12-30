@@ -1,0 +1,148 @@
+{
+ "a0_fixture_reproduction": {
+  "fixture_rows": 1215,
+  "identical_entry_and_points": true,
+  "rebuilt_rows": 1215
+ },
+ "bars_1m": 155668,
+ "construction": {
+  "bars_by_session_share": {
+   "asia": 0.3245,
+   "dead": 0.1107,
+   "london": 0.2837,
+   "ny_only": 0.1914,
+   "overlap": 0.0898
+  },
+  "bars_in_cash_hours_share": 0.2812,
+  "bars_in_lockbox_span": 11892,
+  "bars_in_unspent_sealed_window": 0,
+  "k_drawn_per_member": 2594,
+  "member_seed60_fires_after_sealed_filter": 2594,
+  "redrawn_here_equals_cached_member": true,
+  "seed60_fires_by_session_share": {
+   "asia": 0.3439,
+   "dead": 0.1064,
+   "london": 0.2741,
+   "ny_only": 0.1823,
+   "overlap": 0.0933
+  },
+  "seed60_fires_in_cash_hours_share": 0.2756,
+  "seed60_fires_in_lockbox_span": 219
+ },
+ "grades_reproduction_us30fut": {
+  "arm_median_matches_emitted": 61,
+  "cells": 61,
+  "floor_max_matches_emitted": 61
+ },
+ "identical_management": {
+  "emitted_floors_identical_between_arms": {
+   "R-ARM15 vs R-H1-CONFIRM": {
+    "byte_identical_member_medians": 20,
+    "leg_x_session_cells": 20
+   },
+   "R-ARM15 vs R-H1-DELAY3": {
+    "byte_identical_member_medians": 0,
+    "leg_x_session_cells": 20
+   },
+   "R-NEXIT-EARLY vs R-NEXIT-FULL": {
+    "byte_identical_member_medians": 0,
+    "leg_x_session_cells": 20
+   },
+   "R-SCALP-H6 vs R-SCALP-H6-REF": {
+    "byte_identical_member_medians": 20,
+    "leg_x_session_cells": 20
+   }
+  },
+  "emitted_session_floors_rebuilt_us30fut": {
+   "cells": 35,
+   "match": 35
+  },
+  "geometry_R-SCALP-H6": [
+   {
+    "book": "B-RANDOM seed 60",
+    "exit_reasons": {
+     "eod": 67,
+     "stop": 217,
+     "stop_gap": 3,
+     "target": 1024,
+     "target_gap": 13
+    },
+    "exits_off_the_registered_distance": 0,
+    "stop_exits": 217,
+    "target_exits": 1024,
+    "trades": 1324
+   },
+   {
+    "book": "S0-H6 fires (the arm)",
+    "exit_reasons": {
+     "eod": 10,
+     "stop": 94,
+     "stop_gap": 1,
+     "target": 442,
+     "target_gap": 3
+    },
+    "exits_off_the_registered_distance": 0,
+    "stop_exits": 94,
+    "target_exits": 442,
+    "trades": 550
+   }
+  ],
+  "narrative_stream_seconds": 129,
+  "recipe_stages_identical": {
+   "R-ARM15 == R-H1-CONFIRM": true,
+   "R-SCALP-H6 == R-SCALP-H6-REF": true
+  }
+ },
+ "journal_reproduction_scalp": {
+  "identical_entry_and_points": true,
+  "journal_rows": 550,
+  "rebuilt_rows": 550
+ },
+ "leg": "us30fut",
+ "seconds": 185,
+ "seconds_full_run": 2375,
+ "spread_constant": 2.6,
+ "stratified_grid": {
+  "DAYSTRAT": {
+   "cells": 61,
+   "clear_current": 16,
+   "clear_current_only": 7,
+   "clear_this_book": 9,
+   "clear_this_book_only": 0,
+   "median_range_width_ratio": 1.512,
+   "median_shift_floor_max_atr": 0.0039,
+   "median_shift_floor_med_atr": -0.0029
+  },
+  "DAYSTRAT_DIR": {
+   "cells": 1,
+   "clear_current": 1,
+   "clear_current_only": 1,
+   "clear_this_book": 0,
+   "clear_this_book_only": 0,
+   "median_range_width_ratio": 1.356,
+   "median_shift_floor_max_atr": 0.007,
+   "median_shift_floor_med_atr": 0.0066
+  },
+  "DAYSTRAT_N": {
+   "cells": 5,
+   "clear_current": 1,
+   "clear_current_only": 1,
+   "clear_this_book": 1,
+   "clear_this_book_only": 1,
+   "median_range_width_ratio": 1.133,
+   "median_shift_floor_max_atr": -0.0018,
+   "median_shift_floor_med_atr": -0.0183
+  },
+  "STRAT": {
+   "cells": 61,
+   "clear_current": 16,
+   "clear_current_only": 5,
+   "clear_this_book": 14,
+   "clear_this_book_only": 3,
+   "median_range_width_ratio": 1.105,
+   "median_shift_floor_max_atr": -0.0005,
+   "median_shift_floor_med_atr": -0.0018
+  }
+ },
+ "tape_to": "2026-12-24 18:13:59"
+}

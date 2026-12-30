@@ -1,0 +1,35 @@
+# DRAFT for the A8 fix list. Not a fix; nothing here is registered.
+id: A3-M6
+title: 200-book B-RANDOM ensemble (a declared re-base after March unless B-B's parallel mode has merged)
+status: draft
+source: review/A3_nulls.md section 2.4 (finding F6); Programme Plan A3 "Book count"
+slip_default: 20 books (seeds 60-79) stay; REBASE floors are on 20 books
+what_changes:
+  - module: backtest/signal_points.py
+    constant: BASELINE_SEEDS
+    change: range(60, 260) in registered order (the first 20 unchanged)
+  - module: backtest/trade_layer.py
+    function: run_instrument (grades), and every reader of a "full member range"
+    change: the clearance rule is restated, because "above the maximum of the members" is a different test at 200 members than at 20
+  - module: engine/dev_slice.py
+    change: none (book_seeds keeps first-N)
+behaviour_pin: >
+  the first 20 members of the 200 are byte-identical to the registered
+  20 (holds on us30fut for five arms, ensemble_200.csv); the floor
+  record carries members = 200 and the rule's percentile
+expected_delta:
+  moves: [management_grades.csv, journal_baselines.json, signal_points.json baselines section, every member band, INSIGHTS]
+  direction_measured_us30fut_five_arms:
+    floor_median: moves by at most 0.006 ATR
+    floor_maximum: rises on four of five arms (R-ARM15 -0.241 to -0.085 ATR; scalp +0.4422 to +0.4447); unchanged on R-H1-KNIFE
+    registered_20_book_maximum_sits_at: 92nd to 99.5th percentile of the 200
+    maximum_of_a_block_of_20: R-ARM15 ranges -0.252 to -0.085 over ten disjoint blocks
+    scalp_arm: clears the 20-book maximum (+0.4422), the 200-book maximum (+0.4447) and the 200-book 97.5th percentile (+0.4424); arm +0.4492
+    cost: 5 arms x 200 books took 23 minutes on one core for one leg (non-narrative arms; an R-NEXIT book takes about 45 s, so 3 arms x 200 x 4 legs is about 30 core-hours as the code stands)
+  everything_else: parity
+open_choices_for_the_operator:
+  - the rule: maximum of members (gets harder with every added book), or a stated percentile of the member distribution (95th, 97.5th) with its Monte-Carlo error
+  - whether the 200 books are drawn under the current construction or under A3-M1's; doing both re-bases twice
+  - whether the narrative-exit arms get 200 books at all before simulate()'s event scan is made faster (Stream B)
+evidence:
+  - review/A_fixtures/A3/ensemble_200.csv

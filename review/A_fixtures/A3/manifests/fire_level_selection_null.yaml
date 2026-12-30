@@ -1,0 +1,47 @@
+# DRAFT for the A8 fix list. Not a fix; nothing here is registered.
+id: A3-M3
+title: WATCH selection null permuted at the fire level, each cell read against its own arm
+status: draft
+source: review/A3_nulls.md section 4 (findings F1, F2, F7)
+slip_default: statistical convention; the row-level label shuffle stays the registered null until ruled
+what_changes:
+  - module: backtest/per_market_watch.py
+    function: journal_rows
+    change: each row carries its fire key (leg, fire minute, direction; the delayed and refined arms mapped back to their source fire, as brief A5 rebuilt it, or taken from the trade layer directly)
+  - module: backtest/per_market_watch.py
+    function: selection_null, best_of_field, run
+    change: >
+      (a) the variant stays with the row; only the (session, slot) label
+      moves, and it moves per fire so every arm's row on a fire travels
+      together; (b) the field's best fake is the largest value of a
+      statistic standardised inside its own cell (same arm, session,
+      slot) over the draws, not the largest raw win rate or median;
+      (c) draws 1,000, not 100
+  - module: backtest/insights.py
+    function: clearing_cells
+    change: reads the new flag
+behaviour_pin: >
+  a planted market of two arms with different unconditional win rates
+  (0.85 and 0.45) and no session or slot effect: no cell clears. Fails
+  on the current function, where every measurable cell of the 0.85 arm
+  beats the field null
+expected_delta:
+  moves: [reports/scoreboard/per_market_watch.json (sel_pct_*, beats_field_null_*, null_best_*_p95), reports/PER_MARKET_WATCH page, reports/scoreboard/insights.json clearing and watch lists]
+  direction_measured_full_journal_1000_draws:
+    published_clears: 129
+    stand_raw_statistic_fire_level: 4
+    stand_own_arm_reading_fire_level: 19     # 13 of them scalp median-in-points cells in sessions whose ATR at entry is 1.17 to 1.93 times the arm's
+    cells_not_published_that_would_clear_own_arm: 40
+    threshold_noise_at_100_draws: 0.012 to 0.037 in win rate (standard error of the p95), against 0.007 to 0.012 at 1,000
+  everything_else: parity
+open_choices_for_the_operator:
+  - the statistic the field is ranked on: raw (degenerate once the variant stays with the row; the p95 of the best fake win rate is 1.000 in 5 of 8 markets), standardised inside the cell (used here), or in ATR units first (brief A2, E3)
+  - whether the field spans the four legs and both windows in one null (the plan's wording) or stays per leg and window as now; not computed here
+  - draw count and whether the p95 carries its standard error
+  - the fire key for the delayed, confirmed and refined arms
+evidence:
+  - review/A_fixtures/A3/watch_null_thresholds.csv
+  - review/A_fixtures/A3/watch_cells.csv
+  - review/A_fixtures/A3/watch_clears_vs_own_arm.csv
+  - review/A_fixtures/A3/watch_clear_counts.csv
+  - review/A_fixtures/A3/clears_table.csv

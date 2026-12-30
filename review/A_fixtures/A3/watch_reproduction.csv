@@ -1,0 +1,9 @@
+market,rows,published_rows,win_p95_rebuilt,win_p95_published,median_p95_rebuilt,median_p95_published
+ger40fut|backtest,3907,3907,0.647,0.647,6.06,6.06
+ger40fut|forward,55933,55933,0.692,0.692,7.97,7.97
+nas100fut|backtest,4531,4531,0.684,0.684,16.62,16.62
+nas100fut|forward,60040,60040,0.668,0.668,13.49,13.49
+uk100fut|backtest,6567,6567,0.611,0.611,1.56,1.56
+uk100fut|forward,54158,54158,0.557,0.557,1.21,1.21
+us30fut|backtest,4880,4880,0.613,0.613,3.97,3.97
+us30fut|forward,69436,69436,0.591,0.591,10.0,10.0

@@ -1,0 +1,45 @@
+# DRAFT for the A8 fix list. Not a fix; nothing here is registered.
+id: A3-M4
+title: Distinct-sessions floor (>= 20) beside the 45-row floor
+status: draft
+source: review/A3_nulls.md section 5 (finding F9)
+slip_default: statistical convention; the 45-row track floor stays the only floor until ruled
+what_changes:
+  - module: backtest/per_market_watch.py
+    function: cell_stats, run
+    change: n_sessions (distinct leg x UTC date of entry among the cell's distinct paths) printed per cell; MIN_SESSIONS = 20 beside TRACK_MIN_N = 45; a cell under it is listed and cannot wear a beats-the-null flag
+  - module: backtest/event_clock.py
+    function: cells
+    change: days on the in side and on the out side printed; the same floor on the smaller side
+  - module: backtest/per_market_watch.py
+    function: census_watch
+    change: sessions per census cell; the same floor
+  - module: backtest/insights.py
+    function: clearing_cells
+    change: carries sessions; a clear under the floor moves to the watch list
+  - module: backtest/program_status.py
+    change: none (C.3 already has the column); its count becomes the cell's own, not the arm's pooled leg-days
+behaviour_pin: >
+  a planted cell of 60 distinct paths on 6 days is not rankable; fails
+  today (it is rankable at 10 paths and on track at 45)
+expected_delta:
+  moves: [per_market_watch.json, event_clock.json, insights.json (clearing shrinks, watch grows), PROGRAM_STATUS.md]
+  direction_measured:
+    watch_measurable_cells: 693
+    pass_45_paths: 438
+    pass_45_paths_but_under_20_sessions: 119    # 97 backtest (every backtest cell that passes 45), 22 forward
+    current_clears_recomputed: 202
+    current_clears_under_20_sessions: 93         # WATCH 67 of 129, event clock 18 of 52, census 8 of 16, register 130 0 of 5
+    backtest_window: no cell of any page can hold 20 sessions per leg (12 to 18 days per leg)
+  not_computed: 93 clears whose rows are not in the journal or a row file
+  everything_else: parity
+open_choices_for_the_operator:
+  - the session: leg x UTC date (status page, used here) or the leg's native session date
+  - whether the backtest window, which cannot reach 20 sessions on any leg, is exempt, pooled across legs, or simply never clears
+  - for two-sided cells (event clock): the floor on the smaller side, or on days holding both sides
+  - 20 as the value (the plan's), and whether it scales with the field size
+evidence:
+  - review/A_fixtures/A3/watch_cells.csv
+  - review/A_fixtures/A3/event_cells.csv
+  - review/A_fixtures/A3/census_cells.csv
+  - review/A_fixtures/A3/clears_table.csv

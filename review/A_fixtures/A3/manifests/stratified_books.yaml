@@ -1,0 +1,56 @@
+# DRAFT for the A8 fix list. Not a fix; nothing here is registered.
+id: A3-M1
+title: B-RANDOM books drawn on the arm's own days, sessions and hours
+status: draft
+source: review/A3_nulls.md sections 1 and 2 (findings F3, F4, F5, F6)
+slip_default: statistical convention; keeps its registered form (uniform over the leg's tape) until ruled
+what_changes:
+  - module: backtest/signal_points.py
+    function: baseline_fires
+    change: >
+      takes the arm's fire list; allocates the member's entries to
+      (UTC date, session, clock hour) cells in proportion to the arm's
+      fires and draws bars uniformly inside a cell (through engine/rng.py,
+      one stream per leg and session, so B-A's re-base and this change
+      land as one draw-site move)
+  - module: backtest/trade_layer.py
+    function: run_instrument (the baseline loop, lines 335-372)
+    change: >
+      one book set per (variant, sentence) instead of one per variant;
+      the -REF and CONFIRM arms' books pass through the arm's own entry
+      transform (refine / confirm_transform); the random book's
+      opposing_signal_fire stream is built the way a signal row's is
+  - module: every reader of journal_baselines.json and of a member band
+    change: floors keyed by (variant, sentence, session), not (variant, session)
+behaviour_pin: >
+  on the dev slice, the (date, session, hour) histogram of a member's
+  offered entries equals the arm's fire histogram scaled to the member's
+  count, to within multinomial rounding; fails on the current uniform
+  draw (total-variation distance 0.45 for S0-H6 on us30fut,
+  fire_distribution_summary.csv)
+expected_delta:
+  moves:
+    - reports/management_grades.csv (floor_median_atr, floor_max_atr, floor_min_atr, clearance_atr)
+    - reports/scoreboard/journal_baselines.json (all floors)
+    - every member band downstream (journal_survey, scalp_tp_ladder hand-offs, scalp_risk_grid, vol_floor, bar_persistence census floors if they adopt the same books)
+    - INSIGHTS clearing list, sources journal_survey / hand-offs / risk grid / census
+  direction_measured_on_us30fut:
+    cells: 61 (arm x sentence, non-narrative arms, B-RANDOM-matched sentences)
+    clear_full_member_range_now: 16
+    clear_with_day_stratified_books: 9   # 7 fall, 0 gained
+    clear_with_session_hour_books: 14    # 5 fall, 3 gained
+    member_range_width: about 1.5 times wider when the book sits on the arm's days
+    scalp_arm: clearance +0.0070 ATR now, -0.0013 on the arm's days
+  everything_else: parity
+  not_measured: uk100fut, ger40fut, nas100fut; the three R-NEXIT arms; B-TREND and B-ALWAYS-LONG matched sentences
+open_choices_for_the_operator:
+  - strata: (session, hour) pooled over days, or (date, session, hour); the second is what moved clears
+  - count: the registered rate (one per 60 bars) or the arm's own fire count; the count sets the width of the member range
+  - direction: 50/50 as registered, or the arm's long share
+  - whether the floor statistic stays median points per ATR for arms whose median trade ends at a fixed ATR multiple (scalp target, R-NOTRAIL and R-H1-OWNCURVE stop); there the member range is 0.005 to 0.011 ATR wide and measures spread over ATR at the entry hour
+evidence:
+  - review/A_fixtures/A3/stratified_floors.csv
+  - review/A_fixtures/A3/stratified_session_floors_scalp.csv
+  - review/A_fixtures/A3/fire_distribution_summary.csv
+  - review/A_fixtures/A3/books_skip_rule.csv
+  - review/A_fixtures/A3/mgmt_narrative_stream.csv

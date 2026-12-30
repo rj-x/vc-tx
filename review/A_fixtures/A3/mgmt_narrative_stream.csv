@@ -1,0 +1,4 @@
+opposing_signal_fire_stream,events_in_stream,trades,median_pts_atr,median_pts,win_rate,narrative_exits,exits
+as the floor is built (every fire),24486,1769,-0.0724,-3.6,0.379,1568,"{""narrative"": 1568, ""stop"": 166, ""eod"": 31, ""stop_gap"": 4}"
+as an S1-H11 row is managed,20641,1669,-0.067,-3.6,0.388,1447,"{""narrative"": 1447, ""stop"": 184, ""eod"": 34, ""stop_gap"": 4}"
+as an S0-H1 row is managed,23576,1767,-0.0719,-3.6,0.379,1565,"{""narrative"": 1565, ""stop"": 167, ""eod"": 31, ""stop_gap"": 4}"

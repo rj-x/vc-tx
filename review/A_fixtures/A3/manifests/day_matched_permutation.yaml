@@ -1,0 +1,38 @@
+# DRAFT for the A8 fix list. Not a fix; nothing here is registered.
+id: A3-M2
+title: Day-matched permutation printed beside every within-stratum label shuffle
+status: draft
+source: review/A3_nulls.md section 3 (finding F8)
+slip_default: statistical convention; the within-stratum shuffle stays the registered null until ruled
+what_changes:
+  - module: backtest/event_clock.py
+    function: luck
+    change: a second null per cell, labels shuffled inside (leg, arm, window, UTC day); printed beside the registered one, with the number of days holding both sides
+  - module: backtest/per_market_watch.py
+    function: selection_null
+    change: the same, as a second best-of-field threshold
+  - module: backtest/vol_regime.py, backtest/row_review.py
+    change: none in method (row_review.day_null already exists); the day-matched column becomes a printed field of vol_regime.json
+  - common: the within-day permutation is built by engine/rng.py's random-key method
+behaviour_pin: >
+  a planted cell whose in-side rows all sit on one day with a day-level
+  shift clears the within-stratum null and does not clear the day-matched
+  one; fails today because no day-matched column exists on the two pages
+expected_delta:
+  moves: [reports/scoreboard/event_clock.json (new fields), reports/scoreboard/per_market_watch.json (new fields), reports/scoreboard/vol_regime.json (new field)]
+  clear_flags: unchanged if printed beside the registered null
+  if_it_became_the_primary_null_measured_at_1000_draws:
+    event_clock: 72 cells clear the published null; 65 of them clear day-matched; 7 other cells clear day-matched only
+    watch: 128 of 129 published clears stand
+    census: 15 of 16
+    register_130: 5 of 5 (brief A2)
+  everything_else: parity
+open_choices_for_the_operator:
+  - beside or instead of the registered null (R3's field is already ordered day-matched primary in the plan)
+  - the day: UTC date (used here, the status page's session) or the leg's native session date (engine/rng.py's key)
+  - what a cell with fewer than N days holding both sides prints (the day-matched null has no draws to make there)
+evidence:
+  - review/A_fixtures/A3/event_cells.csv
+  - review/A_fixtures/A3/devslice_event_clock.csv
+  - review/A_fixtures/A3/watch_null_thresholds.csv
+  - review/A_fixtures/A3/census_cells.csv
