@@ -1,0 +1,191 @@
+{
+ "A_rows": {
+  "candidate_grades": {
+   "candidate": 5,
+   "glint": 27,
+   "none": 94
+  },
+  "candidates": [
+   "R-BE|held:high",
+   "R-NEXIT-EARLY|held:high",
+   "R-NOTRAIL|held:high",
+   "R-OP2|held:high",
+   "R-SCALP-H6|held:high"
+  ],
+  "cells_clearing": 72,
+  "cells_clearing_forward": 52,
+  "glints": [
+   "R-ARM15|close15",
+   "R-ARM15|held:high",
+   "R-BE|close30",
+   "R-BE|news15:cross",
+   "R-BE|news15:native",
+   "R-BE|open15",
+   "R-BE|open30",
+   "R-H1-DELAY3|close30",
+   "R-H1-DELAY3|held:high",
+   "R-H1-OWNCURVE|held:high",
+   "R-NEXIT-EARLY|close15",
+   "R-NEXIT-EARLY|news15:cross",
+   "R-NEXIT-EARLY|news15:native",
+   "R-NEXIT-EARLY|news30:cross",
+   "R-NEXIT-FULL|close15",
+   "R-NEXIT-FULL|news15:cross",
+   "R-NEXIT-FULL|news15:native",
+   "R-NEXIT-FULL|news30:cross",
+   "R-NEXIT-FULL|open15",
+   "R-NEXIT-FULL|open30",
+   "R-NEXIT-SENT|close15",
+   "R-NEXIT-SENT|open15",
+   "R-NOTRAIL|news30:cross",
+   "R-NOTRAIL|open15",
+   "R-NOTRAIL|open30",
+   "R-SCALP-H6-REF|close30",
+   "R-SCALP-H6-REF|held:high"
+  ],
+  "luck_budget": {
+   "measurable_cells": 502,
+   "null_median": 90.0,
+   "null_p95": 104.05,
+   "observed_qualifying": 170,
+   "percentile_vs_null": 100.0
+  },
+  "rows": 259452
+ },
+ "B_distinct": {
+  "candidate_grades": {
+   "candidate": 4,
+   "glint": 24,
+   "none": 98
+  },
+  "candidates": [
+   "R-ARM15|held:high",
+   "R-NEXIT-EARLY|held:high",
+   "R-NOTRAIL|held:high",
+   "R-OP2|held:high"
+  ],
+  "cells_clearing": 56,
+  "cells_clearing_forward": 44,
+  "glints": [
+   "R-ARM15|close15",
+   "R-BE|close30",
+   "R-BE|held:high",
+   "R-BE|news15:cross",
+   "R-BE|news15:native",
+   "R-BE|open15",
+   "R-BE|open30",
+   "R-H1-DELAY10|held:high",
+   "R-H1-DELAY3|close30",
+   "R-H1-DELAY3|held:high",
+   "R-H1-OWNCURVE|held:high",
+   "R-NEXIT-EARLY|close15",
+   "R-NEXIT-EARLY|news15:cross",
+   "R-NEXIT-EARLY|news30:cross",
+   "R-NEXIT-FULL|close15",
+   "R-NEXIT-FULL|news15:cross",
+   "R-NEXIT-FULL|news30:cross",
+   "R-NEXIT-FULL|open15",
+   "R-NEXIT-FULL|open30",
+   "R-NEXIT-SENT|close15",
+   "R-NEXIT-SENT|open15",
+   "R-NOTRAIL|open30",
+   "R-SCALP-H6-REF|held:high",
+   "R-SCALP-H6|held:high"
+  ],
+  "luck_budget": {
+   "measurable_cells": 498,
+   "null_median": 99.0,
+   "null_p95": 111.05,
+   "observed_qualifying": 156,
+   "percentile_vs_null": 100.0
+  },
+  "rows": 221846
+ },
+ "cells_whose_clear_flips": 24,
+ "flips_with_identical_rows_in_A_and_B": 3,
+ "measurable_on_rows_only": [
+  {
+   "cell": "nas100fut|R-BE|forward|news15:cross",
+   "clears_on_page": false,
+   "gap_pp_rows": 0.5,
+   "in_distinct": 9,
+   "in_rows": 10,
+   "out_distinct": 2919,
+   "out_rows": 3233
+  },
+  {
+   "cell": "uk100fut|R-NEXIT-SENT|backtest|news15:native",
+   "clears_on_page": false,
+   "gap_pp_rows": -20.9,
+   "in_distinct": 8,
+   "in_rows": 10,
+   "out_distinct": 727,
+   "out_rows": 868
+  },
+  {
+   "cell": "us30fut|R-OP2|backtest|held:high",
+   "clears_on_page": true,
+   "gap_pp_rows": 34.1,
+   "in_distinct": 8,
+   "in_rows": 12,
+   "out_distinct": 854,
+   "out_rows": 1016
+  },
+  {
+   "cell": "us30fut|R-OP2|backtest|news15:cross",
+   "clears_on_page": false,
+   "gap_pp_rows": 21.8,
+   "in_distinct": 8,
+   "in_rows": 11,
+   "out_distinct": 854,
+   "out_rows": 1017
+  }
+ ],
+ "published": {
+  "candidates": [
+   "R-BE|held:high",
+   "R-NEXIT-EARLY|held:high",
+   "R-NOTRAIL|held:high",
+   "R-OP2|held:high",
+   "R-SCALP-H6|held:high"
+  ],
+  "cells_clearing": 72,
+  "glints": [
+   "R-ARM15|close15",
+   "R-ARM15|held:high",
+   "R-BE|close30",
+   "R-BE|news15:cross",
+   "R-BE|news15:native",
+   "R-BE|open15",
+   "R-BE|open30",
+   "R-H1-DELAY3|close30",
+   "R-H1-DELAY3|held:high",
+   "R-H1-OWNCURVE|held:high",
+   "R-NEXIT-EARLY|close15",
+   "R-NEXIT-EARLY|news15:cross",
+   "R-NEXIT-EARLY|news15:native",
+   "R-NEXIT-EARLY|news30:cross",
+   "R-NEXIT-FULL|close15",
+   "R-NEXIT-FULL|news15:cross",
+   "R-NEXIT-FULL|news15:native",
+   "R-NEXIT-FULL|news30:cross",
+   "R-NEXIT-FULL|open15",
+   "R-NEXIT-FULL|open30",
+   "R-NEXIT-SENT|close15",
+   "R-NEXIT-SENT|open15",
+   "R-NOTRAIL|news30:cross",
+   "R-NOTRAIL|open15",
+   "R-NOTRAIL|open30",
+   "R-SCALP-H6-REF|close30",
+   "R-SCALP-H6-REF|held:high"
+  ],
+  "journal_rows_ex_lockbox": 259452,
+  "luck_budget": {
+   "measurable_cells": 502,
+   "null_median": 90.0,
+   "null_p95": 104.05,
+   "observed_qualifying": 170,
+   "percentile_vs_null": 100.0
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "MIN_CELL_N": 10,
+ "null_best_median_values": [
+  1.0
+ ],
+ "null_seeds": 100,
+ "null_seeds_with_a_rankable_cell (n >= MIN_CELL_N)": 100,
+ "observed_cell": {
+  "admitted_by_observed_test (n_distinct >= MIN_CELL_N)": false,
+  "n": 12,
+  "n_distinct": 6
+ },
+ "plant": "12 in-zone rows = 6 distinct paths, each twice",
+ "ran": true,
+ "source_lines": {
+  "null": "backtest/zone_census_v3.py journal_null: `ok = [s for s in ok if s[\"n\"] >= MIN_CELL_N and not s[\"tail_carried\"]]`",
+  "observed": "backtest/zone_census_v3.py run_instrument: `if st == \"in\" and s[\"n_distinct\"] >= MIN_CELL_N:`"
+ }
+}

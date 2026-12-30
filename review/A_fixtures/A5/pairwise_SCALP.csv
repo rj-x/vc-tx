@@ -1,0 +1,5 @@
+family,window,arm_a,arm_b,rows_a,rows_a_identical_path_in_b,share_identical_path,rows_a_same_entry_in_b,share_same_entry,rows_a_same_event_in_b,share_same_event
+SCALP,backtest,R-SCALP-H6,R-SCALP-H6-REF,122,0,0.0,0,0.0,107,0.877
+SCALP,backtest,R-SCALP-H6-REF,R-SCALP-H6,119,0,0.0,0,0.0,107,0.8992
+SCALP,forward,R-SCALP-H6,R-SCALP-H6-REF,1770,5,0.0028,5,0.0028,1625,0.9181
+SCALP,forward,R-SCALP-H6-REF,R-SCALP-H6,1740,5,0.0029,5,0.0029,1626,0.9345

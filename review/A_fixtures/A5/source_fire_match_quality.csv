@@ -1,0 +1,13 @@
+variant,source_how,rows
+R-H1-CONFIRM,exact,193
+R-H1-DELAY10,bar-gap,18
+R-H1-DELAY10,exact,1038
+R-H1-DELAY3,bar-gap,10
+R-H1-DELAY3,exact,1056
+R-H1-KNIFE,exact,1702
+R-H1-OWNCURVE,exact,682
+R-SCALP-H6,exact,1892
+R-SCALP-H6-REF,bar-gap,2
+R-SCALP-H6-REF,exact,1795
+R-SCALP-H6-REF,refine-multi,61
+R-SCALP-H6-REF,unmatched,1

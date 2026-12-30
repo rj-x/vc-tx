@@ -1,0 +1,11 @@
+leg,window,rows,rows_with_source_fire,source_fires_traded,fires_traded_by_1_arms,fires_traded_by_2_arms,fires_traded_by_3_arms,fires_traded_by_4_arms,fires_traded_by_5_arms,mean_arms_per_fire,sessions
+uk100fut,backtest,128,128,47,13,6,12,13,3,2.723,10
+uk100fut,forward,1016,1016,405,149,53,73,108,22,2.509,91
+ger40fut,backtest,60,60,26,13,1,4,7,1,2.308,4
+ger40fut,forward,982,982,393,142,48,77,117,9,2.499,88
+nas100fut,backtest,56,56,23,9,2,5,7,0,2.435,4
+nas100fut,forward,972,972,370,119,39,86,113,13,2.627,90
+us30fut,backtest,70,70,29,11,4,5,9,0,2.414,5
+us30fut,forward,1415,1415,596,245,71,116,140,24,2.374,98
+ALL,backtest,314,314,125,46,13,26,36,4,2.512,23
+ALL,forward,4385,4385,1764,655,211,352,478,68,2.486,367
