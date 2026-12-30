@@ -1,0 +1,391 @@
+{
+ "walk": {
+  "fires_total": 2358,
+  "S0-H1_fires": 29,
+  "planted_fires_still_fires": 29,
+  "new_S0-H1_fires": 0,
+  "census_S0-H1": {
+   "n": 29,
+   "net": 17.2,
+   "floor_net_range": [
+    9.8,
+    12.1
+   ],
+   "clears_range": true,
+   "measurable": true
+  },
+  "census_watch_S0-H1": {
+   "n": 29,
+   "net_reach_pct": 17.2,
+   "sel_pct": 20.0,
+   "null_p95": 24.1,
+   "beats_field_null": false
+  },
+  "census_all": {
+   "S0-H1": [
+    29,
+    17.2
+   ],
+   "S1-H1": [
+    1,
+    100.0
+   ],
+   "S0-H2": [
+    106,
+    17.0
+   ],
+   "S1-H2": [
+    77,
+    14.3
+   ],
+   "S0-H3": [
+    106,
+    12.3
+   ],
+   "S0-H4": [
+    6,
+    33.3
+   ],
+   "S0-H6": [
+    30,
+    20.0
+   ],
+   "S0-H7": [
+    162,
+    13.0
+   ],
+   "S0-H9": [
+    54,
+    7.4
+   ],
+   "S1-H9": [
+    20,
+    5.0
+   ],
+   "S0-H10": [
+    194,
+    11.3
+   ],
+   "S0-H11": [
+    438,
+    14.8
+   ],
+   "S1-H11": [
+    372,
+    13.2
+   ],
+   "S0-H13": [
+    8,
+    25.0
+   ],
+   "S0-H14": [
+    206,
+    6.8
+   ],
+   "S0-H16": [
+    10,
+    20.0
+   ],
+   "S0-H17": [
+    26,
+    23.1
+   ],
+   "S0-H18": [
+    137,
+    9.5
+   ],
+   "S0-H19": [
+    50,
+    4.0
+   ],
+   "S0-H20": [
+    58,
+    13.8
+   ]
+  },
+  "S0-H1_rows_by_arm": {
+   "R-ARM15": {
+    "n": 20,
+    "mean": -3.2,
+    "median": -14.3,
+    "win": 0.5,
+    "net": -64.8
+   },
+   "R-BE": {
+    "n": 19,
+    "mean": -25.7,
+    "median": -2.6,
+    "win": 0.2,
+    "net": -488.0
+   },
+   "R-H1-CONFIRM": {
+    "n": 1,
+    "mean": 20.1,
+    "median": 20.1,
+    "win": 1.0,
+    "net": 20.1
+   },
+   "R-H1-DELAY10": {
+    "n": 19,
+    "mean": -24.8,
+    "median": -61.5,
+    "win": 0.4,
+    "net": -470.6
+   },
+   "R-H1-DELAY3": {
+    "n": 20,
+    "mean": 3.9,
+    "median": -13.0,
+    "win": 0.5,
+    "net": 77.6
+   },
+   "R-H1-KNIFE": {
+    "n": 24,
+    "mean": 18.9,
+    "median": -3.8,
+    "win": 0.5,
+    "net": 453.2
+   },
+   "R-H1-OWNCURVE": {
+    "n": 11,
+    "mean": 27.7,
+    "median": -80.8,
+    "win": 0.5,
+    "net": 304.5
+   },
+   "R-NEXIT-EARLY": {
+    "n": 28,
+    "mean": -4.5,
+    "median": -5.2,
+    "win": 0.2,
+    "net": -124.8
+   },
+   "R-NEXIT-FULL": {
+    "n": 28,
+    "mean": -4.5,
+    "median": -5.2,
+    "win": 0.2,
+    "net": -124.8
+   },
+   "R-NEXIT-SENT": {
+    "n": 27,
+    "mean": -1.0,
+    "median": 12.7,
+    "win": 0.5,
+    "net": -27.3
+   },
+   "R-NOTRAIL": {
+    "n": 11,
+    "mean": 20.4,
+    "median": -90.2,
+    "win": 0.5,
+    "net": 224.8
+   },
+   "R-OP2": {
+    "n": 18,
+    "mean": 0.1,
+    "median": -7.5,
+    "win": 0.1,
+    "net": 1.6
+   }
+  },
+  "watch_field": {
+   "field_cells": 104,
+   "measurable_cells": 35,
+   "null_best_win_p95": 0.632,
+   "null_best_median_p95": 5.39
+  },
+  "watch_H1_cells": []
+ },
+ "planted": {
+  "fires_total": 2328,
+  "S0-H1_fires": 32,
+  "planted_fires_still_fires": 29,
+  "new_S0-H1_fires": 3,
+  "census_S0-H1": {
+   "n": 32,
+   "net": 75.0,
+   "floor_net_range": [
+    9.7,
+    13.4
+   ],
+   "clears_range": true,
+   "measurable": true
+  },
+  "census_watch_S0-H1": {
+   "n": 32,
+   "net_reach_pct": 75.0,
+   "sel_pct": 100.0,
+   "null_p95": 31.2,
+   "beats_field_null": true
+  },
+  "census_all": {
+   "S0-H1": [
+    32,
+    75.0
+   ],
+   "S1-H1": [
+    1,
+    100.0
+   ],
+   "S0-H2": [
+    109,
+    18.3
+   ],
+   "S1-H2": [
+    76,
+    19.7
+   ],
+   "S0-H3": [
+    102,
+    12.7
+   ],
+   "S0-H4": [
+    6,
+    33.3
+   ],
+   "S0-H6": [
+    29,
+    20.7
+   ],
+   "S0-H7": [
+    166,
+    12.0
+   ],
+   "S0-H9": [
+    60,
+    10.0
+   ],
+   "S1-H9": [
+    24,
+    8.3
+   ],
+   "S0-H10": [
+    199,
+    11.1
+   ],
+   "S0-H11": [
+    313,
+    14.1
+   ],
+   "S1-H11": [
+    475,
+    15.8
+   ],
+   "S0-H13": [
+    2,
+    0.0
+   ],
+   "S0-H14": [
+    212,
+    6.6
+   ],
+   "S0-H16": [
+    10,
+    20.0
+   ],
+   "S0-H17": [
+    21,
+    76.2
+   ],
+   "S0-H18": [
+    99,
+    15.2
+   ],
+   "S0-H19": [
+    53,
+    3.8
+   ],
+   "S0-H20": [
+    64,
+    15.6
+   ]
+  },
+  "S0-H1_rows_by_arm": {
+   "R-ARM15": {
+    "n": 20,
+    "mean": 59.7,
+    "median": 7.7,
+    "win": 0.5,
+    "net": 1194.4
+   },
+   "R-BE": {
+    "n": 16,
+    "mean": 45.2,
+    "median": -2.6,
+    "win": 0.3,
+    "net": 723.0
+   },
+   "R-H1-DELAY10": {
+    "n": 21,
+    "mean": -15.7,
+    "median": -36.8,
+    "win": 0.4,
+    "net": -328.8
+   },
+   "R-H1-DELAY3": {
+    "n": 20,
+    "mean": 19.7,
+    "median": -22.4,
+    "win": 0.4,
+    "net": 394.9
+   },
+   "R-H1-KNIFE": {
+    "n": 21,
+    "mean": 63.5,
+    "median": 16.6,
+    "win": 0.6,
+    "net": 1332.7
+   },
+   "R-H1-OWNCURVE": {
+    "n": 11,
+    "mean": 62.6,
+    "median": -30.8,
+    "win": 0.5,
+    "net": 688.5
+   },
+   "R-NEXIT-EARLY": {
+    "n": 31,
+    "mean": -5.5,
+    "median": -6.1,
+    "win": 0.2,
+    "net": -169.3
+   },
+   "R-NEXIT-FULL": {
+    "n": 31,
+    "mean": -5.5,
+    "median": -6.1,
+    "win": 0.2,
+    "net": -169.3
+   },
+   "R-NEXIT-SENT": {
+    "n": 26,
+    "mean": 55.1,
+    "median": 61.6,
+    "win": 0.8,
+    "net": 1433.4
+   },
+   "R-NOTRAIL": {
+    "n": 11,
+    "mean": 56.4,
+    "median": -30.8,
+    "win": 0.5,
+    "net": 620.9
+   },
+   "R-OP2": {
+    "n": 19,
+    "mean": 22.8,
+    "median": -3.7,
+    "win": 0.4,
+    "net": 433.4
+   }
+  },
+  "watch_field": {
+   "field_cells": 103,
+   "measurable_cells": 40,
+   "null_best_win_p95": 0.708,
+   "null_best_median_p95": 19.47
+  },
+  "watch_H1_cells": []
+ }
+}

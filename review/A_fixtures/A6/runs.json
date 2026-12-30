@@ -1,0 +1,188 @@
+{
+ "dev_runs": {
+  "real_reference": {
+   "run_id": "20261230T110537Z-2ef14d2",
+   "label": null,
+   "state": "COMPLETE",
+   "what": "the most recent complete real-tape dev run found (store as of its start)",
+   "started": "2026-12-30T11:05:40Z",
+   "ended": "2026-12-30T11:09:27Z",
+   "tree_hash": "2ef14d2ea8466447d5a2a181302821977348dab9",
+   "tree_state": "UNCOMMITTED",
+   "commit": "68d4f04bcd76cb29124e5603052c406869653f1c",
+   "source_tree_hash": "892a08d3c01467df88d23a9d7e98005c4b2bf463ad57286c725a6828891697a2",
+   "pins": {
+    "graph_check": true,
+    "no_foreign_reads": true,
+    "tape_cutoff": true
+   },
+   "modules": 40,
+   "modules_done": 40,
+   "artifacts_written": 89,
+   "tape_dir": null,
+   "tape_files_laid": 0,
+   "tape_files_sha256_of_manifest_list": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  "identity": {
+   "run_id": "20261230T181820Z-7cea916",
+   "label": "oracle-identity-dev",
+   "state": "COMPLETE",
+   "what": "control: real prices through this brief's writer and --tape-dir",
+   "started": "2026-12-30T18:18:24Z",
+   "ended": "2026-12-30T18:21:47Z",
+   "tree_hash": "7cea916a9c256d4d1939effb67fe0be7503da690",
+   "tree_state": "UNCOMMITTED",
+   "commit": "9ca65d0071003905e1cacab5be0c4977fed3478d",
+   "source_tree_hash": "88c875eb220541fed451befba56c245d8a6ab1246461764a5a90df696499c472",
+   "pins": {
+    "graph_check": true,
+    "no_foreign_reads": true,
+    "tape_cutoff": true
+   },
+   "modules": 40,
+   "modules_done": 40,
+   "artifacts_written": 89,
+   "tape_dir": "/Users/r.john/git/vc-tx2/runs/oracle_tapes/identity",
+   "tape_files_laid": 40,
+   "tape_files_sha256_of_manifest_list": "302e6a900fe9b2ebf1bd5df4d52151a2c473bea5b5a07fdd8ea76e128d99815e"
+  },
+  "walk": {
+   "run_id": "20261230T162033Z-90ee2c3",
+   "label": "oracle-walk-dev",
+   "state": "COMPLETE",
+   "what": "(a)",
+   "started": "2026-12-30T16:20:37Z",
+   "ended": "2026-12-30T16:23:40Z",
+   "tree_hash": "90ee2c3541bbb7c49aef2f025d15de82da4e117e",
+   "tree_state": "UNCOMMITTED",
+   "commit": "02db6c42fee50fa06bf5563b7254088031e8dd03",
+   "source_tree_hash": "88c875eb220541fed451befba56c245d8a6ab1246461764a5a90df696499c472",
+   "pins": {
+    "graph_check": true,
+    "no_foreign_reads": true,
+    "tape_cutoff": true
+   },
+   "modules": 40,
+   "modules_done": 40,
+   "artifacts_written": 89,
+   "tape_dir": "/Users/r.john/git/vc-tx2/runs/oracle_tapes/walk",
+   "tape_files_laid": 40,
+   "tape_files_sha256_of_manifest_list": "a1e58b88db70680e4c5220bf075c60e91185b422147f2123b05ef40471599d21"
+  },
+  "planted": {
+   "run_id": "20261230T170410Z-30c2b17",
+   "label": "oracle-planted-dev",
+   "state": "COMPLETE",
+   "what": "(b) primary plant, X=0.25",
+   "started": "2026-12-30T17:04:15Z",
+   "ended": "2026-12-30T17:08:20Z",
+   "tree_hash": "30c2b17a0ef8f3a7c1b0ce2fdc92228bc5cf1509",
+   "tree_state": "UNCOMMITTED",
+   "commit": "b93a5db9d04c8a215fa48ce851c16680d5fcc39e",
+   "source_tree_hash": "88c875eb220541fed451befba56c245d8a6ab1246461764a5a90df696499c472",
+   "pins": {
+    "graph_check": true,
+    "no_foreign_reads": true,
+    "tape_cutoff": true
+   },
+   "modules": 40,
+   "modules_done": 40,
+   "artifacts_written": 89,
+   "tape_dir": "/Users/r.john/git/vc-tx2/runs/oracle_tapes/walk_planted",
+   "tape_files_laid": 40,
+   "tape_files_sha256_of_manifest_list": "3602bd3c6b767f4037407b161a7f9190cc5656fb017315d74d929b373c4b17d6"
+  },
+  "planted_x1": {
+   "run_id": "20261230T175121Z-3f8a313",
+   "label": "oracle-planted-x1-dev",
+   "state": "COMPLETE",
+   "what": "(b) power-curve point, X=1.0",
+   "started": "2026-12-30T17:51:26Z",
+   "ended": "2026-12-30T17:55:28Z",
+   "tree_hash": "3f8a313eb90a8b7720e7f71da1e94b4821dc3616",
+   "tree_state": "UNCOMMITTED",
+   "commit": "5fe45bf4ccbea7ca643d69de69c1cb565c397914",
+   "source_tree_hash": "88c875eb220541fed451befba56c245d8a6ab1246461764a5a90df696499c472",
+   "pins": {
+    "graph_check": true,
+    "no_foreign_reads": true,
+    "tape_cutoff": true
+   },
+   "modules": 40,
+   "modules_done": 40,
+   "artifacts_written": 89,
+   "tape_dir": "/Users/r.john/git/vc-tx2/runs/oracle_tapes/walk_planted_x1",
+   "tape_files_laid": 40,
+   "tape_files_sha256_of_manifest_list": "c286bd32efadd5aafd8a34d995fdb0f556da40dfaddcfde9de4bc1bfea8bd9e9"
+  },
+  "signflip": {
+   "run_id": "20261230T181012Z-9516a14",
+   "label": "oracle-signflip-dev",
+   "state": "COMPLETE",
+   "what": "(c1) log reflection",
+   "started": "2026-12-30T18:10:16Z",
+   "ended": "2026-12-30T18:14:13Z",
+   "tree_hash": "9516a1487dae0b8f48077ccab66e8a4dc7f16705",
+   "tree_state": "UNCOMMITTED",
+   "commit": "59e1838b9d01ab6e84622225cd33129c35a69eda",
+   "source_tree_hash": "88c875eb220541fed451befba56c245d8a6ab1246461764a5a90df696499c472",
+   "pins": {
+    "graph_check": true,
+    "no_foreign_reads": true,
+    "tape_cutoff": true
+   },
+   "modules": 40,
+   "modules_done": 40,
+   "artifacts_written": 89,
+   "tape_dir": "/Users/r.john/git/vc-tx2/runs/oracle_tapes/signflip",
+   "tape_files_laid": 40,
+   "tape_files_sha256_of_manifest_list": "86e6caead7de040aa07a964e9e071df9a8a68df1b9fcaa0545f3008c5efe074a"
+  },
+  "signflip_linear": {
+   "run_id": "20261230T183334Z-702ea21",
+   "label": "oracle-signflip-linear-dev",
+   "state": "COMPLETE",
+   "what": "diagnostic: linear reflection",
+   "started": "2026-12-30T18:33:38Z",
+   "ended": "2026-12-30T18:37:29Z",
+   "tree_hash": "702ea21395d7ca9197d5592ffb7d24cca49d3287",
+   "tree_state": "UNCOMMITTED",
+   "commit": "a5791716208fba123548db17d8a8a1e98a360778",
+   "source_tree_hash": "88c875eb220541fed451befba56c245d8a6ab1246461764a5a90df696499c472",
+   "pins": {
+    "graph_check": true,
+    "no_foreign_reads": true,
+    "tape_cutoff": true
+   },
+   "modules": 40,
+   "modules_done": 40,
+   "artifacts_written": 89,
+   "tape_dir": "/Users/r.john/git/vc-tx2/runs/oracle_tapes/signflip_linear",
+   "tape_files_laid": 40,
+   "tape_files_sha256_of_manifest_list": "8801d7d6e838aff1edbcc1629c931163e4fee4db99323ca1ad75ed9b81831316"
+  },
+  "reversed": {
+   "run_id": "20261230T181417Z-e9cb1cc",
+   "label": "oracle-reversed-dev",
+   "state": "COMPLETE",
+   "what": "(c2)",
+   "started": "2026-12-30T18:14:21Z",
+   "ended": "2026-12-30T18:18:17Z",
+   "tree_hash": "e9cb1ccd75e521264d6e101e51391b26c5149e54",
+   "tree_state": "UNCOMMITTED",
+   "commit": "925e15c2b2a941b12a6b4d6da51363fa0951e032",
+   "source_tree_hash": "88c875eb220541fed451befba56c245d8a6ab1246461764a5a90df696499c472",
+   "pins": {
+    "graph_check": true,
+    "no_foreign_reads": true,
+    "tape_cutoff": true
+   },
+   "modules": 40,
+   "modules_done": 40,
+   "artifacts_written": 89,
+   "tape_dir": "/Users/r.john/git/vc-tx2/runs/oracle_tapes/reversed",
+   "tape_files_laid": 40,
+   "tape_files_sha256_of_manifest_list": "1da296a24ddaf186429408bcf4fefd41f28fbffe7dc023c41c246b365d66dd03"
+  }
+ }
+}

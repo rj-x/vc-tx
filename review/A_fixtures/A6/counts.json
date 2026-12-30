@@ -1,0 +1,3568 @@
+{
+ "identity": {
+  "counts": {
+   "_insights_clearing": {
+    "by_null": {
+     "census signal-label selection null p95": 3,
+     "field best-of selection null p95": 8,
+     "label permutation p95": 1,
+     "per-leg null p95 / member band": 20,
+     "session floors + concentration": 1,
+     "survey extremity / consistency null": 4
+    },
+    "total": 37
+   },
+   "anatomy_cell": {
+    "clear_rule": "in-zone shift beyond the two-sided in/out permutation p95",
+    "clearing": 7,
+    "clearing_cells": [
+     "us30fut|4h|S|forward|rel_volume_median shift=-0.113",
+     "us30fut|4h|S|forward|loud_rate shift=-10.439",
+     "us30fut|4h|S|forward|spread_pctile_median shift=-12.5",
+     "us30fut|4h|S|forward|narrow_loud_share shift=-5.503",
+     "us30fut|4h|S|forward|test_rate shift=1.06",
+     "us30fut|4h|S|forward|svol15_median shift=316.189",
+     "us30fut|4h|S|forward|svol_sess_median shift=3966.962"
+    ],
+    "defined": 96,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.55,
+    "kind": "p95",
+    "measurable": 11,
+    "source": "zone_anatomy.json results.cells.*.*"
+   },
+   "anatomy_selection": {
+    "clear_rule": "an anatomy finding above the leg's whole-field selection null",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|4h|S|forward|loud_rate",
+     "us30fut|4h|S|forward|spread_pctile_median",
+     "us30fut|4h|S|forward|test_rate",
+     "us30fut|4h|S|forward|svol15_median",
+     "us30fut|4h|S|forward|svol_sess_median"
+    ],
+    "defined": 7,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 7,
+    "source": "per_market_watch.json anatomy_watch"
+   },
+   "capture_field": {
+    "clear_rule": "count of quiet/loud differentiating pairs above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.luck_budget"
+   },
+   "capture_gate": {
+    "clear_rule": "regime gate PASS (member band and regime-label permutation)",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.regime_gate.gate"
+   },
+   "capture_gate_cell": {
+    "clear_rule": "per-trade delta above the maximum of the floor members",
+    "clearing": 8,
+    "defined": 120,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 80,
+    "source": "capture_study.json regime_gate.cells.*.policies.*"
+   },
+   "census_floor": {
+    "clear_rule": "signal net reach (0.5xATR within 5 bars, net of spread) above the maximum of the floor book's members, n >= 25",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=140 net=30.7 floor=[10.5, 18.6]",
+     "us30fut|forward|S0-H6 n=89 net=27.0 floor=[10.5, 18.6]",
+     "us30fut|forward|S1-H11 n=525 net=19.6 floor=[10.5, 18.6]",
+     "us30fut|forward|S0-H20 n=83 net=30.1 floor=[10.5, 18.6]"
+    ],
+    "defined": 19,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "expected_same_size_random_book": 0.61,
+    "kind": "band",
+    "measurable": 14,
+    "note": "floor members per cell: [5, 20]",
+    "source": "bar_persistence.json results.matched.*"
+   },
+   "census_selection": {
+    "clear_rule": "a floor-clearing signal's net reach above the signal-label selection null p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=140 net=30.7 p95=26.9",
+     "us30fut|forward|S0-H20 n=83 net=30.1 p95=26.9",
+     "us30fut|forward|S0-H6 n=89 net=27.0 p95=26.9"
+    ],
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 4,
+    "source": "per_market_watch.json census_watch"
+   },
+   "event_cell": {
+    "clear_rule": "|in-out hit-rate gap| >= 10pp and above the cell's permutation p95",
+    "clearing": 13,
+    "clearing_cells": [
+     "us30fut|R-ARM15|forward|held:high gap=16.4 p95=9.6 in_n=65",
+     "us30fut|R-BE|forward|held:high gap=13.4 p95=11.2 in_n=70",
+     "us30fut|R-BE|forward|open15 gap=-18.1 p95=7.9 in_n=16",
+     "us30fut|R-BE|forward|open30 gap=-18.3 p95=16.0 in_n=21",
+     "us30fut|R-NEXIT-EARLY|forward|held:high gap=21.8 p95=16.9 in_n=21",
+     "us30fut|R-NEXIT-FULL|forward|held:high gap=19.3 p95=16.6 in_n=14",
+     "us30fut|R-NEXIT-SENT|forward|close15 gap=16.5 p95=15.6 in_n=19",
+     "us30fut|R-NEXIT-SENT|forward|open30 gap=-14.6 p95=13.3 in_n=47",
+     "us30fut|R-NOTRAIL|forward|close30 gap=19.5 p95=16.2 in_n=27",
+     "us30fut|R-NOTRAIL|forward|held:high gap=23.1 p95=9.4 in_n=82",
+     "us30fut|R-OP2|forward|held:high gap=27.3 p95=16.9 in_n=18",
+     "us30fut|R-OP2|forward|open30 gap=-13.5 p95=8.3 in_n=76",
+     "us30fut|R-SCALP-H6|forward|open30 gap=-22.3 p95=19.5 in_n=12"
+    ],
+    "defined": 126,
+    "expected_interval_95": [
+     0,
+     6
+    ],
+    "expected_no_effect": 2.8,
+    "kind": "p95",
+    "measurable": 56,
+    "source": "event_clock.json cells"
+   },
+   "event_field": {
+    "clear_rule": "count of cells with |gap| >= 10pp above the 95th percentile of its null",
+    "clearing": 1,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "21 qualifying of 56; null median 18.0, p95 19.549999999999997",
+    "source": "event_clock.json luck_budget"
+   },
+   "forensics_field": {
+    "clear_rule": "count of qualifying separators above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "{\"measurable_cells\": 2040, \"observed_qualifying\": 696, \"null_median\": 658.5, \"null_p95\": 696.55, \"percentile_vs_null\": 90.0}",
+    "source": "forensics/forensics.json luck"
+   },
+   "forensics_split": {
+    "clear_rule": "separator |split| >= 10pp beyond its null (survivor)",
+    "clearing": 174,
+    "defined": 2040,
+    "expected_interval_95": [
+     83,
+     122
+    ],
+    "expected_no_effect": 102.0,
+    "kind": "p95",
+    "measurable": 2040,
+    "source": "forensics/forensics.json separators"
+   },
+   "h6_field": {
+    "clear_rule": "count of qualifying splits above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "6 qualifying of 17; null p95 9.549999999999999",
+    "source": "h6_refinement.json luck_budget"
+   },
+   "h6_split": {
+    "clear_rule": "|split| >= 10pp and above the split's permutation p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|cofire:S0-H1"
+    ],
+    "defined": 36,
+    "expected_interval_95": [
+     0,
+     3
+    ],
+    "expected_no_effect": 0.85,
+    "kind": "p95",
+    "measurable": 17,
+    "source": "h6_refinement.json discriminator.*.legs"
+   },
+   "journal_candidate": {
+    "clear_rule": "positive cell that clears its floor book's member range and the session floors",
+    "clearing": 1,
+    "clearing_cells": [
+     "S1-H11|R-NEXIT-SENT|london n=26 median=14.7 floor_max=8.9"
+    ],
+    "defined": 79,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 79,
+    "note": "positive cells: 4",
+    "source": "journal_survey.json question_candidates"
+   },
+   "journal_field": {
+    "clear_rule": "max positive cells in one variant above the variant-label permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "observed max 2; null p95 4.0",
+    "source": "journal_survey.json concentration"
+   },
+   "narrative_cell": {
+    "clear_rule": "cell flagged survey_notable (extremity) or consistency_notable",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|S0-H10|5|forward|effortless-same n=39 lift=27.0",
+     "us30fut|S0-H17|5|forward|opposing n=25 lift=27.2",
+     "us30fut|S0-H17|15|forward|opposing n=25 lift=27.7",
+     "us30fut|S0-H6|15|forward|absorption n=20 lift=-27.8"
+    ],
+    "defined": 200,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 90,
+    "note": "measurable here = n >= 15 (the survey's consistency floor)",
+    "source": "narrative_survey.json results.cells"
+   },
+   "narrative_field": {
+    "clear_rule": "count of consistent pairs above its permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "narrative_survey.json results.null.consistency"
+   },
+   "open_pause_gap": {
+    "clear_rule": "conditional open-cut gap above the day-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "open_pause.json gaps"
+   },
+   "scalp_grid": {
+    "clear_rule": "net delta outside the member band",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|stop_ladder|R-SCALP-H6-REF|forward|1.5",
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|30"
+    ],
+    "defined": 18,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 18,
+    "source": "scalp_risk_grid.json candidates.*.legs"
+   },
+   "stress_split": {
+    "clear_rule": "best-minus-worst state median gap above the day-state permutation p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "stress_state.json scalp_split"
+   },
+   "tp_ladder": {
+    "clear_rule": "rung outside the member band",
+    "clearing": 0,
+    "defined": 8,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 8,
+    "source": "scalp_tp_ladder.json candidates.*.legs"
+   },
+   "underwater_field": {
+    "clear_rule": "separation / volume-gap count above its label null p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "field",
+    "measurable": 2,
+    "source": "underwater_census.json per_instrument.*.luck_budget"
+   },
+   "vol_gate": {
+    "clear_rule": "top-volatility-bucket median gap above its label-permutation p95",
+    "clearing": 4,
+    "clearing_cells": [
+     "R-BE|us30fut|forward gap=14.25 p95=5.47",
+     "R-NEXIT-EARLY|us30fut|forward gap=3.5 p95=0.5",
+     "R-NEXIT-FULL|us30fut|forward gap=4.0 p95=1.5",
+     "R-OP2|us30fut|forward gap=6.38 p95=0.29"
+    ],
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "p95",
+    "measurable": 7,
+    "source": "vol_regime.json gates"
+   },
+   "watch_handoff": {
+    "clear_rule": "scalp ladder rung above the members' best-over-rungs null",
+    "clearing": 0,
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "fields": 2,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 6,
+    "source": "per_market_watch.json ladder_handoffs"
+   },
+   "watch_median": {
+    "clear_rule": "cell median above the field's best-of selection null p95, not tail-carried",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|R-SCALP-H6|london|none n=23 median=14.76",
+     "us30fut|forward|R-SCALP-H6|overlap|none n=10 median=34.63",
+     "us30fut|forward|R-SCALP-H6-REF|london|none n=22 median=14.32",
+     "us30fut|forward|R-SCALP-H6-REF|overlap|none n=11 median=33.14"
+    ],
+    "defined": 127,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 37,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "watch_win": {
+    "clear_rule": "cell win rate above the field's best-of selection null p95, not tail-carried",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|R-SCALP-H6|london|none n=23 win=0.696",
+     "us30fut|forward|R-SCALP-H6|overlap|none n=10 win=0.7",
+     "us30fut|forward|R-SCALP-H6-REF|london|none n=22 win=0.636",
+     "us30fut|forward|R-SCALP-H6-REF|overlap|none n=11 win=0.727"
+    ],
+    "defined": 127,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 37,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "zone_v3_median": {
+    "clear_rule": "in-zone cell median above the field null p95",
+    "clearing": 2,
+    "defined": 5,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.25,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   },
+   "zone_v3_win": {
+    "clear_rule": "in-zone cell win rate above the field null p95",
+    "clearing": 4,
+    "defined": 5,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.25,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   }
+  },
+  "run_dir": "runs/dev/20261230T181820Z-7cea916"
+ },
+ "planted": {
+  "counts": {
+   "_insights_clearing": {
+    "by_null": {
+     "census signal-label selection null p95": 1,
+     "field best-of selection null p95": 4,
+     "members at the same rung": 2,
+     "members' best-over-rungs": 1,
+     "per-leg null p95 / member band": 5,
+     "session floors + concentration": 5,
+     "variant-label permutation p95": 1
+    },
+    "total": 19
+   },
+   "anatomy_cell": {
+    "clear_rule": "in-zone shift beyond the two-sided in/out permutation p95",
+    "clearing": 0,
+    "defined": 96,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "zone_anatomy.json results.cells.*.*"
+   },
+   "anatomy_selection": {
+    "clear_rule": "an anatomy finding above the leg's whole-field selection null",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "fields": 0,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "per_market_watch.json anatomy_watch"
+   },
+   "capture_field": {
+    "clear_rule": "count of quiet/loud differentiating pairs above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.luck_budget"
+   },
+   "capture_gate": {
+    "clear_rule": "regime gate PASS (member band and regime-label permutation)",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.regime_gate.gate"
+   },
+   "capture_gate_cell": {
+    "clear_rule": "per-trade delta above the maximum of the floor members",
+    "clearing": 0,
+    "defined": 120,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 50,
+    "source": "capture_study.json regime_gate.cells.*.policies.*"
+   },
+   "census_floor": {
+    "clear_rule": "signal net reach (0.5xATR within 5 bars, net of spread) above the maximum of the floor book's members, n >= 25",
+    "clearing": 10,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=30 net=23.3 floor=[10.0, 12.6]",
+     "us30fut|forward|S0-H2 n=109 net=16.5 floor=[10.0, 12.6]",
+     "us30fut|forward|S1-H2 n=76 net=15.8 floor=[10.0, 12.6]",
+     "us30fut|forward|S0-H6 n=29 net=17.2 floor=[10.0, 12.6]",
+     "us30fut|forward|S0-H7 n=162 net=13.0 floor=[10.0, 12.6]",
+     "us30fut|forward|S0-H11 n=353 net=13.6 floor=[10.0, 12.6]",
+     "us30fut|forward|S1-H11 n=416 net=13.7 floor=[10.0, 12.6]",
+     "us30fut|forward|S0-H17 n=26 net=30.8 floor=[10.0, 12.6]",
+     "us30fut|forward|S0-H18 n=103 net=14.6 floor=[10.0, 12.6]",
+     "us30fut|forward|S0-H20 n=58 net=15.5 floor=[10.0, 12.6]"
+    ],
+    "defined": 20,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "expected_same_size_random_book": 2.95,
+    "kind": "band",
+    "measurable": 15,
+    "note": "floor members per cell: [5, 20]",
+    "source": "bar_persistence.json results.matched.*"
+   },
+   "census_selection": {
+    "clear_rule": "a floor-clearing signal's net reach above the signal-label selection null p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|forward|S0-H17 n=26 net=30.8 p95=28.5"
+    ],
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 10,
+    "source": "per_market_watch.json census_watch"
+   },
+   "event_cell": {
+    "clear_rule": "|in-out hit-rate gap| >= 10pp and above the cell's permutation p95",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|R-BE|forward|close30 gap=14.0 p95=12.2 in_n=32",
+     "us30fut|R-BE|forward|held:high gap=13.6 p95=6.9 in_n=74",
+     "us30fut|R-NEXIT-SENT|forward|open15 gap=-27.9 p95=17.3 in_n=14",
+     "us30fut|R-NOTRAIL|forward|close30 gap=16.7 p95=9.0 in_n=34",
+     "us30fut|R-NOTRAIL|forward|held:high gap=29.0 p95=9.9 in_n=77"
+    ],
+    "defined": 126,
+    "expected_interval_95": [
+     0,
+     5
+    ],
+    "expected_no_effect": 1.7,
+    "kind": "p95",
+    "measurable": 34,
+    "source": "event_clock.json cells"
+   },
+   "event_field": {
+    "clear_rule": "count of cells with |gap| >= 10pp above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "9 qualifying of 34; null median 10.0, p95 14.549999999999999",
+    "source": "event_clock.json luck_budget"
+   },
+   "forensics_field": {
+    "clear_rule": "count of qualifying separators above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "{\"measurable_cells\": 1522, \"observed_qualifying\": 477, \"null_median\": 502.0, \"null_p95\": 532.75, \"percentile_vs_null\": 10.0}",
+    "source": "forensics/forensics.json luck"
+   },
+   "forensics_split": {
+    "clear_rule": "separator |split| >= 10pp beyond its null (survivor)",
+    "clearing": 128,
+    "defined": 1522,
+    "expected_interval_95": [
+     60,
+     93
+    ],
+    "expected_no_effect": 76.1,
+    "kind": "p95",
+    "measurable": 1522,
+    "source": "forensics/forensics.json separators"
+   },
+   "h6_field": {
+    "clear_rule": "count of qualifying splits above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "1 qualifying of 3; null p95 1.549999999999999",
+    "source": "h6_refinement.json luck_budget"
+   },
+   "h6_split": {
+    "clear_rule": "|split| >= 10pp and above the split's permutation p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|session:ny_only"
+    ],
+    "defined": 29,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.15,
+    "kind": "p95",
+    "measurable": 3,
+    "source": "h6_refinement.json discriminator.*.legs"
+   },
+   "journal_candidate": {
+    "clear_rule": "positive cell that clears its floor book's member range and the session floors",
+    "clearing": 5,
+    "clearing_cells": [
+     "S0-H2|R-NEXIT-EARLY|london n=32 median=1.95 floor_max=-1.8",
+     "S0-H2|R-NEXIT-FULL|london n=32 median=1.95 floor_max=-1.85",
+     "S0-H2|R-OP2|asia n=35 median=1.49 floor_max=-5.7",
+     "S0-H3|R-NEXIT-EARLY|london n=44 median=0.15 floor_max=-1.8",
+     "S0-H3|R-NEXIT-FULL|london n=44 median=0.15 floor_max=-1.85"
+    ],
+    "defined": 51,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 51,
+    "note": "positive cells: 11",
+    "source": "journal_survey.json question_candidates"
+   },
+   "journal_field": {
+    "clear_rule": "max positive cells in one variant above the variant-label permutation p95",
+    "clearing": 1,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "observed max 5; null p95 3.549999999999999",
+    "source": "journal_survey.json concentration"
+   },
+   "narrative_cell": {
+    "clear_rule": "cell flagged survey_notable (extremity) or consistency_notable",
+    "clearing": 0,
+    "defined": 195,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 74,
+    "note": "measurable here = n >= 15 (the survey's consistency floor)",
+    "source": "narrative_survey.json results.cells"
+   },
+   "narrative_field": {
+    "clear_rule": "count of consistent pairs above its permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "narrative_survey.json results.null.consistency"
+   },
+   "open_pause_gap": {
+    "clear_rule": "conditional open-cut gap above the day-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "open_pause.json gaps"
+   },
+   "scalp_grid": {
+    "clear_rule": "net delta outside the member band",
+    "clearing": 0,
+    "defined": 18,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 18,
+    "source": "scalp_risk_grid.json candidates.*.legs"
+   },
+   "stress_split": {
+    "clear_rule": "best-minus-worst state median gap above the day-state permutation p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "stress_state.json scalp_split"
+   },
+   "tp_ladder": {
+    "clear_rule": "rung outside the member band",
+    "clearing": 0,
+    "defined": 8,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 8,
+    "source": "scalp_tp_ladder.json candidates.*.legs"
+   },
+   "underwater_field": {
+    "clear_rule": "separation / volume-gap count above its label null p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "field",
+    "measurable": 2,
+    "source": "underwater_census.json per_instrument.*.luck_budget"
+   },
+   "vol_gate": {
+    "clear_rule": "top-volatility-bucket median gap above its label-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "p95",
+    "measurable": 7,
+    "source": "vol_regime.json gates"
+   },
+   "watch_handoff": {
+    "clear_rule": "scalp ladder rung above the members' best-over-rungs null",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|R-SCALP-H6|win_rate@0.25",
+     "us30fut|R-SCALP-H6|median@1.5",
+     "us30fut|R-SCALP-H6-REF|median@1.5"
+    ],
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "fields": 2,
+    "fields_clearing": 2,
+    "kind": "selection",
+    "measurable": 6,
+    "source": "per_market_watch.json ladder_handoffs"
+   },
+   "watch_median": {
+    "clear_rule": "cell median above the field's best-of selection null p95, not tail-carried",
+    "clearing": 2,
+    "clearing_cells": [
+     "us30fut|forward|R-NOTRAIL|ny_only|none n=24 median=37.0",
+     "us30fut|forward|R-SCALP-H6|ny_only|none n=10 median=21.48"
+    ],
+    "defined": 102,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 32,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "watch_win": {
+    "clear_rule": "cell win rate above the field's best-of selection null p95, not tail-carried",
+    "clearing": 2,
+    "clearing_cells": [
+     "us30fut|forward|R-NOTRAIL|ny_only|none n=24 win=0.625",
+     "us30fut|forward|R-SCALP-H6|ny_only|none n=10 win=0.9"
+    ],
+    "defined": 102,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 32,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "zone_v3_median": {
+    "clear_rule": "in-zone cell median above the field null p95",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   },
+   "zone_v3_win": {
+    "clear_rule": "in-zone cell win rate above the field null p95",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   }
+  },
+  "run_dir": "runs/dev/20261230T170410Z-30c2b17"
+ },
+ "planted_x1": {
+  "counts": {
+   "_insights_clearing": {
+    "by_null": {
+     "census signal-label selection null p95": 1,
+     "label permutation p95": 1,
+     "members at the same rung": 2,
+     "members' best-over-rungs": 3,
+     "per-leg null p95 / member band": 16,
+     "session floors + concentration": 5,
+     "survey extremity / consistency null": 1
+    },
+    "total": 29
+   },
+   "anatomy_cell": {
+    "clear_rule": "in-zone shift beyond the two-sided in/out permutation p95",
+    "clearing": 0,
+    "defined": 96,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "zone_anatomy.json results.cells.*.*"
+   },
+   "anatomy_selection": {
+    "clear_rule": "an anatomy finding above the leg's whole-field selection null",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "fields": 0,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "per_market_watch.json anatomy_watch"
+   },
+   "capture_field": {
+    "clear_rule": "count of quiet/loud differentiating pairs above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.luck_budget"
+   },
+   "capture_gate": {
+    "clear_rule": "regime gate PASS (member band and regime-label permutation)",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.regime_gate.gate"
+   },
+   "capture_gate_cell": {
+    "clear_rule": "per-trade delta above the maximum of the floor members",
+    "clearing": 0,
+    "defined": 120,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 50,
+    "source": "capture_study.json regime_gate.cells.*.policies.*"
+   },
+   "census_floor": {
+    "clear_rule": "signal net reach (0.5xATR within 5 bars, net of spread) above the maximum of the floor book's members, n >= 25",
+    "clearing": 8,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=32 net=75.0 floor=[9.7, 13.4]",
+     "us30fut|forward|S0-H2 n=109 net=18.3 floor=[9.7, 13.4]",
+     "us30fut|forward|S1-H2 n=76 net=19.7 floor=[9.7, 13.4]",
+     "us30fut|forward|S0-H6 n=29 net=20.7 floor=[9.7, 13.4]",
+     "us30fut|forward|S0-H11 n=313 net=14.1 floor=[9.7, 13.4]",
+     "us30fut|forward|S1-H11 n=475 net=15.8 floor=[9.7, 13.4]",
+     "us30fut|forward|S0-H18 n=99 net=15.2 floor=[9.7, 13.4]",
+     "us30fut|forward|S0-H20 n=64 net=15.6 floor=[9.7, 13.4]"
+    ],
+    "defined": 20,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "expected_same_size_random_book": 1.73,
+    "kind": "band",
+    "measurable": 14,
+    "note": "floor members per cell: [5, 20]",
+    "source": "bar_persistence.json results.matched.*"
+   },
+   "census_selection": {
+    "clear_rule": "a floor-clearing signal's net reach above the signal-label selection null p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=32 net=75.0 p95=31.2"
+    ],
+    "defined": 12,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 8,
+    "source": "per_market_watch.json census_watch"
+   },
+   "event_cell": {
+    "clear_rule": "|in-out hit-rate gap| >= 10pp and above the cell's permutation p95",
+    "clearing": 14,
+    "clearing_cells": [
+     "us30fut|R-ARM15|forward|close15 gap=23.6 p95=20.2 in_n=13",
+     "us30fut|R-BE|forward|close15 gap=45.5 p95=16.4 in_n=10",
+     "us30fut|R-BE|forward|close30 gap=22.1 p95=13.3 in_n=35",
+     "us30fut|R-BE|forward|held:high gap=23.6 p95=6.2 in_n=72",
+     "us30fut|R-NEXIT-EARLY|forward|news30:cross gap=-25.9 p95=16.9 in_n=12",
+     "us30fut|R-NEXIT-FULL|forward|close15 gap=19.2 p95=16.2 in_n=19",
+     "us30fut|R-NEXIT-FULL|forward|close30 gap=10.9 p95=10.1 in_n=53",
+     "us30fut|R-NEXIT-SENT|forward|close15 gap=24.4 p95=19.9 in_n=13",
+     "us30fut|R-NOTRAIL|forward|close15 gap=38.6 p95=28.2 in_n=10",
+     "us30fut|R-NOTRAIL|forward|held:high gap=32.4 p95=9.2 in_n=75",
+     "us30fut|R-OP2|forward|close15 gap=22.1 p95=20.5 in_n=18",
+     "us30fut|R-OP2|forward|close30 gap=13.6 p95=11.1 in_n=49",
+     "us30fut|R-OP2|forward|held:high gap=33.2 p95=21.4 in_n=12",
+     "us30fut|R-OP2|forward|news30:cross gap=-20.8 p95=17.3 in_n=15"
+    ],
+    "defined": 117,
+    "expected_interval_95": [
+     0,
+     5
+    ],
+    "expected_no_effect": 2.05,
+    "kind": "p95",
+    "measurable": 41,
+    "source": "event_clock.json cells"
+   },
+   "event_field": {
+    "clear_rule": "count of cells with |gap| >= 10pp above the 95th percentile of its null",
+    "clearing": 1,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "22 qualifying of 41; null median 13.5, p95 15.649999999999997",
+    "source": "event_clock.json luck_budget"
+   },
+   "forensics_field": {
+    "clear_rule": "count of qualifying separators above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "{\"measurable_cells\": 1483, \"observed_qualifying\": 460, \"null_median\": 483.0, \"null_p95\": 511.55, \"percentile_vs_null\": 0.0}",
+    "source": "forensics/forensics.json luck"
+   },
+   "forensics_split": {
+    "clear_rule": "separator |split| >= 10pp beyond its null (survivor)",
+    "clearing": 85,
+    "defined": 1483,
+    "expected_interval_95": [
+     58,
+     91
+    ],
+    "expected_no_effect": 74.15,
+    "kind": "p95",
+    "measurable": 1483,
+    "source": "forensics/forensics.json separators"
+   },
+   "h6_field": {
+    "clear_rule": "count of qualifying splits above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "0 qualifying of 2; null p95 2.0",
+    "source": "h6_refinement.json luck_budget"
+   },
+   "h6_split": {
+    "clear_rule": "|split| >= 10pp and above the split's permutation p95",
+    "clearing": 0,
+    "defined": 29,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "h6_refinement.json discriminator.*.legs"
+   },
+   "journal_candidate": {
+    "clear_rule": "positive cell that clears its floor book's member range and the session floors",
+    "clearing": 5,
+    "clearing_cells": [
+     "S0-H2|R-NEXIT-EARLY|london n=31 median=3.5 floor_max=-2.4",
+     "S0-H2|R-NEXIT-FULL|london n=31 median=3.5 floor_max=-1.9",
+     "S0-H2|R-OP2|asia n=35 median=0.74 floor_max=-5.91",
+     "S1-H11|R-NEXIT-EARLY|dead n=32 median=0.75 floor_max=-1.4",
+     "S1-H11|R-NEXIT-FULL|dead n=32 median=0.75 floor_max=-1.4"
+    ],
+    "defined": 52,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 52,
+    "note": "positive cells: 7",
+    "source": "journal_survey.json question_candidates"
+   },
+   "journal_field": {
+    "clear_rule": "max positive cells in one variant above the variant-label permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "observed max 3; null p95 6.0",
+    "source": "journal_survey.json concentration"
+   },
+   "narrative_cell": {
+    "clear_rule": "cell flagged survey_notable (extremity) or consistency_notable",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|S1-H11|15|forward|none n=33 lift=21.3"
+    ],
+    "defined": 192,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 71,
+    "note": "measurable here = n >= 15 (the survey's consistency floor)",
+    "source": "narrative_survey.json results.cells"
+   },
+   "narrative_field": {
+    "clear_rule": "count of consistent pairs above its permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "narrative_survey.json results.null.consistency"
+   },
+   "open_pause_gap": {
+    "clear_rule": "conditional open-cut gap above the day-permutation p95",
+    "clearing": 0,
+    "defined": 13,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.15,
+    "kind": "p95",
+    "measurable": 3,
+    "source": "open_pause.json gaps"
+   },
+   "scalp_grid": {
+    "clear_rule": "net delta outside the member band",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1"
+    ],
+    "defined": 18,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 18,
+    "source": "scalp_risk_grid.json candidates.*.legs"
+   },
+   "stress_split": {
+    "clear_rule": "best-minus-worst state median gap above the day-state permutation p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "stress_state.json scalp_split"
+   },
+   "tp_ladder": {
+    "clear_rule": "rung outside the member band",
+    "clearing": 0,
+    "defined": 8,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 8,
+    "source": "scalp_tp_ladder.json candidates.*.legs"
+   },
+   "underwater_field": {
+    "clear_rule": "separation / volume-gap count above its label null p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "field",
+    "measurable": 2,
+    "source": "underwater_census.json per_instrument.*.luck_budget"
+   },
+   "vol_gate": {
+    "clear_rule": "top-volatility-bucket median gap above its label-permutation p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "R-NOTRAIL|us30fut|forward gap=79.2 p95=53.32"
+    ],
+    "defined": 13,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "p95",
+    "measurable": 7,
+    "source": "vol_regime.json gates"
+   },
+   "watch_handoff": {
+    "clear_rule": "scalp ladder rung above the members' best-over-rungs null",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|R-SCALP-H6|win_rate@0.25",
+     "us30fut|R-SCALP-H6|median@1.5",
+     "us30fut|R-SCALP-H6|weeks_pos@1.5",
+     "us30fut|R-SCALP-H6-REF|median@1.5",
+     "us30fut|R-SCALP-H6-REF|weeks_pos@1.5"
+    ],
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "fields": 2,
+    "fields_clearing": 2,
+    "kind": "selection",
+    "measurable": 6,
+    "source": "per_market_watch.json ladder_handoffs"
+   },
+   "watch_median": {
+    "clear_rule": "cell median above the field's best-of selection null p95, not tail-carried",
+    "clearing": 0,
+    "defined": 103,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 31,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "watch_win": {
+    "clear_rule": "cell win rate above the field's best-of selection null p95, not tail-carried",
+    "clearing": 0,
+    "defined": 103,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 31,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "zone_v3_median": {
+    "clear_rule": "in-zone cell median above the field null p95",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   },
+   "zone_v3_win": {
+    "clear_rule": "in-zone cell win rate above the field null p95",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   }
+  },
+  "run_dir": "runs/dev/20261230T175121Z-3f8a313"
+ },
+ "real_reference": {
+  "counts": {
+   "_insights_clearing": {
+    "by_null": {
+     "census signal-label selection null p95": 3,
+     "field best-of selection null p95": 8,
+     "label permutation p95": 1,
+     "per-leg null p95 / member band": 20,
+     "session floors + concentration": 1,
+     "survey extremity / consistency null": 4
+    },
+    "total": 37
+   },
+   "anatomy_cell": {
+    "clear_rule": "in-zone shift beyond the two-sided in/out permutation p95",
+    "clearing": 7,
+    "clearing_cells": [
+     "us30fut|4h|S|forward|rel_volume_median shift=-0.113",
+     "us30fut|4h|S|forward|loud_rate shift=-10.439",
+     "us30fut|4h|S|forward|spread_pctile_median shift=-12.5",
+     "us30fut|4h|S|forward|narrow_loud_share shift=-5.503",
+     "us30fut|4h|S|forward|test_rate shift=1.06",
+     "us30fut|4h|S|forward|svol15_median shift=316.189",
+     "us30fut|4h|S|forward|svol_sess_median shift=3966.962"
+    ],
+    "defined": 96,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.55,
+    "kind": "p95",
+    "measurable": 11,
+    "source": "zone_anatomy.json results.cells.*.*"
+   },
+   "anatomy_selection": {
+    "clear_rule": "an anatomy finding above the leg's whole-field selection null",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|4h|S|forward|loud_rate",
+     "us30fut|4h|S|forward|spread_pctile_median",
+     "us30fut|4h|S|forward|test_rate",
+     "us30fut|4h|S|forward|svol15_median",
+     "us30fut|4h|S|forward|svol_sess_median"
+    ],
+    "defined": 7,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 7,
+    "source": "per_market_watch.json anatomy_watch"
+   },
+   "capture_field": {
+    "clear_rule": "count of quiet/loud differentiating pairs above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.luck_budget"
+   },
+   "capture_gate": {
+    "clear_rule": "regime gate PASS (member band and regime-label permutation)",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.regime_gate.gate"
+   },
+   "capture_gate_cell": {
+    "clear_rule": "per-trade delta above the maximum of the floor members",
+    "clearing": 8,
+    "defined": 120,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 80,
+    "source": "capture_study.json regime_gate.cells.*.policies.*"
+   },
+   "census_floor": {
+    "clear_rule": "signal net reach (0.5xATR within 5 bars, net of spread) above the maximum of the floor book's members, n >= 25",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=140 net=30.7 floor=[10.5, 18.6]",
+     "us30fut|forward|S0-H6 n=89 net=27.0 floor=[10.5, 18.6]",
+     "us30fut|forward|S1-H11 n=525 net=19.6 floor=[10.5, 18.6]",
+     "us30fut|forward|S0-H20 n=83 net=30.1 floor=[10.5, 18.6]"
+    ],
+    "defined": 19,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "expected_same_size_random_book": 0.61,
+    "kind": "band",
+    "measurable": 14,
+    "note": "floor members per cell: [5, 20]",
+    "source": "bar_persistence.json results.matched.*"
+   },
+   "census_selection": {
+    "clear_rule": "a floor-clearing signal's net reach above the signal-label selection null p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=140 net=30.7 p95=26.9",
+     "us30fut|forward|S0-H20 n=83 net=30.1 p95=26.9",
+     "us30fut|forward|S0-H6 n=89 net=27.0 p95=26.9"
+    ],
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 4,
+    "source": "per_market_watch.json census_watch"
+   },
+   "event_cell": {
+    "clear_rule": "|in-out hit-rate gap| >= 10pp and above the cell's permutation p95",
+    "clearing": 13,
+    "clearing_cells": [
+     "us30fut|R-ARM15|forward|held:high gap=16.4 p95=9.6 in_n=65",
+     "us30fut|R-BE|forward|held:high gap=13.4 p95=11.2 in_n=70",
+     "us30fut|R-BE|forward|open15 gap=-18.1 p95=7.9 in_n=16",
+     "us30fut|R-BE|forward|open30 gap=-18.3 p95=16.0 in_n=21",
+     "us30fut|R-NEXIT-EARLY|forward|held:high gap=21.8 p95=16.9 in_n=21",
+     "us30fut|R-NEXIT-FULL|forward|held:high gap=19.3 p95=16.6 in_n=14",
+     "us30fut|R-NEXIT-SENT|forward|close15 gap=16.5 p95=15.6 in_n=19",
+     "us30fut|R-NEXIT-SENT|forward|open30 gap=-14.6 p95=13.3 in_n=47",
+     "us30fut|R-NOTRAIL|forward|close30 gap=19.5 p95=16.2 in_n=27",
+     "us30fut|R-NOTRAIL|forward|held:high gap=23.1 p95=9.4 in_n=82",
+     "us30fut|R-OP2|forward|held:high gap=27.3 p95=16.9 in_n=18",
+     "us30fut|R-OP2|forward|open30 gap=-13.5 p95=8.3 in_n=76",
+     "us30fut|R-SCALP-H6|forward|open30 gap=-22.3 p95=19.5 in_n=12"
+    ],
+    "defined": 126,
+    "expected_interval_95": [
+     0,
+     6
+    ],
+    "expected_no_effect": 2.8,
+    "kind": "p95",
+    "measurable": 56,
+    "source": "event_clock.json cells"
+   },
+   "event_field": {
+    "clear_rule": "count of cells with |gap| >= 10pp above the 95th percentile of its null",
+    "clearing": 1,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "21 qualifying of 56; null median 18.0, p95 19.549999999999997",
+    "source": "event_clock.json luck_budget"
+   },
+   "forensics_field": {
+    "clear_rule": "count of qualifying separators above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "{\"measurable_cells\": 2040, \"observed_qualifying\": 696, \"null_median\": 658.5, \"null_p95\": 696.55, \"percentile_vs_null\": 90.0}",
+    "source": "forensics/forensics.json luck"
+   },
+   "forensics_split": {
+    "clear_rule": "separator |split| >= 10pp beyond its null (survivor)",
+    "clearing": 174,
+    "defined": 2040,
+    "expected_interval_95": [
+     83,
+     122
+    ],
+    "expected_no_effect": 102.0,
+    "kind": "p95",
+    "measurable": 2040,
+    "source": "forensics/forensics.json separators"
+   },
+   "h6_field": {
+    "clear_rule": "count of qualifying splits above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "6 qualifying of 17; null p95 9.549999999999999",
+    "source": "h6_refinement.json luck_budget"
+   },
+   "h6_split": {
+    "clear_rule": "|split| >= 10pp and above the split's permutation p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|cofire:S0-H1"
+    ],
+    "defined": 36,
+    "expected_interval_95": [
+     0,
+     3
+    ],
+    "expected_no_effect": 0.85,
+    "kind": "p95",
+    "measurable": 17,
+    "source": "h6_refinement.json discriminator.*.legs"
+   },
+   "journal_candidate": {
+    "clear_rule": "positive cell that clears its floor book's member range and the session floors",
+    "clearing": 1,
+    "clearing_cells": [
+     "S1-H11|R-NEXIT-SENT|london n=26 median=14.7 floor_max=8.9"
+    ],
+    "defined": 79,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 79,
+    "note": "positive cells: 4",
+    "source": "journal_survey.json question_candidates"
+   },
+   "journal_field": {
+    "clear_rule": "max positive cells in one variant above the variant-label permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "observed max 2; null p95 4.0",
+    "source": "journal_survey.json concentration"
+   },
+   "narrative_cell": {
+    "clear_rule": "cell flagged survey_notable (extremity) or consistency_notable",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|S0-H10|5|forward|effortless-same n=39 lift=27.0",
+     "us30fut|S0-H17|5|forward|opposing n=25 lift=27.2",
+     "us30fut|S0-H17|15|forward|opposing n=25 lift=27.7",
+     "us30fut|S0-H6|15|forward|absorption n=20 lift=-27.8"
+    ],
+    "defined": 200,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 90,
+    "note": "measurable here = n >= 15 (the survey's consistency floor)",
+    "source": "narrative_survey.json results.cells"
+   },
+   "narrative_field": {
+    "clear_rule": "count of consistent pairs above its permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "narrative_survey.json results.null.consistency"
+   },
+   "open_pause_gap": {
+    "clear_rule": "conditional open-cut gap above the day-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "open_pause.json gaps"
+   },
+   "scalp_grid": {
+    "clear_rule": "net delta outside the member band",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|stop_ladder|R-SCALP-H6-REF|forward|1.5",
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|30"
+    ],
+    "defined": 18,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 18,
+    "source": "scalp_risk_grid.json candidates.*.legs"
+   },
+   "stress_split": {
+    "clear_rule": "best-minus-worst state median gap above the day-state permutation p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "stress_state.json scalp_split"
+   },
+   "tp_ladder": {
+    "clear_rule": "rung outside the member band",
+    "clearing": 0,
+    "defined": 8,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 8,
+    "source": "scalp_tp_ladder.json candidates.*.legs"
+   },
+   "underwater_field": {
+    "clear_rule": "separation / volume-gap count above its label null p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "field",
+    "measurable": 2,
+    "source": "underwater_census.json per_instrument.*.luck_budget"
+   },
+   "vol_gate": {
+    "clear_rule": "top-volatility-bucket median gap above its label-permutation p95",
+    "clearing": 4,
+    "clearing_cells": [
+     "R-BE|us30fut|forward gap=14.25 p95=5.47",
+     "R-NEXIT-EARLY|us30fut|forward gap=3.5 p95=0.5",
+     "R-NEXIT-FULL|us30fut|forward gap=4.0 p95=1.5",
+     "R-OP2|us30fut|forward gap=6.38 p95=0.29"
+    ],
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "p95",
+    "measurable": 7,
+    "source": "vol_regime.json gates"
+   },
+   "watch_handoff": {
+    "clear_rule": "scalp ladder rung above the members' best-over-rungs null",
+    "clearing": 0,
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "fields": 2,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 6,
+    "source": "per_market_watch.json ladder_handoffs"
+   },
+   "watch_median": {
+    "clear_rule": "cell median above the field's best-of selection null p95, not tail-carried",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|R-SCALP-H6|london|none n=23 median=14.76",
+     "us30fut|forward|R-SCALP-H6|overlap|none n=10 median=34.63",
+     "us30fut|forward|R-SCALP-H6-REF|london|none n=22 median=14.32",
+     "us30fut|forward|R-SCALP-H6-REF|overlap|none n=11 median=33.14"
+    ],
+    "defined": 127,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 37,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "watch_win": {
+    "clear_rule": "cell win rate above the field's best-of selection null p95, not tail-carried",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|R-SCALP-H6|london|none n=23 win=0.696",
+     "us30fut|forward|R-SCALP-H6|overlap|none n=10 win=0.7",
+     "us30fut|forward|R-SCALP-H6-REF|london|none n=22 win=0.636",
+     "us30fut|forward|R-SCALP-H6-REF|overlap|none n=11 win=0.727"
+    ],
+    "defined": 127,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 37,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "zone_v3_median": {
+    "clear_rule": "in-zone cell median above the field null p95",
+    "clearing": 2,
+    "defined": 5,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.25,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   },
+   "zone_v3_win": {
+    "clear_rule": "in-zone cell win rate above the field null p95",
+    "clearing": 4,
+    "defined": 5,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.25,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   }
+  },
+  "run_dir": "runs/dev/20261230T110537Z-2ef14d2"
+ },
+ "reversed": {
+  "counts": {
+   "_insights_clearing": {
+    "by_null": {
+     "census signal-label selection null p95": 3,
+     "day-state permutation p95": 1,
+     "field best-of selection null p95": 11,
+     "members' best-over-rungs": 1,
+     "per-leg null p95 / member band": 14,
+     "session floors + concentration": 5,
+     "survey extremity / consistency null": 2,
+     "variant-label permutation p95": 1
+    },
+    "total": 38
+   },
+   "anatomy_cell": {
+    "clear_rule": "in-zone shift beyond the two-sided in/out permutation p95",
+    "clearing": 14,
+    "clearing_cells": [
+     "us30fut|4h|D|forward|rel_volume_median shift=-0.061",
+     "us30fut|4h|D|forward|loud_rate shift=-2.303",
+     "us30fut|4h|D|forward|nd_rate shift=1.484",
+     "us30fut|4h|D|forward|ns_rate shift=1.266",
+     "us30fut|4h|D|forward|svol15_median shift=-46.824",
+     "us30fut|4h|D|forward|svol_sess_median shift=-1404.457",
+     "us30fut|4h|S|forward|rel_volume_median shift=0.286",
+     "us30fut|4h|S|forward|loud_rate shift=20.261",
+     "us30fut|4h|S|forward|spread_pctile_median shift=35.569",
+     "us30fut|4h|S|forward|narrow_loud_share shift=8.12",
+     "us30fut|4h|S|forward|nd_rate shift=-2.003",
+     "us30fut|4h|S|forward|ns_rate shift=-2.414",
+     "us30fut|4h|S|forward|svol15_median shift=701.694",
+     "us30fut|4h|S|forward|svol_sess_median shift=21072.798"
+    ],
+    "defined": 96,
+    "expected_interval_95": [
+     0,
+     3
+    ],
+    "expected_no_effect": 1.1,
+    "kind": "p95",
+    "measurable": 22,
+    "source": "zone_anatomy.json results.cells.*.*"
+   },
+   "anatomy_selection": {
+    "clear_rule": "an anatomy finding above the leg's whole-field selection null",
+    "clearing": 13,
+    "clearing_cells": [
+     "us30fut|4h|D|forward|rel_volume_median",
+     "us30fut|4h|D|forward|loud_rate",
+     "us30fut|4h|D|forward|nd_rate",
+     "us30fut|4h|D|forward|svol15_median",
+     "us30fut|4h|D|forward|svol_sess_median",
+     "us30fut|4h|S|forward|rel_volume_median",
+     "us30fut|4h|S|forward|loud_rate",
+     "us30fut|4h|S|forward|spread_pctile_median",
+     "us30fut|4h|S|forward|narrow_loud_share",
+     "us30fut|4h|S|forward|nd_rate",
+     "us30fut|4h|S|forward|ns_rate",
+     "us30fut|4h|S|forward|svol15_median",
+     "us30fut|4h|S|forward|svol_sess_median"
+    ],
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 14,
+    "source": "per_market_watch.json anatomy_watch"
+   },
+   "capture_field": {
+    "clear_rule": "count of quiet/loud differentiating pairs above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.luck_budget"
+   },
+   "capture_gate": {
+    "clear_rule": "regime gate PASS (member band and regime-label permutation)",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.regime_gate.gate"
+   },
+   "capture_gate_cell": {
+    "clear_rule": "per-trade delta above the maximum of the floor members",
+    "clearing": 0,
+    "defined": 110,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 70,
+    "source": "capture_study.json regime_gate.cells.*.policies.*"
+   },
+   "census_floor": {
+    "clear_rule": "signal net reach (0.5xATR within 5 bars, net of spread) above the maximum of the floor book's members, n >= 25",
+    "clearing": 9,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=30 net=36.7 floor=[11.7, 15.0]",
+     "us30fut|forward|S0-H2 n=194 net=20.1 floor=[11.7, 15.0]",
+     "us30fut|forward|S1-H2 n=137 net=18.2 floor=[11.7, 15.0]",
+     "us30fut|forward|S0-H6 n=123 net=30.9 floor=[11.7, 15.0]",
+     "us30fut|forward|S0-H7 n=142 net=17.6 floor=[11.7, 15.0]",
+     "us30fut|forward|S0-H11 n=258 net=15.9 floor=[11.7, 15.0]",
+     "us30fut|forward|S1-H11 n=366 net=18.6 floor=[11.7, 15.0]",
+     "us30fut|forward|S0-H19 n=99 net=20.2 floor=[11.7, 15.0]",
+     "us30fut|forward|S0-H20 n=62 net=40.3 floor=[11.7, 15.0]"
+    ],
+    "defined": 19,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "expected_same_size_random_book": 4.45,
+    "kind": "band",
+    "measurable": 14,
+    "note": "floor members per cell: [5, 20]",
+    "source": "bar_persistence.json results.matched.*"
+   },
+   "census_selection": {
+    "clear_rule": "a floor-clearing signal's net reach above the signal-label selection null p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=30 net=36.7 p95=30.0",
+     "us30fut|forward|S0-H20 n=62 net=40.3 p95=30.0",
+     "us30fut|forward|S0-H6 n=123 net=30.9 p95=30.0"
+    ],
+    "defined": 10,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 9,
+    "source": "per_market_watch.json census_watch"
+   },
+   "event_cell": {
+    "clear_rule": "|in-out hit-rate gap| >= 10pp and above the cell's permutation p95",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|R-ARM15|forward|close30 gap=-21.0 p95=18.0 in_n=29",
+     "us30fut|R-ARM15|forward|held:high gap=26.4 p95=7.7 in_n=52",
+     "us30fut|R-BE|forward|close30 gap=-12.6 p95=11.3 in_n=29",
+     "us30fut|R-BE|forward|held:high gap=40.2 p95=11.0 in_n=67",
+     "us30fut|R-NOTRAIL|forward|held:high gap=42.6 p95=8.3 in_n=73"
+    ],
+    "defined": 126,
+    "expected_interval_95": [
+     0,
+     5
+    ],
+    "expected_no_effect": 1.75,
+    "kind": "p95",
+    "measurable": 35,
+    "source": "event_clock.json cells"
+   },
+   "event_field": {
+    "clear_rule": "count of cells with |gap| >= 10pp above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "13 qualifying of 35; null median 11.0, p95 16.0",
+    "source": "event_clock.json luck_budget"
+   },
+   "forensics_field": {
+    "clear_rule": "count of qualifying separators above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "{\"measurable_cells\": 1412, \"observed_qualifying\": 450, \"null_median\": 473.0, \"null_p95\": 493.2, \"percentile_vs_null\": 40.0}",
+    "source": "forensics/forensics.json luck"
+   },
+   "forensics_split": {
+    "clear_rule": "separator |split| >= 10pp beyond its null (survivor)",
+    "clearing": 124,
+    "defined": 1412,
+    "expected_interval_95": [
+     55,
+     87
+    ],
+    "expected_no_effect": 70.6,
+    "kind": "p95",
+    "measurable": 1412,
+    "source": "forensics/forensics.json separators"
+   },
+   "h6_field": {
+    "clear_rule": "count of qualifying splits above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "10 qualifying of 18; null p95 10.549999999999999",
+    "source": "h6_refinement.json luck_budget"
+   },
+   "h6_split": {
+    "clear_rule": "|split| >= 10pp and above the split's permutation p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|cofire:S0-H2",
+     "us30fut|cofire:S0-H8",
+     "us30fut|cofire:any"
+    ],
+    "defined": 35,
+    "expected_interval_95": [
+     0,
+     3
+    ],
+    "expected_no_effect": 0.9,
+    "kind": "p95",
+    "measurable": 18,
+    "source": "h6_refinement.json discriminator.*.legs"
+   },
+   "journal_candidate": {
+    "clear_rule": "positive cell that clears its floor book's member range and the session floors",
+    "clearing": 5,
+    "clearing_cells": [
+     "S0-H11|R-NEXIT-SENT|asia n=30 median=23.34 floor_max=20.11",
+     "S0-H2|R-NEXIT-SENT|london n=37 median=12.9 floor_max=2.0",
+     "S0-H6|R-SCALP-H6|asia n=38 median=25.19 floor_max=23.17",
+     "S1-H11|R-ARM15|asia n=25 median=9.35 floor_max=4.62",
+     "S1-H2|R-NEXIT-SENT|london n=31 median=2.4 floor_max=2.0"
+    ],
+    "defined": 59,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 59,
+    "note": "positive cells: 8",
+    "source": "journal_survey.json question_candidates"
+   },
+   "journal_field": {
+    "clear_rule": "max positive cells in one variant above the variant-label permutation p95",
+    "clearing": 1,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "observed max 4; null p95 2.549999999999999",
+    "source": "journal_survey.json concentration"
+   },
+   "narrative_cell": {
+    "clear_rule": "cell flagged survey_notable (extremity) or consistency_notable",
+    "clearing": 2,
+    "clearing_cells": [
+     "us30fut|S0-H20|5|forward|effortless-same n=20 lift=-29.7",
+     "us30fut|S0-H20|15|forward|effortless-same n=24 lift=-31.7"
+    ],
+    "defined": 197,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 79,
+    "note": "measurable here = n >= 15 (the survey's consistency floor)",
+    "source": "narrative_survey.json results.cells"
+   },
+   "narrative_field": {
+    "clear_rule": "count of consistent pairs above its permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "narrative_survey.json results.null.consistency"
+   },
+   "open_pause_gap": {
+    "clear_rule": "conditional open-cut gap above the day-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "open_pause.json gaps"
+   },
+   "scalp_grid": {
+    "clear_rule": "net delta outside the member band",
+    "clearing": 8,
+    "clearing_cells": [
+     "us30fut|stop_ladder|R-SCALP-H6-REF|forward|1.5",
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1.5",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|120",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|15",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|180",
+     "us30fut|cooldown|R-SCALP-H6|forward|120",
+     "us30fut|cooldown|R-SCALP-H6|forward|15",
+     "us30fut|cooldown|R-SCALP-H6|forward|60"
+    ],
+    "defined": 18,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 18,
+    "source": "scalp_risk_grid.json candidates.*.legs"
+   },
+   "stress_split": {
+    "clear_rule": "best-minus-worst state median gap above the day-state permutation p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|R-SCALP-H6-REF|forward"
+    ],
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "stress_state.json scalp_split"
+   },
+   "tp_ladder": {
+    "clear_rule": "rung outside the member band",
+    "clearing": 0,
+    "defined": 8,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 8,
+    "source": "scalp_tp_ladder.json candidates.*.legs"
+   },
+   "underwater_field": {
+    "clear_rule": "separation / volume-gap count above its label null p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "field",
+    "measurable": 2,
+    "source": "underwater_census.json per_instrument.*.luck_budget"
+   },
+   "vol_gate": {
+    "clear_rule": "top-volatility-bucket median gap above its label-permutation p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "R-OP2|us30fut|forward gap=8.45 p95=1.04"
+    ],
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "p95",
+    "measurable": 7,
+    "source": "vol_regime.json gates"
+   },
+   "watch_handoff": {
+    "clear_rule": "scalp ladder rung above the members' best-over-rungs null",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|R-SCALP-H6-REF|win_rate@0.25"
+    ],
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "fields": 2,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 6,
+    "source": "per_market_watch.json ladder_handoffs"
+   },
+   "watch_median": {
+    "clear_rule": "cell median above the field's best-of selection null p95, not tail-carried",
+    "clearing": 6,
+    "clearing_cells": [
+     "us30fut|forward|R-NEXIT-FULL|dead|none n=190 median=-1.1",
+     "us30fut|forward|R-NEXIT-SENT|asia|none n=242 median=9.39",
+     "us30fut|forward|R-SCALP-H6|asia|none n=38 median=25.19",
+     "us30fut|forward|R-SCALP-H6|dead|none n=19 median=8.3",
+     "us30fut|forward|R-SCALP-H6-REF|asia|none n=41 median=22.99",
+     "us30fut|forward|R-SCALP-H6-REF|dead|none n=19 median=7.47"
+    ],
+    "defined": 98,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 29,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "watch_win": {
+    "clear_rule": "cell win rate above the field's best-of selection null p95, not tail-carried",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|forward|R-NEXIT-SENT|asia|none n=242 win=0.537",
+     "us30fut|forward|R-SCALP-H6|asia|none n=38 win=0.789",
+     "us30fut|forward|R-SCALP-H6|dead|none n=19 win=0.895",
+     "us30fut|forward|R-SCALP-H6-REF|asia|none n=41 win=0.732",
+     "us30fut|forward|R-SCALP-H6-REF|dead|none n=19 win=0.947"
+    ],
+    "defined": 98,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 29,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "zone_v3_median": {
+    "clear_rule": "in-zone cell median above the field null p95",
+    "clearing": 0,
+    "defined": 7,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "selection",
+    "measurable": 7,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   },
+   "zone_v3_win": {
+    "clear_rule": "in-zone cell win rate above the field null p95",
+    "clearing": 0,
+    "defined": 7,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "selection",
+    "measurable": 7,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   }
+  },
+  "run_dir": "runs/dev/20261230T181417Z-e9cb1cc"
+ },
+ "signflip": {
+  "counts": {
+   "_insights_clearing": {
+    "by_null": {
+     "census signal-label selection null p95": 3,
+     "field best-of selection null p95": 8,
+     "label permutation p95": 1,
+     "per-leg null p95 / member band": 26,
+     "survey extremity / consistency null": 1
+    },
+    "total": 39
+   },
+   "anatomy_cell": {
+    "clear_rule": "in-zone shift beyond the two-sided in/out permutation p95",
+    "clearing": 7,
+    "clearing_cells": [
+     "us30fut|4h|D|forward|rel_volume_median shift=-0.113",
+     "us30fut|4h|D|forward|loud_rate shift=-10.439",
+     "us30fut|4h|D|forward|spread_pctile_median shift=-12.5",
+     "us30fut|4h|D|forward|narrow_loud_share shift=-5.471",
+     "us30fut|4h|D|forward|test_rate shift=1.064",
+     "us30fut|4h|D|forward|svol15_median shift=-316.189",
+     "us30fut|4h|D|forward|svol_sess_median shift=-3966.962"
+    ],
+    "defined": 96,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.55,
+    "kind": "p95",
+    "measurable": 11,
+    "source": "zone_anatomy.json results.cells.*.*"
+   },
+   "anatomy_selection": {
+    "clear_rule": "an anatomy finding above the leg's whole-field selection null",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|4h|D|forward|loud_rate",
+     "us30fut|4h|D|forward|spread_pctile_median",
+     "us30fut|4h|D|forward|test_rate",
+     "us30fut|4h|D|forward|svol15_median",
+     "us30fut|4h|D|forward|svol_sess_median"
+    ],
+    "defined": 7,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 7,
+    "source": "per_market_watch.json anatomy_watch"
+   },
+   "capture_field": {
+    "clear_rule": "count of quiet/loud differentiating pairs above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.luck_budget"
+   },
+   "capture_gate": {
+    "clear_rule": "regime gate PASS (member band and regime-label permutation)",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.regime_gate.gate"
+   },
+   "capture_gate_cell": {
+    "clear_rule": "per-trade delta above the maximum of the floor members",
+    "clearing": 12,
+    "defined": 120,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 80,
+    "source": "capture_study.json regime_gate.cells.*.policies.*"
+   },
+   "census_floor": {
+    "clear_rule": "signal net reach (0.5xATR within 5 bars, net of spread) above the maximum of the floor book's members, n >= 25",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=141 net=30.5 floor=[8.6, 17.0]",
+     "us30fut|forward|S0-H6 n=87 net=27.6 floor=[8.6, 17.0]",
+     "us30fut|forward|S1-H11 n=575 net=18.3 floor=[8.6, 17.0]",
+     "us30fut|forward|S0-H19 n=215 net=17.7 floor=[8.6, 17.0]",
+     "us30fut|forward|S0-H20 n=83 net=30.1 floor=[10.7, 10.7]"
+    ],
+    "defined": 19,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "expected_same_size_random_book": 1.7,
+    "kind": "band",
+    "measurable": 14,
+    "note": "floor members per cell: [1, 5, 20]",
+    "source": "bar_persistence.json results.matched.*"
+   },
+   "census_selection": {
+    "clear_rule": "a floor-clearing signal's net reach above the signal-label selection null p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=141 net=30.5 p95=25.2",
+     "us30fut|forward|S0-H20 n=83 net=30.1 p95=25.2",
+     "us30fut|forward|S0-H6 n=87 net=27.6 p95=25.2"
+    ],
+    "defined": 8,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "per_market_watch.json census_watch"
+   },
+   "event_cell": {
+    "clear_rule": "|in-out hit-rate gap| >= 10pp and above the cell's permutation p95",
+    "clearing": 13,
+    "clearing_cells": [
+     "us30fut|R-ARM15|forward|held:high gap=16.6 p95=12.5 in_n=64",
+     "us30fut|R-ARM15|forward|news30:native gap=-22.7 p95=18.9 in_n=25",
+     "us30fut|R-BE|forward|close15 gap=20.1 p95=17.7 in_n=19",
+     "us30fut|R-BE|forward|open15 gap=-18.2 p95=12.2 in_n=17",
+     "us30fut|R-BE|forward|open30 gap=-18.6 p95=8.6 in_n=25",
+     "us30fut|R-NEXIT-EARLY|forward|open30 gap=-10.3 p95=9.1 in_n=87",
+     "us30fut|R-NEXIT-FULL|forward|close30 gap=-13.3 p95=9.3 in_n=50",
+     "us30fut|R-NEXIT-SENT|forward|close15 gap=26.2 p95=12.9 in_n=20",
+     "us30fut|R-NEXIT-SENT|forward|close30 gap=23.2 p95=13.0 in_n=34",
+     "us30fut|R-NOTRAIL|forward|close15 gap=24.4 p95=17.3 in_n=18",
+     "us30fut|R-NOTRAIL|forward|close30 gap=28.2 p95=10.4 in_n=31",
+     "us30fut|R-NOTRAIL|forward|held:high gap=18.6 p95=10.8 in_n=84",
+     "us30fut|R-OP2|forward|held:high gap=24.7 p95=22.3 in_n=19"
+    ],
+    "defined": 126,
+    "expected_interval_95": [
+     0,
+     6
+    ],
+    "expected_no_effect": 2.75,
+    "kind": "p95",
+    "measurable": 55,
+    "source": "event_clock.json cells"
+   },
+   "event_field": {
+    "clear_rule": "count of cells with |gap| >= 10pp above the 95th percentile of its null",
+    "clearing": 1,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "31 qualifying of 55; null median 14.0, p95 22.65",
+    "source": "event_clock.json luck_budget"
+   },
+   "forensics_field": {
+    "clear_rule": "count of qualifying separators above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "{\"measurable_cells\": 1997, \"observed_qualifying\": 663, \"null_median\": 653.0, \"null_p95\": 698.6999999999999, \"percentile_vs_null\": 60.0}",
+    "source": "forensics/forensics.json luck"
+   },
+   "forensics_split": {
+    "clear_rule": "separator |split| >= 10pp beyond its null (survivor)",
+    "clearing": 171,
+    "defined": 1997,
+    "expected_interval_95": [
+     81,
+     119
+    ],
+    "expected_no_effect": 99.85,
+    "kind": "p95",
+    "measurable": 1997,
+    "source": "forensics/forensics.json separators"
+   },
+   "h6_field": {
+    "clear_rule": "count of qualifying splits above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "6 qualifying of 17; null p95 10.0",
+    "source": "h6_refinement.json luck_budget"
+   },
+   "h6_split": {
+    "clear_rule": "|split| >= 10pp and above the split's permutation p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|cofire:S0-H20"
+    ],
+    "defined": 37,
+    "expected_interval_95": [
+     0,
+     3
+    ],
+    "expected_no_effect": 0.85,
+    "kind": "p95",
+    "measurable": 17,
+    "source": "h6_refinement.json discriminator.*.legs"
+   },
+   "journal_candidate": {
+    "clear_rule": "positive cell that clears its floor book's member range and the session floors",
+    "clearing": 0,
+    "defined": 82,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 82,
+    "note": "positive cells: 2",
+    "source": "journal_survey.json question_candidates"
+   },
+   "journal_field": {
+    "clear_rule": "max positive cells in one variant above the variant-label permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "observed max 1; null p95 3.0",
+    "source": "journal_survey.json concentration"
+   },
+   "narrative_cell": {
+    "clear_rule": "cell flagged survey_notable (extremity) or consistency_notable",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|S0-H9|5|forward|none n=25 lift=29.2"
+    ],
+    "defined": 206,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 94,
+    "note": "measurable here = n >= 15 (the survey's consistency floor)",
+    "source": "narrative_survey.json results.cells"
+   },
+   "narrative_field": {
+    "clear_rule": "count of consistent pairs above its permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "narrative_survey.json results.null.consistency"
+   },
+   "open_pause_gap": {
+    "clear_rule": "conditional open-cut gap above the day-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "open_pause.json gaps"
+   },
+   "scalp_grid": {
+    "clear_rule": "net delta outside the member band",
+    "clearing": 10,
+    "clearing_cells": [
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1",
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1.5",
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1.75",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|120",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|15",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|240",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|30",
+     "us30fut|cooldown|R-SCALP-H6|forward|120",
+     "us30fut|cooldown|R-SCALP-H6|forward|240",
+     "us30fut|cooldown|R-SCALP-H6|forward|30"
+    ],
+    "defined": 18,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 18,
+    "source": "scalp_risk_grid.json candidates.*.legs"
+   },
+   "stress_split": {
+    "clear_rule": "best-minus-worst state median gap above the day-state permutation p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "stress_state.json scalp_split"
+   },
+   "tp_ladder": {
+    "clear_rule": "rung outside the member band",
+    "clearing": 0,
+    "defined": 8,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 8,
+    "source": "scalp_tp_ladder.json candidates.*.legs"
+   },
+   "underwater_field": {
+    "clear_rule": "separation / volume-gap count above its label null p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "field",
+    "measurable": 2,
+    "source": "underwater_census.json per_instrument.*.luck_budget"
+   },
+   "vol_gate": {
+    "clear_rule": "top-volatility-bucket median gap above its label-permutation p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "R-NEXIT-EARLY|us30fut|forward gap=3.05 p95=1.09",
+     "R-NEXIT-FULL|us30fut|forward gap=3.5 p95=1.27",
+     "R-OP2|us30fut|forward gap=5.94 p95=0.98"
+    ],
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.4,
+    "kind": "p95",
+    "measurable": 8,
+    "source": "vol_regime.json gates"
+   },
+   "watch_handoff": {
+    "clear_rule": "scalp ladder rung above the members' best-over-rungs null",
+    "clearing": 0,
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "fields": 2,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 6,
+    "source": "per_market_watch.json ladder_handoffs"
+   },
+   "watch_median": {
+    "clear_rule": "cell median above the field's best-of selection null p95, not tail-carried",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|R-SCALP-H6|london|none n=22 median=13.73",
+     "us30fut|forward|R-SCALP-H6|overlap|none n=10 median=34.25",
+     "us30fut|forward|R-SCALP-H6-REF|london|none n=21 median=13.37",
+     "us30fut|forward|R-SCALP-H6-REF|overlap|none n=11 median=31.32"
+    ],
+    "defined": 131,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 36,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "watch_win": {
+    "clear_rule": "cell win rate above the field's best-of selection null p95, not tail-carried",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|R-SCALP-H6|london|none n=22 win=0.682",
+     "us30fut|forward|R-SCALP-H6|overlap|none n=10 win=0.7",
+     "us30fut|forward|R-SCALP-H6-REF|london|none n=21 win=0.619",
+     "us30fut|forward|R-SCALP-H6-REF|overlap|none n=11 win=0.727"
+    ],
+    "defined": 131,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 36,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "zone_v3_median": {
+    "clear_rule": "in-zone cell median above the field null p95",
+    "clearing": 0,
+    "defined": 5,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.25,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   },
+   "zone_v3_win": {
+    "clear_rule": "in-zone cell win rate above the field null p95",
+    "clearing": 0,
+    "defined": 5,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.25,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   }
+  },
+  "run_dir": "runs/dev/20261230T181012Z-9516a14"
+ },
+ "signflip_linear": {
+  "counts": {
+   "_insights_clearing": {
+    "by_null": {
+     "census signal-label selection null p95": 3,
+     "field best-of selection null p95": 9,
+     "label permutation p95": 1,
+     "per-leg null p95 / member band": 23,
+     "session floors + concentration": 1,
+     "survey extremity / consistency null": 3
+    },
+    "total": 40
+   },
+   "anatomy_cell": {
+    "clear_rule": "in-zone shift beyond the two-sided in/out permutation p95",
+    "clearing": 7,
+    "clearing_cells": [
+     "us30fut|4h|D|forward|rel_volume_median shift=-0.113",
+     "us30fut|4h|D|forward|loud_rate shift=-10.439",
+     "us30fut|4h|D|forward|spread_pctile_median shift=-12.5",
+     "us30fut|4h|D|forward|narrow_loud_share shift=-5.503",
+     "us30fut|4h|D|forward|test_rate shift=1.06",
+     "us30fut|4h|D|forward|svol15_median shift=-316.189",
+     "us30fut|4h|D|forward|svol_sess_median shift=-3966.962"
+    ],
+    "defined": 96,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.55,
+    "kind": "p95",
+    "measurable": 11,
+    "source": "zone_anatomy.json results.cells.*.*"
+   },
+   "anatomy_selection": {
+    "clear_rule": "an anatomy finding above the leg's whole-field selection null",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|4h|D|forward|loud_rate",
+     "us30fut|4h|D|forward|spread_pctile_median",
+     "us30fut|4h|D|forward|test_rate",
+     "us30fut|4h|D|forward|svol15_median",
+     "us30fut|4h|D|forward|svol_sess_median"
+    ],
+    "defined": 7,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 7,
+    "source": "per_market_watch.json anatomy_watch"
+   },
+   "capture_field": {
+    "clear_rule": "count of quiet/loud differentiating pairs above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.luck_budget"
+   },
+   "capture_gate": {
+    "clear_rule": "regime gate PASS (member band and regime-label permutation)",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.regime_gate.gate"
+   },
+   "capture_gate_cell": {
+    "clear_rule": "per-trade delta above the maximum of the floor members",
+    "clearing": 12,
+    "defined": 120,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 80,
+    "source": "capture_study.json regime_gate.cells.*.policies.*"
+   },
+   "census_floor": {
+    "clear_rule": "signal net reach (0.5xATR within 5 bars, net of spread) above the maximum of the floor book's members, n >= 25",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=140 net=30.7 floor=[8.6, 17.4]",
+     "us30fut|forward|S0-H6 n=89 net=27.0 floor=[8.6, 17.4]",
+     "us30fut|forward|S1-H11 n=525 net=19.6 floor=[8.6, 17.4]",
+     "us30fut|forward|S0-H19 n=221 net=18.6 floor=[8.6, 17.4]",
+     "us30fut|forward|S0-H20 n=83 net=30.1 floor=[10.7, 10.7]"
+    ],
+    "defined": 20,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "expected_same_size_random_book": 1.45,
+    "kind": "band",
+    "measurable": 14,
+    "note": "floor members per cell: [1, 5, 20]",
+    "source": "bar_persistence.json results.matched.*"
+   },
+   "census_selection": {
+    "clear_rule": "a floor-clearing signal's net reach above the signal-label selection null p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=140 net=30.7 p95=25.7",
+     "us30fut|forward|S0-H20 n=83 net=30.1 p95=25.7",
+     "us30fut|forward|S0-H6 n=89 net=27.0 p95=25.7"
+    ],
+    "defined": 8,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "per_market_watch.json census_watch"
+   },
+   "event_cell": {
+    "clear_rule": "|in-out hit-rate gap| >= 10pp and above the cell's permutation p95",
+    "clearing": 10,
+    "clearing_cells": [
+     "us30fut|R-ARM15|forward|held:high gap=16.5 p95=8.0 in_n=65",
+     "us30fut|R-BE|forward|held:high gap=13.6 p95=8.7 in_n=70",
+     "us30fut|R-BE|forward|open15 gap=-17.9 p95=11.4 in_n=16",
+     "us30fut|R-BE|forward|open30 gap=-18.1 p95=17.6 in_n=21",
+     "us30fut|R-NEXIT-FULL|forward|held:high gap=19.3 p95=18.1 in_n=14",
+     "us30fut|R-NEXIT-SENT|forward|close30 gap=15.0 p95=12.8 in_n=32",
+     "us30fut|R-NOTRAIL|forward|close30 gap=19.7 p95=12.5 in_n=27",
+     "us30fut|R-NOTRAIL|forward|held:high gap=23.2 p95=12.4 in_n=82",
+     "us30fut|R-OP2|forward|held:high gap=27.2 p95=20.4 in_n=18",
+     "us30fut|R-OP2|forward|open30 gap=-13.5 p95=6.9 in_n=76"
+    ],
+    "defined": 126,
+    "expected_interval_95": [
+     0,
+     6
+    ],
+    "expected_no_effect": 2.8,
+    "kind": "p95",
+    "measurable": 56,
+    "source": "event_clock.json cells"
+   },
+   "event_field": {
+    "clear_rule": "count of cells with |gap| >= 10pp above the 95th percentile of its null",
+    "clearing": 1,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "21 qualifying of 56; null median 16.0, p95 18.549999999999997",
+    "source": "event_clock.json luck_budget"
+   },
+   "forensics_field": {
+    "clear_rule": "count of qualifying separators above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "{\"measurable_cells\": 2040, \"observed_qualifying\": 700, \"null_median\": 660.0, \"null_p95\": 699.65, \"percentile_vs_null\": 90.0}",
+    "source": "forensics/forensics.json luck"
+   },
+   "forensics_split": {
+    "clear_rule": "separator |split| >= 10pp beyond its null (survivor)",
+    "clearing": 164,
+    "defined": 2040,
+    "expected_interval_95": [
+     83,
+     122
+    ],
+    "expected_no_effect": 102.0,
+    "kind": "p95",
+    "measurable": 2040,
+    "source": "forensics/forensics.json separators"
+   },
+   "h6_field": {
+    "clear_rule": "count of qualifying splits above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "6 qualifying of 17; null p95 9.549999999999999",
+    "source": "h6_refinement.json luck_budget"
+   },
+   "h6_split": {
+    "clear_rule": "|split| >= 10pp and above the split's permutation p95",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|cofire:S0-H1"
+    ],
+    "defined": 37,
+    "expected_interval_95": [
+     0,
+     3
+    ],
+    "expected_no_effect": 0.85,
+    "kind": "p95",
+    "measurable": 17,
+    "source": "h6_refinement.json discriminator.*.legs"
+   },
+   "journal_candidate": {
+    "clear_rule": "positive cell that clears its floor book's member range and the session floors",
+    "clearing": 1,
+    "clearing_cells": [
+     "S1-H11|R-NEXIT-SENT|london n=26 median=14.7 floor_max=8.9"
+    ],
+    "defined": 79,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 79,
+    "note": "positive cells: 4",
+    "source": "journal_survey.json question_candidates"
+   },
+   "journal_field": {
+    "clear_rule": "max positive cells in one variant above the variant-label permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "observed max 2; null p95 3.549999999999999",
+    "source": "journal_survey.json concentration"
+   },
+   "narrative_cell": {
+    "clear_rule": "cell flagged survey_notable (extremity) or consistency_notable",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|S0-H17|5|forward|opposing n=25 lift=27.6",
+     "us30fut|S0-H17|15|forward|opposing n=25 lift=28.1",
+     "us30fut|S0-H6|15|forward|absorption n=20 lift=-27.8"
+    ],
+    "defined": 204,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 90,
+    "note": "measurable here = n >= 15 (the survey's consistency floor)",
+    "source": "narrative_survey.json results.cells"
+   },
+   "narrative_field": {
+    "clear_rule": "count of consistent pairs above its permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "narrative_survey.json results.null.consistency"
+   },
+   "open_pause_gap": {
+    "clear_rule": "conditional open-cut gap above the day-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "open_pause.json gaps"
+   },
+   "scalp_grid": {
+    "clear_rule": "net delta outside the member band",
+    "clearing": 10,
+    "clearing_cells": [
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1",
+     "us30fut|stop_ladder|R-SCALP-H6|forward|1.5",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|120",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|15",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|240",
+     "us30fut|cooldown|R-SCALP-H6-REF|forward|30",
+     "us30fut|cooldown|R-SCALP-H6|forward|120",
+     "us30fut|cooldown|R-SCALP-H6|forward|240",
+     "us30fut|cooldown|R-SCALP-H6|forward|30",
+     "us30fut|cooldown|R-SCALP-H6|forward|60"
+    ],
+    "defined": 18,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 18,
+    "source": "scalp_risk_grid.json candidates.*.legs"
+   },
+   "stress_split": {
+    "clear_rule": "best-minus-worst state median gap above the day-state permutation p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "stress_state.json scalp_split"
+   },
+   "tp_ladder": {
+    "clear_rule": "rung outside the member band",
+    "clearing": 0,
+    "defined": 8,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 8,
+    "source": "scalp_tp_ladder.json candidates.*.legs"
+   },
+   "underwater_field": {
+    "clear_rule": "separation / volume-gap count above its label null p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "field",
+    "measurable": 2,
+    "source": "underwater_census.json per_instrument.*.luck_budget"
+   },
+   "vol_gate": {
+    "clear_rule": "top-volatility-bucket median gap above its label-permutation p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "R-NEXIT-EARLY|us30fut|forward gap=3.5 p95=2.0",
+     "R-NEXIT-FULL|us30fut|forward gap=4.0 p95=0.89",
+     "R-OP2|us30fut|forward gap=6.38 p95=0.73"
+    ],
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "p95",
+    "measurable": 7,
+    "source": "vol_regime.json gates"
+   },
+   "watch_handoff": {
+    "clear_rule": "scalp ladder rung above the members' best-over-rungs null",
+    "clearing": 0,
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "fields": 2,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 6,
+    "source": "per_market_watch.json ladder_handoffs"
+   },
+   "watch_median": {
+    "clear_rule": "cell median above the field's best-of selection null p95, not tail-carried",
+    "clearing": 4,
+    "clearing_cells": [
+     "us30fut|forward|R-SCALP-H6|london|none n=23 median=14.76",
+     "us30fut|forward|R-SCALP-H6|overlap|none n=10 median=34.63",
+     "us30fut|forward|R-SCALP-H6-REF|london|none n=22 median=14.32",
+     "us30fut|forward|R-SCALP-H6-REF|overlap|none n=11 median=33.14"
+    ],
+    "defined": 127,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 37,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "watch_win": {
+    "clear_rule": "cell win rate above the field's best-of selection null p95, not tail-carried",
+    "clearing": 5,
+    "clearing_cells": [
+     "us30fut|forward|R-NEXIT-SENT|ny_only|none n=149 win=0.473",
+     "us30fut|forward|R-SCALP-H6|london|none n=23 win=0.696",
+     "us30fut|forward|R-SCALP-H6|overlap|none n=10 win=0.7",
+     "us30fut|forward|R-SCALP-H6-REF|london|none n=22 win=0.636",
+     "us30fut|forward|R-SCALP-H6-REF|overlap|none n=11 win=0.727"
+    ],
+    "defined": 127,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 37,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "zone_v3_median": {
+    "clear_rule": "in-zone cell median above the field null p95",
+    "clearing": 4,
+    "defined": 5,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.25,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   },
+   "zone_v3_win": {
+    "clear_rule": "in-zone cell win rate above the field null p95",
+    "clearing": 4,
+    "defined": 5,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.25,
+    "kind": "selection",
+    "measurable": 5,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   }
+  },
+  "run_dir": "runs/dev/20261230T183334Z-702ea21"
+ },
+ "walk": {
+  "counts": {
+   "_insights_clearing": {
+    "by_null": {
+     "field best-of selection null p95": 3,
+     "label permutation p95": 1,
+     "members' best-over-rungs": 1,
+     "per-leg null p95 / member band": 3,
+     "session floors + concentration": 5
+    },
+    "total": 13
+   },
+   "anatomy_cell": {
+    "clear_rule": "in-zone shift beyond the two-sided in/out permutation p95",
+    "clearing": 0,
+    "defined": 96,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "zone_anatomy.json results.cells.*.*"
+   },
+   "anatomy_selection": {
+    "clear_rule": "an anatomy finding above the leg's whole-field selection null",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "fields": 0,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "per_market_watch.json anatomy_watch"
+   },
+   "capture_field": {
+    "clear_rule": "count of quiet/loud differentiating pairs above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.luck_budget"
+   },
+   "capture_gate": {
+    "clear_rule": "regime gate PASS (member band and regime-label permutation)",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 1,
+    "source": "capture_study.json per_instrument.*.regime_gate.gate"
+   },
+   "capture_gate_cell": {
+    "clear_rule": "per-trade delta above the maximum of the floor members",
+    "clearing": 0,
+    "defined": 120,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 50,
+    "source": "capture_study.json regime_gate.cells.*.policies.*"
+   },
+   "census_floor": {
+    "clear_rule": "signal net reach (0.5xATR within 5 bars, net of spread) above the maximum of the floor book's members, n >= 25",
+    "clearing": 10,
+    "clearing_cells": [
+     "us30fut|forward|S0-H1 n=29 net=17.2 floor=[9.8, 12.1]",
+     "us30fut|forward|S0-H2 n=106 net=17.0 floor=[9.8, 12.1]",
+     "us30fut|forward|S1-H2 n=77 net=14.3 floor=[9.8, 12.1]",
+     "us30fut|forward|S0-H3 n=106 net=12.3 floor=[9.8, 12.1]",
+     "us30fut|forward|S0-H6 n=30 net=20.0 floor=[9.8, 12.1]",
+     "us30fut|forward|S0-H7 n=162 net=13.0 floor=[9.8, 12.1]",
+     "us30fut|forward|S0-H11 n=438 net=14.8 floor=[9.8, 12.1]",
+     "us30fut|forward|S1-H11 n=372 net=13.2 floor=[9.8, 12.1]",
+     "us30fut|forward|S0-H17 n=26 net=23.1 floor=[9.8, 12.1]",
+     "us30fut|forward|S0-H20 n=58 net=13.8 floor=[9.8, 12.1]"
+    ],
+    "defined": 20,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "expected_same_size_random_book": 3.8,
+    "kind": "band",
+    "measurable": 15,
+    "note": "floor members per cell: [5, 20]",
+    "source": "bar_persistence.json results.matched.*"
+   },
+   "census_selection": {
+    "clear_rule": "a floor-clearing signal's net reach above the signal-label selection null p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 0,
+    "kind": "selection",
+    "measurable": 10,
+    "source": "per_market_watch.json census_watch"
+   },
+   "event_cell": {
+    "clear_rule": "|in-out hit-rate gap| >= 10pp and above the cell's permutation p95",
+    "clearing": 3,
+    "clearing_cells": [
+     "us30fut|R-NEXIT-EARLY|forward|close30 gap=11.7 p95=9.2 in_n=50",
+     "us30fut|R-NEXIT-FULL|forward|news30:native gap=12.3 p95=8.7 in_n=22",
+     "us30fut|R-NOTRAIL|forward|held:high gap=38.0 p95=13.4 in_n=79"
+    ],
+    "defined": 126,
+    "expected_interval_95": [
+     0,
+     5
+    ],
+    "expected_no_effect": 1.8,
+    "kind": "p95",
+    "measurable": 36,
+    "source": "event_clock.json cells"
+   },
+   "event_field": {
+    "clear_rule": "count of cells with |gap| >= 10pp above the 95th percentile of its null",
+    "clearing": 1,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "15 qualifying of 36; null median 10.0, p95 12.649999999999997",
+    "source": "event_clock.json luck_budget"
+   },
+   "forensics_field": {
+    "clear_rule": "count of qualifying separators above its null p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "{\"measurable_cells\": 1635, \"observed_qualifying\": 531, \"null_median\": 549.0, \"null_p95\": 590.4, \"percentile_vs_null\": 10.0}",
+    "source": "forensics/forensics.json luck"
+   },
+   "forensics_split": {
+    "clear_rule": "separator |split| >= 10pp beyond its null (survivor)",
+    "clearing": 110,
+    "defined": 1635,
+    "expected_interval_95": [
+     65,
+     99
+    ],
+    "expected_no_effect": 81.75,
+    "kind": "p95",
+    "measurable": 1635,
+    "source": "forensics/forensics.json separators"
+   },
+   "h6_field": {
+    "clear_rule": "count of qualifying splits above the 95th percentile of its null",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "1 qualifying of 3; null p95 3.0",
+    "source": "h6_refinement.json luck_budget"
+   },
+   "h6_split": {
+    "clear_rule": "|split| >= 10pp and above the split's permutation p95",
+    "clearing": 0,
+    "defined": 30,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.15,
+    "kind": "p95",
+    "measurable": 3,
+    "source": "h6_refinement.json discriminator.*.legs"
+   },
+   "journal_candidate": {
+    "clear_rule": "positive cell that clears its floor book's member range and the session floors",
+    "clearing": 5,
+    "clearing_cells": [
+     "S0-H10|R-NEXIT-FULL|asia n=44 median=3.25 floor_max=1.35",
+     "S0-H2|R-NEXIT-EARLY|london n=30 median=2.0 floor_max=-2.15",
+     "S0-H2|R-NEXIT-FULL|london n=30 median=2.0 floor_max=-1.8",
+     "S0-H2|R-OP2|asia n=34 median=2.54 floor_max=-5.76",
+     "S1-H2|R-OP2|asia n=28 median=2.54 floor_max=-5.76"
+    ],
+    "defined": 56,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 56,
+    "note": "positive cells: 7",
+    "source": "journal_survey.json question_candidates"
+   },
+   "journal_field": {
+    "clear_rule": "max positive cells in one variant above the variant-label permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "note": "observed max 2; null p95 5.0",
+    "source": "journal_survey.json concentration"
+   },
+   "narrative_cell": {
+    "clear_rule": "cell flagged survey_notable (extremity) or consistency_notable",
+    "clearing": 0,
+    "defined": 200,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "rule",
+    "measurable": 72,
+    "note": "measurable here = n >= 15 (the survey's consistency floor)",
+    "source": "narrative_survey.json results.cells"
+   },
+   "narrative_field": {
+    "clear_rule": "count of consistent pairs above its permutation p95",
+    "clearing": 0,
+    "defined": 1,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "kind": "field",
+    "measurable": 1,
+    "source": "narrative_survey.json results.null.consistency"
+   },
+   "open_pause_gap": {
+    "clear_rule": "conditional open-cut gap above the day-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "p95",
+    "measurable": 0,
+    "source": "open_pause.json gaps"
+   },
+   "scalp_grid": {
+    "clear_rule": "net delta outside the member band",
+    "clearing": 0,
+    "defined": 18,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 18,
+    "source": "scalp_risk_grid.json candidates.*.legs"
+   },
+   "stress_split": {
+    "clear_rule": "best-minus-worst state median gap above the day-state permutation p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "p95",
+    "measurable": 2,
+    "source": "stress_state.json scalp_split"
+   },
+   "tp_ladder": {
+    "clear_rule": "rung outside the member band",
+    "clearing": 0,
+    "defined": 8,
+    "expected_interval_95": null,
+    "expected_no_effect": null,
+    "kind": "band",
+    "measurable": 8,
+    "source": "scalp_tp_ladder.json candidates.*.legs"
+   },
+   "underwater_field": {
+    "clear_rule": "separation / volume-gap count above its label null p95",
+    "clearing": 0,
+    "defined": 2,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "kind": "field",
+    "measurable": 2,
+    "source": "underwater_census.json per_instrument.*.luck_budget"
+   },
+   "vol_gate": {
+    "clear_rule": "top-volatility-bucket median gap above its label-permutation p95",
+    "clearing": 0,
+    "defined": 14,
+    "expected_interval_95": [
+     0,
+     2
+    ],
+    "expected_no_effect": 0.35,
+    "kind": "p95",
+    "measurable": 7,
+    "source": "vol_regime.json gates"
+   },
+   "watch_handoff": {
+    "clear_rule": "scalp ladder rung above the members' best-over-rungs null",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|R-SCALP-H6|win_rate@0.25"
+    ],
+    "defined": 6,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.1,
+    "fields": 2,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 6,
+    "source": "per_market_watch.json ladder_handoffs"
+   },
+   "watch_median": {
+    "clear_rule": "cell median above the field's best-of selection null p95, not tail-carried",
+    "clearing": 2,
+    "clearing_cells": [
+     "us30fut|forward|R-NEXIT-SENT|dead|none n=95 median=8.5",
+     "us30fut|forward|R-SCALP-H6|ny_only|none n=10 median=21.48"
+    ],
+    "defined": 104,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 33,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "watch_win": {
+    "clear_rule": "cell win rate above the field's best-of selection null p95, not tail-carried",
+    "clearing": 1,
+    "clearing_cells": [
+     "us30fut|forward|R-SCALP-H6|ny_only|none n=10 win=0.9"
+    ],
+    "defined": 104,
+    "expected_interval_95": [
+     0,
+     1
+    ],
+    "expected_no_effect": 0.05,
+    "fields": 1,
+    "fields_clearing": 1,
+    "kind": "selection",
+    "measurable": 33,
+    "source": "per_market_watch.json markets.*.cells"
+   },
+   "zone_v3_median": {
+    "clear_rule": "in-zone cell median above the field null p95",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   },
+   "zone_v3_win": {
+    "clear_rule": "in-zone cell win rate above the field null p95",
+    "clearing": 0,
+    "defined": 0,
+    "expected_interval_95": [
+     0,
+     0
+    ],
+    "expected_no_effect": 0.0,
+    "kind": "selection",
+    "measurable": 0,
+    "source": "zone_census_v3.json results.ladder.*.journal_cells"
+   }
+  },
+  "run_dir": "runs/dev/20261230T162033Z-90ee2c3"
+ }
+}

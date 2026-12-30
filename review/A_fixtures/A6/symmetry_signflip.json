@@ -1,0 +1,598 @@
+{
+ "arms": {
+  "R-ARM15": {
+   "long_share": [
+    0.511,
+    0.472
+   ],
+   "long_win_short_win": [
+    [
+     0.313,
+     0.383
+    ],
+    [
+     0.376,
+     0.302
+    ]
+   ],
+   "matched_opposite": 455,
+   "median_points": [
+    -21.49,
+    -25.22
+   ],
+   "rows": [
+    550,
+    564
+   ],
+   "win_rate": [
+    0.347,
+    0.337
+   ]
+  },
+  "R-BE": {
+   "long_share": [
+    0.503,
+    0.472
+   ],
+   "long_win_short_win": [
+    [
+     0.124,
+     0.224
+    ],
+    [
+     0.227,
+     0.129
+    ]
+   ],
+   "matched_opposite": 353,
+   "median_points": [
+    -2.6,
+    -2.6
+   ],
+   "rows": [
+    431,
+    439
+   ],
+   "win_rate": [
+    0.174,
+    0.175
+   ]
+  },
+  "R-H1-CONFIRM": {
+   "long_share": [
+    0.333,
+    0.6
+   ],
+   "long_win_short_win": [
+    [
+     0.4,
+     0.2
+    ],
+    [
+     0.222,
+     0.333
+    ]
+   ],
+   "matched_opposite": 14,
+   "median_points": [
+    -58.6,
+    -8.19
+   ],
+   "rows": [
+    15,
+    15
+   ],
+   "win_rate": [
+    0.267,
+    0.267
+   ]
+  },
+  "R-H1-DELAY10": {
+   "long_share": [
+    0.4,
+    0.6
+   ],
+   "long_win_short_win": [
+    [
+     0.278,
+     0.407
+    ],
+    [
+     0.407,
+     0.278
+    ]
+   ],
+   "matched_opposite": 45,
+   "median_points": [
+    -37.1,
+    -36.3
+   ],
+   "rows": [
+    45,
+    45
+   ],
+   "win_rate": [
+    0.356,
+    0.356
+   ]
+  },
+  "R-H1-DELAY3": {
+   "long_share": [
+    0.452,
+    0.558
+   ],
+   "long_win_short_win": [
+    [
+     0.421,
+     0.391
+    ],
+    [
+     0.375,
+     0.421
+    ]
+   ],
+   "matched_opposite": 42,
+   "median_points": [
+    -7.9,
+    -10.1
+   ],
+   "rows": [
+    42,
+    43
+   ],
+   "win_rate": [
+    0.405,
+    0.395
+   ]
+  },
+  "R-H1-KNIFE": {
+   "long_share": [
+    0.397,
+    0.603
+   ],
+   "long_win_short_win": [
+    [
+     0.379,
+     0.318
+    ],
+    [
+     0.318,
+     0.379
+    ]
+   ],
+   "matched_opposite": 73,
+   "median_points": [
+    -10.56,
+    -10.04
+   ],
+   "rows": [
+    73,
+    73
+   ],
+   "win_rate": [
+    0.342,
+    0.342
+   ]
+  },
+  "R-H1-OWNCURVE": {
+   "long_share": [
+    0.241,
+    0.759
+   ],
+   "long_win_short_win": [
+    [
+     0.0,
+     0.273
+    ],
+    [
+     0.273,
+     0.0
+    ]
+   ],
+   "matched_opposite": 29,
+   "median_points": [
+    -72.29,
+    -72.51
+   ],
+   "rows": [
+    29,
+    29
+   ],
+   "win_rate": [
+    0.207,
+    0.207
+   ]
+  },
+  "R-NEXIT-EARLY": {
+   "long_share": [
+    0.506,
+    0.486
+   ],
+   "long_win_short_win": [
+    [
+     0.336,
+     0.376
+    ],
+    [
+     0.367,
+     0.336
+    ]
+   ],
+   "matched_opposite": 1379,
+   "median_points": [
+    -3.1,
+    -3.6
+   ],
+   "rows": [
+    1702,
+    1762
+   ],
+   "win_rate": [
+    0.356,
+    0.351
+   ]
+  },
+  "R-NEXIT-FULL": {
+   "long_share": [
+    0.504,
+    0.486
+   ],
+   "long_win_short_win": [
+    [
+     0.365,
+     0.393
+    ],
+    [
+     0.382,
+     0.358
+    ]
+   ],
+   "matched_opposite": 1443,
+   "median_points": [
+    -3.0,
+    -3.1
+   ],
+   "rows": [
+    1791,
+    1837
+   ],
+   "win_rate": [
+    0.379,
+    0.37
+   ]
+  },
+  "R-NEXIT-SENT": {
+   "long_share": [
+    0.482,
+    0.5
+   ],
+   "long_win_short_win": [
+    [
+     0.4,
+     0.432
+    ],
+    [
+     0.41,
+     0.376
+    ]
+   ],
+   "matched_opposite": 848,
+   "median_points": [
+    -5.1,
+    -6.51
+   ],
+   "rows": [
+    1027,
+    1035
+   ],
+   "win_rate": [
+    0.417,
+    0.393
+   ]
+  },
+  "R-NOTRAIL": {
+   "long_share": [
+    0.499,
+    0.49
+   ],
+   "long_win_short_win": [
+    [
+     0.21,
+     0.393
+    ],
+    [
+     0.416,
+     0.237
+    ]
+   ],
+   "matched_opposite": 275,
+   "median_points": [
+    -66.3,
+    -63.58
+   ],
+   "rows": [
+    335,
+    339
+   ],
+   "win_rate": [
+    0.301,
+    0.324
+   ]
+  },
+  "R-OP2": {
+   "long_share": [
+    0.521,
+    0.48
+   ],
+   "long_win_short_win": [
+    [
+     0.279,
+     0.295
+    ],
+    [
+     0.299,
+     0.267
+    ]
+   ],
+   "matched_opposite": 1281,
+   "median_points": [
+    -7.97,
+    -8.02
+   ],
+   "rows": [
+    1600,
+    1638
+   ],
+   "win_rate": [
+    0.286,
+    0.282
+   ]
+  },
+  "R-SCALP-H6": {
+   "long_share": [
+    0.729,
+    0.246
+   ],
+   "long_win_short_win": [
+    [
+     0.674,
+     0.688
+    ],
+    [
+     0.643,
+     0.674
+    ]
+   ],
+   "matched_opposite": 57,
+   "median_points": [
+    14.61,
+    13.37
+   ],
+   "rows": [
+    59,
+    57
+   ],
+   "win_rate": [
+    0.678,
+    0.667
+   ]
+  },
+  "R-SCALP-H6-REF": {
+   "long_share": [
+    0.733,
+    0.241
+   ],
+   "long_win_short_win": [
+    [
+     0.727,
+     0.812
+    ],
+    [
+     0.786,
+     0.727
+    ]
+   ],
+   "matched_opposite": 58,
+   "median_points": [
+    15.76,
+    15.05
+   ],
+   "rows": [
+    60,
+    58
+   ],
+   "win_rate": [
+    0.75,
+    0.741
+   ]
+  }
+ },
+ "fires": {
+  "direction_opposite": 2794,
+  "direction_same": 6,
+  "directional_matched": 2800,
+  "long_short_other": [
+   1662,
+   1742
+  ],
+  "long_short_reference": [
+   1710,
+   1632
+  ],
+  "only_other": 626,
+  "only_reference": 564,
+  "other": 3404,
+  "reference": 3342,
+  "same_bar_and_signal": 2800
+ },
+ "fires_by_signal": {
+  "S0-H1": {
+   "matched": 140,
+   "opposite": 140,
+   "other": 141,
+   "reference": 140,
+   "same": 0
+  },
+  "S0-H10": {
+   "matched": 262,
+   "opposite": 262,
+   "other": 268,
+   "reference": 268,
+   "same": 0
+  },
+  "S0-H11": {
+   "matched": 178,
+   "opposite": 178,
+   "other": 352,
+   "reference": 371,
+   "same": 0
+  },
+  "S0-H13": {
+   "matched": 0,
+   "opposite": 0,
+   "other": 0,
+   "reference": 1,
+   "same": 0
+  },
+  "S0-H14": {
+   "matched": 253,
+   "opposite": 253,
+   "other": 263,
+   "reference": 260,
+   "same": 0
+  },
+  "S0-H16": {
+   "matched": 10,
+   "opposite": 10,
+   "other": 10,
+   "reference": 10,
+   "same": 0
+  },
+  "S0-H17": {
+   "matched": 63,
+   "opposite": 63,
+   "other": 67,
+   "reference": 67,
+   "same": 0
+  },
+  "S0-H18": {
+   "matched": 40,
+   "opposite": 40,
+   "other": 73,
+   "reference": 66,
+   "same": 0
+  },
+  "S0-H19": {
+   "matched": 211,
+   "opposite": 211,
+   "other": 215,
+   "reference": 221,
+   "same": 0
+  },
+  "S0-H2": {
+   "matched": 356,
+   "opposite": 356,
+   "other": 362,
+   "reference": 363,
+   "same": 0
+  },
+  "S0-H20": {
+   "matched": 83,
+   "opposite": 83,
+   "other": 83,
+   "reference": 83,
+   "same": 0
+  },
+  "S0-H3": {
+   "matched": 13,
+   "opposite": 13,
+   "other": 13,
+   "reference": 13,
+   "same": 0
+  },
+  "S0-H5": {
+   "matched": 0,
+   "opposite": 0,
+   "other": 5,
+   "reference": 0,
+   "same": 0
+  },
+  "S0-H6": {
+   "matched": 87,
+   "opposite": 87,
+   "other": 87,
+   "reference": 89,
+   "same": 0
+  },
+  "S0-H7": {
+   "matched": 93,
+   "opposite": 93,
+   "other": 104,
+   "reference": 93,
+   "same": 0
+  },
+  "S0-H7 (either-dir)": {
+   "matched": 93,
+   "opposite": 93,
+   "other": 104,
+   "reference": 93,
+   "same": 0
+  },
+  "S0-H8": {
+   "matched": 356,
+   "opposite": 356,
+   "other": 362,
+   "reference": 363,
+   "same": 0
+  },
+  "S0-H9": {
+   "matched": 67,
+   "opposite": 61,
+   "other": 72,
+   "reference": 69,
+   "same": 6
+  },
+  "S1-H1": {
+   "matched": 16,
+   "opposite": 16,
+   "other": 16,
+   "reference": 16,
+   "same": 0
+  },
+  "S1-H11": {
+   "matched": 231,
+   "opposite": 231,
+   "other": 575,
+   "reference": 525,
+   "same": 0
+  },
+  "S1-H2": {
+   "matched": 236,
+   "opposite": 236,
+   "other": 241,
+   "reference": 241,
+   "same": 0
+  },
+  "S1-H9": {
+   "matched": 12,
+   "opposite": 12,
+   "other": 13,
+   "reference": 12,
+   "same": 0
+  }
+ },
+ "other": "runs/dev/20261230T181012Z-9516a14",
+ "reference": "runs/dev/20261230T181820Z-7cea916",
+ "trades": {
+  "direction_opposite": 6352,
+  "direction_same": 0,
+  "of_opposite_same_close_minute": 5931,
+  "of_opposite_same_exit_reason": 6281,
+  "of_opposite_same_outcome_sign": 6249,
+  "only_other": 1582,
+  "only_reference": 1407,
+  "other": 7934,
+  "reference": 7759,
+  "same_arm_sentence_entry_minute": 6352
+ }
+}

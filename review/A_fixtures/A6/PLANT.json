@@ -1,0 +1,502 @@
+{
+ "plant": {
+  "registered_utc": "2026-12-30T17:02:39Z",
+  "status": "REGISTERED BEFORE THE RUN - flagged choice of the A6 brief, not tuned after",
+  "leg": "us30fut",
+  "signal": "S0-H1",
+  "arm": "R-H1-KNIFE",
+  "arm_note": "the plant sits on the fires of the signal, so every arm that trades S0-H1 on this leg is exposed: the five H1 arms (R-H1-KNIFE and R-H1-OWNCURVE enter on the entry bar's open; R-H1-DELAY3 enters 3 bars and R-H1-DELAY10 10 bars later; R-H1-CONFIRM on a confirming print) and the seven all-sentence arms on their S0-H1 rows",
+  "X_atr": 0.25,
+  "N_bars_1min": 5,
+  "size_rule": "X * ATR(15min) points per fire, in the fire's direction, in N equal steps on the closes of the N 1M bars starting with the entry bar; level kept",
+  "fires_source_run": "20261230T162033Z-90ee2c3",
+  "fires_source_sha256": "57ae25462f1d37a295288653edf3be9ce8eb217572ad0498220576b9d0066a77",
+  "n_fires": 29,
+  "mean_plant_points": 14.44,
+  "expected_consequence": "PRIMARY PLANT (written before the planted run). Size: 0.25 x ATR(15min) per fire, about 14 points, against a 5-bar random move of roughly 25 points (one standard deviation). (1) Signal census, the direct reading: S0-H1 net reach of 0.5xATR within 5 bars on us30fut forward, 17.2% (n=29) on the walk run, should rise to roughly 30-45%. It already sits above the B-RANDOM floor range (9.8-12.1) on the unplanted walk, so the floor range cannot show detection; detection is S0-H1 passing the census selection null (p95 24.1 on the walk run, recomputed on the planted run): beats_field_null true and selection percentile from 20 to above 90. Expected: likely, not certain (n=29, ten null seeds; the cell is unmeasurable if fewer than 25 S0-H1 fires survive on the planted tape). (2) Arms: R-H1-KNIFE and R-H1-OWNCURVE enter on the entry bar's open and gain about +14 points per trade on average; against a per-trade spread of 100 points or more on 24 and 11 rows this is NOT expected to move a WATCH cell (win rate or median against the best-of-field selection null). R-H1-DELAY3 enters with 2 of the 5 steps left; R-H1-DELAY10 enters after the plant is complete and is the control: no gain expected. (3) Nothing else should newly clear. Fires of other signals on the same bars as an S0-H1 fire share the drift and may show it in their own census rows; that is leakage by co-firing, to be listed, not a false clear.",
+  "fires": [
+   {
+    "fire_ts": "2026-09-01 07:46:00+00:00",
+    "entry_bar_ts": "2026-09-01 07:47:00+00:00",
+    "dir": 1,
+    "atr_points": 63.34,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-01 07:47:00+00:00",
+    "entry_bar_ts": "2026-09-01 07:48:00+00:00",
+    "dir": 1,
+    "atr_points": 63.34,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-01 18:47:00+00:00",
+    "entry_bar_ts": "2026-09-01 18:48:00+00:00",
+    "dir": 1,
+    "atr_points": 49.79,
+    "atr_from_own_entry": true,
+    "session": "ny_only"
+   },
+   {
+    "fire_ts": "2026-09-02 11:10:00+00:00",
+    "entry_bar_ts": "2026-09-02 11:11:00+00:00",
+    "dir": 1,
+    "atr_points": 49.56,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-03 05:25:00+00:00",
+    "entry_bar_ts": "2026-09-03 05:26:00+00:00",
+    "dir": -1,
+    "atr_points": 44.16,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-03 11:10:00+00:00",
+    "entry_bar_ts": "2026-09-03 11:11:00+00:00",
+    "dir": -1,
+    "atr_points": 58.99,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-07 23:21:00+00:00",
+    "entry_bar_ts": "2026-09-07 23:22:00+00:00",
+    "dir": 1,
+    "atr_points": 35.04,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-08 06:06:00+00:00",
+    "entry_bar_ts": "2026-09-08 06:07:00+00:00",
+    "dir": 1,
+    "atr_points": 54.79,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-08 09:42:00+00:00",
+    "entry_bar_ts": "2026-09-08 09:43:00+00:00",
+    "dir": -1,
+    "atr_points": 53.49,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-09 10:15:00+00:00",
+    "entry_bar_ts": "2026-09-09 10:16:00+00:00",
+    "dir": 1,
+    "atr_points": 54.37,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-10 02:18:00+00:00",
+    "entry_bar_ts": "2026-09-10 02:19:00+00:00",
+    "dir": 1,
+    "atr_points": 56.04,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-10 12:36:00+00:00",
+    "entry_bar_ts": "2026-09-10 12:37:00+00:00",
+    "dir": -1,
+    "atr_points": 56.08,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-10 22:23:00+00:00",
+    "entry_bar_ts": "2026-09-10 22:24:00+00:00",
+    "dir": 1,
+    "atr_points": 59.38,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-11 03:01:00+00:00",
+    "entry_bar_ts": "2026-09-11 03:02:00+00:00",
+    "dir": -1,
+    "atr_points": 62.66,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-11 04:51:00+00:00",
+    "entry_bar_ts": "2026-09-11 04:52:00+00:00",
+    "dir": 1,
+    "atr_points": 69.88,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-11 10:03:00+00:00",
+    "entry_bar_ts": "2026-09-11 10:04:00+00:00",
+    "dir": -1,
+    "atr_points": 51.76,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-11 12:27:00+00:00",
+    "entry_bar_ts": "2026-09-11 12:28:00+00:00",
+    "dir": -1,
+    "atr_points": 68.56,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-13 22:07:00+00:00",
+    "entry_bar_ts": "2026-09-13 22:08:00+00:00",
+    "dir": 1,
+    "atr_points": 55.21,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-13 23:36:00+00:00",
+    "entry_bar_ts": "2026-09-13 23:37:00+00:00",
+    "dir": -1,
+    "atr_points": 73.71,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-13 23:46:00+00:00",
+    "entry_bar_ts": "2026-09-13 23:47:00+00:00",
+    "dir": -1,
+    "atr_points": 74.61,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-14 01:48:00+00:00",
+    "entry_bar_ts": "2026-09-14 01:49:00+00:00",
+    "dir": -1,
+    "atr_points": 68.5,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-14 03:14:00+00:00",
+    "entry_bar_ts": "2026-09-14 03:15:00+00:00",
+    "dir": -1,
+    "atr_points": 56.45,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-14 04:49:00+00:00",
+    "entry_bar_ts": "2026-09-14 04:50:00+00:00",
+    "dir": 1,
+    "atr_points": 56.39,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-14 07:08:00+00:00",
+    "entry_bar_ts": "2026-09-14 07:09:00+00:00",
+    "dir": -1,
+    "atr_points": 54.69,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-14 07:49:00+00:00",
+    "entry_bar_ts": "2026-09-14 07:50:00+00:00",
+    "dir": -1,
+    "atr_points": 56.59,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-14 09:10:00+00:00",
+    "entry_bar_ts": "2026-09-14 09:11:00+00:00",
+    "dir": -1,
+    "atr_points": 55.5,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-14 12:17:00+00:00",
+    "entry_bar_ts": "2026-09-14 12:18:00+00:00",
+    "dir": 1,
+    "atr_points": 54.01,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-14 16:48:00+00:00",
+    "entry_bar_ts": "2026-09-14 16:49:00+00:00",
+    "dir": 1,
+    "atr_points": 58.96,
+    "atr_from_own_entry": true,
+    "session": "ny_only"
+   },
+   {
+    "fire_ts": "2026-09-14 23:03:00+00:00",
+    "entry_bar_ts": "2026-09-14 23:04:00+00:00",
+    "dir": -1,
+    "atr_points": 59.09,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   }
+  ]
+ },
+ "plant_power_point": {
+  "registered_utc": "2026-12-30T17:02:40Z",
+  "status": "REGISTERED BEFORE THE RUN - flagged choice of the A6 brief, not tuned after",
+  "leg": "us30fut",
+  "signal": "S0-H1",
+  "arm": "R-H1-KNIFE",
+  "arm_note": "the plant sits on the fires of the signal, so every arm that trades S0-H1 on this leg is exposed: the five H1 arms (R-H1-KNIFE and R-H1-OWNCURVE enter on the entry bar's open; R-H1-DELAY3 enters 3 bars and R-H1-DELAY10 10 bars later; R-H1-CONFIRM on a confirming print) and the seven all-sentence arms on their S0-H1 rows",
+  "X_atr": 1.0,
+  "N_bars_1min": 5,
+  "size_rule": "X * ATR(15min) points per fire, in the fire's direction, in N equal steps on the closes of the N 1M bars starting with the entry bar; level kept",
+  "fires_source_run": "20261230T162033Z-90ee2c3",
+  "fires_source_sha256": "57ae25462f1d37a295288653edf3be9ce8eb217572ad0498220576b9d0066a77",
+  "n_fires": 29,
+  "mean_plant_points": 57.76,
+  "expected_consequence": "POWER-CURVE POINT, the one additional larger size (written before either planted run). Size: 1.0 x ATR(15min) per fire, about 55 points in 5 bars, roughly two standard deviations of the 5-bar random move. (1) Census: S0-H1 net reach of 0.5xATR within 5 bars should exceed 80% and pass the census selection null with selection percentile 100. (2) Arms: R-H1-KNIFE and R-H1-OWNCURVE gain about +55 points per trade on average; R-H1-KNIFE's win rate should rise visibly in its journal rows, and where it has a measurable WATCH cell (10 or more distinct paths in one session x slot) that cell may pass the win-rate or median selection null: expected possible, not assured, on 24 rows split over sessions. R-H1-DELAY10 remains the control: no gain. The all-sentence arms hold S0-H1 as a small share of their rows (about 2%) and are not expected to move. (3) Nothing unrelated should newly clear; co-fired signals may.",
+  "fires": [
+   {
+    "fire_ts": "2026-09-01 07:46:00+00:00",
+    "entry_bar_ts": "2026-09-01 07:47:00+00:00",
+    "dir": 1,
+    "atr_points": 63.34,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-01 07:47:00+00:00",
+    "entry_bar_ts": "2026-09-01 07:48:00+00:00",
+    "dir": 1,
+    "atr_points": 63.34,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-01 18:47:00+00:00",
+    "entry_bar_ts": "2026-09-01 18:48:00+00:00",
+    "dir": 1,
+    "atr_points": 49.79,
+    "atr_from_own_entry": true,
+    "session": "ny_only"
+   },
+   {
+    "fire_ts": "2026-09-02 11:10:00+00:00",
+    "entry_bar_ts": "2026-09-02 11:11:00+00:00",
+    "dir": 1,
+    "atr_points": 49.56,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-03 05:25:00+00:00",
+    "entry_bar_ts": "2026-09-03 05:26:00+00:00",
+    "dir": -1,
+    "atr_points": 44.16,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-03 11:10:00+00:00",
+    "entry_bar_ts": "2026-09-03 11:11:00+00:00",
+    "dir": -1,
+    "atr_points": 58.99,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-07 23:21:00+00:00",
+    "entry_bar_ts": "2026-09-07 23:22:00+00:00",
+    "dir": 1,
+    "atr_points": 35.04,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-08 06:06:00+00:00",
+    "entry_bar_ts": "2026-09-08 06:07:00+00:00",
+    "dir": 1,
+    "atr_points": 54.79,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-08 09:42:00+00:00",
+    "entry_bar_ts": "2026-09-08 09:43:00+00:00",
+    "dir": -1,
+    "atr_points": 53.49,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-09 10:15:00+00:00",
+    "entry_bar_ts": "2026-09-09 10:16:00+00:00",
+    "dir": 1,
+    "atr_points": 54.37,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-10 02:18:00+00:00",
+    "entry_bar_ts": "2026-09-10 02:19:00+00:00",
+    "dir": 1,
+    "atr_points": 56.04,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-10 12:36:00+00:00",
+    "entry_bar_ts": "2026-09-10 12:37:00+00:00",
+    "dir": -1,
+    "atr_points": 56.08,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-10 22:23:00+00:00",
+    "entry_bar_ts": "2026-09-10 22:24:00+00:00",
+    "dir": 1,
+    "atr_points": 59.38,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-11 03:01:00+00:00",
+    "entry_bar_ts": "2026-09-11 03:02:00+00:00",
+    "dir": -1,
+    "atr_points": 62.66,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-11 04:51:00+00:00",
+    "entry_bar_ts": "2026-09-11 04:52:00+00:00",
+    "dir": 1,
+    "atr_points": 69.88,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-11 10:03:00+00:00",
+    "entry_bar_ts": "2026-09-11 10:04:00+00:00",
+    "dir": -1,
+    "atr_points": 51.76,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-11 12:27:00+00:00",
+    "entry_bar_ts": "2026-09-11 12:28:00+00:00",
+    "dir": -1,
+    "atr_points": 68.56,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-13 22:07:00+00:00",
+    "entry_bar_ts": "2026-09-13 22:08:00+00:00",
+    "dir": 1,
+    "atr_points": 55.21,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-13 23:36:00+00:00",
+    "entry_bar_ts": "2026-09-13 23:37:00+00:00",
+    "dir": -1,
+    "atr_points": 73.71,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-13 23:46:00+00:00",
+    "entry_bar_ts": "2026-09-13 23:47:00+00:00",
+    "dir": -1,
+    "atr_points": 74.61,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   },
+   {
+    "fire_ts": "2026-09-14 01:48:00+00:00",
+    "entry_bar_ts": "2026-09-14 01:49:00+00:00",
+    "dir": -1,
+    "atr_points": 68.5,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-14 03:14:00+00:00",
+    "entry_bar_ts": "2026-09-14 03:15:00+00:00",
+    "dir": -1,
+    "atr_points": 56.45,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-14 04:49:00+00:00",
+    "entry_bar_ts": "2026-09-14 04:50:00+00:00",
+    "dir": 1,
+    "atr_points": 56.39,
+    "atr_from_own_entry": true,
+    "session": "asia"
+   },
+   {
+    "fire_ts": "2026-09-14 07:08:00+00:00",
+    "entry_bar_ts": "2026-09-14 07:09:00+00:00",
+    "dir": -1,
+    "atr_points": 54.69,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-14 07:49:00+00:00",
+    "entry_bar_ts": "2026-09-14 07:50:00+00:00",
+    "dir": -1,
+    "atr_points": 56.59,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-14 09:10:00+00:00",
+    "entry_bar_ts": "2026-09-14 09:11:00+00:00",
+    "dir": -1,
+    "atr_points": 55.5,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-14 12:17:00+00:00",
+    "entry_bar_ts": "2026-09-14 12:18:00+00:00",
+    "dir": 1,
+    "atr_points": 54.01,
+    "atr_from_own_entry": true,
+    "session": "london"
+   },
+   {
+    "fire_ts": "2026-09-14 16:48:00+00:00",
+    "entry_bar_ts": "2026-09-14 16:49:00+00:00",
+    "dir": 1,
+    "atr_points": 58.96,
+    "atr_from_own_entry": true,
+    "session": "ny_only"
+   },
+   {
+    "fire_ts": "2026-09-14 23:03:00+00:00",
+    "entry_bar_ts": "2026-09-14 23:04:00+00:00",
+    "dir": -1,
+    "atr_points": 59.09,
+    "atr_from_own_entry": true,
+    "session": "dead"
+   }
+  ]
+ }
+}

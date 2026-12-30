@@ -1,0 +1,598 @@
+{
+ "arms": {
+  "R-ARM15": {
+   "long_share": [
+    0.511,
+    0.485
+   ],
+   "long_win_short_win": [
+    [
+     0.313,
+     0.383
+    ],
+    [
+     0.383,
+     0.311
+    ]
+   ],
+   "matched_opposite": 550,
+   "median_points": [
+    -21.49,
+    -22.1
+   ],
+   "rows": [
+    550,
+    555
+   ],
+   "win_rate": [
+    0.347,
+    0.346
+   ]
+  },
+  "R-BE": {
+   "long_share": [
+    0.503,
+    0.491
+   ],
+   "long_win_short_win": [
+    [
+     0.124,
+     0.224
+    ],
+    [
+     0.224,
+     0.122
+    ]
+   ],
+   "matched_opposite": 431,
+   "median_points": [
+    -2.6,
+    -2.6
+   ],
+   "rows": [
+    431,
+    436
+   ],
+   "win_rate": [
+    0.174,
+    0.172
+   ]
+  },
+  "R-H1-CONFIRM": {
+   "long_share": [
+    0.333,
+    0.667
+   ],
+   "long_win_short_win": [
+    [
+     0.4,
+     0.2
+    ],
+    [
+     0.2,
+     0.4
+    ]
+   ],
+   "matched_opposite": 15,
+   "median_points": [
+    -58.6,
+    -58.6
+   ],
+   "rows": [
+    15,
+    15
+   ],
+   "win_rate": [
+    0.267,
+    0.267
+   ]
+  },
+  "R-H1-DELAY10": {
+   "long_share": [
+    0.4,
+    0.6
+   ],
+   "long_win_short_win": [
+    [
+     0.278,
+     0.407
+    ],
+    [
+     0.407,
+     0.278
+    ]
+   ],
+   "matched_opposite": 45,
+   "median_points": [
+    -37.1,
+    -37.1
+   ],
+   "rows": [
+    45,
+    45
+   ],
+   "win_rate": [
+    0.356,
+    0.356
+   ]
+  },
+  "R-H1-DELAY3": {
+   "long_share": [
+    0.452,
+    0.548
+   ],
+   "long_win_short_win": [
+    [
+     0.421,
+     0.391
+    ],
+    [
+     0.391,
+     0.421
+    ]
+   ],
+   "matched_opposite": 42,
+   "median_points": [
+    -7.9,
+    -7.9
+   ],
+   "rows": [
+    42,
+    42
+   ],
+   "win_rate": [
+    0.405,
+    0.405
+   ]
+  },
+  "R-H1-KNIFE": {
+   "long_share": [
+    0.397,
+    0.603
+   ],
+   "long_win_short_win": [
+    [
+     0.379,
+     0.318
+    ],
+    [
+     0.318,
+     0.379
+    ]
+   ],
+   "matched_opposite": 73,
+   "median_points": [
+    -10.56,
+    -10.56
+   ],
+   "rows": [
+    73,
+    73
+   ],
+   "win_rate": [
+    0.342,
+    0.342
+   ]
+  },
+  "R-H1-OWNCURVE": {
+   "long_share": [
+    0.241,
+    0.759
+   ],
+   "long_win_short_win": [
+    [
+     0.0,
+     0.273
+    ],
+    [
+     0.273,
+     0.0
+    ]
+   ],
+   "matched_opposite": 29,
+   "median_points": [
+    -72.29,
+    -72.29
+   ],
+   "rows": [
+    29,
+    29
+   ],
+   "win_rate": [
+    0.207,
+    0.207
+   ]
+  },
+  "R-NEXIT-EARLY": {
+   "long_share": [
+    0.506,
+    0.492
+   ],
+   "long_win_short_win": [
+    [
+     0.336,
+     0.376
+    ],
+    [
+     0.376,
+     0.337
+    ]
+   ],
+   "matched_opposite": 1702,
+   "median_points": [
+    -3.1,
+    -3.1
+   ],
+   "rows": [
+    1702,
+    1707
+   ],
+   "win_rate": [
+    0.356,
+    0.356
+   ]
+  },
+  "R-NEXIT-FULL": {
+   "long_share": [
+    0.504,
+    0.494
+   ],
+   "long_win_short_win": [
+    [
+     0.365,
+     0.393
+    ],
+    [
+     0.393,
+     0.366
+    ]
+   ],
+   "matched_opposite": 1791,
+   "median_points": [
+    -3.0,
+    -3.05
+   ],
+   "rows": [
+    1791,
+    1796
+   ],
+   "win_rate": [
+    0.379,
+    0.379
+   ]
+  },
+  "R-NEXIT-SENT": {
+   "long_share": [
+    0.482,
+    0.516
+   ],
+   "long_win_short_win": [
+    [
+     0.4,
+     0.432
+    ],
+    [
+     0.432,
+     0.4
+    ]
+   ],
+   "matched_opposite": 1027,
+   "median_points": [
+    -5.1,
+    -5.1
+   ],
+   "rows": [
+    1027,
+    1032
+   ],
+   "win_rate": [
+    0.417,
+    0.417
+   ]
+  },
+  "R-NOTRAIL": {
+   "long_share": [
+    0.499,
+    0.494
+   ],
+   "long_win_short_win": [
+    [
+     0.21,
+     0.393
+    ],
+    [
+     0.393,
+     0.209
+    ]
+   ],
+   "matched_opposite": 335,
+   "median_points": [
+    -66.3,
+    -66.3
+   ],
+   "rows": [
+    335,
+    340
+   ],
+   "win_rate": [
+    0.301,
+    0.3
+   ]
+  },
+  "R-OP2": {
+   "long_share": [
+    0.521,
+    0.478
+   ],
+   "long_win_short_win": [
+    [
+     0.279,
+     0.295
+    ],
+    [
+     0.295,
+     0.279
+    ]
+   ],
+   "matched_opposite": 1600,
+   "median_points": [
+    -7.97,
+    -7.98
+   ],
+   "rows": [
+    1600,
+    1605
+   ],
+   "win_rate": [
+    0.286,
+    0.287
+   ]
+  },
+  "R-SCALP-H6": {
+   "long_share": [
+    0.729,
+    0.271
+   ],
+   "long_win_short_win": [
+    [
+     0.674,
+     0.688
+    ],
+    [
+     0.688,
+     0.674
+    ]
+   ],
+   "matched_opposite": 59,
+   "median_points": [
+    14.61,
+    14.61
+   ],
+   "rows": [
+    59,
+    59
+   ],
+   "win_rate": [
+    0.678,
+    0.678
+   ]
+  },
+  "R-SCALP-H6-REF": {
+   "long_share": [
+    0.733,
+    0.267
+   ],
+   "long_win_short_win": [
+    [
+     0.727,
+     0.812
+    ],
+    [
+     0.812,
+     0.727
+    ]
+   ],
+   "matched_opposite": 60,
+   "median_points": [
+    15.76,
+    15.76
+   ],
+   "rows": [
+    60,
+    60
+   ],
+   "win_rate": [
+    0.75,
+    0.75
+   ]
+  }
+ },
+ "fires": {
+  "direction_opposite": 3358,
+  "direction_same": 6,
+  "directional_matched": 3364,
+  "long_short_other": [
+   1632,
+   1715
+  ],
+  "long_short_reference": [
+   1710,
+   1632
+  ],
+  "only_other": 5,
+  "only_reference": 0,
+  "other": 3347,
+  "reference": 3342,
+  "same_bar_and_signal": 3364
+ },
+ "fires_by_signal": {
+  "S0-H1": {
+   "matched": 140,
+   "opposite": 140,
+   "other": 140,
+   "reference": 140,
+   "same": 0
+  },
+  "S0-H10": {
+   "matched": 268,
+   "opposite": 268,
+   "other": 268,
+   "reference": 268,
+   "same": 0
+  },
+  "S0-H11": {
+   "matched": 371,
+   "opposite": 371,
+   "other": 371,
+   "reference": 371,
+   "same": 0
+  },
+  "S0-H13": {
+   "matched": 1,
+   "opposite": 1,
+   "other": 1,
+   "reference": 1,
+   "same": 0
+  },
+  "S0-H14": {
+   "matched": 260,
+   "opposite": 260,
+   "other": 260,
+   "reference": 260,
+   "same": 0
+  },
+  "S0-H16": {
+   "matched": 10,
+   "opposite": 10,
+   "other": 10,
+   "reference": 10,
+   "same": 0
+  },
+  "S0-H17": {
+   "matched": 67,
+   "opposite": 67,
+   "other": 67,
+   "reference": 67,
+   "same": 0
+  },
+  "S0-H18": {
+   "matched": 66,
+   "opposite": 66,
+   "other": 66,
+   "reference": 66,
+   "same": 0
+  },
+  "S0-H19": {
+   "matched": 221,
+   "opposite": 221,
+   "other": 221,
+   "reference": 221,
+   "same": 0
+  },
+  "S0-H2": {
+   "matched": 363,
+   "opposite": 363,
+   "other": 363,
+   "reference": 363,
+   "same": 0
+  },
+  "S0-H20": {
+   "matched": 83,
+   "opposite": 83,
+   "other": 83,
+   "reference": 83,
+   "same": 0
+  },
+  "S0-H3": {
+   "matched": 13,
+   "opposite": 13,
+   "other": 13,
+   "reference": 13,
+   "same": 0
+  },
+  "S0-H5": {
+   "matched": 0,
+   "opposite": 0,
+   "other": 5,
+   "reference": 0,
+   "same": 0
+  },
+  "S0-H6": {
+   "matched": 89,
+   "opposite": 89,
+   "other": 89,
+   "reference": 89,
+   "same": 0
+  },
+  "S0-H7": {
+   "matched": 93,
+   "opposite": 93,
+   "other": 93,
+   "reference": 93,
+   "same": 0
+  },
+  "S0-H7 (either-dir)": {
+   "matched": 93,
+   "opposite": 93,
+   "other": 93,
+   "reference": 93,
+   "same": 0
+  },
+  "S0-H8": {
+   "matched": 363,
+   "opposite": 363,
+   "other": 363,
+   "reference": 363,
+   "same": 0
+  },
+  "S0-H9": {
+   "matched": 69,
+   "opposite": 63,
+   "other": 69,
+   "reference": 69,
+   "same": 6
+  },
+  "S1-H1": {
+   "matched": 16,
+   "opposite": 16,
+   "other": 16,
+   "reference": 16,
+   "same": 0
+  },
+  "S1-H11": {
+   "matched": 525,
+   "opposite": 525,
+   "other": 525,
+   "reference": 525,
+   "same": 0
+  },
+  "S1-H2": {
+   "matched": 241,
+   "opposite": 241,
+   "other": 241,
+   "reference": 241,
+   "same": 0
+  },
+  "S1-H9": {
+   "matched": 12,
+   "opposite": 12,
+   "other": 12,
+   "reference": 12,
+   "same": 0
+  }
+ },
+ "other": "runs/dev/20261230T183334Z-702ea21",
+ "reference": "runs/dev/20261230T181820Z-7cea916",
+ "trades": {
+  "direction_opposite": 7759,
+  "direction_same": 0,
+  "of_opposite_same_close_minute": 7759,
+  "of_opposite_same_exit_reason": 7759,
+  "of_opposite_same_outcome_sign": 7759,
+  "only_other": 35,
+  "only_reference": 0,
+  "other": 7794,
+  "reference": 7759,
+  "same_arm_sentence_entry_minute": 7759
+ }
+}
