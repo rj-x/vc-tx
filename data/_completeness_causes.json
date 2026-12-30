@@ -198,6 +198,12 @@
    "slug": "us500",
    "rows": 388,
    "cause": "minute(s) absent from the feed; outside the 1M retention window when the pin was built on 2026-12-27: unrecoverable, cause not known"
+  },
+  {
+   "date": "2026-12-28",
+   "group": "UK",
+   "rows": 0,
+   "cause": "UK bank holiday (Boxing Day substitute: 26 December 2026 fell on a Saturday): no cash session"
   }
  ]
 }
