@@ -1,0 +1,30 @@
+{
+ "written_by": "tools/audit/d1_*.py (see review/D1/D1_wave0.md, To re-run)",
+ "files_sha256": {
+  "MANIFEST_store_tables.json": "0f68ff02cbfe50880311458a839d9a30c07ac1825a08b2c76c33e4ee7ffd3853",
+  "d1_cash_basis_dispersion.csv": "2802accee137ffab8eab02e98c060e7acba448fbc7cee36d5d8fe4c1256dc299",
+  "d1_cash_bid_ask_availability.csv": "effc461406ccc76788ae8dce00f457f9cd4cb1b9871b242a4cf229c520c22a93",
+  "d1_cash_feed_change_2026_12_15.csv": "72918821ac59a8baa2af5d9c0544411c4fae767bd2a25e675763f5ad358e1377",
+  "d1_cash_join_by_session.csv": "716fc11d6817f013979e25f80c807a24c361c0d836b7975a4720b927b4a91c6e",
+  "d1_cash_join_coverage.csv": "78b8f2a0a5cb3e503ccda833749bd126c1696f7db5e9b9b6905ddb4da1a59ef6",
+  "d1_cash_join_unmatched_by_half_hour.csv": "36fbf545c874028ff73905fe7c989f8fac26e2d5524cc87e175f61879282576a",
+  "d1_citations.csv": "3eb2c6a542e623d9f77b351ec4bfdaf32bf73b305cbc140cc41202b3eeb7657a",
+  "d1_gaps_over_5min.csv": "4177c49c88584dc381226aa422103646f2fd12bfdf9ace43533b90e9c52d8726",
+  "d1_matrix_baseline.csv": "339cf5dbd7168fa43f5e10123356e0a5df18a6fb02d94cd35fac6b8c73810c0e",
+  "d1_matrix_baseline.json": "780657b1dd533db220061000af9c503687765afa36de22d9912925c49f928be3",
+  "d1_ny_session_assertion.csv": "46654ec5fd79cec1f26098e1f6134cf394c20f5d088820e13c4b381638771868",
+  "d1_pause_patterns.csv": "9e38d3f4aa430462970aa7ac4015787f43f127e25ac386bca80a5922d969a3fb",
+  "d1_per_leg_table.csv": "a1a9dd730f088a939caaa1ede7b6d7901e68e9a6d9edad2018ebd32b4712aba8",
+  "d1_per_leg_table_transposed.csv": "72bd6e3ecc5ae2392f68ae84e9bc70c6fe25f8fa29ad3487a023f04795c845de",
+  "d1_pin_composed_vs_native_15M.csv": "5b7ac938aa4a461b2bc05a2d1d7675c8bb587bd2c5b94c60b1f38842c529dc03",
+  "d1_pin_composed_vs_native_15M_mismatches.csv": "c9cbba75b6eb013b9f5fb8deff4851f244d7c0917c9b953a1a0c3c3f9241cdf9",
+  "d1_pin_fire_minute_distribution.csv": "9f47d464640891bbab73cded49c1fbe00e0263f39f1d547db11d2a79e5ce6366",
+  "d1_register_index.csv": "c91a10f105d61fce10f2679f3a62f85914bd083d95e4f6e3ced00bef6de513c3",
+  "d1_screen_check.json": "aef610ec8c191a0c8069418b1986b4f0b3f0278b0f5e7daf1fb41ae42735eb0b",
+  "d1_spread_band_clock.csv": "a926d5aec714c43596748af7b871f784260c4717e2a1dd00c203f59c159304d4",
+  "d1_spread_band_edges_by_regime.csv": "2d9499594b0d988617fd9f8f629a4ff3507ef567351b344a596c4428f5f528ca",
+  "d1_spread_bands.csv": "a436beb1654b9a56eeaea3d5f7ca949763d136b075a352bca12b1d68c157955e",
+  "d1_spread_time_of_day.csv": "f453f41ae3c8fe01b24c11f983deda34c335ad63432c4682da76a8728b66e313",
+  "d1_volume_cash_vs_future_by_month.csv": "edcaf349f8c68ea719667dd083cc205a2d690da3b803efcd434a1b70150c6614"
+ }
+}

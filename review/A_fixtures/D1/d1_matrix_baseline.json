@@ -1,0 +1,85 @@
+{
+ "artifact": "conditioning matrix",
+ "engine_commit_printed_by_emission": "7cc2a863662607c76e0de9d9db1b9e97e37e6e3c",
+ "dims": [
+  "mtf",
+  "quadrant",
+  "h11",
+  "coil",
+  "va",
+  "phase",
+  "session",
+  "sv",
+  "stress"
+ ],
+ "signal_rows_declared": [
+  "S0-H1",
+  "S0-H10",
+  "S0-H11",
+  "S0-H12",
+  "S0-H13",
+  "S0-H14",
+  "S0-H15",
+  "S0-H17",
+  "S0-H18",
+  "S0-H19",
+  "S0-H2",
+  "S0-H20",
+  "S0-H3",
+  "S0-H4",
+  "S0-H5",
+  "S0-H6",
+  "S0-H7",
+  "S0-H9",
+  "S1-H1",
+  "S1-H11",
+  "S1-H2",
+  "S1-H9"
+ ],
+ "PROPOSED_WAVE_BASELINE_matrix": {
+  "defined_cells": 6336,
+  "populated_cells": 4091,
+  "measurable_cells_n_ge_10": 2994,
+  "per_leg": {
+   "uk100fut": {
+    "defined": 1584,
+    "populated": 1028,
+    "measurable": 772
+   },
+   "ger40fut": {
+    "defined": 1584,
+    "populated": 1031,
+    "measurable": 727
+   },
+   "nas100fut": {
+    "defined": 1584,
+    "populated": 999,
+    "measurable": 743
+   },
+   "us30fut": {
+    "defined": 1584,
+    "populated": 1033,
+    "measurable": 752
+   }
+  }
+ },
+ "cap_2x": {
+  "defined": 12672,
+  "populated": 8182,
+  "measurable": 5988
+ },
+ "checks": {
+  "populated_cells_whose_n_differs_from_row_file": 0,
+  "cells_in_row_file_not_in_json": 0,
+  "row_file_rows": 105617,
+  "fixture_rows": 101521,
+  "fixture_cells": 4088,
+  "fixture_cells_equal_in_row_file": 3047
+ },
+ "inputs_sha256": {
+  "reports/scoreboard/conditioning_matrix.json": "d8ce31e46789ccee68c994e24c468d6c48cf73285c22958f5914150166ce51a4",
+  "reports/scoreboard/conditioning_matrix_rows.csv": "7950537c6bf7717774209bd47d603daad2c67f7025cc3eeac17967dee2b9b698",
+  "tests/fixtures/A0/conditioning_matrix_rows.csv.gz": "e6b21a4e4f789b1a687e6f77bbce9a846a8487aad859759c292001146d0b2da3",
+  "engine/signal_watch.py": "0c8237d5a28a6c197b84e7cadc5da84c860b28f32379206149cad3c9e16f210e"
+ }
+}

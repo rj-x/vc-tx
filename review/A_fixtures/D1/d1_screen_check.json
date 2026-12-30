@@ -1,0 +1,56 @@
+{
+ "files_carrying_grade_SCREEN_under_reports": [],
+ "screen_artifacts_present": [],
+ "insights_entries_checked": {
+  "clearing": 295,
+  "watch": 220
+ },
+ "insights_sources": {
+  "zone_anatomy.md": 66,
+  "per_market_watch.md": 134,
+  "scalp_tp_ladder.md (via WATCH hand-offs)": 7,
+  "bar_persistence.md (via WATCH census clears)": 16,
+  "narrative_survey.md": 59,
+  "journal_survey.md": 10,
+  "event_clock.md": 80,
+  "scalp_risk_grid.md": 8,
+  "vol_regime.md": 5,
+  "h6_refinement.md": 12,
+  "scalp_tp_ladder.md": 24,
+  "bar_persistence.md": 94
+ },
+ "insights_sources_not_resolved_to_a_file": [],
+ "per_market_watch_mentions_screen_artifact": false,
+ "per_market_watch_carries_grade_key": false,
+ "insights_ledger_lines": 15,
+ "insights_ledger_lines_naming_a_screen_cell": 0,
+ "insights_ledger_has_grade_field": false,
+ "citations_of_screen_artifacts": {
+  "audit/strategy_findings_and_risks.md": {
+   "organ_screen_path_mentions": 0,
+   "SCREEN_grade_mentions": 1
+  },
+  "docs/backlog_status.md": {
+   "organ_screen_path_mentions": 0,
+   "SCREEN_grade_mentions": 0
+  },
+  "docs/hypothesis_register.md": {
+   "organ_screen_path_mentions": 0,
+   "SCREEN_grade_mentions": 0
+  },
+  "status/ideas.yaml": {
+   "organ_screen_path_mentions": 0,
+   "SCREEN_grade_mentions": 0
+  },
+  "reports/INSIGHTS.md": {
+   "organ_screen_path_mentions": 0,
+   "SCREEN_grade_mentions": 0
+  },
+  "reports/DASHBOARD.md": {
+   "organ_screen_path_mentions": 0,
+   "SCREEN_grade_mentions": 0
+  }
+ },
+ "code_files_naming_the_SCREEN_grade": {},
+ "violations": []
+}

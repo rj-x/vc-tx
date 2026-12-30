@@ -1,0 +1,31 @@
+field,uk100fut,ger40fut,nas100fut,us30fut,uk100,ger40,nas100,us30
+role,rolling future,rolling future,rolling future,rolling future,cash CFD,cash CFD,cash CFD,cash CFD
+paired series,uk100,ger40,nas100,us30,uk100fut,ger40fut,nas100fut,us30fut
+native time zone,Europe/London,Europe/Berlin,America/New_York,America/New_York,Europe/London,Europe/Berlin,America/New_York,America/New_York
+"cash session in the store (`in_cash`), native local",08:00-16:30,09:00-17:30,09:30-16:00,09:30-16:00,08:00-16:30,09:00-17:30,09:30-16:00,09:30-16:00
+native session incl. closing print (v2.8 section 0.1),08:00-16:35,09:00-17:35,09:30-16:00,09:30-16:00,08:00-16:35,09:00-17:35,09:30-16:00,09:30-16:00
+usable 1M range: first bar (UTC open),2026-07-12 22:05,2026-07-19 22:41,2026-07-19 22:01,2026-07-19 22:01,2026-07-03 16:07,2026-07-05 22:02,2026-07-05 22:01,2026-07-05 22:01
+usable 1M range: last bar (UTC open),2026-12-30 11:18,2026-12-30 11:18,2026-12-30 11:19,2026-12-30 11:20,2026-12-30 11:11,2026-12-30 11:12,2026-12-30 11:14,2026-12-30 11:13
+1M bars,160208,153375,159222,159169,167185,169486,172954,172940
+1M bars in cash hours,60665,58849,44550,44550,63209,63941,48450,48450
+1M bars inside the lockbox span (excluded below),11693,11539,11914,11892,11704,11707,11914,11913
+1M bars inside an unspent sealed window,0,0,0,0,0,0,0,0
+native cash sessions with 1M bars,120,116,116,116,125,126,126,126
+of which complete (every expected minute),117,115,112,112,121,124,122,122
+native sessions before the lockbox boundary (2026-08-04),16,11,11,11,21,21,21,21
+15M history: first bar,2025-08-10 22:00,2025-08-19 12:30,2025-08-19 12:30,2025-08-19 12:30,2025-08-03 22:00,2025-08-04 17:30,2025-08-04 17:30,2025-08-04 17:30
+15M bars,31625,31025,32058,32060,32076,32253,33047,33046
+tick: smallest price step observed in the store (mid bars),0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1
+volume quantum over the whole tape (gcd),1,1,1,1,1,1,1,1
+zero-volume 1M bars in cash hours,0,0,0,0,0,0,0,0
+"median volume per minute, cash hours",81.0,459.0,1273.0,483.0,252.0,432.0,11272.0,2112.0
+cash-hours daily volume / paired series: median,0.332,1.241,0.133,0.328,3.012,0.806,7.539,3.047
+... minimum day,0.229,0.497,0.063,0.118,0.454,0.169,1.608,0.598
+... maximum day,2.204,5.921,0.622,1.671,4.363,2.013,15.802,8.455
+cash-hours spread: median (points),1.3,1.5,1.8,2.6,0.8,1.0,0.9,1.9
+cash-hours spread: p95,1.3,1.5,1.8,2.6,0.8,1.0,1.8,1.9
+cash-hours spread: distinct values,1,1,1,1,1,1,2,1
+"spread values, all hours",1.3 / 1.6 / 6,1.5 / 2.5 / 7,1.8 / 2.2 / 2.8,2.6 / 3.5 / 6,0.8 / 1 / 3 / 5,1 / 2 / 3.5 / 6,0.9 / 1.6 / 1.8,1.9 / 2.5 / 3 / 4
+"median ATR15, cash-hours 15M bars (points)",14.8,41.21,71.56,84.82,14.67,41.09,72.43,84.5
+"median ATR15, all 15M bars",11.38,32.03,49.9,50.14,11.01,31.67,50.37,49.47
+cash-hours spread / median cash-hours ATR15,0.0878,0.0364,0.0252,0.0307,0.0545,0.0243,0.0124,0.0225

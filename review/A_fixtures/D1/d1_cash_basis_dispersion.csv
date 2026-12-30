@@ -1,0 +1,9 @@
+pair,scope,bars,within_day_basis_sd,within_day_abs_dev_p95,one_minute_basis_change_sd
+uk100fut<->uk100,store cash hours,56092,0.904,1.8,0.391
+uk100fut<->uk100,outside,92339,2.802,4.8,0.46
+ger40fut<->ger40,store cash hours,54276,1.797,3.5,1.398
+ger40fut<->ger40,outside,87316,4.798,6.6,1.4
+nas100fut<->nas100,store cash hours,41335,1.323,3.0,2.01
+nas100fut<->nas100,outside,105965,22.844,7.9,1.245
+us30fut<->us30,store cash hours,41335,2.845,5.6,2.99
+us30fut<->us30,outside,105926,32.504,16.0,1.845

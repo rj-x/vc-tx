@@ -1,0 +1,5 @@
+leg,dims,state_values_listed_by_emission,state_values_used_for_defined,signal_rows_declared,signal_rows_with_a_cell,declared_rows_without_any_cell,rows_with_cells_not_declared,defined_cells,populated_cells,measurable_cells_n_ge_10,populated_backtest,populated_forward,fire_rows_in_row_file
+uk100fut,9,36,36,22,20,S0-H12 S0-H15,,1584,1028,772,472,556,22854
+ger40fut,9,36,36,22,20,S0-H12 S0-H15,,1584,1031,727,472,559,23877
+nas100fut,9,36,36,22,20,S0-H12 S0-H15,,1584,999,743,441,558,27784
+us30fut,9,36,36,22,21,S0-H15,,1584,1033,752,475,558,31102

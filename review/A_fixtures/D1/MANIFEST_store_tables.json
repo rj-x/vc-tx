@@ -1,0 +1,50 @@
+{
+ "script": "tools/audit/d1_store_tables.py",
+ "lockbox_span_excluded": [
+  "2026-08-04T00:00:00+00:00",
+  "2026-08-14 15:04:09.240421+00:00"
+ ],
+ "unspent_sealed_bars_in_store": 0,
+ "inputs_sha256": {
+  "clean_finsa/uk100fut_1min.csv": "02032180dfb895e51d68d392df2907ff8677e8856ec9b26f44977cd021e0ede6",
+  "clean_finsa/uk100fut_15min.csv": "3560f2675b2ee1a61b211e63414dc996ccb5d22e0b3ed9161f8379f432a8e39f",
+  "clean_finsa/uk100_1min.csv": "1101c64f5a70a8a6dd8f915dc15653ca17dbfd2375e385eb6cf3888356d4343b",
+  "clean_finsa/uk100_15min.csv": "c2334332de127e10e81145ccd404925d4392ab684f236af48f6910d76e522a5d",
+  "clean_finsa/ger40fut_1min.csv": "8874c1383c49823343d3bb7e409a2cf0f59c5a56f137b5fc85db3675f446a921",
+  "clean_finsa/ger40fut_15min.csv": "c82ca1d9cab70400f62f802d4251f9fea5bf3eeb0a2076cf1c24b48781f890e4",
+  "clean_finsa/ger40_1min.csv": "ce7fb0b25c0a0a687e2ac1117e3c1cbb1817674fdda971d07300653a0d84f51e",
+  "clean_finsa/ger40_15min.csv": "0336079dc6ac29315cf945ba8b2136193bc441800271aee715642dcd4dc5be7f",
+  "clean_finsa/nas100fut_1min.csv": "53f5e851ffbeb83e2f1a9576df3c58ba5afa8f457394020fba7a706c36837b4d",
+  "clean_finsa/nas100fut_15min.csv": "167cfef30af59c4cf60efb4a653363f8d6a216c7c83ae40ca5e95ce903f6e477",
+  "clean_finsa/nas100_1min.csv": "0b26dda50b85ed89a4dc0d29a9572b351d854813a52c72ee8453789759059561",
+  "clean_finsa/nas100_15min.csv": "0fac053fd73e1a3dfccd5dd2b17c27e9f572d23ede78cd2b18330311f20eceb6",
+  "clean_finsa/us30fut_1min.csv": "e2db2fdf84384d0e90690fcf355c1ed5ed79a74203dd25083bf9a0e9dd6965a1",
+  "clean_finsa/us30fut_15min.csv": "123ee6681d2d5a376b6b80cd447f96df6d329ac5895a9759e85af545e7bacda8",
+  "clean_finsa/us30_1min.csv": "26434bc7f05bf40a4a72cd6a9edff461afdcb36f61c6d848fe49ecefc7634b83",
+  "clean_finsa/us30_15min.csv": "970771139cba6644a1470860b5637f32312f9aeada59f78d5bb95e7735e73bed"
+ },
+ "outputs_sha256": {
+  "d1_cash_basis_dispersion.csv": "2802accee137ffab8eab02e98c060e7acba448fbc7cee36d5d8fe4c1256dc299",
+  "d1_cash_bid_ask_availability.csv": "effc461406ccc76788ae8dce00f457f9cd4cb1b9871b242a4cf229c520c22a93",
+  "d1_cash_feed_change_2026_12_15.csv": "72918821ac59a8baa2af5d9c0544411c4fae767bd2a25e675763f5ad358e1377",
+  "d1_cash_join_by_session.csv": "716fc11d6817f013979e25f80c807a24c361c0d836b7975a4720b927b4a91c6e",
+  "d1_cash_join_coverage.csv": "78b8f2a0a5cb3e503ccda833749bd126c1696f7db5e9b9b6905ddb4da1a59ef6",
+  "d1_cash_join_unmatched_by_half_hour.csv": "36fbf545c874028ff73905fe7c989f8fac26e2d5524cc87e175f61879282576a",
+  "d1_citations.csv": "3eb2c6a542e623d9f77b351ec4bfdaf32bf73b305cbc140cc41202b3eeb7657a",
+  "d1_gaps_over_5min.csv": "4177c49c88584dc381226aa422103646f2fd12bfdf9ace43533b90e9c52d8726",
+  "d1_matrix_baseline.csv": "339cf5dbd7168fa43f5e10123356e0a5df18a6fb02d94cd35fac6b8c73810c0e",
+  "d1_ny_session_assertion.csv": "46654ec5fd79cec1f26098e1f6134cf394c20f5d088820e13c4b381638771868",
+  "d1_pause_patterns.csv": "9e38d3f4aa430462970aa7ac4015787f43f127e25ac386bca80a5922d969a3fb",
+  "d1_per_leg_table.csv": "a1a9dd730f088a939caaa1ede7b6d7901e68e9a6d9edad2018ebd32b4712aba8",
+  "d1_per_leg_table_transposed.csv": "72bd6e3ecc5ae2392f68ae84e9bc70c6fe25f8fa29ad3487a023f04795c845de",
+  "d1_pin_composed_vs_native_15M.csv": "5b7ac938aa4a461b2bc05a2d1d7675c8bb587bd2c5b94c60b1f38842c529dc03",
+  "d1_pin_composed_vs_native_15M_mismatches.csv": "c9cbba75b6eb013b9f5fb8deff4851f244d7c0917c9b953a1a0c3c3f9241cdf9",
+  "d1_pin_fire_minute_distribution.csv": "9f47d464640891bbab73cded49c1fbe00e0263f39f1d547db11d2a79e5ce6366",
+  "d1_register_index.csv": "c91a10f105d61fce10f2679f3a62f85914bd083d95e4f6e3ced00bef6de513c3",
+  "d1_spread_band_clock.csv": "a926d5aec714c43596748af7b871f784260c4717e2a1dd00c203f59c159304d4",
+  "d1_spread_band_edges_by_regime.csv": "2d9499594b0d988617fd9f8f629a4ff3507ef567351b344a596c4428f5f528ca",
+  "d1_spread_bands.csv": "a436beb1654b9a56eeaea3d5f7ca949763d136b075a352bca12b1d68c157955e",
+  "d1_spread_time_of_day.csv": "f453f41ae3c8fe01b24c11f983deda34c335ad63432c4682da76a8728b66e313",
+  "d1_volume_cash_vs_future_by_month.csv": "edcaf349f8c68ea719667dd083cc205a2d690da3b803efcd434a1b70150c6614"
+ }
+}
