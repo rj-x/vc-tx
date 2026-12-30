@@ -63,6 +63,7 @@ from engine.signal_watch import AGNOSTIC_ROWS, SignalWatch
 from engine.store_loader import (in_lockbox_span, is_sealed, sealed_mask,
                                  lockbox_boundary, zones)
 from backtest.recipes import build_env
+from engine import rng as _rng
 from backtest.scoreboard import (QUALIFYING_ATR_MULT, _replay, build_init,
                                  build_moves, event_derived_fires,
                                  make_cfg)
@@ -80,6 +81,8 @@ BASE_RANGE_ATR = 1.0     # the UNIT multiple — implementer-chosen where a
 EXPECTED_ACTIVE_D1 = (5, 15)   # stated scarcity band, D1 (register 111)
 SCARCITY_FAIL_AT = 100         # "hundreds = the definition failed"
 UNMEASURABLE_N = 10            # the conditioning-matrix convention
+# the random stream of the in/out label null (docs/B_A_DESIGN.md)
+JOURNAL_NULL_STREAM = "zone_census_v3.journal_null"
 
 
 def rung_name(tf, mult):
@@ -240,11 +243,15 @@ def journal_null(rows, seed_labels):
     """Selection-null over one instrument x window x rung: the in/out
     label permuted across the journal rows (cell sizes kept); best
     in-zone median and win rate across variant cells at n >=
-    MIN_CELL_N, non-tail-carried, per seed. NaN = no rankable cell."""
+    MIN_CELL_N, non-tail-carried, per seed. NaN = no rankable cell.
+    One random key per row from the stream of its own (instrument, UTC
+    open day); the permutation is their rank order."""
+    groups = _rng.row_groups([r["instrument"] for r in rows],
+                             [r["open_ts"] for r in rows])
     best_md, best_wr = [], []
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
-        perm = rs.permutation(len(seed_labels))
+        perm = _rng.permutation(_rng.row_keys(
+            JOURNAL_NULL_STREAM, seed, groups=groups))
         cells = {}
         for i, j in enumerate(perm):
             if seed_labels[j] != "in":
@@ -352,6 +359,7 @@ def run_instrument(instr, journal):
             for r, i, w, week in jrows:
                 jw.setdefault(w, []).append(
                     {"variant": r["variant"], "pts": float(r["points"]),
+                     "instrument": instr, "open_ts": r["open_ts"],
                      "week": week, "st": "in" if state[i] else "out",
                      "path": r["_path"]})   # register 113: co-fires once
             jcells = {}

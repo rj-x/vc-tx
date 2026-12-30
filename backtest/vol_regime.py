@@ -54,10 +54,14 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from engine.store_loader import in_lockbox_span, lockbox_boundary, zones
 from backtest.per_market_watch import NULL_SEEDS, distinct_paths
+from engine import rng as _rng
 from backtest.zone_census import atr_series, session_ordinals
 
 OUT = os.path.join(ROOT, "reports", "scoreboard")
 TRADES_CSV = os.path.join(ROOT, "reports", "trades.csv")
+# the random stream of the bucket-label null (docs/B_A_DESIGN.md);
+# row_review.stratum_null reads the same permutation in another unit
+STRATUM_NULL_STREAM = "vol_regime.stratum_null"
 
 INSTRUMENTS = _ds.legs(("uk100fut", "ger40fut", "nas100fut", "us30fut"))
 SCALP_ARMS = ("R-SCALP-H" + str(6), "R-SCALP-H" + str(6) + "-REF")
@@ -243,12 +247,16 @@ def degradation(rows):
 
 def stratum_null(rows):
     """Bucket labels permuted within the stratum (pinned seeds); the
-    null distribution of the MEDIAN degradation (one-sided)."""
+    null distribution of the MEDIAN degradation (one-sided). One random
+    key per row from the stream of its own (instrument, UTC open day);
+    the permutation is their rank order."""
     labs = [r["bucket"] for r in rows]
+    groups = _rng.row_groups([r["instrument"] for r in rows],
+                             [r["open_ts"] for r in rows])
     out = []
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
-        perm = rs.permutation(len(labs))
+        perm = _rng.permutation(_rng.row_keys(
+            STRATUM_NULL_STREAM, seed, groups=groups))
         fake = [dict(r, bucket=labs[j])
                 for r, j in zip(rows, perm)]
         g, _sg, _t, _r = degradation(fake)

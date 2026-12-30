@@ -84,6 +84,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
 from engine.store_loader import in_lockbox_span, lockbox_boundary, zones
+from engine import rng as _rng
 from backtest.event_clock import load_calendar, tag_row
 
 OUT = os.path.join(ROOT, "reports", "scoreboard")
@@ -102,6 +103,9 @@ TAIL_CARRY_SHARE = 0.25         # one WIN > 25% of gross winning points
 NULL_SHUFFLES = 100
 NULL_SEEDS = _ds.null_seeds(tuple(range(NULL_SHUFFLES)))
 TOP_K = 5                       # rows printed per statistic per market
+# the random streams (docs/B_A_DESIGN.md): one name per null, never shared
+SELECTION_NULL_STREAM = "per_market_watch.selection_null"
+CENSUS_NULL_STREAM = "per_market_watch.census_selection_null"
 POOLED_Q_MIN_N = 30             # the pooled-question forward floor
 TRACK_N_MULT = 1.5              # item 2c: >= 1.5x the pooled minimum
 TRACK_MIN_N = int(POOLED_Q_MIN_N * TRACK_N_MULT)   # 45, RATIFIED 08-29; proposed at any mint
@@ -143,6 +147,7 @@ def journal_rows():
             continue
         tags, _cov = tag_row(r, rel, span)
         out.append({"instrument": r["instrument"], "variant": r["variant"],
+                    "open_ts": r["open_ts"],   # the row's stream key
                     "session": r["session"], "window": w,
                     "slot": slot_of(tags), "pts": float(r["points"]),
                     "week": "%d-W%02d" % t.isocalendar()[:2],
@@ -229,12 +234,16 @@ def best_of_field(cells):
 def selection_null(rows_market):
     """Label permutation over one market x zone: the config label of
     every row is shuffled (cell sizes kept, week stamps travel with the
-    row), the best-of-field win rate and median recorded per seed."""
+    row), the best-of-field win rate and median recorded per seed.
+    The permutation is the rank order of one random key per row, drawn
+    from the stream of the row's own (instrument, UTC open day)."""
     labels = [(r["variant"], r["session"], r["slot"]) for r in rows_market]
+    groups = _rng.row_groups([r["instrument"] for r in rows_market],
+                             [r["open_ts"] for r in rows_market])
     best_wr, best_md = [], []
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
-        perm = rs.permutation(len(labels))
+        perm = _rng.permutation(_rng.row_keys(
+            SELECTION_NULL_STREAM, seed, groups=groups))
         cells = {}
         for i, j in enumerate(perm):
             cells.setdefault(labels[j], []).append(rows_market[i])
@@ -325,9 +334,10 @@ def run():
 
 
 def census_fires(path=CENSUS_FIRES_CSV):
-    """(instrument, window) -> list of (signal, net_touch) from the
-    census's row-level ledger (register 91); lockbox rows excluded by
-    their zone tag."""
+    """(instrument, window) -> list of (signal, net_touch, instrument,
+    fire_ts) from the census's row-level ledger (register 91); lockbox
+    rows excluded by their zone tag. The instrument and the fire's
+    timestamp travel with the row: they are its random-stream key."""
     out = {}
     if not os.path.exists(path):
         return out
@@ -338,20 +348,23 @@ def census_fires(path=CENSUS_FIRES_CSV):
         if v in ("", "None"):
             continue
         out.setdefault((r["instrument"], r["zone"]), []).append(
-            (r["signal"], 1.0 if v in ("True", "1", "1.0") else 0.0))
+            (r["signal"], 1.0 if v in ("True", "1", "1.0") else 0.0,
+             r["instrument"], r["fire_ts"]))
     return out
 
 
 def census_selection_null(fires, min_n=CENSUS_MIN_N):
     """Best-of-field net reach % per seed under signal-label
     permutation across one instrument x window's census fires (n per
-    signal kept). NaN = no measurable signal that seed."""
+    signal kept). NaN = no measurable signal that seed. One random key
+    per fire from the stream of its own (instrument, UTC fire day)."""
     labels = [f[0] for f in fires]
     vals = np.array([f[1] for f in fires], dtype=float)
+    groups = _rng.row_groups([f[2] for f in fires], [f[3] for f in fires])
     out = []
     for seed in NULL_SEEDS:
-        rs = np.random.RandomState(seed)
-        perm = rs.permutation(len(labels))
+        perm = _rng.permutation(_rng.row_keys(
+            CENSUS_NULL_STREAM, seed, groups=groups))
         cells = {}
         for i, j in enumerate(perm):
             cells.setdefault(labels[j], []).append(vals[i])
