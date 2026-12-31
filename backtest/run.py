@@ -1099,9 +1099,20 @@ def artifact_digest(path, rel, commits=(), emission=None):
     try:
         if rel.endswith((".md", ".json", ".jsonl", ".csv")):
             text = open(path).read()
+            grade = None
             if rel.endswith(".md"):
                 text = strip_stamp(text)
+                # the grade line of a dev or trial run is the run's grade,
+                # not the artifact's content: reported beside
+                if text.startswith("grade: "):
+                    grade, _, text = text.partition("\n")
+                    text = text.lstrip("\n")
+                # a page read before its stamp (a checkpoint copy) and one
+                # read after it must end alike
+                text = text.rstrip("\n") + "\n"
             text, prov = split_provenance(text, rel, commits, emission)
+            if grade:
+                prov = {**prov, "grade": [grade.split(" — ")[0]]}
             if rel.endswith(".md"):
                 return _sha(text), prov
             if rel.endswith(".json"):
