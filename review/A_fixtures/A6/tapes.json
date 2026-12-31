@@ -1703,62 +1703,62 @@
     },
     "us30_15min.csv": {
      "rows": 33046,
-     "sha256": "bbbd7cac4a91d84d8c618f934352823a954a1669e7c09bc6d606d4ace9f30329"
+     "sha256": "0d8b6f72c671e6ab99b863e9d170a3890f2b9dba9fbfedde2dbec5cabc5afd5b"
     },
     "us30_1d.csv": {
      "rows": 3942,
-     "sha256": "c1d517dd38cfa137e91ae84763f5ddc340f7e6978b737fb960a8ec9116c2588f"
+     "sha256": "cc1d91eb1a6d7dc6ee1317c6ee41328c192d20d535f7c27423f0c0c9b47015d2"
     },
     "us30_1h.csv": {
      "rows": 14186,
-     "sha256": "e5960437d3e63c7a8fcfc0c37a34782a4d239b20a1fc8644f2ad910aec8f94df"
+     "sha256": "5c84212bae43c04208122ac3c72f5def0b75deb6319e84335f1a350fa8b5069a"
     },
     "us30_1min.csv": {
      "rows": 172940,
-     "sha256": "70904d8cd7f1ce57efa18b1e366f98cc6f4f6667e9b16d02a5c0865568414dca"
+     "sha256": "462e525793fa93c5c6bf21b040abda80446c1f1c1532fd33ae81819affac3e20"
     },
     "us30_4h.csv": {
      "rows": 3711,
-     "sha256": "19bb59b6d8a2331790232ff77f139b52ecf2b063327b41eab3e99e48443f6f4a"
+     "sha256": "237acb29f032bec9fbfd41b0e64dcf7eaa76e798affc87c0e94ee04500dca9e9"
     },
     "us30fut_15min.csv": {
      "rows": 32060,
-     "sha256": "c92ac0c6b7c44a745571f1ca52bfd4f9748f303042f440995ce29eeb75bfd9bd"
+     "sha256": "61c48227431ff5728ba94c29ed9927496926397c661719a1a7d83e14199a7446"
     },
     "us30fut_1d.csv": {
      "rows": 1418,
-     "sha256": "6aa3c1779bbe1d90c9662844525fdcd40df2301fad34611ecf5d88fd2d64805c"
+     "sha256": "d8601f9dbb19379bf9d9d7c080aac670ed1e923565a420292907115e660bb0a8"
     },
     "us30fut_1h.csv": {
      "rows": 13943,
-     "sha256": "44e67b8607282f776cce6c60e9aef6c413a87494ca0f3f56e1ba740f43602a17"
+     "sha256": "0b6f5c972d23847dcca643810d6738af19c6bd41b663fad08e92e53b01344e57"
     },
     "us30fut_1min.csv": {
      "rows": 159169,
-     "sha256": "4b4072f6deaef831d3758c5773b0a5a3ac076e4f03fdf16c77dbc60d38f9a808"
+     "sha256": "f2e17dd5f7036bf206bee51aab28a699af33e963782750f867ba379d071b16b4"
     },
     "us30fut_4h.csv": {
      "rows": 3647,
-     "sha256": "ca540b107ef1e8f5db9fd0b913c59575e2a91ca21580a92ff70647e135ac1ae8"
+     "sha256": "60588919a3d82f550183034366d7c9a08b28afbe5d84615a03145080ad79d624"
     }
    },
    "plant": {
     "N_bars_1min": 5,
     "X_atr": 0.25,
-    "_applied": 29,
+    "_applied": 229,
     "arm": "R-H1-KNIFE",
     "arm_note": "the plant sits on the fires of the signal, so every arm that trades S0-H1 on this leg is exposed: the five H1 arms (R-H1-KNIFE and R-H1-OWNCURVE enter on the entry bar's open; R-H1-DELAY3 enters 3 bars and R-H1-DELAY10 10 bars later; R-H1-CONFIRM on a confirming print) and the seven all-sentence arms on their S0-H1 rows",
-    "expected_consequence": "PRIMARY PLANT (written before the planted run). Size: 0.25 x ATR(15min) per fire, about 14 points, against a 5-bar random move of roughly 25 points (one standard deviation). (1) Signal census, the direct reading: S0-H1 net reach of 0.5xATR within 5 bars on us30fut forward, 17.2% (n=29) on the walk run, should rise to roughly 30-45%. It already sits above the B-RANDOM floor range (9.8-12.1) on the unplanted walk, so the floor range cannot show detection; detection is S0-H1 passing the census selection null (p95 24.1 on the walk run, recomputed on the planted run): beats_field_null true and selection percentile from 20 to above 90. Expected: likely, not certain (n=29, ten null seeds; the cell is unmeasurable if fewer than 25 S0-H1 fires survive on the planted tape). (2) Arms: R-H1-KNIFE and R-H1-OWNCURVE enter on the entry bar's open and gain about +14 points per trade on average; against a per-trade spread of 100 points or more on 24 and 11 rows this is NOT expected to move a WATCH cell (win rate or median against the best-of-field selection null). R-H1-DELAY3 enters with 2 of the 5 steps left; R-H1-DELAY10 enters after the plant is complete and is the control: no gain expected. (3) Nothing else should newly clear. Fires of other signals on the same bars as an S0-H1 fire share the drift and may show it in their own census rows; that is leakage by co-firing, to be listed, not a false clear.",
-    "fires_applied": 29,
-    "fires_source_run": "20261230T162033Z-90ee2c3",
-    "fires_source_sha256": "57ae25462f1d37a295288653edf3be9ce8eb217572ad0498220576b9d0066a77",
+    "expected_consequence": "PRODUCTION PLANT (written 2026-12-31 before the planted tape is built or run; size is the dev stage's recorded primary, 0.25 x ATR(15min) per fire over 5 one-minute bars, not re-chosen after the dev result; the operator had not fixed another size). The dev stage showed this size moved the S0-H1 census reading by about 6 points on 29 fires and was not detected there. EXPECTED at production scale: (1) the S0-H1 census reading on us30fut rises by roughly 5 to 10 points against the walk run 20261231T103348Z-18b451a and passes its census selection null; (2) the H1 arms on us30fut (R-H1-KNIFE, R-H1-OWNCURVE first) gain on the order of 10 points of median net per trade against the walk run; (3) no cell that does not sit on S0-H1 fires of us30fut, or on the composite S0-H17 that follows S0-H1, changes its clear / not-clear reading for a reason other than the redrawn streams; cells of the other three legs are untouched tape and should be identical to the walk run wherever they read no random draw. NOT DETECTED is a possible outcome and is reported as such.",
+    "fires_applied": 229,
+    "fires_source_run": "20261231T103348Z-18b451a",
+    "fires_source_sha256": "e80ebfffa7ac93b7b7978d0697a1024e7b0f21da7641fca4c1a9b16f29288e3a",
     "leg": "us30fut",
-    "mean_plant_points": 14.44,
-    "n_fires": 29,
-    "registered_utc": "2026-12-30T17:02:39Z",
+    "mean_plant_points": 20.18,
+    "n_fires": 229,
+    "registered_utc": "2026-12-31T20:53:06Z",
     "signal": "S0-H1",
     "size_rule": "X * ATR(15min) points per fire, in the fire's direction, in N equal steps on the closes of the N 1M bars starting with the entry bar; level kept",
-    "source": "review/A_fixtures/A6/PLANT.json#plant",
+    "source": "review/A_fixtures/A6/PLANT.json#plant_production",
     "status": "REGISTERED BEFORE THE RUN - flagged choice of the A6 brief, not tuned after"
    },
    "real_tape_last_bar": {
@@ -2065,24 +2065,24 @@
       }
      },
      "lag1_autocorr_1min_real": 0.00781,
-     "lag1_autocorr_1min_synthetic": 0.00302,
+     "lag1_autocorr_1min_synthetic": 0.00343,
      "lag1_two_sigma": 0.00502,
      "legal_bars": true,
-     "mean_return_1min_synthetic_bp": -0.00234,
+     "mean_return_1min_synthetic_bp": -0.00216,
      "min_price": 47243.1,
      "range_ratio_min_median_max": [
-      0.9987,
-      1.0005,
-      1.013
+      0.9941,
+      0.9999,
+      1.0375
      ],
      "sessions": 141,
      "sessions_matched": 141,
      "total_log_move_real": -0.029,
-     "total_log_move_synthetic": 0.0017,
+     "total_log_move_synthetic": 0.0045,
      "vol_ratio_min_median_max": [
-      0.9987,
-      1.0005,
-      1.0104
+      0.9934,
+      0.9992,
+      1.022
      ]
     }
    }
