@@ -6801,6 +6801,24 @@ ideas:
   holder: operator
   sealed_window_eligible: 'not eligible: not an idea under test'
   source: audit/strategy_findings_and_risks.md
+- id: REG-163
+  kind: programme-item
+  title: 'RNG re-base on main; delta against P0 measured on two fixture runs (0 deterministic artifacts differ; 55 of 92 allowed move; clears 295 to 309)'
+  tag: REGISTERED (register entry; a declared re-base)
+  register:
+  - 163
+  registered_on: '2026-12-31'
+  tape_seen_through: null
+  grading_window: null
+  instrument:
+    artifact: null
+    statistic_key: null
+    floor_key: null
+  unit: null
+  next_gate: 'operator: the four choices of the re-base go to the reviewer at A8'
+  holder: operator
+  sealed_window_eligible: 'not eligible: not an idea under test'
+  source: audit/strategy_findings_and_risks.md
 - id: IVR-VARPREM
   kind: programme-item
   title: IVR / variance premium — implied-volatility rank and implied-minus-realised spread, external daily series per leg (VXD, VXN, VDAX-NEW; uk100 series to verify)
