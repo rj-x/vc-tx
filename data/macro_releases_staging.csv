@@ -1780,3 +1780,4 @@ utc_time,currency,impact,name,forecast,previous
 2027-01-01T08:00:00Z,GBP,Holiday,Bank Holiday,,
 2027-01-01T13:00:00Z,CAD,Holiday,Bank Holiday,,
 2027-01-01T13:00:00Z,USD,Holiday,Bank Holiday,,
+2027-01-02T14:00:00Z,USD,Medium,President Trump Speaks,,
